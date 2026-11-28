@@ -59,6 +59,18 @@ depends_on:
 | 美國於 2025-12-18 發布第 14369 號行政命令，明確追求太空優勢與領導地位，以 2028 年重返載人登月、2030 年建立永久月球前哨的初期設施為目標。[白宮：行政命令](https://www.whitehouse.gov/presidential-actions/2025/12/ensuring-american-space-superiority/) | 美國政策意圖的直接證據，落實仍取決於預算與工程。前哨目標不代表家庭定居。 |
 | 美國太空司令部報告，俄羅斯於 2021-11-15 進行反衛星試驗，摧毀自身衛星並產生軌道碎片。[美國太空司令部：報告](https://www.spacecom.mil/Newsroom/News/Article-Display/Article/2842957/russian-direct-ascent-anti-satellite-missile-test-creates-significant-long-last/) | 另一種太空競爭的證據，來源為美國軍方。破壞能力不能證明建立地外聚落的能力或意圖。 |
 
+### 截至 2026 年 11 月 28 日的任務分工
+
+| 參與方 | 已展現的能力與已出資的計畫 | 據此推論的發展條件 |
+|---|---|---|
+| 中國 | 2024 年 6 月，嫦娥六號搭載瑞典製造的歐洲太空總署（ESA）儀器，取得逾三小時的月球背面資料。2026 年 7 月，中國國家航天局公布天問二號已抵達近地小行星 2016 HO3。[ESA 儀器觀測成果](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/first-detection-of-negative-ions-on-the-moon) · [天問二號交會成果](https://www.cnsa.gov.cn/n6758823/n6758838/c10760422/content.html) | 若中國持續提供搭載機會、開放資料，歐洲團隊仍可參加中國科學任務，同時由歐洲各國出資開發自己的月球運輸工具。 |
+| 日本 | 2026 年 10 月，日本發射 MMX 探測器前往火星的衛星。日本分別與印度、美國合作探月，規劃為印度月船五號／LUPEX 提供 H3-24L 火箭與探月車，並為阿提米絲提供載人加壓月球車。日美協議為日本太空人安排兩次登上月面的機會。[JAXA 發射紀錄](https://www.mmx.jaxa.jp/) · [日印分工](https://www.isro.gov.in/ISRO_EN/ISRO_JAXA_CH5_Technical_Interface_Meet.html) · [日美協議](https://www.mext.go.jp/en/news/topics/detail/mext_00098.html) | 美國載人運輸延誤會影響日本太空人的登月機會。日印科學任務有各自商定的發射與著陸安排。 |
+| 印度 | 月船三號於 2023 年登陸月球南半球高緯度地區。印度於 2025 年 3 月核准月船五號／LUPEX 經費。印度太空研究組織負責著陸器及部分儀器。團隊規劃在永久陰影區附近調查水等揮發物。[月船三號月面成果](https://www.isro.gov.in/Release_of_Chandrayaan-3_science_data_to_the_Scientific_Community.html) · [印度經費與任務設計](https://www.isro.gov.in/ISRO_EN/ISRO_JAXA_CH5_Technical_Interface_Meet.html) | 若印度著陸器與日本探月車能協同運作，實測可協助後續探勘選址。開採仍須確認可回收的資源量，並找到願意支付費用的買家。 |
+| 歐盟與 ESA 成員國 | 2026 年 8 月，歐盟執委會與 SpaceRISE 修訂歐盟的地球軌道安全通訊計畫 IRIS²。ESA 成員國另行出資推動太空探索。由義大利主導、英國業者參與的團隊正建造 Argonaut 著陸系統，首趟月球南極區貨運以 2030 年底前發射為目標。[歐盟執委會協議](https://defence-industry-space.ec.europa.eu/european-union-accelerating-and-reinforcing-iris2-2026-08-07_en) · [ESA 成員國出資決議](https://www.esa.int/media-advisories/news-media/media/media-advisories/n-79-2025-esa-member-states-commit-to-largest-contributions-at-ministerial) · [ESA 月球貨運計畫](https://www.esa.int/missions/about-us/directorates/human-and-robotic-exploration/argonaut) | 若第二趟貨運也取得經費，其他太空機構就更有理由按照歐洲運輸規格設計酬載。歐盟採購安全通訊服務另有其客戶，月球貨運需求須另行驗證。 |
+| 澳洲 | 澳洲撥款約 4,200 萬澳元給 ELO₂ 團隊開發 Roo-ver 探月車。原型車已進入地面行駛測試，NASA 選定 Intuitive Machines 承運，目標 2030 年登月。2026 年 11 月，ESA 公布位於西澳 New Norcia 的天線已能在同一個通訊時段向兩艘火星軌道器下達指令。[探月車與承運委託](https://www.space.gov.au/news-and-media/nasa-selects-intuitive-machines-to-carry-australian-roover-to-the-moon) · [地面測試](https://www.space.gov.au/news-and-media/critical-testing-begins-for-roo-ver-before-moon-journey-in-2030) · [ESA 地面站運作](https://www.esa.int/articles/about-us/directorates/operations/esa-ground-stations/two-birds-with-one-antenna-esa-s-deep-space-antenna-4-uplinks-to-two-deep-space-missions) | 商業著陸器若延誤，澳洲的月面科學任務會受影響，境內地面站仍可繼續支援火星任務。 |
+
+到 2031 年，可依實際交付與回傳資料辨認哪些夥伴已共同執行任務。到 2051 年，若有持續採購與服務使用協議，更多國家便有機會加入既有的運輸、通訊網路。推至 125 年後的 2151 年，這條路還取決於後繼機構能否出資汰換設施、履行使用協議。[國際太空探索預測](../../forecasts-tw/international-space-exploration.md)比較其他可能結果。
+
 ### 俄烏戰爭的結局如何改變月球任務採購
 
 2026 年 11 月 26 至 27 日，歐盟高峰會同時討論烏克蘭 2027 年的融資需求及歐盟長期預算。歐洲太空總署（ESA）的探索計畫則由參與國另行決定出資。戰爭已經改過一次月球任務的供應鏈。ESA 在 2022 年 4 月終止參與俄國 Luna-25、26、27 任務，並為原定搭乘 Luna-27 的 PROSPECT 鑽探儀取得 NASA 主導的飛行機會。合作也因任務而異。2026 年 9 月，NASA 公布國際太空站 Crew-14 的預定名單，其中仍有俄籍太空人。[歐盟高峰會](https://www.consilium.europa.eu/en/meetings/european-council/2026/11/26-27/) · [ESA 月球酬載決定](https://www.esa.int/Newsroom/Press_Releases/Redirecting_ESA_programmes_in_response_to_geopolitical_crisis) · [NASA 乘組名單](https://www.nasa.gov/blogs/commercialcrew/2026/09/24/nasa-shares-spacex-crew-14-assignments-for-space-station-mission/)

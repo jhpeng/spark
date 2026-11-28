@@ -20,6 +20,14 @@ The lunar-led [forecast tree](./forecasts/lunar-expansion.md) (baseline: [foreca
 - Still needed — Build a cohort of funded programs with similar goals and hardware maturity. Include cancellations, late deliveries and outstanding missions. Score each against its original deadline and threshold, test sensitivity to those choices, and leave outcomes unresolved when records are missing.
 - Raised: [sessions/2026-11-19-initial-forecast-tree](./sessions/2026-11-19-initial-forecast-tree.md)
 
+## Can separately led exploration programs keep operating when shared support is unavailable?
+
+- Blocks: [International space exploration](./forecasts/international-space-exploration.md).
+- Scope: the 2047–2051 robotic missions and the crewed Mars outcomes through 2151. Each has a different support requirement.
+- Established so far — ESA reported on 2026-11-19 that its DSA 4 antenna in Western Australia sent commands to Mars Express and the ExoMars Trace Gas Orbiter simultaneously. Where two spacecraft fall within the same beam, one dish can serve both. [ESA demonstration at New Norcia](https://www.esa.int/articles/about-us/directorates/operations/esa-ground-stations/two-birds-with-one-antenna-esa-s-deep-space-antenna-4-uplinks-to-two-deep-space-missions)
+- Still needed — For each robotic mission, identify who funds and leads it, its launch vehicle family, its reserved tracking hours and any backup during a scheduling conflict. For crewed Mars flights, look for measured failure and repair rates, stocked spares and consumables sufficient to cover a missed supply opportunity. The 2051 forecast can count two missions that use the same ground station.
+- Raised: [2026-11-28 international space exploration](./sessions/2026-11-28-international-space-exploration.md)
+
 ## What magnetic interaction makes independent accelerator modules practical?
 
 - Blocks: [wiki/tech/modular-orbital-accelerator](./wiki/tech/modular-orbital-accelerator.md), [wiki/tech/orbital-transportation-network](./wiki/tech/orbital-transportation-network.md)
@@ -121,6 +129,7 @@ The lunar-led [forecast tree](./forecasts/lunar-expansion.md) (baseline: [foreca
 - Scope: `lunar-local-supply`, including explicitly adopted `state-funded-expansion` or other customers.
 - For the delayed-services branch, what do funded flight schedules, losses between production and vehicle acceptance, and loading-slot contracts imply about annual sales? Identify which buyers could still fly if the anchor program withdrew. [Lunar expansion forecast](./forecasts/lunar-expansion.md)
 - Established so far — At 2% water by mass and an assumed 80% recovery, 10 tonnes of water per year requires 625 tonnes of feed. At 1% it takes 1,250 tonnes. The 2% figure is a sample-planning upper estimate for specific candidate landing regions. LCROSS measured a different site. A dry-regolith extraction reaction has also been demonstrated on Earth with simulant. [Lunar resource utilization](./wiki/tech/lunar-resource-utilization.md)
+- Planned measurement — The Japan–India LUPEX rover carries a 1.5 m auger in its design. Its planned water analyses could constrain local concentration and depth once a site is sampled. [JAXA mission and instruments](https://humans-in-space.jaxa.jp/en/biz-lab/tech/lupex/)
 - Still needed — Obtain depth-resolved samples along feasible excavation routes. Measure recovery, uptime, consumables, power and losses to delivery. Compare accepted water or oxygen at a named customer's site against recurring imports. Assess bulk earthworks separately.
 - Raised: [sessions/2026-11-19-lunar-bases-and-cargo](./sessions/2026-11-19-lunar-bases-and-cargo.md)
 

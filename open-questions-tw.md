@@ -20,6 +20,14 @@
 - 待查 — 蒐集目標與硬體成熟度相近、已獲資金的計畫，納入取消、延遲交付和尚未到期的任務。依原定期限與門檻評分，檢查改變這些設定對估計的影響，資料不足者保留未定。
 - 提出於：[sessions/2026-11-19-initial-forecast-tree](./sessions/2026-11-19-initial-forecast-tree.md)
 
+## 共同支援服務中斷時，由不同團隊主導的探索計畫能否繼續運作？
+
+- 影響條目：[國際太空探索](./forecasts-tw/international-space-exploration.md)。
+- 範圍：2047–2051 年的機器人探測任務，以及到 2151 年底的各種載人火星結果。兩者所需的支援條件各異。
+- 已有證據支持的部分 — ESA 於 2026-11-19 公布，位在西澳的 DSA 4 天線已同時向「火星快車」與 ExoMars 微量氣體軌道探測器傳送指令。兩艘太空船位於同一天線波束範圍內時，可以共用一面天線。[ESA 在新諾西亞的實測](https://www.esa.int/articles/about-us/directorates/operations/esa-ground-stations/two-birds-with-one-antenna-esa-s-deep-space-antenna-4-uplinks-to-two-deep-space-missions)
+- 待查 — 機器人任務應分別查明誰出資、誰主導、使用哪一種發射載具家族、預約多少追蹤時數，以及時段衝突時有何備援。載人火星任務則要查實際故障與修復頻率，以及備件與耗材庫存能否撐過錯失一次補給機會。2051 年的預測允許兩項任務共用地面站。
+- 提出於：[2026-11-28 國際太空探索](./sessions/2026-11-28-international-space-exploration.md)
+
 ## 哪種磁作用方式能讓獨立加速模組實際可行？
 
 - 影響條目：[模組化軌道加速器](./wiki-tw/tech/modular-orbital-accelerator.md)、[軌道運輸網路](./wiki-tw/tech/orbital-transportation-network.md)
@@ -121,6 +129,7 @@
 - 範圍：`lunar-local-supply`，包含明確採用的 `state-funded-expansion` 或其他客戶。
 - 在共用服務延後建成的路徑上，根據已編列預算的航班、從生產到載具驗收之間的損耗，以及加注時段合約，每年能賣出多少液氧？若主要採購計畫撤資，哪些買家還有能力繼續飛行？[月球擴張預測樹](./forecasts-tw/lunar-expansion.md)
 - 已有證據支持的部分 — 採 2% 含水質量比及假設的 80% 回收率，每年取水 10 公噸需要處理 625 公噸原料。降到 1% 就需要 1,250 公噸。2% 是特定候選著陸區規劃採樣時的上限估值，LCROSS 實測的是另一處場址。乾月壤的提氧反應也已用模擬月壤在地面驗證。[月球就地資源利用](./wiki-tw/tech/lunar-resource-utilization.md)
+- 已規劃的量測 — 日印 LUPEX 探測車的設計配有 1.5 公尺長的鑽具。待選址取樣後，規劃中的水分分析可縮小該處含水濃度與分布深度的不確定範圍。[JAXA 任務與儀器](https://humans-in-space.jaxa.jp/en/biz-lab/tech/lupex/)
 - 待查 — 沿可行的採掘路線做分深度取樣，量測收率、可用工時、耗材、用電與交付前損失。依指定客戶所在地的水或氧實收量與持續進口比較。大宗土方施工須另行評估。
 - 提出於：[sessions/2026-11-19-lunar-bases-and-cargo](./sessions/2026-11-19-lunar-bases-and-cargo.md)
 
