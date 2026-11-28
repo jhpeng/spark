@@ -69,7 +69,7 @@ depends_on:
 | 歐盟與 ESA 成員國 | 2026 年 8 月，歐盟執委會與 SpaceRISE 修訂歐盟的地球軌道安全通訊計畫 IRIS²。ESA 成員國另行出資推動太空探索。由義大利主導、英國業者參與的團隊正建造 Argonaut 著陸系統，首趟月球南極區貨運以 2030 年底前發射為目標。[歐盟執委會協議](https://defence-industry-space.ec.europa.eu/european-union-accelerating-and-reinforcing-iris2-2026-08-07_en) · [ESA 成員國出資決議](https://www.esa.int/media-advisories/news-media/media/media-advisories/n-79-2025-esa-member-states-commit-to-largest-contributions-at-ministerial) · [ESA 月球貨運計畫](https://www.esa.int/missions/about-us/directorates/human-and-robotic-exploration/argonaut) | 若第二趟貨運也取得經費，其他太空機構就更有理由按照歐洲運輸規格設計酬載。歐盟採購安全通訊服務另有其客戶，月球貨運需求須另行驗證。 |
 | 澳洲 | 澳洲撥款約 4,200 萬澳元給 ELO₂ 團隊開發 Roo-ver 探月車。原型車已進入地面行駛測試，NASA 選定 Intuitive Machines 承運，目標 2030 年登月。2026 年 11 月，ESA 公布位於西澳 New Norcia 的天線已能在同一個通訊時段向兩艘火星軌道器下達指令。[探月車與承運委託](https://www.space.gov.au/news-and-media/nasa-selects-intuitive-machines-to-carry-australian-roover-to-the-moon) · [地面測試](https://www.space.gov.au/news-and-media/critical-testing-begins-for-roo-ver-before-moon-journey-in-2030) · [ESA 地面站運作](https://www.esa.int/articles/about-us/directorates/operations/esa-ground-stations/two-birds-with-one-antenna-esa-s-deep-space-antenna-4-uplinks-to-two-deep-space-missions) | 商業著陸器若延誤，澳洲的月面科學任務會受影響，境內地面站仍可繼續支援火星任務。 |
 
-到 2031 年，可依實際交付與回傳資料辨認哪些夥伴已共同執行任務。到 2051 年，若有持續採購與服務使用協議，更多國家便有機會加入既有的運輸、通訊網路。推至 125 年後的 2151 年，這條路還取決於後繼機構能否出資汰換設施、履行使用協議。[國際太空探索預測](../../forecasts-tw/international-space-exploration.md)比較其他可能結果。
+可依實際交付的儀器與回傳的資料辨認哪些夥伴已共同執行任務。其他使用者能否持續取得服務，則看買方是否續購，以及接手的機構是否出資汰換設施、履行協議。[獨立行星任務的實績](./independent-planetary-mission-records.md)
 
 ### 俄烏戰爭的結局如何改變月球任務採購
 
@@ -83,13 +83,15 @@ depends_on:
 | `ukraine-favorable-settlement` 烏方取得可執行的安全安排，使俄方主要政治要求落空 | 俄國可能因國內復原而延後月球硬體，也可能在財政吃緊時仍保一個象徵性任務。歐洲仍有重建與安全支出。若協議持久、供應商重新取得資格且有預算，才可能逐步恢復範圍有限的科學合作。 | 已編列預算的替代發射、獲核准的民用科學協議，或參與國實際認繳的探索經費。 |
 | `unsettled-ukraine-conflict` 戰事延續，或停火但未形成持久協議 | 機構有誘因另行驗證供應商，在信任的夥伴之間預留發射時段。相容的夥伴可能因此合資中繼服務。同時，重複開發介面、訂單分散與有限的搭載機會也會拖慢部分科研任務。 | 公共服務是否續約、酬載改搭哪艘載具、是否簽署互惠使用協議，以及服務中斷紀錄。 |
 
-重視登月聲望的政府，可能保住一次飛行，卻不願負擔第二座基地的營運費。反過來，歐洲夥伴也可能共同出資建中繼站，即使某一國的登月任務延後，其他任務仍用得到。美國則要看分立政府下的撥款與監督會保住哪些承諾。三種戰爭情境都容許這些不同結果。[美國制度與國家採購](../society/state-funded-space-industry.md) · [月球擴張預測](../../forecasts-tw/lunar-expansion.md)
+重視登月聲望的政府，可能保住一次飛行，卻不願負擔第二座基地的營運費。反過來，歐洲夥伴也可能共同出資建中繼站，即使某一國的登月任務延後，其他任務仍用得到。美國則要看分立政府下的撥款與監督會保住哪些承諾。三種戰爭情境都容許這些不同結果。[美國制度與國家採購](../society/state-funded-space-industry.md) · [月球基地的條件式發展](./lunar-base-development.md)
 
 ### 第二家供應者能接手到什麼程度
 
 替代支援已有兩種實例。歐洲太空總署中止與俄羅斯的火星車合作後，於 2024 年 5 月與 NASA 簽約，由美方為 Rosalind Franklin 提供替代發射服務、著陸推進零件與加熱器。更換夥伴可以保住任務，也要重新設計，且錯過原先的發射窗口。NASA 在 2026 年 11 月 19 日報告，毅力號的中繼無線電無法使用時，仍可直接聯繫地球，但傳輸速率過低，迫使科學作業暫停。NASA 2023 年稽核也發現，深空網路尖峰需求曾高於可用時數達 40%。一條連線可能保住指揮管道，科學工作仍須等待。應查備援排班、實際可用資料率及中斷後取得的科學資料。[歐美合作協議](https://www.esa.int/Newsroom/Press_Releases/ESA_and_NASA_join_forces_to_land_Europe_s_rover_on_Mars) · [毅力號作業紀錄](https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/) · [NASA 網路稽核](https://oig.nasa.gov/audits/ig-23-016/)
 
-美國一項由三家業者得標的國防發射採購，在前兩個財年的分配中，十六趟任務集中到兩家。民用機構另有預算採購行星探測發射。國防訂單能在科學撥款中斷時維持運載火箭的營運。若適合飛往行星的發射窗口已排入國安任務，科學團隊實際上也可能只剩一家可選。本預測計算服務過兩類客戶的業者。要檢驗買家是否取得價格競爭的好處，還需要同一任務的兩份可比較報價。[採購紀錄與 2051 年推演](../../forecasts-tw/security-launch-and-planetary-science.md)
+2021 年 11 月 20 日，歐洲的火星快車號收到中國祝融號火星車送出的資料，再中繼回地球。ESA 與火星車團隊確認資料送達。祝融號收不到軌道器平常用來啟動通訊的訊號，這次仍成功單向傳輸。這趟測試驗證了該項服務的相容性，常態雙向通訊仍需另行測試並排定可用時段。[ESA 試驗紀錄](https://www.esa.int/Enabling_Support/Operations/A_one-way_phone_call_at_Mars)
+
+美國一項由三家業者得標的國防發射採購，在前兩個財年的分配中，十六趟任務集中到兩家。民用機構另有預算採購行星探測發射。國防訂單能在科學撥款中斷時維持運載火箭的營運。若適合飛往行星的發射窗口已排入國安任務，科學團隊實際上也可能只剩一家可選。要檢驗買家是否取得價格競爭的好處，還需要同一任務的兩份可比較報價。[發射服務採購紀錄](../society/launch-service-procurement.md)
 
 ### 物理與一致性
 

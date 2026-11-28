@@ -93,11 +93,11 @@ lifecycle: "active"
 
 | 計畫 | 已觀察到的承諾或試驗 | 對分岔的意義 |
 |---|---|---|
-| NASA、SpaceX 與 Blue Origin | NASA 11 月 4 日的更新將 Artemis III 訂為 2027 年近地軌道交會與對接試驗，Artemis IV 的載人登月目標為 2028 年。[NASA 任務架構](https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/) | 承包商試驗可降低載人任務風險。地球軌道試飛對 2027 月面交貨門檻的貢獻為零。 |
-| 月面運送 | Voyager 11 月 24 日報告 Griffin-1 已完成環境測試，目標於 2027 年 1 月發射。NASA 將 IM-3 的著陸區列為 Reiner Gamma，另規劃部署中繼衛星。[Voyager 試驗報告](https://voyagertechnologies.com/insights/testing-like-we-fly/) · [NASA 任務說明](https://www.nasa.gov/moonbase-phases/) | Griffin 的落點目標在穆頓山附近。[場址選擇](https://voyagertechnologies.com/insights/how-voyager-chose-griffins-lunar-landing-site/)IM-3 可協助部署中繼，預定著陸區則在南緯 80 度以北。每次任務須按實際著陸座標與驗收酬載質量計算。 |
-| 中國探月計畫 | 中國載人航天工程辦公室 8 月 23 日公告嫦娥七號錯過 2026 年預定窗口，未給出替代日期。國家航天局於 2025 年 4 月選定嫦娥八號國際合作酬載，目標為 2029 年前後發射。[嫦娥七號公告](https://www.cmse.gov.cn/xwzx/202608/t20260823_57750.html) · [嫦娥八號遴選公告](https://www.cnsa.gov.cn/n6758823/n6758838/c10663391/content.html) | 仍保留七號於 2027 年極區著陸的可能。八號可支援資源探勘，並測試行動充電站等可供共用的設備。 |
-| NASA 貨運與供電 | NASA 於 11 月 7 日宣布八家業者可競爭 CLPS 2 訂單，十年總額上限為 100 億美元。另授予 Blue Origin 運送 PROMISE 的 9,400 萬美元基本合約，另有 1.4 億美元選擇權，並選定 miniCAST 的零組件供應商。[NASA 採購公告](https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/) | PROMISE 目標於 2028 年底發射。應追蹤選擇權行使、整合與實際部署。從採購案總額無法得出商用貨運的每噸運價。 |
-| ESA、JAXA 與 ispace | ESA 與 ispace 於 9 月 2 日公布 MAGPIE 極區探勘車簽約消息。ESA 支持探勘車，JAXA 支持的 ispace 第四次任務登月器目標於 2029 年出發。[ESA 簽約紀錄](https://www.esa.int/ESA_Multimedia/Images/2026/09/MAGPIE_signing_ceremony) · [ispace 任務範圍](https://www.ispace-inc.com/2026/09/02/esa-and-ispace-europe-mark-official-signing-of-europes-first-lunar-polar-ice-exploration-rover-mission/) | 這為揮發分實測增加一條有資金的路徑，探勘車仍可能因搭載它的登月器延期而一起延後。 |
+| NASA、SpaceX 與 Blue Origin | NASA 11 月 4 日的更新將 Artemis III 訂為 2027 年近地軌道交會與對接試驗，Artemis IV 的載人登月目標為 2028 年。[載人試飛時序](../wiki-tw/tech/lunar-landing-and-relay-missions.md) · [NASA 任務架構](https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/) | 承包商試驗可降低載人任務風險。地球軌道試飛對 2027 月面交貨門檻的貢獻為零。 |
+| 月面運送 | Voyager 11 月 24 日報告 Griffin-1 已完成環境測試，目標於 2027 年 1 月發射。NASA 將 IM-3 的著陸區列為 Reiner Gamma，另規劃部署中繼衛星。[登月器選址與任務清單](../wiki-tw/tech/lunar-landing-and-relay-missions.md) · [Voyager 試驗報告](https://voyagertechnologies.com/insights/testing-like-we-fly/) · [NASA 任務說明](https://www.nasa.gov/moonbase-phases/) | Griffin 的落點目標在穆頓山附近。[場址選擇](https://voyagertechnologies.com/insights/how-voyager-chose-griffins-lunar-landing-site/)IM-3 可協助部署中繼，預定著陸區則在南緯 80 度以北。每次任務須按實際著陸座標與驗收酬載質量計算。 |
+| 中國探月計畫 | 中國載人航天工程辦公室 8 月 23 日公告嫦娥七號錯過 2026 年預定窗口，未給出替代日期。國家航天局於 2025 年 4 月選定嫦娥八號國際合作酬載，目標為 2029 年前後發射。[中國極區任務進度](../wiki-tw/tech/lunar-landing-and-relay-missions.md) · [嫦娥七號公告](https://www.cmse.gov.cn/xwzx/202608/t20260823_57750.html) · [嫦娥八號遴選公告](https://www.cnsa.gov.cn/n6758823/n6758838/c10663391/content.html) | 仍保留七號於 2027 年極區著陸的可能。八號可支援資源探勘，並測試行動充電站等可供共用的設備。 |
+| NASA 貨運與供電 | NASA 於 11 月 7 日宣布八家業者可競爭 CLPS 2 訂單，十年總額上限為 100 億美元。另授予 Blue Origin 運送 PROMISE 的 9,400 萬美元基本合約，另有 1.4 億美元選擇權，並選定 miniCAST 的零組件供應商。[探測車與零組件採購](../wiki-tw/tech/lunar-landing-and-relay-missions.md) · [NASA 採購公告](https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/) | PROMISE 目標於 2028 年底發射。應追蹤選擇權行使、整合與實際部署。從採購案總額無法得出商用貨運的每噸運價。 |
+| ESA、JAXA 與 ispace | ESA 與 ispace 於 9 月 2 日公布 MAGPIE 極區探勘車簽約消息。ESA 支持探勘車，JAXA 支持的 ispace 第四次任務登月器目標於 2029 年出發。[國際合作探測車](../wiki-tw/tech/lunar-landing-and-relay-missions.md) · [ESA 簽約紀錄](https://www.esa.int/ESA_Multimedia/Images/2026/09/MAGPIE_signing_ceremony) · [ispace 任務範圍](https://www.ispace-inc.com/2026/09/02/esa-and-ispace-europe-mark-official-signing-of-europes-first-lunar-polar-ice-exploration-rover-mission/) | 這為揮發分實測增加一條有資金的路徑，探勘車仍可能因搭載它的登月器延期而一起延後。 |
 | 工業買家 | Bluefors 已宣布與 Interlune 簽訂氦-3 供應協議，後者也已示範從地球氦氣原料分離氦-3。[買家與地球替代來源](../wiki-tw/concepts/lunar-base-development.md) | 高價氣體的買家可能支持先導探勘，月球產氣運返地球的成本仍待查證。 |
 
 | 年份 | 里程碑 | 為什麼放在這一年（現實依據） | 判定標準 |
@@ -105,7 +105,7 @@ lifecycle: "active"
 | **2027** | **無人南極著陸與中繼到位** | Griffin-1、嫦娥七號與以沙克爾頓連接山脊為目標的 Blue Moon Mark 1，都是可能的極區著陸任務。既有中繼若在期限時仍可運作，也能達成中繼條件。 | 2026–2027 年於南極區（南緯 80° 以南）完成 ≥2 次無人軟著陸（累計酬載 ≥500 kg），且 ≥1 個月球通訊／導航中繼節點運作。 |
 | **2028** | **載人重返或極區探勘車發射** | Artemis IV 載人著陸或 PROMISE 等專用探勘任務均可能達標。 | 完成載人登月著陸，或專用極區揮發分探勘／ISRU 驗證載具成功發射進入地月轉移軌道。 |
 | **2029** | **極區揮發分實測與基礎越夜存活** | 若 PROMISE 於 2028 年底發射，預定 18 個月任務期間可能回傳資料。越夜條件也可由另一套設備獨立達成。 | 回傳南極地表月壤／揮發分原位實測成分數據，且至少一套月面設備度過完整月夜或數日極區日食並恢復運作。 |
-| **2030** | **首座初期月面公用設施部署** | NASA 第二階段涵蓋 2029–2032 年。11 月 23 日徵案要求 20 kW 電功率的反應爐於 2030 年達可發射狀態。此里程碑須以月面運作判定。[NASA 徵案](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/) | 至少一套專為多任務設計的初期公用設施（數 kW 級電力站、月面通訊樞紐或共用加壓／貨運移動載具）於南極部署運作。 |
+| **2030** | **首座初期月面公用設施部署** | NASA 第二階段涵蓋 2029–2032 年。11 月 23 日徵案要求 20 kW 電功率的反應爐於 2030 年達可發射狀態。此里程碑須以月面運作判定。[極區月面供電](../wiki-tw/tech/lunar-south-pole-industrial-power.md) · [NASA 徵案](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/) | 至少一套專為多任務設計的初期公用設施（數 kW 級電力站、月面通訊樞紐或共用加壓／貨運移動載具）於南極部署運作。 |
 | **2031** | **鎖定多年期共用公用設施合約** | 若有兩個獨立編列預算的計畫承諾使用，反覆採購就可能發展成月面共用服務。 | 有正式多年期合約或預算核准 ≥2 個獨立計畫於 2032–2036 年共用南極電力、通訊或貨物處理。（**不要求**工廠或 ISRU 產線。） |
 
 ## 分岔
@@ -122,9 +122,9 @@ lifecycle: "active"
 | `no-south-pole-access-2027` | 極區著陸次數、酬載量或中繼未達門檻 | 65% | 65.0% | `low` | `pending` | `active` |
 
 - **理由與情境**：
-  - **`south-pole-access-2027`（35%）**：Griffin-1 的地面試驗與中國的極區任務硬體，讓達標仍有可能。鵲橋二號於 2024 年完成在軌中繼測試，若期限屆滿時仍在服役，既有中繼也可滿足運作條件。[中繼測試紀錄](https://english.www.gov.cn/news/202404/12/content_WS6618a4a4c6d0868f4e8e5f98.html)
+  - **`south-pole-access-2027`（35%）**：Griffin-1 的地面試驗與中國的極區任務硬體，讓達標仍有可能。鵲橋二號於 2024 年完成在軌中繼測試，若期限屆滿時仍在服役，既有中繼也可滿足運作條件。[中繼衛星飛行紀錄](../wiki-tw/tech/lunar-landing-and-relay-missions.md) · [中繼測試紀錄](https://english.www.gov.cn/news/202404/12/content_WS6618a4a4c6d0868f4e8e5f98.html)
   - **`no-south-pole-access-2027`（65%）**：兩次著陸都須達南緯 80 度或更南、合計酬載達 500 公斤，且有中繼可用。即使其他緯度有多次任務，只要再錯過發射窗口或送抵酬載質量不足，此分岔仍會未達標。35%／65% 是低信心的主觀判斷。
-可用一組假設檢查估計。假設有三個候選任務，各自在期限前完成合格軟著陸的機率為 45%，且彼此獨立，則至少兩次成功的機率為 3 × 0.45² × 0.55 + 0.45³ = 42.525%。若這些歷史另有 80% 同時通過合計質量與中繼門檻，整體約為 34%。兩個機率都是示例。硬體與時程延誤可能同時影響多個任務。NASA 在 2019、2020 年購買的任務有延期紀錄，而本輪 Griffin 已做地面試驗，中繼也有實測。後續應用實際裝載清單、發射機會與共同延期紀錄取代這些假設。[月球服務採購紀錄](../wiki-tw/society/state-funded-space-industry.md)
+可用一組假設檢查估計。假設有三個候選任務，各自在期限前完成合格軟著陸的機率為 45%，且彼此獨立，則至少兩次成功的機率為 3 × 0.45² × 0.55 + 0.45³ = 42.525%。若這些歷史另有 80% 同時通過合計質量與中繼門檻，整體約為 34%。兩個機率都是示例。硬體與時程延誤可能同時影響多個任務。NASA 在 2019、2020 年購買的任務有延期紀錄，而本輪 Griffin 已做地面試驗，中繼也有實測。後續應用實際裝載清單、發射機會與共同延期紀錄取代這些假設。[月球服務採購紀錄](../wiki-tw/society/state-funded-space-industry.md)[比較月面運送採購的基準](../wiki-tw/concepts/reference-class-evidence.md)
 
 - **驗證與修訂訊號**：追蹤 CLPS、Artemis 前導與嫦娥七號著陸結果、實送質量與中繼可用率。
 
@@ -199,7 +199,7 @@ lifecycle: "active"
 
 - **理由與情境**：
   - **`polar-survey-night-survival-2029`（65%）**：探勘任務若及時運作，可測得採樣點與採樣深度的月壤成分。恢復運作的遙測可驗證硬體度過當地實際黑暗時段。礦床的連續分布與工廠可用率仍需其他實測。
-  - **`no-polar-survey-2029`（35%）**：<40 K 極寒陷阱、月塵磨損或電池壽命不足，可能導致探勘或越夜失敗。
+  - **`no-polar-survey-2029`（35%）**：<40 K 極寒陷阱、月塵磨損或電池壽命不足，可能導致探勘或越夜失敗。[月球極區地表環境](../wiki-tw/tech/lunar-landing-and-relay-missions.md)
 - **驗證與修訂訊號**：追蹤 PROMISE／極區探勘車遙測、揮發分分析論文與黑夜後喚醒紀錄。
 
 ---
@@ -285,11 +285,11 @@ lifecycle: "active"
 | `late-access-utility-buyers-2031` | 補上著陸進度後，月面設施運作且兩個計畫已取得使用經費 | 45% | 19.0% | `very-low` | `pending` | `active` |
 | `late-access-no-utility-buyers-2031` | 月面設施運作或兩筆使用承諾未達標 | 55% | 23.2% | `very-low` | `pending` | `active` |
 
-ESA 於 2025 年 11 月簽訂 Argonaut 工業合約，這是另一個有自主經費的貨運系統，設計上每趟最多可送 1.5 公噸。共同建造一艘 ESA 登月器的多家廠商仍屬同一客戶預算。補齊著陸進度後剩下兩年讓設施運作並爭取第二個使用者，因此給 45% 的條件機率。看到已簽使用承諾、獨立撥款與啟用紀錄時應重估。[ESA Argonaut 合約](https://www.esa.int/media/argonaut-lunar-lander)
+ESA 於 2025 年 11 月簽訂 Argonaut 工業合約，這是另一個有自主經費的貨運系統，設計上每趟最多可送 1.5 公噸。共同建造一艘 ESA 登月器的多家廠商仍屬同一客戶預算。補齊著陸進度後剩下兩年讓設施運作並爭取第二個使用者，因此給 45% 的條件機率。看到已簽使用承諾、獨立撥款與啟用紀錄時應重估。[Argonaut 貨運設計與經費來源](../wiki-tw/tech/lunar-landing-and-relay-missions.md) · [ESA Argonaut 合約](https://www.esa.int/media/argonaut-lunar-lander)
 
 ## 從前哨站到工業買家
 
-已有資金的運輸、探勘車及零組件案可支援探勘與初期設施。Bluefors 的協議指認了地球端的氦-3 買家。要從月面出口高價材料，還須完成返運服務，並在買家驗收的純度下與地球來源競爭。若供應月面水或氧，可以獨立編列預算的載具或居住艙計畫實際驗收的採購量來查核需求。[中程樹](./lunar-industrial-mid-term.md)另行檢驗試驗工廠的資金與後續擴產。
+已有資金的運輸、探勘車及零組件案可支援探勘與初期設施。Bluefors 的協議指認了地球端的氦-3 買家。要從月面出口高價材料，還須完成返運服務，並在買家驗收的純度下與地球來源競爭。若供應月面水或氧，可以獨立編列預算的載具或居住艙計畫實際驗收的採購量來查核需求。[中程樹](./lunar-industrial-mid-term.md)另行檢驗試驗工廠的資金與後續擴產。[氦-3 買方與返地物流](../wiki-tw/concepts/lunar-earth-cargo.md)
 
 ## 依賴與未決驗證
 

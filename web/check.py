@@ -12,6 +12,7 @@ Checks performed:
   4. Declarative `spark-visual` JSON schema & bilingual visual parity; no raw <script>/<style>/<canvas> in Markdown
   5. Image alt-text and local asset existence checks
   6. Clean deterministic build (web/build.py) + zero unresolved placeholders + zero broken internal links
+  7. Citation direction from forecasts to wiki knowledge
 """
 
 from __future__ import annotations
@@ -243,6 +244,26 @@ def check_markdown_content(errors: list[str]) -> dict[str, list[tuple[str, str, 
     return visuals_by_src
 
 
+def check_wiki_citations(graph: dict[str, Any], errors: list[str]) -> None:
+    """Use authored references and dependencies. The site also generates navigation backlinks."""
+    forecasts_citing_wiki = set()
+    for edge in graph["edges"]:
+        source, target = edge["source"], edge["target"]
+        if source.startswith(("wiki/", "wiki-tw/")) and target.startswith(("forecasts/", "forecasts-tw/")):
+            errors.append(f"{source}: cite the underlying knowledge or primary source in place of '{target}'")
+        if (
+            source.startswith("forecasts/") and target.startswith("wiki/")
+            or source.startswith("forecasts-tw/") and target.startswith("wiki-tw/")
+        ):
+            forecasts_citing_wiki.add(source)
+
+    for node in graph["nodes"]:
+        path = node["id"]
+        if node["section"] == "forecasts" and not path.startswith(("forecasts/archive/", "forecasts-tw/archive/")):
+            if path not in forecasts_citing_wiki:
+                errors.append(f"{path}: cite supporting wiki entries in the same language where their evidence or theory is used")
+
+
 def check_built_dist(errors: list[str]) -> int:
     """Run web/build.py and verify zero broken links or unresolved placeholders in dist/."""
     try:
@@ -278,7 +299,9 @@ def check_built_dist(errors: list[str]) -> int:
             errors.append(f"Missing build artifact dist/{json_name}")
         else:
             try:
-                json.loads(jp.read_text(encoding="utf-8"))
+                data = json.loads(jp.read_text(encoding="utf-8"))
+                if json_name == "graph.json":
+                    check_wiki_citations(data, errors)
             except json.JSONDecodeError as exc:
                 errors.append(f"Invalid JSON in dist/{json_name}: {exc}")
 

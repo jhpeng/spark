@@ -4,6 +4,16 @@ Applies to entries in both `wiki/` and `wiki-tw/`, including classification and 
 
 ## Living wiki
 
+### Knowledge used in an inference
+
+The wiki holds reusable knowledge across disciplines. When building or revising an inference, check which observations, theories, methods, precedents and assumptions its reasoning depends on. Search both existing entries and their sources. If a dependency is missing, extend the entry that explains it or create a linked bilingual draft when the subject is independently useful. Capture important evidence even on its first use. Apply the same process when reviewing older inferences.
+
+Write the finding or principle in the wiki with its original source, relevant date, conditions and limits. Identify user premises and untested mechanisms explicitly. In the forecast or other inference, cite the corresponding wiki entry where the knowledge is used, including for checks that weaken the conclusion. Keep the inference's particular probabilities, deadlines and conclusions with the inference.
+
+Wiki entries cite primary sources and relevant wiki knowledge. Never cite a downstream inference in a wiki entry or link a wiki entry to a forecast. A session link may identify the origin of an idea or edit. Readers must be able to verify factual support independently of the session.
+
+### Draft lifecycle
+
 The wiki is an evolving worldbuilding and forecasting workspace. Autonomously create or extend a `draft` as soon as a user premise, agent extrapolation, second-/third-order consequence, competing branch, or question is useful to track, discuss, or cite independently — without waiting for per-idea user confirmation. Short entries are welcome; complete engineering, institutions, economics, and validation are not prerequisites for recording.
 
 Revise drafts freely as understanding changes: split independently useful subjects, merge overlapping entries, reclassify when the main subject changes, and remove redundant, superseded, abandoned, or no-longer-useful drafts. Preserve alternatives still being explored; uncertainty alone is not a reason to discard them. Distinguish **real-world observations**, **user premises**, and **agent extrapolations** (following [canon rules](../canon/AGENTS.md)) so readers can tell what rests on evidence, what came from the user, and where the agent extended the causal chain. Session logs preserve the discussion history; wiki entries present the current version and need not retain obsolete wording. Apply the canon guide when approved `canon` claims are affected and the format guide when paths or links change.

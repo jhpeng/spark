@@ -104,7 +104,7 @@ lifecycle: "active"
 ### 2051 — 持續共用月面服務上線運作
 
 - **承接路徑**：`index`（2026 基準）。65% 是對 2049–2051 年的獨立估計，信心低。中程樹將工業、純科研及延後復原三條路徑加總，估計 2034–2036 年達成共用服務的機率為 51%。2051 年的判定要求在自己的觀察期內，為兩個有獨立預算的客戶提供兩種服務，並在年底仍持續營運。兩個觀察期相隔 15 年，早期服務可能停辦，晚啟動的服務也可能趕上。[中程預測樹](./lunar-industrial-mid-term.md)
-- **獨立交叉檢核**：對 2036 年各條歷史，分別估計其在後續三年觀察期達標的機率。2036 年共用服務已運作（占歷史的 51%）給 80%，早期有經費的設施後來未達共用門檻（占 10%）給 65%，早期兩關均未達標（占 39%）給 45%。加權為 0.51 × 0.80 + 0.10 × 0.65 + 0.39 × 0.45 = **64.85%**，與取整數的 65% 相容。最後一組的復原率若單獨從 45% 改為 25–65%，整體估計會落在約 57–73%。這些輸入是對既有設施延續與後來加入者的主觀估計。[中程復原分岔](./lunar-industrial-mid-term.md)
+- **獨立交叉檢核**：對 2036 年各條歷史，分別估計其在後續三年觀察期達標的機率。2036 年共用服務已運作（占歷史的 51%）給 80%，早期有經費的設施後來未達共用門檻（占 10%）給 65%，早期兩關均未達標（占 39%）給 45%。加權為 0.51 × 0.80 + 0.10 × 0.65 + 0.39 × 0.45 = **64.85%**，與取整數的 65% 相容。最後一組的復原率若單獨從 45% 改為 25–65%，整體估計會落在約 57–73%。這些輸入是對既有設施延續與後來加入者的主觀估計。[中程復原分岔](./lunar-industrial-mid-term.md)[條件機率的加權方式](../wiki-tw/concepts/conditional-and-joint-probability.md)
 - **問題**：2049–2051 年間是否有持續運作的共用月面服務？
 - **期限**：`2051-12-31` · **期間**：`2026-11-28/2051-12-31` · **證據截點**：`2026-11-28`
 
@@ -132,7 +132,7 @@ lifecycle: "active"
 | `no-local-consumables-2076` | 未達在地水氧常態使用 | 45% | 29.3% | `very-low` | `pending` | `active` |
 
 - **理由與情境**：
-  - **`local-consumables-2076`（55%）**：明確採用 `lunar-local-supply`，由付費客戶（國家後勤、地月燃料站或軌道算力）穩定採購。允許進口設備與政府採購；不代表商業獲利或地球出口。
+  - **`local-consumables-2076`（55%）**：明確採用 `lunar-local-supply`，由付費客戶（國家後勤、地月燃料站或軌道算力）穩定採購。允許進口設備與政府採購；不代表商業獲利或地球出口。[月面產製與交貨成本](../wiki-tw/tech/lunar-resource-utilization.md)
   - **`no-local-consumables-2076`（45%）**：涵蓋礦床不佳、月塵／熱損耗過高、合約過短，或超廉價可回收地球火箭讓進口持續勝出。
 - **驗證與修訂訊號**：追蹤實測礦床、設備無故障壽命、電力與散熱收支，以及實際年度合格產量（[wiki-tw/tech/lunar-resource-utilization](../wiki-tw/tech/lunar-resource-utilization.md)）。
 
@@ -185,9 +185,9 @@ lifecycle: "active"
 | `late-hub-oxygen-deliveries-2101` | 太空船定期在月面接收月產液氧 | 40% | 6.3% | `very-low` | `pending` | `active` |
 | `late-hub-no-oxygen-deliveries-2101` | 無任何據點連續三年達到交付門檻 | 60% | 9.5% | `very-low` | `pending` | `active` |
 
-NASA 於 2020 年以「225 天內生產 10 公噸氧及供推進用的氫」為條件，估算月球極區取水製造推進劑所需的設備與電力。2025 年，NASA 公布以登月器原型儲槽在地面進行的氧氣液化試驗。從製造到實際交貨，仍須知道航班頻率、加注前損耗，以及買方是否驗收。[NASA 極區產製研究](https://ntrs.nasa.gov/citations/20205008303) · [NASA 儲槽試驗](https://ntrs.nasa.gov/citations/20250000432)
+NASA 於 2020 年以「225 天內生產 10 公噸氧及供推進用的氫」為條件，估算月球極區取水製造推進劑所需的設備與電力。2025 年，NASA 公布以登月器原型儲槽在地面進行的氧氣液化試驗。從製造到實際交貨，仍須知道航班頻率、加注前損耗，以及買方是否驗收。[極區製氧與液化](../wiki-tw/tech/lunar-resource-utilization.md) · [NASA 極區產製研究](https://ntrs.nasa.gov/citations/20205008303) · [NASA 儲槽試驗](https://ntrs.nasa.gov/citations/20250000432)
 
-以 NASA 每人每日代謝耗氧 0.895 公斤的參考值計，六人一年呼吸約消耗 1.96 公噸氧。居住艙實際須購買多少新氧，還要計入回收與艙體漏損。[NASA 維生系統基準，表 3-31](https://ntrs.nasa.gov/api/citations/20210024855/downloads/BVAD_2.15.22-final.pdf)
+以 NASA 每人每日代謝耗氧 0.895 公斤的參考值計，六人一年呼吸約消耗 1.96 公噸氧。居住艙實際須購買多少新氧，還要計入回收與艙體漏損。[代謝總耗氧量與補充量](../wiki-tw/tech/spaceflight-life-support.md) · [NASA 維生系統基準，表 3-31](https://ntrs.nasa.gov/api/citations/20210024855/downloads/BVAD_2.15.22-final.pdf)
 
 - **`late-hub-oxygen-deliveries-2101`（40%）**：政府貨運計畫或商業運輸業者可能以多年採購支撐建廠。在一個假設的航班表中，每年兩趟、每趟實收 5 公噸液氧，就達到年度門檻。
 - **`late-hub-no-oxygen-deliveries-2101`（60%）**：只要其中一趟延至隔年，當年就只交付 5 公噸。這個結果也涵蓋只供應居住艙、地球進口較便宜及據點關閉等情況。
@@ -226,7 +226,7 @@ NASA 於 2020 年以「225 天內生產 10 公噸氧及供推進用的氫」為�
 | `late-hub-no-diverse-buyers-2126` | 液氧交付量或買家分散程度未達標 | 65% | 4.1% | `very-low` | `pending` | `active` |
 
 - **`late-hub-diverse-buyers-2126`（35%）**：第二支有獨立預算的船隊，若能沿用首支船隊已驗證的加注設備，就能降低加入成本。
-- **`late-hub-no-diverse-buyers-2126`（65%）**：第一個買家可能為了確保準時起飛，要求優先使用少數可用的加注時段。這份承諾能讓工廠籌到錢，同時也可能讓下一個買家排不到時段。這個結果也包含運量下滑、遷址或關站。
+- **`late-hub-no-diverse-buyers-2126`（65%）**：第一個買家可能為了確保準時起飛，要求優先使用少數可用的加注時段。這份承諾能讓工廠籌到錢，同時也可能讓下一個買家排不到時段。這個結果也包含運量下滑、遷址或關站。[供氧與加注時段](../wiki-tw/tech/lunar-resource-utilization.md)
 - **驗證與修訂訊號**：查核各航班的預算來源、時段分配權與按買家分列的年度驗收量。即使預算獨立，兩支船隊若共用同型登月器，仍可能因同一次停飛而同時中斷採購。
 
 ---
@@ -244,7 +244,7 @@ NASA 於 2020 年以「225 天內生產 10 公噸氧及供推進用的氫」為�
 
 - **理由與情境**：
   - **`local-supply-households-2126`（45%）**：成熟的多據點工業網降低居住與物資門檻，若健康、1/6 g 重力、權利與退出機制可行，就業或社群移居得以落地（[wiki-tw/society/community-led-settlement](../wiki-tw/society/community-led-settlement.md)、[wiki-tw/society/migration-contracts-and-resident-rights](../wiki-tw/society/migration-contracts-and-resident-rights.md)）。
-  - **`local-supply-no-households-2126`（55%）**：由於地月雙向光速延遲僅 ~2.56 秒，遠端遙控機器人＋少數輪班人員即可支撐龐大工業產值，完全不需要常住家庭。
+  - **`local-supply-no-households-2126`（55%）**：由於地月雙向光速延遲僅 ~2.56 秒，遠端遙控機器人＋少數輪班人員即可支撐龐大工業產值，完全不需要常住家庭。[地月通訊延遲](../wiki-tw/society/company-government.md)
 - **驗證與修訂訊號**：將常住家戶紀錄與工業產量或輪班員工人數分開查核。
 
 ---
@@ -279,13 +279,13 @@ NASA 於 2020 年以「225 天內生產 10 公噸氧及供推進用的氫」為�
 | `earth-dependent-households-2151` | 常住人口與供應組合、關鍵自給能力兩項均未達標 | 60% | 5.3% | `very-low` | `pending` | `active` |
 
 - **理由與情境**：
-  - **`resilient-lunar-society-2151`（40%）**：歷經 125 年，有常住人口的多據點月球經濟閉合了大部分材料與農業循環（或建立深厚的地球「維生素」如晶片、催化劑與核燃料儲備），逐步逼近 `civilization-backup` 目標而不假設永恆絕對自給。
+  - **`resilient-lunar-society-2151`（40%）**：歷經 125 年，有常住人口的多據點月球經濟閉合了大部分材料與農業循環（或建立深厚的地球「維生素」如晶片、催化劑與核燃料儲備），逐步逼近 `civilization-backup` 目標而不假設永恆絕對自給。[文明備援與補給依賴](../wiki-tw/concepts/space-expansion-motives.md)
   - **`earth-dependent-households-2151`（60%）**：幾個較小的聚落仍可能依賴地球供應特定藥品、半導體或燃料。這個結果也包含 2126 年的家戶後來消失。若人口與在地供應組合已達標，即使關鍵物資仍有賴進口，也可走向正面結果。
 - **驗證與修訂訊號**：追蹤食物、醫藥、電子備品與核燃料循環的本地閉合度，以及常住總人口。
 
 ## 依賴與未決驗證
 
-針對 2126 與 2151 年的居住路徑，嫦娥四號在觀測期間的著陸地點數據，換算出銀河宇宙射線中帶電粒子在水中的等效劑量率為每小時 57.1 ± 10.6 微西弗。估算居民劑量還需要住宅屏蔽與人員活動時間。NASA 艾姆斯研究中心 2021 年的研究指出，當時仍缺乏人類在部分重力下長期生活的直接證據。即使已有家庭定居或通過五年斷補給測試，跨世代健康仍待驗證。[嫦娥四號量測](https://doi.org/10.1126/sciadv.aaz1334) · [NASA 部分重力研究](https://ntrs.nasa.gov/citations/20210019591)
+針對 2126 與 2151 年的居住路徑，嫦娥四號在觀測期間的著陸地點數據，換算出銀河宇宙射線中帶電粒子在水中的等效劑量率為每小時 57.1 ± 10.6 微西弗。估算居民劑量還需要住宅屏蔽與人員活動時間。NASA 艾姆斯研究中心 2021 年的研究指出，當時仍缺乏人類在部分重力下長期生活的直接證據。即使已有家庭定居或通過五年斷補給測試，跨世代健康仍待驗證。[月球長期居住的實證基礎](../wiki-tw/concepts/lunar-base-development.md) · [嫦娥四號量測](https://doi.org/10.1126/sciadv.aaz1334) · [NASA 部分重力研究](https://ntrs.nasa.gov/citations/20210019591)
 
 - **伴隨近／中程預測樹**：[forecasts-tw/lunar-outpost-near-term](./lunar-outpost-near-term.md)（`2027–2031`）與 [forecasts-tw/lunar-industrial-mid-term](./lunar-industrial-mid-term.md)（`2031–2051`）。
 - **物理與待解檢查**：輻射、1/6 g 跨世代健康、完整生態閉環與工業「維生素」替代，仍追蹤於 [open-questions-tw](../open-questions-tw.md)。[canon/laws-tw](../canon/laws-tw.md) 與 [canon/timeline-tw](../canon/timeline-tw.md) 維持不變。

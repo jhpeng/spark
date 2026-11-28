@@ -49,15 +49,23 @@ depends_on:
 
 **A_radiator = 10,000,000 / (0.9 × 5.670374419 × 10⁻⁸ × 350⁴) ≈ 13,100 m²。**
 
-這是總有效輻射表面積，不是平面占地。只有在兩面都符合假設的熱條件與視野時，才能把兩面都計入。實際設計必須納入吸收的日照與地球輻射、視角因子、處理器到散熱器的熱傳輸、溫差、輔助設備廢熱、備援與劣化。真空中沒有外界空氣能提供對流散熱，因此仍需要完整的熱管理系統。面積計算不能證明可部署質量或可靠性。[NASA：熱控制](https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/)、[NIST：史蒂芬－波茲曼常數](https://physics.nist.gov/cgi-bin/cuu/Value?sigma)
+這是總有效輻射表面積，不是平面占地。只有在兩面都符合假設的熱條件與視野時，才能把兩面都計入。實際設計必須納入吸收的日照與地球輻射、視角因子、處理器到散熱器的熱傳輸、溫差、輔助設備廢熱、備援與劣化。真空中沒有外界空氣能提供對流散熱，因此仍需要完整的熱管理系統。面積計算不能證明可部署質量或可靠性。[NASA：熱控制](https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/)、[NIST：史蒂芬－波茲曼常數](https://physics.nist.gov/cuu/pdf/wallet_2022.pdf)
 
 尚未選定軌道、屏蔽、通訊架構或維修路線。因此輻射暴露、完整延遲、碰撞風險、供電中斷與運輸收支仍未量化，不能視為已通過的檢查。
+
+### 一百萬瓦的付費負載需要多少容量？
+
+365 天的年度中，資訊設備持續使用 1 MW，一年耗電為 1 MW × 8,760 小時 = **8.76 GWh**。依上文的日照與轉換效率，太陽能板面積約需 **2,450 m²**。在放射率 0.9 下，單位面積輻射功率與絕對溫度的四次方成正比，所需散熱面積從 **350 K 的 1,310 m²** 增為 **300 K 的 2,420 m²**。這是整個星系的理想總面積，未計儲能、輔助負載及來自地球的熱。[NIST 物理常數](https://physics.nist.gov/cuu/pdf/wallet_2022.pdf) · [輻射散熱原理](./spacecraft-heat-rejection.md)
+
+Google 的 2025 年研究以一款壽命五年的太空器試算，發射價每公斤 200 或 3,600 美元，每 kW 裝設容量分攤的年發射費分別約為 810 或 14,700 美元。研究亦列出地面每 kW 每年 570–3,000 美元的電費範圍。折算成服務付費工作的成本，還須除以裝設容量實際供應付費工作的比例。若假設付費使用率為 50%，平均 1 MW 的付費負載就要裝設 2 MW，每年每 kW 平均付費負載分攤的發射費便為 1,620 或 29,400 美元。每份驗收成果的成本還須計入硬體、地面鏈路、營運、融資、失敗工作與汰換。[Google 系統研究第 4.4 節與表 1](https://services.google.com/fh/files/misc/suncatcher_paper.pdf)
 
 ### 工程先例與限制
 
 Google 的 Project Suncatcher 研究在太陽能衛星上搭載張量處理器（TPU），並以光通訊連接各衛星。Google 公布，首顆原型衛星已於 2026 年 10 月 1 日發射，當月底也收到星上 TPU 產生的模型回覆。後續將測試熱應力與輻射影響，目標為 2027 年進行雙星互連試驗。Starcloud 也報告曾於 2025 年使用在軌的 NVIDIA H100 示範 AI 運算。要擴大規模，還得量測晶片故障前能完成多少有效工作、晶片互連的耗電量，以及替換設備何時有航班可搭。[Google 系統設計](https://research.google/blog/exploring-a-space-based-scalable-ai-infrastructure-system-design/) · [Google 在軌測試紀錄](https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response/) · [Starcloud-1](https://www.starcloud.com/starcloud-1)
 
-先在衛星上處理儀器自己取得的資料，可以量出效益。ESA 於 2020 年公布，Φ-sat-1 已在軌道上辨別出受雲遮蔽與晴空的影像。至 2025 年 7 月，後繼的 Φsat-2 已完成試運轉，開始交付科學資料。任務團隊可以衡量省下的下傳容量、使用者等候有用警報的時間，以及分類錯誤而漏傳影像的代價。無人通訊衛星也能搭載運算設備。Axiom Space 於 2026 年 10 月公布，由德州太空委員會補助、搭載於 Kepler 衛星上的兩個運算節點已完成相互通訊及對地通訊。能否獲利，取決於補助結束後誰願意支付資料處理、設備更換與通訊時段的費用。[Φ-sat-1 飛行結果](https://indico.esa.int/event/338/contributions/5692/) · [ESA Φsat-2 科學運作](https://www.esa.int/articles/phsat-2-begins-science-phase-for-ai-earth-images) · [Axiom 與 Kepler 飛行紀錄](https://www.axiomspace.com/release/axiom-space-kepler-ready-orbital-computing-for-quantum-era)
+Google 與 Planet 合作製造首顆原型衛星，搭乘 SpaceX 火箭發射。Google 於 2026 年 11 月 19 日宣布，已向 Blue Origin 預訂航班，預計 2029 年初發射更多衛星，每顆算力約相當於一座機櫃。另一份 2025 年 10 月的協議中，Crusoe 與 Starcloud 規劃向雲端客戶供應 GPU 時數。發射訂位與雲端服務合作各自列出供應商，兩者都未揭露由獨立客戶付費且已交付的運算工作。[Google 與 Planet 飛行紀錄](https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-prototype/) · [Google 與 Blue Origin 發射公告](https://blog.google/innovation-and-ai/models-and-research/google-research/blue-origin-project-suncatcher-partnership/) · [Crusoe 合作協議](https://www.crusoe.ai/resources/newsroom/crusoe-to-become-first-cloud-operator-in-space-through-partnership-with-starcloud)
+
+無人通訊衛星也能搭載運算設備。Axiom Space 於 2026 年 10 月公布，由德州太空委員會補助、搭載於 Kepler 衛星上的兩個運算節點已完成相互通訊及對地通訊。能否獲利，取決於補助結束後誰願意支付資料處理、設備更換與通訊時段的費用。[Axiom 與 Kepler 飛行紀錄](https://www.axiomspace.com/release/axiom-space-kepler-ready-orbital-computing-for-quantum-era)
 
 2026 年 11 月 25 日，美國聯邦通訊委員會（FCC）附條件核准 SpaceX 的部分申請。Starmind 計畫的規模上限為一百萬顆軌道資料中心衛星，許可涵蓋遙測、追蹤與指令所需的備援及緊急無線電鏈路。SpaceX 計畫以光鏈路傳輸日常資料，也會與 Starlink 衛星互連。部署任何預定在高度超過 600 公里處運作的衛星之前，SpaceX 必須申請變更許可，並提交最終軌道碎片減緩計畫。[FCC 命令 DA 26-1273，授權條件與第 11 段](https://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf)
 
@@ -65,7 +73,7 @@ Google 的 Project Suncatcher 研究在太陽能衛星上搭載張量處理器�
 
 要判斷商業服務能否成立，可查獨立客戶的續約、實際交付的可用運算時數，以及每份有效結果的完整成本。若要進一步把這套系統算作月球工業的客戶，還須看到業者採購具體的月產貨物、指定交付軌道，並證明到貨成本可與地球發射競爭。
 
-日本 2023 會計年度的評估記載了一項具體產品的工程實績。兩顆 QPS-SAR 衛星在軌將雷達資料製成影像並壓縮，回傳資料量降至原來的約千分之一。需要原始觀測資料的買家無法獲得同樣的效益。[軌道運算市場預測](../../forecasts-tw/orbital-computing-market.md)先看處理後的觀測產品有無續購，再追蹤源自地面的付費工作及其實際用電量。[JAXA 績效評估，第 105 頁](https://www.jaxa.jp/about/finance/pdf/2023dokuhouhyoukakekka.pdf#page=106)
+若輸入資料由星上感測器取得，在軌成像能節省下行容量。客戶若須先將地面資料上傳，就沒有這項下傳原始觀測資料的節省效益。[星上處理與 QPS-SAR 實測結果](./onboard-earth-observation-processing.md)
 
 ### 一致性與環境核算
 

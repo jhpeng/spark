@@ -40,7 +40,7 @@ AI 可能降低浪費與操作成本，讓承受壓力的系統繼續運作。�
 
 IPCC 評估支持氣候風險增加，以及部分調適方法存在限制；它不代表所有地區均勻惡化，也不代表地球變得比月球更不適合居住。若能源供應增加排放，高耗能調適可能帶來不利副作用。[IPCC：調適限制與不當調適](https://www.ipcc.ch/report/ar6/wg2/downloads/outreach/IPCC_AR6_WGII_SummaryForAll_Adaptation.pdf)
 
-用一個示意收支檢查：假設能源消耗增加 50%，每單位能源的排放降低 60%，該能源供應的排放就成為原本的 **1.5 × 0.4 = 0.6**，也就是減少 40%。這些是假設比例，不是預測；尚未包含其他排放來源。年度排放降低，本身不代表立即降溫或逆轉累積的氣候損害。反過來說，新增的高排放供應可能強化不利回饋。IEA 指出，高效率設備能顯著抑制冷房用電需求。[IEA：能源效率 2025](https://www.iea.org/reports/energy-efficiency-2025/executive-summary)
+用一個示意收支檢查：假設能源消耗增加 50%，每單位能源的排放降低 60%，該能源供應的排放就成為原本的 **1.5 × 0.4 = 0.6**，也就是減少 40%。這些是假設比例，不是預測；尚未包含其他排放來源。年度排放降低，本身不代表立即降溫或逆轉累積的氣候損害。反過來說，新增的高排放供應可能強化不利回饋。IEA 指出，高效率設備能顯著抑制冷房用電需求。[IEA：能源效率 2025](https://www.iea.org/reports/energy-efficiency-2025/executive-summary) · [如何分辨需求成長與反彈](./energy-efficiency-rebound.md)
 
 農業應對不必從完全封閉農場開始。FAO 列出的途徑包含土壤保育、水管理、作物多樣化與耐旱品種。[FAO：土地、土壤與水](https://www.fao.org/interactive/2025/how-to-sustainable-agriculture/en/) 環控農業可以降低部分資源需求，但能源與成本限制其用途；葉菜種植成功，不能證明能以同樣方式取代文明規模的主食穀物生產。[FAO：2023 年世界糧食安全與營養狀況](https://www.fao.org/fileadmin/user_upload/faoweb/1__FAO_NEPAL__2022/The_State_of_Food_and_Nutrition_Security_in_the_World.pdf)
 

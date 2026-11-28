@@ -58,11 +58,15 @@ NASA 於 2026 年 10 月正式徵求商業太空站與運輸服務的提案，�
 
 三項合作各有不同進展。Axiom 的 Ax-4 已於 2025 年搭載印度、波蘭及匈牙利太空人前往 ISS，並完成研究。法國後來與 Vast 達成協議，安排兩次法國太空人的任務，一次前往 ISS，另一次參加 Haven-1 的首次載人飛行。Haven-1 在 2026 年仍在組裝，目標是 2027 年發射。ESA 與 Starlab 則於 2026 年 9 月簽署意向書，列出歐洲未來可能使用站上資源的初步條件。第一項已有飛行成果，第二項已有政府客戶預約未來航班，第三項記錄了洽談進度。[NASA Ax-4 任務成果](https://www.nasa.gov/humans-in-space/fourth-nasa-enabled-private-flight-to-space-station-completes-safely/) · [法國太空總署與 Vast 的任務安排](https://cnes.fr/en/news/french-astronauts-thomas-pesquet-arnaud-prost-fly-space-missions-2027) · [ESA 與 Starlab 意向書](https://www.esa.int/media-advisories/news-media/n-48-2026-esa-and-starlab-sign-a-letter-of-intent-related-to-the-post-iss-era)
 
+印度也同時向國外購買載客服務、投資本國載人運輸。ISRO 記載，Shubhanshu Shukla 在國際太空站執行 18 天的科學任務後，於 2025 年 7 月搭乘美國龍飛船返回。2026 年 8 月給國會的答覆指出，政府已核准印度太空站首個模組的研製與發射，並正與 ESA 合作支援 Gaganyaan 的地面通訊、與澳洲合作籌備乘員及返回艙回收。這些紀錄分別反映已完成的航程與獲准籌備的任務。[ISRO 飛行紀錄](https://www.isro.gov.in/Axiom04_mission_successfully_concluded_return_ISRO_Gaganyatri_ShubhanshuShukla.html) · [印度載人航太合作夥伴](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294771&lang=1&reg=48)
+
 **對 `state-funded-expansion` 的推演。** ISS 夥伴依協議分配乘組工時與設施使用權。到了民營站，太空機構可以購買一個航班並預訂實驗時段，付得起短期任務的國家也有機會參與，無須出資建造整間實驗室。如果只有一家業者取得認證，它的班期與價格可能限制夥伴能做哪些研究。即使有短期訪問成功，前後仍可能出現長期空窗。判斷哪些合作真的延續，要看誰付費、誰取得乘組工時、實驗室實際可用天數、樣品返回班次，以及有多少客戶能以政府以外的預算續購。[ESA 說明 ISS 資源使用權](https://www.esa.int/articles/international-space-station-legal-framework)
 
 民營站同樣涉及政府責任。《外太空條約》第六條要求相關締約國授權並持續監督民間太空活動。即使太空機構減少直接採購整座太空站的硬體，其政府對本國的太空活動仍負有國際責任。[聯合國對條約第六條的說明](https://legal.un.org/avl/ha/tos/tos.html)
 
 ISS 退役會讓美俄團隊少掉一個每天都得共同維持關鍵機能的場所。即使後來有 ESA 科學家租到美國民營站的實驗時段，跨國科學得以繼續，兩方在營運上的分工與研究者原有的使用權仍可能改變。在 ISS 夥伴體系以外，中國的天宮也在 2026 年 11 月首次接待外籍太空人。[NASA 說明 ISS 的相互依賴](https://www.nasa.gov/international-space-station-frequently-asked-questions/) · [天宮乘組抵達紀錄](https://www.cmse.gov.cn/xwzx/202611/t20261125_57903.html)
+
+日美在另一項協議中，議定日本為 Artemis 提供加壓月球車，美方則安排兩次日本太空人的月面任務機會。這兩個席次仍有待任務實際執行。[日本外務省的日美協議](https://www.mofa.go.jp/fp/msp/pagewe_000001_00069.html)
 
 ### 誰已承諾購買月球服務？
 
@@ -80,13 +84,15 @@ NASA 首批商業月球運送訂單提供了一組分母已知的小樣本。201
 
 ### 新衛星升空前也能共用容量
 
-2026 年 3 月，賽普勒斯透過歐盟 GOVSATCOM 中心取得希臘的衛星通訊容量。以既有衛星即可開始共用調度。[歐洲通訊預測](../../forecasts-tw/sovereign-orbital-connectivity.md)另行追蹤新部署的 IRIS² 衛星有無民政機關實際使用，以及政府是否另行編列經費續購。[軌道廢棄物清除](./orbital-debris-removal-procurement.md)則有不同的出資誘因，即使只有一家付款，多個星系都可能受益。[EUSPA 交付紀錄](https://www.euspa.europa.eu/pressroom/press-releases/cyprus-completes-first-operational-use-eu-govsatcom-hub-services-marking)
+2026 年 3 月，賽普勒斯透過歐盟 GOVSATCOM 中心取得希臘的衛星通訊容量。以既有衛星即可開始共用調度。[歐洲共用衛星通訊容量](./pooled-satellite-connectivity.md)記錄了客戶獲配容量的條件，至於新衛星是否已經交付服務、買家之後是否另行續購，須分別查證。[軌道廢棄物清除](./orbital-debris-removal-procurement.md)則有不同的出資誘因，即使只有一家付款，多個星系都可能受益。[EUSPA 交付紀錄](https://www.euspa.europa.eu/pressroom/press-releases/cyprus-completes-first-operational-use-eu-govsatcom-hub-services-marking)
 
 ### 2026 年美國期中選舉如何影響 Artemis？
 
 **截至 2026-11-28 的觀測。** 民主黨贏得下屆第 120 屆國會的參眾兩院多數。11 月 10 日，現任共和黨籍眾院議長公布該黨選出的下屆少數黨領袖。11 月 17 日，民主黨參院領袖宣布下屆多數陣營有 56 席。11 月 24 日，眾院民主黨領袖傑佛瑞斯預估計票結束後將有 260 席。各州另有正式認證時程，例如加州訂於 12 月 11 日認證。[眾院共和黨領袖公告](https://mikejohnson.house.gov/news/documentsingle.aspx?DocumentID=2953) · [參院民主黨領袖聲明](https://www.dscc.org/article/dscc-statement-congratulating-senator-elect-peltola/) · [傑佛瑞斯對眾院席次的估計](https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-fox-5-new-york-were-going-focus-aggressively) · [加州選務時程](https://www.sos.ca.gov/elections/upcoming-elections/general-election-november-3-2026/)
 
 共和黨籍總統川普繼續執政。新一屆國會議員的任期在 2027 年 1 月 3 日中午開始，因此 12 月 11 日的臨時撥款期限先由現屆國會面對。現屆參院撥款委員會在 11 月 12 日公布的草案中，給 NASA 249 億美元，其中 83 億美元用於 Artemis。若談判延至 1 月，這項提案已為新國會提供具體的議價基礎。[總統任期](https://www.whitehouse.gov/presidents/donald-j-trump/) · [憲法第二十條修正案](https://www.archives.gov/founding-docs/amendments-11-27) · [參院委員會提案](https://www.appropriations.senate.gov/imo/media/doc/fy27_cjs_bill_summary.pdf)
+
+2026 年 4 月 1 日，參議員 Maria Cantwell 公開支持 Artemis II，將這次任務視為後續載人登月工作的基礎。眾議員 Zoe Lofgren 則在 11 月 19 日的聽證會上反對 2027 財年行政部門預算提案，指出提案將 NASA 太陽物理經費較 2026 財年已通過的額度削減 52%。兩者都是可查證的委員立場，實際可動支的經費仍由撥款法案決定。[坎特威爾談 Artemis](https://www.commerce.senate.gov/press/dem/release/cantwell-statement-on-successful-artemis-ii-launch/) · [洛夫格倫談科學經費](https://democrats-science.house.gov/news/press-releases/ranking-member-zoe-lofgren-opening-statement-at-space-weather-hearing)
 
 **推演。** 載人重返月球曾跨越白宮政黨輪替。川普在 2017 年指示推動載人重返月球，拜登政府也支持 2022 年延續月球至火星探索的 NASA 授權法。在分立政府下，兩黨可能同意維持登月目標，同時對科學經費或個別合約各有主張。若國會出資再登月一次，卻延後採購後續貨運與中繼，即使太空人登月成功，航班間隔仍可能很長。可觀察最終撥款科目、後續任務訂單及續約情形。[2017 年總統指令](https://www.nasa.gov/news-release/new-space-policy-directive-calls-for-human-expansion-across-solar-system/) · [NASA 對 2022 年授權法的說明](https://www.nasa.gov/news-release/nasa-administrator-statement-on-agency-authorization-bill/)
 

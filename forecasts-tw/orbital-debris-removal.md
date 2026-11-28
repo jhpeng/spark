@@ -13,10 +13,10 @@ lifecycle: "active"
 
 ## 有日期的證據
 
-- 日本首趟 ADRAS-J 任務已觀測一具老舊火箭上面級。承包商於 2026 年 9 月為清除任務選定發射商，目標是 2027 年 4 月至 2028 年 3 月發射。ESA 於 2026 年 11 月 17 日簽訂 ClearSpace-1 製造階段合約，發射目標為 2030 年。英國宣布投入逾 6,000 萬英鎊，目標是 2032 年前清除兩顆退役衛星。英國和 ESA 的團隊均有 ClearSpace 參與，兩者的風險有所重疊。[JAXA 任務紀錄](https://www.ard.jaxa.jp/eng/crd2/) · [ADRAS-J2 發射商選定](https://www.astroscale.com/en/news/astroscale-japan-selects-isar-aerospace-to-launch-adras-j2) · [ESA 製造合約](https://www.esa.int/articles/about-us/directorates/operations/space-safety/clean-space/clearspace-1-ready-to-be-built) · [英國經費公告](https://www.gov.uk/government/news/world-first-mission-puts-uk-expertise-to-work-to-help-clean-up-space)
+- 日本首趟 ADRAS-J 任務已觀測一具老舊火箭上面級。承包商於 2026 年 9 月為清除任務選定發射商，目標是 2027 年 4 月至 2028 年 3 月發射。ESA 於 2026 年 11 月 17 日簽訂 ClearSpace-1 製造階段合約，發射目標為 2030 年。英國宣布投入逾 6,000 萬英鎊，目標是 2032 年前清除兩顆退役衛星。英國和 ESA 的團隊均有 ClearSpace 參與，兩者的風險有所重疊。[民用清除訂單與交付條件](../wiki-tw/society/orbital-debris-removal-procurement.md) · [JAXA 任務紀錄](https://www.ard.jaxa.jp/eng/crd2/) · [ADRAS-J2 發射商選定](https://www.astroscale.com/en/news/astroscale-japan-selects-isar-aerospace-to-launch-adras-j2) · [ESA 製造合約](https://www.esa.int/articles/about-us/directorates/operations/space-safety/clean-space/clearspace-1-ready-to-be-built) · [英國經費公告](https://www.gov.uk/government/news/world-first-mission-puts-uk-expertise-to-work-to-help-clean-up-space)
 - 2026 年 10 月，英國政府向國會說明，若操作可能損壞目標就會中止。因此，同一次任務可能成功完成觀測，卻因安全理由放棄清除。[國會答覆](https://questions-statements.parliament.uk/written-questions/detail/2026-10-19/36100)
 
-- Astroscale 於 2024 年 8 月公布，日本宇宙航空研究開發機構（JAXA）的第二階段示範合約含稅約 132 億日圓，目標仍是首階段觀測的同一具火箭上面級。這給出了單次示範的買家與合約金額，簽約時尚未完成再入。NASA 於 2025 年評估各種降低碎片風險措施的組合，指出預防新碎片、追蹤與清除既有碎片的經濟效益會相互影響。公部門有理由同時評估多種用錢方式。[日本第二階段訂單](https://www.astroscale.com/en/news/astroscale-japan-secures-contract-for-phase-ii-of-jaxas-commercial-removal) · [NASA 經濟分析](https://ntrs.nasa.gov/citations/20250005977)
+- Astroscale 於 2024 年 8 月公布，日本宇宙航空研究開發機構（JAXA）的第二階段示範合約含稅約 132 億日圓，目標仍是首階段觀測的同一具火箭上面級。這給出了單次示範的買家與合約金額，簽約時尚未完成再入。NASA 於 2025 年評估各種降低碎片風險措施的組合，指出預防新碎片、追蹤與清除既有碎片的經濟效益會相互影響。公部門有理由同時評估多種用錢方式。[示範合約價格與資金的其他用途](../wiki-tw/society/orbital-debris-removal-procurement.md) · [日本第二階段訂單](https://www.astroscale.com/en/news/astroscale-japan-secures-contract-for-phase-ii-of-jaxas-commercial-removal) · [NASA 經濟分析](https://ntrs.nasa.gov/citations/20250005977)
 
 ## 可觀察的里程碑
 

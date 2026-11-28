@@ -47,7 +47,7 @@ Baseline: [forecasts/index](./index.md)
 | `<outcome-b-id>` | <Plain-language event not achieved> | 0% | 0.0% | `low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
-  - **`<outcome-a-id>`**: <Added conditions, consequences, and estimation rationale.>
+  - **`<outcome-a-id>`**: <Added conditions and consequences. Link the wiki knowledge used here and explain how it affects the estimate.>
   - **`<outcome-b-id>`**: <Complement scope and estimation rationale.>
 - **Validation & revision signals**: <Observable leading indicators, linked [wiki entries](../wiki/concepts/example.md), and relevant [open questions](../open-questions.md).>
 

@@ -104,7 +104,7 @@ On the delayed-services path, count lunar-origin liquid oxygen by the mass that 
 ### 2051 — Sustained shared lunar services operating
 
 - **Inherited path**: `index` (2026 baseline). The 65% is a separate, low-confidence judgment about 2049–2051. The companion tree puts 51% on shared services in 2034–2036 across its industrial, science-only and delayed paths. The 2051 test requires two service types for two independently funded customers in its own window and continued operation at year-end. Early services can lapse and late ones can start during the intervening 15 years. [Mid-term tree](./lunar-industrial-mid-term.md)
-- **Independent cross-check**: Weight the 2036 histories by their prospects for the later three-year window. We estimate 80% if shared services operated in 2036 (51% of histories), 65% after early funded utilities stalled (10%), and 45% after both early gates were missed (39%). That yields 0.51 × 0.80 + 0.10 × 0.65 + 0.39 × 0.45 = **64.85%**, consistent with the rounded 65%. In the last history, changing only recovery from 45% to 25–65% moves the total to roughly 57–73%. The inputs are judgments about retention and late entry. [Medium-term recovery fork](./lunar-industrial-mid-term.md)
+- **Independent cross-check**: Weight the 2036 histories by their prospects for the later three-year window. We estimate 80% if shared services operated in 2036 (51% of histories), 65% after early funded utilities stalled (10%), and 45% after both early gates were missed (39%). That yields 0.51 × 0.80 + 0.10 × 0.65 + 0.39 × 0.45 = **64.85%**, consistent with the rounded 65%. In the last history, changing only recovery from 45% to 25–65% moves the total to roughly 57–73%. The inputs are judgments about retention and late entry. [Medium-term recovery fork](./lunar-industrial-mid-term.md) [Combining conditional probabilities](../wiki/concepts/conditional-and-joint-probability.md)
 - **Question**: Are sustained shared lunar services operating continuously across 2049–2051?
 - **Deadline**: `2051-12-31` · **Period**: `2026-11-28/2051-12-31` · **Evidence cutoff**: `2026-11-28`
 
@@ -132,7 +132,7 @@ On the delayed-services path, count lunar-origin liquid oxygen by the mass that 
 | `no-local-consumables-2076` | No routine lunar water/O2 | 45% | 29.3% | `very-low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
-  - **`local-consumables-2076` (55%)**: Explicitly adopts `lunar-local-supply` with a paying customer (state logistics, cislunar depots, or orbital computing). Imported machinery and public purchasing remain allowed; this proves neither commercial profitability nor Earth exports.
+  - **`local-consumables-2076` (55%)**: Explicitly adopts `lunar-local-supply` with a paying customer (state logistics, cislunar depots, or orbital computing). Imported machinery and public purchasing remain allowed; this proves neither commercial profitability nor Earth exports. [Lunar production and delivered cost](../wiki/tech/lunar-resource-utilization.md)
   - **`no-local-consumables-2076` (45%)**: Captures poor deposits, high dust/thermal wear, short contracts, or ultra-cheap reusable Earth launch outcompeting local extraction.
 - **Validation & revision signals**: Track measured feedstock, equipment MTBF, power/thermal budgets, and actual annual accepted output ([wiki/tech/lunar-resource-utilization](../wiki/tech/lunar-resource-utilization.md)).
 
@@ -185,9 +185,9 @@ On the delayed-services path, count lunar-origin liquid oxygen by the mass that 
 | `late-hub-oxygen-deliveries-2101` | Spacecraft regularly take delivery of lunar liquid oxygen | 40% | 6.3% | `very-low` | `pending` | `active` |
 | `late-hub-no-oxygen-deliveries-2101` | No site reaches the delivery threshold in all three years | 60% | 9.5% | `very-low` | `pending` | `active` |
 
-NASA's 2020 polar-water study sized a plant to produce 10 tonnes of oxygen plus fuel hydrogen in 225 days. In 2025 NASA reported ground tests of oxygen liquefaction in a prototype lander tank. Flight frequency, product losses before transfer and customer acceptance remain open. [NASA system study](https://ntrs.nasa.gov/citations/20205008303) · [NASA tank tests](https://ntrs.nasa.gov/citations/20250000432)
+NASA's 2020 polar-water study sized a plant to produce 10 tonnes of oxygen plus fuel hydrogen in 225 days. In 2025 NASA reported ground tests of oxygen liquefaction in a prototype lander tank. Flight frequency, product losses before transfer and customer acceptance remain open. [Polar oxygen production and liquefaction](../wiki/tech/lunar-resource-utilization.md) · [NASA system study](https://ntrs.nasa.gov/citations/20205008303) · [NASA tank tests](https://ntrs.nasa.gov/citations/20250000432)
 
-Six crew consuming 0.895 kg of oxygen per person-day use about 1.96 tonnes per year for metabolism. Recycling and cabin losses affect how much fresh oxygen the habitat must buy. [NASA life support baseline, Table 3-31](https://ntrs.nasa.gov/api/citations/20210024855/downloads/BVAD_2.15.22-final.pdf)
+Six crew consuming 0.895 kg of oxygen per person-day use about 1.96 tonnes per year for metabolism. Recycling and cabin losses affect how much fresh oxygen the habitat must buy. [Gross and makeup oxygen](../wiki/tech/spaceflight-life-support.md) · [NASA life support baseline, Table 3-31](https://ntrs.nasa.gov/api/citations/20210024855/downloads/BVAD_2.15.22-final.pdf)
 
 - **`late-hub-oxygen-deliveries-2101` (40%)**: A government cargo program or a commercial operator could underwrite the plant through repeat purchases. In an illustrative flight schedule, two 5-tonne vehicle deliveries reach the annual threshold.
 - **`late-hub-no-oxygen-deliveries-2101` (60%)**: If one of those flights slips to the following year, only 5 tonnes count that year. This outcome also covers sites serving habitats alone, cheaper Earth deliveries and closure.
@@ -226,7 +226,7 @@ Each site's logs must document civil science or logistics on ≥90 distinct UTC 
 | `late-hub-no-diverse-buyers-2126` | Deliveries fall short on annual volume or buyer diversity | 65% | 4.1% | `very-low` | `pending` | `active` |
 
 - **`late-hub-diverse-buyers-2126` (35%)**: A second, independently funded fleet could use the first fleet's certified transfer equipment, reducing the cost of entry.
-- **`late-hub-no-diverse-buyers-2126` (65%)**: The first buyer may reserve the few available loading slots to protect its own schedule. That guarantee can finance the plant while making entry harder for another buyer. This outcome also covers falling volume, relocation and closure.
+- **`late-hub-no-diverse-buyers-2126` (65%)**: The first buyer may reserve the few available loading slots to protect its own schedule. That guarantee can finance the plant while making entry harder for another buyer. This outcome also covers falling volume, relocation and closure. [Oxygen delivery and loading rights](../wiki/tech/lunar-resource-utilization.md)
 - **Validation & revision signals**: Check who funds each flight, who controls the slots, and annual tank receipts by buyer. Two fleets with independent budgets can still share a lander design whose grounding interrupts both.
 
 ---
@@ -244,7 +244,7 @@ Each site's logs must document civil science or logistics on ≥90 distinct UTC 
 
 - **Rationale & scenarios**:
   - **`local-supply-households-2126` (45%)**: A mature multi-site industrial network lowers housing and supply barriers, enabling employment-led or community-led permanent residence if health, partial gravity, rights, and exit options work ([wiki/society/community-led-settlement](../wiki/society/community-led-settlement.md), [wiki/society/migration-contracts-and-resident-rights](../wiki/society/migration-contracts-and-resident-rights.md)).
-  - **`local-supply-no-households-2126` (55%)**: Because Earth–Moon round-trip light delay is only ~2.56 seconds, teleoperated robotics and rotating crews can run a large lunar industrial economy with zero permanent families.
+  - **`local-supply-no-households-2126` (55%)**: Because Earth–Moon round-trip light delay is only ~2.56 seconds, teleoperated robotics and rotating crews can run a large lunar industrial economy with zero permanent families. [Earth–Moon signal times](../wiki/society/company-government.md)
 - **Validation & revision signals**: Verify long-term household residency records separately from industrial tonnage or rotational worker headcount.
 
 ---
@@ -279,13 +279,13 @@ Each site's logs must document civil science or logistics on ≥90 distinct UTC 
 | `earth-dependent-households-2151` | Neither population-and-supply nor critical autonomy threshold achieved | 60% | 5.3% | `very-low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
-  - **`resilient-lunar-society-2151` (40%)**: Over 125 years, a populated multi-site lunar economy closes most of the material and agricultural loop (or maintains deep strategic reserves of Earth "vitamins" like chips, catalysts, and enriched fuel), approaching the `civilization-backup` objective without assuming 100% eternal autarky.
+  - **`resilient-lunar-society-2151` (40%)**: Over 125 years, a populated multi-site lunar economy closes most of the material and agricultural loop (or maintains deep strategic reserves of Earth "vitamins" like chips, catalysts, and enriched fuel), approaching the `civilization-backup` objective without assuming 100% eternal autarky. [Civilization backup and supply dependence](../wiki/concepts/space-expansion-motives.md)
   - **`earth-dependent-households-2151` (60%)**: Several smaller towns could still depend on Earth for specialist medicine, semiconductors or fuel. This outcome also covers the disappearance of the 2126 households. Conversely, the population-and-supply route to the positive outcome can coexist with dependence on imported critical supplies.
 - **Validation & revision signals**: Track local closure of food, pharmaceuticals, electronics/spares, and nuclear fuel cycles, plus total permanent resident population.
 
 ## Dependencies and unresolved validation
 
-For the 2126 and 2151 habitation paths, Chang'e-4 data yielded a dose-equivalent rate in water of 57.1 ± 10.6 µSv/h from charged galactic cosmic rays at the lander during the observation period. Estimating residents' doses requires the habitat shielding and occupancy schedule. A 2021 NASA Ames review found no direct long-term human evidence for partial gravity. Family residence and a five-year resupply trial would still leave health across generations an open question. [Chang'e-4 measurements](https://doi.org/10.1126/sciadv.aaz1334) · [NASA partial-gravity review](https://ntrs.nasa.gov/citations/20210019591)
+For the 2126 and 2151 habitation paths, Chang'e-4 data yielded a dose-equivalent rate in water of 57.1 ± 10.6 µSv/h from charged galactic cosmic rays at the lander during the observation period. Estimating residents' doses requires the habitat shielding and occupancy schedule. A 2021 NASA Ames review found no direct long-term human evidence for partial gravity. Family residence and a five-year resupply trial would still leave health across generations an open question. [Evidence for long-term lunar residence](../wiki/concepts/lunar-base-development.md) · [Chang'e-4 measurements](https://doi.org/10.1126/sciadv.aaz1334) · [NASA partial-gravity review](https://ntrs.nasa.gov/citations/20210019591)
 
 - **Companion near/mid-term trees**: [forecasts/lunar-outpost-near-term](./lunar-outpost-near-term.md) (`2027–2031`) and [forecasts/lunar-industrial-mid-term](./lunar-industrial-mid-term.md) (`2031–2051`).
 - **Physics and open checks**: Radiation, 1/6 g multigenerational health, full ecosystem closure, and industrial "vitamins" substitution remain unresolved in [open-questions](../open-questions.md). [canon/laws](../canon/laws.md) and [canon/timeline](../canon/timeline.md) remain unchanged.

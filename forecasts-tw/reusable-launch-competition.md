@@ -13,6 +13,8 @@ lifecycle: "active"
 
 ## 至 2026 年 11 月的飛行紀錄
 
+比對[飛過的節體與酬載交付紀錄](../wiki-tw/tech/orbital-launch-stage-reuse.md)，可區分單次回收、節體複飛，以及送達約定軌道。
+
 | 計畫 | 紀錄已能證實的成果 |
 |---|---|
 | 美國業者 | SpaceX 在 2026 年 6 月的公開說明書記載，2025 年以飛過的助推器執行了 159 次發射。2026 年 8 月 25 日，一枚獵鷹火箭第一節第 37 次飛行，該次發射把 29 顆 Starlink 衛星送至低地球軌道。藍色起源的 NG-2 在 2025 年 11 月交付 NASA 的 ESCAPADE 衛星後回收第一節。該節於 2026 年 4 月參加 NG-3 再次飛行，但據酬載業主說明，上面級把「藍鳥 7 號」送入過低的軌道，無法持續運作。助推器可以複飛成功，同一次任務的酬載交付仍然失敗。[SpaceX 公開說明書](https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20%28Approved%20by%20Bafin%29%20-%20June%205%2C%202026.pdf) · [獵鷹飛行紀錄](https://www.spacex.com/launches/sl-10-49) · [藍色起源 NG-2](https://www.blueorigin.com/news/new-glenn-launches-nasa-escapade-lands-fully-reusable-booster) · [藍色起源 NG-3 任務實況](https://www.blueorigin.com/missions/ng-3) · [AST SpaceMobile 四月申報](https://www.sec.gov/Archives/edgar/data/1780312/000149315226018012/ex99-1.htm) |
@@ -21,7 +23,7 @@ lifecycle: "active"
 
 2026 年 11 月 14 日，SpaceX 也成功以發射塔接回星艦上面級。同次飛行的第一節改在海上濺落。這次回收證實的是另一個節體的進展，營運者與獵鷹火箭相同。[SpaceX 第十五次飛行實況](https://www.spacex.com/launches/starship-flight-15) · [上面級回收](https://x.com/SpaceX/status/2121715216597827756) · [第一節改降海面](https://x.com/SpaceX/status/2121376372576915909)
 
-2026 年 5 月 28 日 New Glenn 地面點火測試出事，Blue Origin 公布發射台重建計畫。11 月 10 日公司回報改良的閥門通過驗證。修復進度支持恢復飛行的可能性，但同一座發射台的停用會一起延後多班酬載交付。中國兩家計畫已回收第一節，仍須跨過用舊節級成功入軌並在同一曆年重複六次的門檻。這些共同瓶頸使我們把 2031 年有兩家達標的機率下調十個百分點。[Blue Origin 發射台重建](https://www.blueorigin.com/news/new-glenn-return-to-flight) · [11 月測試紀錄](https://www.blueorigin.com/news/gs1-3-hotfire-updates)
+2026 年 5 月 28 日 New Glenn 地面點火測試出事，Blue Origin 公布發射台重建計畫。11 月 10 日公司回報改良的閥門通過驗證。修復進度支持恢復飛行的可能性，但同一座發射台的停用會一起延後多班酬載交付。中國兩家計畫已回收第一節，仍須跨過用舊節級成功入軌並在同一曆年重複六次的門檻。這些共同瓶頸使我們把 2031 年有兩家達標的機率下調十個百分點。[節體與發射臺的可用狀態](../wiki-tw/tech/orbital-launch-stage-reuse.md) · [Blue Origin 發射台重建](https://www.blueorigin.com/news/new-glenn-return-to-flight) · [11 月測試紀錄](https://www.blueorigin.com/news/gs1-3-hotfire-updates)
 
 ## 可觀察的里程碑
 
@@ -166,9 +168,9 @@ lifecycle: "active"
 
 一個衛星星座或國家計畫就可能買下足夠航班，讓另一家業者維持營運。只有多家業者都能配合軌道、介面與班期，並有資格承接訂單，獨立衛星客戶的議價空間才會擴大。即使六次交付能分攤發射臺的年度固定成本，也需要六個可用的上面級，或一套已能運作的上面級重複使用系統。第一節可複飛之後，上面級仍可能限制班次。
 
-以年度固定成本 100 個假設單位為例，一年六趟，每趟分攤 16.7 個單位，十二趟則是 8.3 個。再加上上面級製造或整修、回收、檢驗、整合及保險，總成本要除以**真正交付到指定軌道的質量**。以火箭滿載時的標稱運力估算，容易高估客戶可節省的金額。NASA 在 2018 年的貨運查核中記載，一次使用複飛助推器的任務透過額外服務回饋 NASA，後來的合約也容許小幅折扣。實際價格取決於客戶談到的條件。2041、2046 年應比對條件相近的訂單、實際交付質量與替代班次。[NASA 監察長報告，第 29–30 頁](https://oig.nasa.gov/wp-content/uploads/2024/02/ig-18-016.pdf?emrc=67c3d2b2710c5) · [成本與買家的待解問題](../open-questions-tw.md)
+以年度固定成本 100 個假設單位為例，一年六趟，每趟分攤 16.7 個單位，十二趟則是 8.3 個。再加上上面級製造或整修、回收、檢驗、整合及保險，總成本要除以**真正交付到指定軌道的質量**。以火箭滿載時的標稱運力估算，容易高估客戶可節省的金額。NASA 在 2018 年的貨運查核中記載，一次使用複飛助推器的任務透過額外服務回饋 NASA，後來的合約也容許小幅折扣。實際價格取決於客戶談到的條件。2041、2046 年應比對條件相近的訂單、實際交付質量與替代班次。[實際交付每公斤的成本與合約條件](../wiki-tw/tech/orbital-launch-stage-reuse.md) · [NASA 監察長報告，第 29–30 頁](https://oig.nasa.gov/wp-content/uploads/2024/02/ig-18-016.pdf?emrc=67c3d2b2710c5) · [成本與買家的待解問題](../open-questions-tw.md)
 
-美國太空系統司令部在 2025 年 4 月說明採購分配，預估分別交給 SpaceX、ULA 與 Blue Origin 28、19、7 項任務。總數 54 涵蓋整個採購期，包含使用新硬體的可能，也沒有要求三家每年各飛六趟。在國家重視供應備援的路徑，政府可用少量訂單保留第二、第三家供應商，而民用科學團隊仍買不到合適班次。2041 年查一家無關聯的民用客戶能否就同一酬載獲得兩家合格報價；2046 年查兩家是否都曾如約交付。若只觀察到國安任務或自家星系，需另行驗證民用班次與價格。[美國太空系統司令部 2025 年採購](https://www.ssc.spaceforce.mil/DesktopModules/ArticleCS/Print.aspx?Article=4146459&ModuleId=705&PortalId=3)
+美國太空系統司令部在 2025 年 4 月說明採購分配，預估分別交給 SpaceX、ULA 與 Blue Origin 28、19、7 項任務。總數 54 涵蓋整個採購期，包含使用新硬體的可能，也沒有要求三家每年各飛六趟。在國家重視供應備援的路徑，政府可用少量訂單保留第二、第三家供應商，而民用科學團隊仍買不到合適班次。2041 年查一家無關聯的民用客戶能否就同一酬載獲得兩家合格報價；2046 年查兩家是否都曾如約交付。若只觀察到國安任務或自家星系，需另行驗證民用班次與價格。[預期訂單與實際任務分配](../wiki-tw/society/launch-service-procurement.md) · [美國太空系統司令部 2025 年採購](https://www.spaceforce.mil/News/Article-Display/Article/4146459/space-systems-command-awards-national-security-space-launch-phase-3-lane-2-cont/)
 
 ## 修訂紀錄
 

@@ -81,6 +81,10 @@ This is the time to offset additional imported mass after steady production star
 
 For the same hypothetical plant, assume five productive years and fixed annual spare imports. The plant must displace at least **30/5 + 2 = 8 tonnes/year** of Earth deliveries to match imported mass over its life, or 80% of its assumed annual output. If customer demand falls to 5 tonnes/year, mass payback takes 10 years. An orbital buyer requires a separate calculation for cargo accepted in its target orbit, including ascent, transfer and losses.
 
+### Evidence for long-term habitation
+
+At the Chang’e-4 site, the dosimetry team derived a dose-equivalent rate in water of **57.1 ± 10.6 µSv/h from charged galactic cosmic rays** during its 2019 observations. A resident’s exposure would depend on habitat shielding, time spent outdoors, other radiation components and varying solar conditions. In 2021 a NASA Ames review found that direct evidence for long-duration human health in partial gravity was still missing. Continuous crew presence can test maintenance and resupply. Assessing family residence across generations also needs evidence on long-term health in the actual environment. [Chang’e-4 instrument paper](https://doi.org/10.1126/sciadv.aaz1334) · [NASA partial-gravity review](https://ntrs.nasa.gov/citations/20210019591) · [Flight evidence on life support](../tech/spaceflight-life-support.md)
+
 ### Consistency and remaining physical checks
 
 Checked [canon/laws](../../canon/laws.md), [canon/timeline](../../canon/timeline.md), the motive branches, and related resource/transport entries during [sessions/2026-11-19-lunar-bases-and-cargo](../../sessions/2026-11-19-lunar-bases-and-cargo.md). There is no conflicting approved expansion date, site, or industrial sequence. All motive entries remain drafts. No timeline change or canon promotion is made.

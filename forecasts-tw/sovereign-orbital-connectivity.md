@@ -13,11 +13,11 @@ lifecycle: "active"
 
 ## 證據截點時的觀察
 
-- 歐盟太空計畫署（EUSPA）於 2026 年 3 月 10 日證實，賽普勒斯已透過 GOVSATCOM 中心使用希臘的衛星通訊容量。該中心彙整五國既有容量。同月稍後，歐盟與挪威、冰島簽訂協議，讓兩國得以加入 GOVSATCOM 與 IRIS²。前者有跨國交付紀錄，後者則確認歐盟以外的夥伴已有參與管道。[EUSPA 服務紀錄](https://www.euspa.europa.eu/pressroom/press-releases/cyprus-completes-first-operational-use-eu-govsatcom-hub-services-marking) · [三月參與協議](https://www.eeas.europa.eu/delegations/iceland/eu-boosts-space-cooperation-norway-and-iceland-secure-connectivity-agreement_en)
+- 歐盟太空計畫署（EUSPA）於 2026 年 3 月 10 日證實，賽普勒斯已透過 GOVSATCOM 中心使用希臘的衛星通訊容量。該中心彙整五國既有容量。同月稍後，歐盟與挪威、冰島簽訂協議，讓兩國得以加入 GOVSATCOM 與 IRIS²。前者有跨國交付紀錄，後者則確認歐盟以外的夥伴已有參與管道。[共用頻寬與夥伴使用資格](../wiki-tw/society/pooled-satellite-connectivity.md) · [EUSPA 服務紀錄](https://www.euspa.europa.eu/pressroom/press-releases/cyprus-completes-first-operational-use-eu-govsatcom-hub-services-marking) · [三月參與協議](https://www.eeas.europa.eu/delegations/iceland/eu-boosts-space-cooperation-norway-and-iceland-secure-connectivity-agreement_en)
 - 歐盟執委會於 2024 年 12 月簽訂第一期 IRIS² 特許合約，為期 12 年。2026 年 8 月與 SpaceRISE 簽訂的執行協議規劃在較高的低地球軌道部署 330 顆衛星，另在中地球軌道部署 18 顆。目標是 2029 年開始發射，2030 年起提供初期服務。EUSPA 公布波蘭已承諾出資 6.56 億歐元、匈牙利 5 億歐元，另有待編列的歐盟預算。實際撥款、驗收衛星與認證終端設備各有進度。[執行協議與時程](https://eu-space.europa.eu/news/observer-how-european-union-accelerating-and-reinforcing-iris2) · [特許合約與各國承諾](https://www.euspa.europa.eu/newsroom-events/news/commission-accelerates-iris2-deployment-enhanced-security-and-expanded)
 - 截至 2026 年 6 月的會計年度，Eutelsat 既有低軌業務營收達 2.97 億歐元。該公司預計在 2027–2034 年投入 33.9 億歐元，用於 IRIS² 的共用及商業設施。前者已入帳，後者是公司預估。民用買家也能選擇其他業者。馬士基於 2023 年簽約，計畫在逾 330 艘自有船舶上部署 Starlink。赫伯羅德則在 2025 年年報記載船上已實際使用該服務。這些資料確認了終端用途與競爭者，未來的利潤率、續約價與衛星汰換成本仍待查明。[Eutelsat 財報](https://www.eutelsat.com/media-press/media-centre/news/full-year-2025-26-results) · [Eutelsat 年報，第 22 頁](https://www.eutelsat.com/system/files/2026-10/DOC_Group_URD-Eutelsat-2025-26_EN_261025.pdf) · [馬士基訂單](https://www.maersk.com/news/articles/2023/10/12/maersk-signs-deal-with-starlink-for-its-ocean-fleet) · [赫伯羅德年報，第 133 頁](https://www.hapag-lloyd.com/content/dam/website/downloads/ir/HLAG_FY_2025_EN.pdf)
 
-- 2025 年 6 月整編的 GOVSATCOM 執行規則規定，供應合約或協議須在共用池保留危機容量。2026 年 8 月的 IRIS² 部署方案亦納入國防、安全及緊急服務專用容量。安全需求可留住網路預算，民用單位在資源短缺時實際分得多少，仍須查調度紀錄。[GOVSATCOM 共用與優先規則](https://eur-lex.europa.eu/eli/dec_impl/2023/1055/2025-06-28/eng) · [IRIS² 部署協議](https://eu-space.europa.eu/news/observer-how-european-union-accelerating-and-reinforcing-iris2)
+- 2025 年 6 月整編的 GOVSATCOM 執行規則規定，供應合約或協議須在共用池保留危機容量。2026 年 8 月的 IRIS² 部署方案亦納入國防、安全及緊急服務專用容量。安全需求可留住網路預算，民用單位在資源短缺時實際分得多少，仍須查調度紀錄。[危機預備容量與使用紀錄](../wiki-tw/society/pooled-satellite-connectivity.md) · [GOVSATCOM 共用與優先規則](https://eur-lex.europa.eu/eli/dec_impl/2023/1055/2025-06-28/eng) · [IRIS² 部署協議](https://eu-space.europa.eu/news/observer-how-european-union-accelerating-and-reinforcing-iris2)
 
 ## 判定規則
 
@@ -242,7 +242,7 @@ lifecycle: "active"
 
 2029–2031 年分別追蹤首次發射、地面終端認證與第一筆民用服務簽收。2036 年核對原特許合約還有哪些未履行的義務。到 2046 年比對汰換訂單與各國民用紀錄，並查其他用戶優先時，民政機關還能否取得服務。若共用網路可用性差、資格受限，各國可能改為自行採購備援通訊。若業者找到其他客群，即使沒有歐盟訂單，衛星營收也可能成長。
 
-**汰換數量估算。** 若採用規劃中的 330 顆較高軌位低軌衛星，並假設平均服役五至十年，待星群服役年齡均勻分布後，每年約須汰換 33–66 顆（330 除以服役年數）。這是情境假設，IRIS² 的實際平均壽命仍待測量。若首批衛星年齡集中，日後數年的發射需求也可能集中。可追蹤退役年齡、產能、發射批次與汰換出資者。上述使用機率容許 2051 年規模與原定不同，也容許消費者寬頻未能獲利。[規劃部署數量](https://eu-space.europa.eu/news/observer-how-european-union-accelerating-and-reinforcing-iris2) · [物理限制](../canon/laws-tw.md) · [買家與成本回收的待解問題](../open-questions-tw.md)
+**汰換數量估算。** 若採用規劃中的 330 顆較高軌位低軌衛星，並假設平均服役五至十年，待星群服役年齡均勻分布後，每年約須汰換 33–66 顆（330 除以服役年數）。這是情境假設，IRIS² 的實際平均壽命仍待測量。若首批衛星年齡集中，日後數年的發射需求也可能集中。可追蹤退役年齡、產能、發射批次與汰換出資者。上述使用機率容許 2051 年規模與原定不同，也容許消費者寬頻未能獲利。[衛星汰換量與出資方式](../wiki-tw/society/pooled-satellite-connectivity.md) · [規劃部署數量](https://eu-space.europa.eu/news/observer-how-european-union-accelerating-and-reinforcing-iris2) · [物理限制](../canon/laws-tw.md) · [買家與成本回收的待解問題](../open-questions-tw.md)
 
 ## 修訂紀錄
 

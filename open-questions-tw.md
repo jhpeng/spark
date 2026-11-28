@@ -44,11 +44,11 @@
 
 - 影響條目：[國際太空探索](./forecasts-tw/international-space-exploration.md)。
 - 範圍：2047–2051 年的機器人探測任務，以及到 2151 年底的各種載人火星結果。兩者所需的支援條件各異。
-- 已有證據支持的部分 — ESA 於 2026-11-19 公布，位在西澳的 DSA 4 天線已同時向「火星快車」與 ExoMars 微量氣體軌道探測器傳送指令。兩艘太空船位於同一天線波束範圍內時，可以共用一面天線。[ESA 在新諾西亞的實測](https://www.esa.int/articles/about-us/directorates/operations/esa-ground-stations/two-birds-with-one-antenna-esa-s-deep-space-antenna-4-uplinks-to-two-deep-space-missions)
-- 已知一個火星中繼服務的潛在付款者。NASA 於 2026 年 9 月 1 日選定藍色起源，合約金額上限約 7 億美元。要判斷任務獨立性，還要查中繼器是否已飛行、誰預約時數，以及中繼器失效時還有哪些鏈路。國際太空站維修紀錄也指出一年內更換了六次濃鹵水濾芯。仰賴地球製備件的乘員，仍須驗證庫存能否撐過錯失的補給窗口。[NASA 中繼器採購](https://www.nasa.gov/news-release/nasa-selects-blue-origin-as-mars-telecommunications-network-provider/) · [太空站維修紀錄](https://ntrs.nasa.gov/citations/20240005472) · [載人飛行預測](./forecasts-tw/crewed-exploration-to-mars.md)
+- 已有證據支持的部分 — ESA 於 2026-11-19 公布，位在西澳的 DSA 4 天線已同時向「火星快車」與 ExoMars 微量氣體軌道探測器傳送指令。兩艘太空船位於同一天線波束範圍內時，可以共用一面天線。[ESA 在新諾西亞的實測](https://www.esa.int/articles/about-us/directorates/operations/esa-ground-stations/two-birds-with-one-antenna-esa-s-deep-space-antenna-4-uplinks-to-two-deep-space-missions) · [地面服務與任務夥伴](./wiki-tw/concepts/geopolitical-drivers-of-space-expansion.md)
+- 已知一個火星中繼服務的潛在付款者。NASA 於 2026 年 9 月 1 日選定藍色起源，合約金額上限約 7 億美元。要判斷任務獨立性，還要查中繼器是否已飛行、誰預約時數，以及中繼器失效時還有哪些鏈路。國際太空站維修紀錄也指出一年內更換了六次濃鹵水濾芯。仰賴地球製備件的乘員，仍須驗證庫存能否撐過錯失的補給窗口。[NASA 中繼器採購](https://www.nasa.gov/news-release/nasa-selects-blue-origin-as-mars-telecommunications-network-provider/) · [太空站維修紀錄](https://ntrs.nasa.gov/citations/20240005472) · [載人飛行預測](./forecasts-tw/crewed-exploration-to-mars.md) · [火星中繼服務採購](./wiki-tw/tech/mars-expedition-logistics.md) · [太空站維修紀錄](./wiki-tw/tech/spaceflight-life-support.md)
 - 若四名火星地表乘員多等一個約 26 個月的發射窗口，僅代謝消耗的氧就約 2.8 公噸（4 人 × 790 天 × 每天 0.895 公斤）。要估額外儲備，仍須量到氧再生率、漏失量、停機時間並清點備件。[NASA 假設與計算](./forecasts-tw/crewed-exploration-to-mars.md)
 - 待查 — 機器人任務應分別查明誰出資、誰主導、使用哪一種發射載具家族、預約多少追蹤時數，以及時段衝突時有何備援。載人火星任務則要查實際故障與修復頻率，以及備件與耗材庫存能否撐過錯失一次補給機會。2051 年的預測允許兩項任務共用地面站。
-- 一次實際中斷說明備援的限制。2026 年 11 月毅力號的中繼無線電無法使用時，仍可直聯地球，但科學作業暫停。2023 年的網路稽核則指出尖峰需求曾高於可用時數達 40%。未來任務仍須證明備援能在必要時段提供足夠的科學資料率。[火星作業報告](https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/) · [網路稽核](https://oig.nasa.gov/audits/ig-23-016/)
+- 一次實際中斷說明備援的限制。2026 年 11 月毅力號的中繼無線電無法使用時，仍可直聯地球，但科學作業暫停。2023 年的網路稽核則指出尖峰需求曾高於可用時數達 40%。未來任務仍須證明備援能在必要時段提供足夠的科學資料率。[火星作業報告](https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/) · [網路稽核](https://oig.nasa.gov/audits/ig-23-016/) · [備援鏈路的限制](./wiki-tw/concepts/geopolitical-drivers-of-space-expansion.md)
 - 提出於：[2026-11-28 國際太空探索](./sessions/2026-11-28-international-space-exploration.md)
 
 ## ISS 退役後，誰會支付長期研究的時段？
@@ -101,7 +101,7 @@
 - 範圍：`ai-industrial-expansion`、`climate-adaptation-pressure`、`earth-development-limits`；與 `earth-centered-development` 比較。
 - 選項：分別量化家務協助、照護、住宅、互動體驗與實體計畫；指出私人或公共付款者、負擔能力、價格反應、飽和、共享與效率改善。檢查採用後是否增加總運算量或材料存量，不假設需求無限，也不把基礎設施採購當成終端需求。
 - 已可辨認的買家 — Starlink 訂戶購買地球連網，Amazon Leo 為部署衛星增購發射服務。探月與在軌 AI 要分別找出為月面交付或實際運算付款的客戶。[商業服務與探索](./wiki-tw/concepts/commercial-space-exploration.md)
-- 民間終端用戶已有具名案例。馬士基於 2023 年簽約為逾 330 艘自有船舶採購 Starlink 連線，赫伯羅德亦在 2025 年年報中記載船上已在使用。個別訂單的續約價格、業者汰換衛星後的淨收益仍待查證。[馬士基訂單](https://www.maersk.com/news/articles/2023/10/12/maersk-signs-deal-with-starlink-for-its-ocean-fleet) · [赫伯羅德年報，第 133 頁](https://www.hapag-lloyd.com/content/dam/website/downloads/ir/HLAG_FY_2025_EN.pdf) · [通訊服務買方](./forecasts-tw/sovereign-orbital-connectivity.md)
+- 民間終端用戶已有具名案例。馬士基於 2023 年簽約為逾 330 艘自有船舶採購 Starlink 連線，赫伯羅德亦在 2025 年年報中記載船上已在使用。個別訂單的續約價格、業者汰換衛星後的淨收益仍待查證。[馬士基訂單](https://www.maersk.com/news/articles/2023/10/12/maersk-signs-deal-with-starlink-for-its-ocean-fleet) · [赫伯羅德年報，第 133 頁](https://www.hapag-lloyd.com/content/dam/website/downloads/ir/HLAG_FY_2025_EN.pdf) · [通訊服務買方](./forecasts-tw/sovereign-orbital-connectivity.md) · [衛星頻寬買方](./wiki-tw/society/pooled-satellite-connectivity.md)
 - 提出於：[sessions/2026-11-19-drivers-of-space-expansion](./sessions/2026-11-19-drivers-of-space-expansion.md)
 
 ## 哪些實體自動化與製造能力能支持擴張？
@@ -155,7 +155,7 @@
 
 - 影響條目：[wiki-tw/concepts/space-expansion-motives](./wiki-tw/concepts/space-expansion-motives.md)、[wiki-tw/society/state-funded-space-industry](./wiki-tw/society/state-funded-space-industry.md)、[wiki-tw/concepts/earth-development-limits](./wiki-tw/concepts/earth-development-limits.md)、[wiki-tw/concepts/lunar-base-development](./wiki-tw/concepts/lunar-base-development.md)、[wiki-tw/society/community-led-settlement](./wiki-tw/society/community-led-settlement.md)、[wiki-tw/society/migration-contracts-and-resident-rights](./wiki-tw/society/migration-contracts-and-resident-rights.md)、[wiki-tw/concepts/geopolitical-drivers-of-space-expansion](./wiki-tw/concepts/geopolitical-drivers-of-space-expansion.md)
 - 範圍：`community-led-settlement`、`civilization-backup`，以及明確選擇加入各工業分支的定居延伸。
-- 已有證據支持的部分 — 嫦娥四號在儀器自身屏蔽條件下，量得帶電宇宙射線的劑量當量率為 57.1 ± 10.6 µSv/小時。特定居住艙內的人體劑量，以及長期月球重力對人體的影響，仍待驗證。[嫦娥四號實測](https://doi.org/10.1126/sciadv.aaz1334) · [月球家戶預測](./forecasts-tw/lunar-expansion.md)
+- 已有證據支持的部分 — 嫦娥四號在儀器自身屏蔽條件下，量得帶電宇宙射線的劑量當量率為 57.1 ± 10.6 µSv/小時。特定居住艙內的人體劑量，以及長期月球重力對人體的影響，仍待驗證。[嫦娥四號實測](https://doi.org/10.1126/sciadv.aaz1334) · [月球家戶預測](./forecasts-tw/lunar-expansion.md) · [月面輻射實測](./wiki-tw/concepts/lunar-base-development.md)
 - 待查 — 量測艙內劑量與艙外活動時間，取得月球重力下的長期健康追蹤資料。比較輪班與家戶長住的實際生活成本、權利、照護、食物、返程安排及贊助者撤資後的工作機會。要驗證獨立存續，須指定斷補期間，檢查備糧、維修、醫療供應及多個據點可能共同失效的環節。原始討論見[設施需求](./sessions/2026-11-19-lunar-bases-and-cargo.md)與[定居贊助者](./sessions/2026-11-19-geopolitical-drivers-of-space-expansion.md)。
 - 提出於：[sessions/2026-11-19-drivers-of-space-expansion](./sessions/2026-11-19-drivers-of-space-expansion.md)
 
@@ -166,7 +166,7 @@
 - 在共用服務延後建成的路徑上，根據已編列預算的航班、從生產到載具驗收之間的損耗，以及加注時段合約，每年能賣出多少液氧？若主要採購計畫撤資，哪些買家還有能力繼續飛行？[月球擴張預測樹](./forecasts-tw/lunar-expansion.md)
 - 已有證據支持的部分 — 採 2% 含水質量比及假設的 80% 回收率，每年取水 10 公噸需要處理 625 公噸原料。降到 1% 就需要 1,250 公噸。2% 是特定候選著陸區規劃採樣時的上限估值，LCROSS 實測的是另一處場址。乾月壤的提氧反應也已用模擬月壤在地面驗證。[月球就地資源利用](./wiki-tw/tech/lunar-resource-utilization.md)
 - IM-2 於 2025 年在穆頓山附近著陸後，PRIME-1 鑽具未能觸及月壤。儀器團隊於 2026 年初步研判，質譜儀測得的水多半來自太空船自身逸氣。地下品位仍無法由這批光譜判定。[任務實測與場址限制](./wiki-tw/tech/lunar-resource-utilization.md)
-- 已規劃的量測 — 日印 LUPEX 探測車的設計配有 1.5 公尺長的鑽具。待選址取樣後，規劃中的水分分析可縮小該處含水濃度與分布深度的不確定範圍。[JAXA 任務與儀器](https://humans-in-space.jaxa.jp/en/biz-lab/tech/lupex/)
+- 已規劃的量測 — 日印 LUPEX 探測車的設計配有 1.5 公尺長的鑽具。待選址取樣後，規劃中的水分分析可縮小該處含水濃度與分布深度的不確定範圍。[JAXA 任務與儀器](https://humans-in-space.jaxa.jp/en/biz-lab/tech/lupex/) · [極區探測車儀器](./wiki-tw/tech/lunar-landing-and-relay-missions.md)
 - 待查 — 沿可行的採掘路線做分深度取樣，量測收率、可用工時、耗材、用電與交付前損失。依指定客戶所在地的水或氧實收量與持續進口比較。大宗土方施工須另行評估。
 - 提出於：[sessions/2026-11-19-lunar-bases-and-cargo](./sessions/2026-11-19-lunar-bases-and-cargo.md)
 

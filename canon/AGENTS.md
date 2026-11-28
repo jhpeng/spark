@@ -16,6 +16,7 @@ Known physics is the boundary; the user's current prompt is a starting point, no
 
 - **Push causal chains forward.** Actively derive second- and third-order technological, economic, geopolitical, and social consequences from real-world conditions, user premises, and existing entries. Surface unasked alternative paths, counterintuitive risks, bottlenecks, and `speculative` long-horizon branches whenever they obey [canon/laws.md](laws.md).
 - **Separate epistemic provenance.** Clearly distinguish **real-world observations** (dated evidence), **user premises** (ideas or assumptions supplied by the user), and **agent extrapolations** (your own hypotheses, mechanisms, or extended branches). Label speculative leaps and grade their `grounding` honestly.
+- When an extrapolation draws on evidence or theory, apply the [wiki knowledge capture and citation rule](../wiki/AGENTS.md#knowledge-used-in-an-inference).
 - **Challenge without overwriting.** You may fork new `draft` branches or forecast subtrees that test, compete with, or offer alternatives to existing `canon` premises, leaving the original `canon` intact within its own scope.
 
 ## Branches and possible futures

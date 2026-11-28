@@ -1,0 +1,21 @@
+---
+title: "公共機構如何採購發射服務"
+kind: society
+era: null
+status: draft
+grounding: established
+depends_on:
+  - "[物理定律](../../canon/laws-tw.md)"
+---
+
+# 公共機構如何採購發射服務
+
+## 摘要
+
+公共買家可以向多家火箭業者採購運力。取得合約資格、獲配個別任務、通過認證，以及酬載交付驗收，各有不同紀錄。兩支機隊是否能競逐同一筆生意，也取決於能否滿足同一客戶的目的軌道、酬載整合條件及出發窗口。
+
+## 驗證
+
+2025 年 4 月 4 日，美國太空系統司令部為國家安全太空發射第三階段第二類別（NSSL Phase 3 Lane 2）選出 SpaceX、聯合發射聯盟（ULA）與藍色起源。預計三家分別取得 28、19、7 趟訂單，從分配到發射約需兩年，部分航班將延續至 2032 財年。首兩輪訂單中，SpaceX 依序分到七趟與五趟，ULA 兩次各分到兩趟，藍色起源都未獲分配。這 16 筆是訂單，實際飛行與交付另有紀錄。美國政府問責署 2026 年審查時，新葛倫火箭仍在認證中。[三份合約](https://www.spaceforce.mil/News/Article-Display/Article/4146459/space-systems-command-awards-national-security-space-launch-phase-3-lane-2-cont/) · [2025 財年分配](https://www.ssc.spaceforce.mil/DesktopModules/ArticleCS/Print.aspx?Article=4148471&ModuleId=705&PortalId=3) · [2026 財年分配](https://www.ssc.spaceforce.mil/DesktopModules/ArticleCS/Print.aspx?Article=4348694&ModuleId=560&PortalId=3) · [問責署報告第 182 頁](https://www.gao.gov/assets/gao-26-108457.pdf)
+
+在民用行星科學方面，NASA 於 2021 年以 ULA 的擎天神五號發射 Lucy，2024 年以 SpaceX 的獵鷹重型發射 Europa Clipper，2025 年 11 月則以藍色起源的一枚新葛倫火箭發射兩艘 ESCAPADE。ESCAPADE 由 NASA 太陽物理部門出資，發射透過民用合約採購。這些飛行紀錄顯示三家業者曾服務不同科學任務。要判斷單一買家在價格及時程上有多少選擇，需要同一酬載收到的可比較報價、採購條件、酬載介面、可用日期與投標資格。[NASA 發射紀錄](https://www.nasa.gov/reference/lsp-primary-launches-archive/) · [ESCAPADE 部署與採購](https://science.nasa.gov/blogs/escapade/2025/11/13/nasas-twin-escapade-spacecraft-have-deployed/)

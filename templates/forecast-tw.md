@@ -47,7 +47,7 @@ lifecycle: "active"
 | `<outcome-b-id>` | <未達成具體事件或條件> | 0% | 0.0% | `low` | `pending` | `active` |
 
 - **推論與情境**：
-  - **`<outcome-a-id>`**：<新增條件、後果與估計理由。>
+  - **`<outcome-a-id>`**：<新增條件與後果。連到此處使用的 wiki 知識，並說明它如何影響估計。>
   - **`<outcome-b-id>`**：<補集涵蓋範圍與估計理由。>
 - **驗證與修訂訊號**：<可觀察的領先指標、相關 [wiki 條目](../wiki-tw/concepts/example.md) 與 [待解問題](../open-questions-tw.md)。>
 

@@ -15,7 +15,7 @@ lifecycle: "active"
 
 ### 為什麼科研前哨可能維持多年，工廠卻遲遲沒有動工
 
-對 2031 年「設施運轉，且有兩個獨立計畫取得使用經費」，這次將主觀估計由 60% 調為 40%。NASA 在六月公告的四項月面投送案，讓幾家廠商排入航班，但背後是同一個採購者。ESA 規劃的中繼站則有另一種出資方式：NASA 用運輸換取使用權。這兩件事使共用服務更可信。設備仍要落地運作，兩個使用計畫也要各自拿到預算。近程樹逐年達標的路徑，只是這個 40% 綜合判斷可能涵蓋的一條路。[NASA 投送採購](https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/) · [ESA 中繼合作](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/lunar-science-tech-demos/lunar-pathfinder)
+對 2031 年「設施運轉，且有兩個獨立計畫取得使用經費」，這次將主觀估計由 60% 調為 40%。NASA 在六月公告的四項月面投送案，讓幾家廠商排入航班，但背後是同一個採購者。ESA 規劃的中繼站則有另一種出資方式：NASA 用運輸換取使用權。這兩件事使共用服務更可信。設備仍要落地運作，兩個使用計畫也要各自拿到預算。近程樹逐年達標的路徑，只是這個 40% 綜合判斷可能涵蓋的一條路。[月球貨運買方](../wiki-tw/concepts/lunar-base-development.md) · [中繼使用權與公部門預算](../wiki-tw/society/state-funded-space-industry.md) · [NASA 投送採購](https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/) · [ESA 中繼合作](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/lunar-science-tech-demos/lunar-pathfinder)
 
 若 2031 年達標，我們估計連續三年共用且有人出資建試驗工廠的機率為 25%，連續三年共用但沒有這筆工廠資金為 50%，未能維持三年共用為 25%。目前買家願意為科研、移動、通訊付款。工業買家還要指定產品、驗收品質並承擔交貨成本。地緣衝突可以同時提高自主通訊的價值、分散願意共用設施的客戶。預算妥協也可能保住首次登月，卻延後第二趟貨運招標。若只把 2031 年達標機率從 40% 改為 20% 或 60%，2036 年共用服務的估計便從 51% 變為 43% 或 59%。這是情境敏感度分析。[公共經費](../wiki-tw/society/state-funded-space-industry.md) · [地緣政治的不同路徑](../wiki-tw/concepts/geopolitical-drivers-of-space-expansion.md)
 
@@ -194,7 +194,7 @@ lifecycle: "active"
 - **理由與情境**：
   - **`pilot-factory-2041`（60%）**：若工業贊助者出資擴充電源並支持多次投送，五年內可能建成試驗級供電、穩固著陸場，並驗證公噸級的產量（[wiki-tw/tech/lunar-resource-utilization](../wiki-tw/tech/lunar-resource-utilization.md)）。
   - **`pilot-delayed-2041`（40%）**：核發射審批卡關、月塵卡死挖土機或高溫坩堝／電極耗損，使試驗產量延過 2041。
-- **驗證與修訂訊號**：NASA 於 2026-11-23 為 20 kWe 的 LR-1 徵案，目標是 2030 年達可發射狀態。追蹤實際交付功率、可用時數、其他電源是否到位，以及重型降落後鋪面與試驗產線能否繼續使用。[NASA 徵案](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/)
+- **驗證與修訂訊號**：NASA 於 2026-11-23 為 20 kWe 的 LR-1 徵案，目標是 2030 年達可發射狀態。追蹤實際交付功率、可用時數、其他電源是否到位，以及重型降落後鋪面與試驗產線能否繼續使用。[極區供電採購](../wiki-tw/tech/lunar-south-pole-industrial-power.md) · [NASA 徵案](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/)
 
 ---
 
@@ -228,7 +228,7 @@ lifecycle: "active"
 | `sub-mw-plateau-2046` | 供電或年度驗收產量未達門檻 | 65% | 3.9% | `very-low` | `pending` | `active` |
 
 - **理由與情境**：
-  - **`mw-industrial-park-2046`（35%）**：從 2041 年門檻算起，供電須提高至 500/40 = 12.5 倍，產品則須由每年一公噸經驗證的產量，增加至每年十公噸通過驗收。500 kWe 相當於 NASA 2026 年 11 月 LR-1 徵案功率 20 kWe 的 25 倍。大型機組或混合供電可提供此功率。下一座廠仍須另籌經費並取得數次貨運機會。在五年內同時達到這些條件，主觀估計為 35%。[NASA 徵案](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/)
+  - **`mw-industrial-park-2046`（35%）**：從 2041 年門檻算起，供電須提高至 500/40 = 12.5 倍，產品則須由每年一公噸經驗證的產量，增加至每年十公噸通過驗收。500 kWe 相當於 NASA 2026 年 11 月 LR-1 徵案功率 20 kWe 的 25 倍。大型機組或混合供電可提供此功率。下一座廠仍須另籌經費並取得數次貨運機會。在五年內同時達到這些條件，主觀估計為 35%。[反應爐與混合供電規模](../wiki-tw/tech/lunar-south-pole-industrial-power.md) · [NASA 徵案](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/)
   - **`sub-mw-plateau-2046`（65%）**：這也包括已供應 500 kWe 但當年客戶實收不到十公噸、小型試驗廠、停工與關閉。後續應查電表讀值、收貨憑證及設備汰換預算。
 - **驗證與修訂訊號**：追蹤兆瓦級太空核分裂研發、HALEU 發射許可與每年十噸級 ISRU 實產紀錄。
 

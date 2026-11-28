@@ -18,7 +18,9 @@ depends_on:
 
 **使用者前提。** 在太空產業中取得成功的企業，可能累積足以左右政治的力量。在遠離地球的地方，公司內部制度甚至可能變成聚落的政府。這個問題起於 SpaceX 的軌道運算提案，相關監管文件與工程證據見[軌道資料中心](../tech/orbital-data-centers.md)。
 
-**截至 2026-11-28 的現實觀測。** 烏克蘭的地面網路受損時，政府官員與緊急救援單位利用 Starlink 維持聯繫。美國國際開發署監察長建議，烏方應就高風險終端與 SpaceX 協調停用服務。這家公司掌握了公共決策所需的技術能力。德州 Starbase 市則顯示企業與地方政治在人事上的重疊。2025 年 5 月當選首任市長的 Bobby Peden 同時擔任 SpaceX 德州測試與發射副總裁。他的市政權限來自民選公職。[美國國際開發署監察報告](https://oig.usaid.gov/node/7845) · [Starbase 市政府](https://www.starbase.texas.gov/city-commission-and-staff)
+**截至 2026-11-28 的現實觀測。** 烏克蘭的地面網路受損時，政府官員與緊急救援單位利用 Starlink 維持聯繫。美國國際開發署監察長建議，烏方應就高風險終端與 SpaceX 協調停用服務。[美國國際開發署監察報告](https://oig.usaid.gov/node/7845) 烏克蘭內閣在 2026 年 2 月 2 日訂出使用資格，國防部在 2 月 5 日報告，首批通過驗證的終端已可使用，其他部分終端已停用。政府決定誰能使用，落實政策則需要網路業者配合。[政策公告](https://mod.gov.ua/en/news/ukraine-rolls-out-starlink-terminal-verification-to-counter-russian-aerial-terror) · [執行紀錄](https://mod.gov.ua/en/news/starlink-terminals-on-the-whitelist-remain-operational-while-russian-terminals-have-already-been-blocked)
+
+德州 Starbase 市則顯示企業與地方政治在人事上的重疊。2025 年 5 月當選首任市長的 Bobby Peden 同時擔任 SpaceX 德州測試與發射副總裁。他的市政權限來自民選公職。[郡政府選舉命令](https://www.cameroncountytx.gov/wp-content/uploads/2025/02/CC-Judges-Order-signed.pdf) · [Starbase 市政府](https://www.starbase.texas.gov/city-commission-and-staff)
 
 兩段歷史說明治理權可以往哪裡移轉。英國東印度公司曾掌控印度部分地區的稅收。1772 年公司陷入財務危機，英國政府願意提供貸款，條件是公司承認英國政府對這些地區擁有最終權力。1858 年國會將統治權交給王室。北極礦鎮隆雅市走上另一條路。直到 1980 年代末，居民生活所需幾乎全靠同一家礦業公司供應。隨著家庭定居、就業來源增加，地方公共事務逐漸移交居民選出的議會。議會於 2002 年依挪威法律成立。[英國國會談貸款](https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/parliament-and-the-east-india-company/) · [《1858 年印度政府法》](https://www.legislation.gov.uk/ukpga/Vict/21-22/106/pdfs/ukpga_18580106_en.pdf) · [挪威政府斯瓦巴白皮書](https://www.regjeringen.no/en/documents/meld.-st.-32-20152016/id2499962/?ch=2)
 
@@ -30,7 +32,9 @@ depends_on:
 
 **依據程度為 `plausible`。** 如果政府與商業客戶購買的服務難以取代，業者就有籌碼談判價格、使用資格，以及供不應求時的優先順序。一整支無人通訊或運算衛星艦隊，即使所有客戶都在地球，也可能取得這種影響力。政府仍能透過發照、採購與資助其他系統保有議價力。可觀察大客戶與業者就服務決定發生爭議後，多久能更換供應商，以及政府是否出錢培養替代選項。2026 年 8 月，歐盟與 SpaceRISE 聯盟簽署了歐洲自主安全衛星通訊網路的執行協議。[歐盟執委會](https://defence-industry-space.ec.europa.eu/european-union-accelerating-and-reinforcing-iris2-2026-08-07_en)
 
-Starmind 帶來一種具體可能。政府機關向同一家企業採購連線和 AI 運算，而這家企業還能替汰換用的衛星安排發射。合約到期時，機關能否及時把資料與軟體移到別的網路，讓公共服務繼續運作？若能順利轉移，公司的議價力就會減弱。若轉移失敗而被迫續約，則有了依賴這家業者的直接證據。自動化衛星賺的錢可能支付載人設施。如果所有客戶都能在地球上取得服務，業者也可能把錢繼續投到無人設備。可追蹤算力收入是否真的轉成興建居住設施的訂單。[軌道運算預測](../../forecasts-tw/orbital-computing-market.md) · [SpaceX 的系統設計](https://new.spacex.com/spacexai/starmind)
+SpaceX 的季報記載，公司於 2026 年 2 月 2 日收購 xAI。截至 9 月底的九個月內，獵鷹系列共發射 110 次，公司按主要酬載把 81 次列為內部任務、29 次列為客戶任務。因此，高發射頻率也可能來自業者旗下事業的需求。外部買家能否取得座位、能否更換供應商，還要另查。[SpaceX 季報附註一與太空事業營運數據](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm)
+
+Starmind 帶來一種具體可能。政府機關向同一家企業採購連線和 AI 運算，而這家企業還能替汰換用的衛星安排發射。合約到期時，機關能否及時把資料與軟體移到別的網路，讓公共服務繼續運作？若能順利轉移，公司的議價力就會減弱。若轉移失敗而被迫續約，則有了依賴這家業者的直接證據。自動化衛星賺的錢可能支付載人設施。如果所有客戶都能在地球上取得服務，業者也可能把錢繼續投到無人設備。可追蹤算力收入是否真的轉成興建居住設施的訂單。[軌道運算的硬體與買方證據](../tech/orbital-data-centers.md) · [SpaceX 的系統設計](https://new.spacex.com/spacexai/starmind)
 
 ### 特許經營的聚落 · `chartered-settlement`
 
@@ -56,4 +60,4 @@ Starmind 帶來一種具體可能。政府機關向同一家企業採購連線�
 - 員工被解僱或公司破產後，誰付錢讓一個家庭繼續居住並維持生命所需？誰作出的裁決能約束經營者？
 - 國家做出何種公開行動，才足以確立授權範圍，或顯示它已承認自治聚落為外交交涉對象？
 
-[聚落政府預測樹](../../forecasts-tw/settlement-government.md)列出可觀察的里程碑。[2026-11-28 討論紀錄](../../sessions/2026-11-28-company-government.md)收錄本草案的證據。
+治理問題的由來與各分支的前提收錄於[2026 年 11 月 28 日討論紀錄](../../sessions/2026-11-28-company-government.md)。
