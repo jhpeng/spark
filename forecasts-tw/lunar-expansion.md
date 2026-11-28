@@ -17,7 +17,9 @@ lifecycle: "active"
 
 [月球南極前哨](#月球南極前哨) · [月球工業](#月球工業) · [月球聚落](#月球聚落)
 
-## 月球南極前哨
+## 樹狀總覽
+
+### 月球南極前哨
 
 這棵樹從極區著陸與探勘，推演至多個計畫共用一套設施。各國政府已在購買科研與運輸服務。月球能否持續生產物資，還取決於客戶的實際用量及從地球運送的替代成本。
 
@@ -46,6 +48,67 @@ lifecycle: "active"
     │   └── 2031 · 月面設施運作或兩筆使用承諾未達標：late-access-no-utility-buyers-2031 (55% | 路徑 23.2%) [pending] *
     └── 2029 · 至 2029 年底仍未達成極區運輸與中繼門檻：chronic-access-stall-2029 (35% | 路徑 22.8%) [pending] *
 ```
+
+### 月球工業
+
+政府出資興建的南極前哨能吸引付費的工業客戶嗎？軌道運算需求（`ai-industrial-expansion`）、`earth-development-limits` 或持續的公共補貼，都可能支應試驗生產。這棵樹追蹤 2036 年是否出現買方、2041 年第零號工廠是否完成土建並開始利用月面資源試產，以及 2046–2051 年能否建成採核能或混合供電的兆瓦級工業園區。[月球工業供電](../wiki-tw/tech/lunar-south-pole-industrial-power.md)
+
+括號依序列出條件機率與累計路徑機率。證據截點為 2026-11-28，11 個葉節點的精確機率合計 100%。2034–2036 年達到共用服務門檻的估計為 **51%**：及時部署並取得試驗工廠資助占 10%，及時部署但沒有這項資助占 20%，延後部署仍達標占 21%。這最後一組未再區分有無工業買家。
+
+```text
+2026 基準 (index)
+├── 2031 · 南極初期公用設施部署並鎖定 2032–2036 合約：outpost-utilities-2031 (40% | 路徑 40.0%) [pending]
+│   ├── 2036 · 共用月面服務上線且工業需求獲資助：services-and-demand-2036 (25% | 路徑 10.0%) [pending]
+│   │   ├── 2041 · 第零號停機坪、≥40 kWe 供電與 ≥1 噸/年試驗 ISRU：pilot-factory-2041 (60% | 路徑 6.0%) [pending]
+│   │   │   ├── 2046 · 供電達 0.5 MWe，且年度驗收產量達十公噸：mw-industrial-park-2046 (35% | 路徑 2.1%) [pending]
+│   │   │   │   ├── 2051 · 供電達 2 MWe，並向軌道交貨或設立月海分區：scaled-lunar-industry-2051 (40% | 路徑 0.84%) [pending] *
+│   │   │   │   └── 2051 · 供電與對外交貨或月海分區未能同時達標：local-supply-cap-2051 (60% | 路徑 1.26%) [pending] *
+│   │   │   └── 2046 · 供電或年度驗收產量未達門檻：sub-mw-plateau-2046 (65% | 路徑 3.9%) [pending] *
+│   │   └── 2041 · 場地工程、運作供電或試驗產量未達門檻：pilot-delayed-2041 (40% | 路徑 4.0%) [pending]
+│   │       ├── 2046 · 2046 年前補完試驗 ISRU 與第零號工廠（延遲 5 年）：late-pilot-2046 (55% | 路徑 2.2%) [pending] *
+│   │       └── 2046 · 試驗廠仍有一項以上運作門檻未達標：isru-economics-fail-2046 (45% | 路徑 1.8%) [pending] *
+│   ├── 2036 · 共用月面服務上線，工業試驗廠經費未達標：services-science-only-2036 (50% | 路徑 20.0%) [pending]
+│   │   ├── 2046 · 工業買家出資的試驗工廠開始達標運作：late-industrial-pivot-2046 (35% | 路徑 7.0%) [pending] *
+│   │   └── 2046 · 截至 2046 年仍未建成達標的試驗工廠：permanent-science-outpost-2046 (65% | 路徑 13.0%) [pending] *
+│   └── 2036 · 初期公用設施受挫，未能達 3 年共用服務：services-stalled-2036 (25% | 路徑 10.0%) [pending] *
+└── 2031 · 2031 年前未部署初期公用設施或鎖定共用承諾：no-outpost-utilities-2031 (60% | 路徑 60.0%) [pending]
+    ├── 2036 · 延後復原仍於 2036 年前達成共用月面服務：delayed-services-2036 (35% | 路徑 21.0%) [pending] *
+    └── 2036 · 至 2036 年仍未建成共用月面服務：no-services-2036 (65% | 路徑 39.0%) [pending]
+        ├── 2051 · 前兩關未達標後，2049–2051 年共用服務運作：shared-services-after-two-misses-2051 (45% | 路徑 17.55%) [pending] *
+        └── 2051 · 2049–2051 年共用服務仍未達標：no-shared-services-after-two-misses-2051 (55% | 路徑 21.45%) [pending] *
+```
+
+### 月球聚落
+
+這棵樹追蹤五個里程碑：持續共用月面服務（`2051`）、在地水／氧常態使用（`2076`）、多據點月球工業網（`2101`）、持續月球家戶居住（`2126`），以及具多年韌性的月球社會（`2151`）。機率並未涵蓋人類所有未來：火星、軌道產業或其他路徑，都可能在不同月球結果下發展。推論來自 [wiki-tw/concepts/geopolitical-drivers-of-space-expansion](../wiki-tw/concepts/geopolitical-drivers-of-space-expansion.md)、[wiki-tw/concepts/lunar-base-development](../wiki-tw/concepts/lunar-base-development.md)、[wiki-tw/tech/lunar-south-pole-industrial-power](../wiki-tw/tech/lunar-south-pole-industrial-power.md) 與 [wiki-tw/concepts/space-expansion-motives](../wiki-tw/concepts/space-expansion-motives.md)。
+
+括號內為 2026-11-28 證據截點下的 `（條件機率 | 累計路徑機率）`。11 個活躍葉節點（標註 `*`）的精確乘積與顯示值各自合計 **100.0%**。各葉節點仍可繼續往下推演。
+
+```text
+2026 基準 (index)
+├── 2051 · 持續共用月面服務上線運作：lunar-services-2051 (65% | 路徑 65.0%) [pending]
+│   ├── 2076 · 常態使用月球在地水氧：local-consumables-2076 (55% | 路徑 35.8%) [pending]
+│   │   ├── 2101 · 多據點月球工業網路運作：multi-site-industry-2101 (55% | 路徑 19.7%) [pending]
+│   │   │   ├── 2126 · 形成持續月球家戶居住（工業路徑）：local-supply-households-2126 (45% | 路徑 8.8%) [pending]
+│   │   │   │   ├── 2151 · 千人常住且具在地供應，或具備五年關鍵自給能力：resilient-lunar-society-2151 (40% | 路徑 3.5%) [pending] *
+│   │   │   │   └── 2151 · 常住人口與供應組合、關鍵自給能力兩項均未達標：earth-dependent-households-2151 (60% | 路徑 5.3%) [pending] *
+│   │   │   └── 2126 · 工業路徑下的家戶居住未達門檻：local-supply-no-households-2126 (55% | 路徑 10.8%) [pending] *
+│   │   └── 2101 · 多據點產量未達標或工業停運：single-hub-industry-2101 (45% | 路徑 16.1%) [pending] *
+│   └── 2076 · 未達在地水氧常態使用：no-local-consumables-2076 (45% | 路徑 29.3%) [pending]
+│       ├── 2126 · 形成持續月球家戶居住（進口／晚期路徑）：import-path-households-2126 (15% | 路徑 4.4%) [pending] *
+│       └── 2126 · 未形成持續月球家戶（進口路徑）：import-path-no-households-2126 (85% | 路徑 24.9%) [pending] *
+└── 2051 · 至 2051 年仍未建成持續共用月面服務：no-lunar-services-2051 (35% | 路徑 35.0%) [pending]
+    ├── 2076 · 延後建成共用月面服務：delayed-lunar-services-2076 (45% | 路徑 15.8%) [pending]
+    │   ├── 2101 · 太空船定期在月面接收月產液氧：late-hub-oxygen-deliveries-2101 (40% | 路徑 6.3%) [pending]
+    │   │   ├── 2126 · 多個買家持續採購液氧並達標：late-hub-diverse-buyers-2126 (35% | 路徑 2.2%) [pending] *
+    │   │   └── 2126 · 液氧交付量或買家分散程度未達標：late-hub-no-diverse-buyers-2126 (65% | 路徑 4.1%) [pending] *
+    │   └── 2101 · 太空船液氧接收量未達逐年門檻：late-hub-no-oxygen-deliveries-2101 (60% | 路徑 9.5%) [pending] *
+    └── 2076 · 仍未建成共用月面服務：still-no-lunar-services-2076 (55% | 路徑 19.3%) [pending]
+        ├── 2101 · 兩個國家主導的民用據點持續運作，彼此無常態服務使用權：separate-civil-outposts-2101 (25% | 路徑 4.8%) [pending] *
+        └── 2101 · 無任何一對據點同時符合運作與分立使用條件：no-separate-civil-outposts-2101 (75% | 路徑 14.4%) [pending] *
+```
+
+## 可觀察的里程碑
 
 ### 月球南極前哨的里程碑
 
@@ -118,41 +181,6 @@ lifecycle: "active"
 
 已有資金的運輸、探勘車及零組件案可支援探勘與初期設施。Bluefors 的協議指認了地球端的氦-3 買家。要從月面出口高價材料，還須完成返運服務，並在買家驗收的純度下與地球來源競爭。若供應月面水或氧，可以獨立編列預算的載具或居住艙計畫實際驗收的採購量來查核需求。[月球工業](#月球工業)另行檢驗試驗工廠的資金與後續擴產。[氦-3 買方與返地物流](../wiki-tw/concepts/lunar-earth-cargo.md)
 
-## 月球工業
-
-政府出資興建的南極前哨能吸引付費的工業客戶嗎？軌道運算需求（`ai-industrial-expansion`）、`earth-development-limits` 或持續的公共補貼，都可能支應試驗生產。這棵樹追蹤 2036 年是否出現買方、2041 年第零號工廠是否完成土建並開始利用月面資源試產，以及 2046–2051 年能否建成採核能或混合供電的兆瓦級工業園區。[月球工業供電](../wiki-tw/tech/lunar-south-pole-industrial-power.md)
-
-### 為什麼科研前哨可能維持多年，工廠卻遲遲沒有動工
-
-對 2031 年「設施運轉，且有兩個獨立計畫取得使用經費」，這次將主觀估計由 60% 調為 40%。NASA 在六月公告的四項月面投送案，讓幾家廠商排入航班，但背後是同一個採購者。ESA 規劃的中繼站則有另一種出資方式：NASA 用運輸換取使用權。這兩件事使共用服務更可信。設備仍要落地運作，兩個使用計畫也要各自拿到預算。前哨樹逐年達標的路徑，只是這個 40% 綜合判斷可能涵蓋的一條路。[月球貨運買方](../wiki-tw/concepts/lunar-base-development.md) · [中繼使用權與公部門預算](../wiki-tw/society/state-funded-space-industry.md) · [NASA 投送採購](https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/) · [ESA 中繼合作](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/lunar-science-tech-demos/lunar-pathfinder)
-
-若 2031 年達標，我們估計連續三年共用且有人出資建試驗工廠的機率為 25%，連續三年共用但沒有這筆工廠資金為 50%，未能維持三年共用為 25%。目前買家願意為科研、移動、通訊付款。工業買家還要指定產品、驗收品質並承擔交貨成本。地緣衝突可以同時提高自主通訊的價值、分散願意共用設施的客戶。預算妥協也可能保住首次登月，卻延後第二趟貨運招標。若只把 2031 年達標機率從 40% 改為 20% 或 60%，2036 年共用服務的估計便從 51% 變為 43% 或 59%。這是情境敏感度分析。[公共經費](../wiki-tw/society/state-funded-space-industry.md) · [地緣政治的不同路徑](../wiki-tw/concepts/geopolitical-drivers-of-space-expansion.md)
-
-括號依序列出條件機率與累計路徑機率。證據截點為 2026-11-28，11 個葉節點的精確機率合計 100%。2034–2036 年達到共用服務門檻的估計為 **51%**：及時部署並取得試驗工廠資助占 10%，及時部署但沒有這項資助占 20%，延後部署仍達標占 21%。這最後一組未再區分有無工業買家。
-
-```text
-2026 基準 (index)
-├── 2031 · 南極初期公用設施部署並鎖定 2032–2036 合約：outpost-utilities-2031 (40% | 路徑 40.0%) [pending]
-│   ├── 2036 · 共用月面服務上線且工業需求獲資助：services-and-demand-2036 (25% | 路徑 10.0%) [pending]
-│   │   ├── 2041 · 第零號停機坪、≥40 kWe 供電與 ≥1 噸/年試驗 ISRU：pilot-factory-2041 (60% | 路徑 6.0%) [pending]
-│   │   │   ├── 2046 · 供電達 0.5 MWe，且年度驗收產量達十公噸：mw-industrial-park-2046 (35% | 路徑 2.1%) [pending]
-│   │   │   │   ├── 2051 · 供電達 2 MWe，並向軌道交貨或設立月海分區：scaled-lunar-industry-2051 (40% | 路徑 0.84%) [pending] *
-│   │   │   │   └── 2051 · 供電與對外交貨或月海分區未能同時達標：local-supply-cap-2051 (60% | 路徑 1.26%) [pending] *
-│   │   │   └── 2046 · 供電或年度驗收產量未達門檻：sub-mw-plateau-2046 (65% | 路徑 3.9%) [pending] *
-│   │   └── 2041 · 場地工程、運作供電或試驗產量未達門檻：pilot-delayed-2041 (40% | 路徑 4.0%) [pending]
-│   │       ├── 2046 · 2046 年前補完試驗 ISRU 與第零號工廠（延遲 5 年）：late-pilot-2046 (55% | 路徑 2.2%) [pending] *
-│   │       └── 2046 · 試驗廠仍有一項以上運作門檻未達標：isru-economics-fail-2046 (45% | 路徑 1.8%) [pending] *
-│   ├── 2036 · 共用月面服務上線，工業試驗廠經費未達標：services-science-only-2036 (50% | 路徑 20.0%) [pending]
-│   │   ├── 2046 · 工業買家出資的試驗工廠開始達標運作：late-industrial-pivot-2046 (35% | 路徑 7.0%) [pending] *
-│   │   └── 2046 · 截至 2046 年仍未建成達標的試驗工廠：permanent-science-outpost-2046 (65% | 路徑 13.0%) [pending] *
-│   └── 2036 · 初期公用設施受挫，未能達 3 年共用服務：services-stalled-2036 (25% | 路徑 10.0%) [pending] *
-└── 2031 · 2031 年前未部署初期公用設施或鎖定共用承諾：no-outpost-utilities-2031 (60% | 路徑 60.0%) [pending]
-    ├── 2036 · 延後復原仍於 2036 年前達成共用月面服務：delayed-services-2036 (35% | 路徑 21.0%) [pending] *
-    └── 2036 · 至 2036 年仍未建成共用月面服務：no-services-2036 (65% | 路徑 39.0%) [pending]
-        ├── 2051 · 前兩關未達標後，2049–2051 年共用服務運作：shared-services-after-two-misses-2051 (45% | 路徑 17.55%) [pending] *
-        └── 2051 · 2049–2051 年共用服務仍未達標：no-shared-services-after-two-misses-2051 (55% | 路徑 21.45%) [pending] *
-```
-
 ### 月球工業的里程碑
 
 ```spark-visual
@@ -211,35 +239,11 @@ lifecycle: "active"
 
 判定 2041 年及其延後達標的路徑時，在截止日前十二個月內須有一公噸經驗證的產品，且同一段期間至少有 180 天的供電達標。2046 年採截止日前十二個月實際驗收十公噸，且年底具備運作中的連續供電。2051 年須有紀錄證實年底在役的連續電力容量，並向地月或軌道客戶至少完成兩次分別列入裝載清單且通過驗收的交貨，或已有第二處高鈦月海工地實際開工。僅取得訂單或公布選址，該項條件仍待查驗。
 
-## 月球聚落
+### 為什麼科研前哨可能維持多年，工廠卻遲遲沒有動工
 
-這棵樹追蹤五個里程碑：持續共用月面服務（`2051`）、在地水／氧常態使用（`2076`）、多據點月球工業網（`2101`）、持續月球家戶居住（`2126`），以及具多年韌性的月球社會（`2151`）。機率並未涵蓋人類所有未來：火星、軌道產業或其他路徑，都可能在不同月球結果下發展。推論來自 [wiki-tw/concepts/geopolitical-drivers-of-space-expansion](../wiki-tw/concepts/geopolitical-drivers-of-space-expansion.md)、[wiki-tw/concepts/lunar-base-development](../wiki-tw/concepts/lunar-base-development.md)、[wiki-tw/tech/lunar-south-pole-industrial-power](../wiki-tw/tech/lunar-south-pole-industrial-power.md) 與 [wiki-tw/concepts/space-expansion-motives](../wiki-tw/concepts/space-expansion-motives.md)。
+對 2031 年「設施運轉，且有兩個獨立計畫取得使用經費」，這次將主觀估計由 60% 調為 40%。NASA 在六月公告的四項月面投送案，讓幾家廠商排入航班，但背後是同一個採購者。ESA 規劃的中繼站則有另一種出資方式：NASA 用運輸換取使用權。這兩件事使共用服務更可信。設備仍要落地運作，兩個使用計畫也要各自拿到預算。前哨樹逐年達標的路徑，只是這個 40% 綜合判斷可能涵蓋的一條路。[月球貨運買方](../wiki-tw/concepts/lunar-base-development.md) · [中繼使用權與公部門預算](../wiki-tw/society/state-funded-space-industry.md) · [NASA 投送採購](https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/) · [ESA 中繼合作](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/lunar-science-tech-demos/lunar-pathfinder)
 
-括號內為 2026-11-28 證據截點下的 `（條件機率 | 累計路徑機率）`。11 個活躍葉節點（標註 `*`）的精確乘積與顯示值各自合計 **100.0%**。各葉節點仍可繼續往下推演。
-
-```text
-2026 基準 (index)
-├── 2051 · 持續共用月面服務上線運作：lunar-services-2051 (65% | 路徑 65.0%) [pending]
-│   ├── 2076 · 常態使用月球在地水氧：local-consumables-2076 (55% | 路徑 35.8%) [pending]
-│   │   ├── 2101 · 多據點月球工業網路運作：multi-site-industry-2101 (55% | 路徑 19.7%) [pending]
-│   │   │   ├── 2126 · 形成持續月球家戶居住（工業路徑）：local-supply-households-2126 (45% | 路徑 8.8%) [pending]
-│   │   │   │   ├── 2151 · 千人常住且具在地供應，或具備五年關鍵自給能力：resilient-lunar-society-2151 (40% | 路徑 3.5%) [pending] *
-│   │   │   │   └── 2151 · 常住人口與供應組合、關鍵自給能力兩項均未達標：earth-dependent-households-2151 (60% | 路徑 5.3%) [pending] *
-│   │   │   └── 2126 · 工業路徑下的家戶居住未達門檻：local-supply-no-households-2126 (55% | 路徑 10.8%) [pending] *
-│   │   └── 2101 · 多據點產量未達標或工業停運：single-hub-industry-2101 (45% | 路徑 16.1%) [pending] *
-│   └── 2076 · 未達在地水氧常態使用：no-local-consumables-2076 (45% | 路徑 29.3%) [pending]
-│       ├── 2126 · 形成持續月球家戶居住（進口／晚期路徑）：import-path-households-2126 (15% | 路徑 4.4%) [pending] *
-│       └── 2126 · 未形成持續月球家戶（進口路徑）：import-path-no-households-2126 (85% | 路徑 24.9%) [pending] *
-└── 2051 · 至 2051 年仍未建成持續共用月面服務：no-lunar-services-2051 (35% | 路徑 35.0%) [pending]
-    ├── 2076 · 延後建成共用月面服務：delayed-lunar-services-2076 (45% | 路徑 15.8%) [pending]
-    │   ├── 2101 · 太空船定期在月面接收月產液氧：late-hub-oxygen-deliveries-2101 (40% | 路徑 6.3%) [pending]
-    │   │   ├── 2126 · 多個買家持續採購液氧並達標：late-hub-diverse-buyers-2126 (35% | 路徑 2.2%) [pending] *
-    │   │   └── 2126 · 液氧交付量或買家分散程度未達標：late-hub-no-diverse-buyers-2126 (65% | 路徑 4.1%) [pending] *
-    │   └── 2101 · 太空船液氧接收量未達逐年門檻：late-hub-no-oxygen-deliveries-2101 (60% | 路徑 9.5%) [pending] *
-    └── 2076 · 仍未建成共用月面服務：still-no-lunar-services-2076 (55% | 路徑 19.3%) [pending]
-        ├── 2101 · 兩個國家主導的民用據點持續運作，彼此無常態服務使用權：separate-civil-outposts-2101 (25% | 路徑 4.8%) [pending] *
-        └── 2101 · 無任何一對據點同時符合運作與分立使用條件：no-separate-civil-outposts-2101 (75% | 路徑 14.4%) [pending] *
-```
+若 2031 年達標，我們估計連續三年共用且有人出資建試驗工廠的機率為 25%，連續三年共用但沒有這筆工廠資金為 50%，未能維持三年共用為 25%。目前買家願意為科研、移動、通訊付款。工業買家還要指定產品、驗收品質並承擔交貨成本。地緣衝突可以同時提高自主通訊的價值、分散願意共用設施的客戶。預算妥協也可能保住首次登月，卻延後第二趟貨運招標。若只把 2031 年達標機率從 40% 改為 20% 或 60%，2036 年共用服務的估計便從 51% 變為 43% 或 59%。這是情境敏感度分析。[公共經費](../wiki-tw/society/state-funded-space-industry.md) · [地緣政治的不同路徑](../wiki-tw/concepts/geopolitical-drivers-of-space-expansion.md)
 
 ### 月球聚落的里程碑
 

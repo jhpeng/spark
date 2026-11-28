@@ -13,21 +13,6 @@ US defence agencies pay for access to orbit. A planetary science agency needs a 
 
 [Annual to year 5](#near-term) · [Every five years to year 25](#medium-term)
 
-## Dated evidence
-
-- On 4 April 2025 the US Space Force selected three providers for Phase 3 Lane 2 of National Security Space Launch (NSSL). It projected roughly two years from assignment to launch, with flights extending into FY2032. In the FY2025 and FY2026 assignment rounds combined, SpaceX received 12 missions, ULA four and Blue Origin zero. In its 2026 assessment GAO reported that New Glenn certification was still in progress at the time of review. These are distinct stages at which the third supplier could fall behind. [Awards, assignments and certification](../wiki/society/launch-service-procurement.md) · [Three contracts](https://www.spaceforce.mil/News/Article-Display/Article/4146459/space-systems-command-awards-national-security-space-launch-phase-3-lane-2-cont/) · [FY2025 assignments](https://www.ssc.spaceforce.mil/DesktopModules/ArticleCS/Print.aspx?Article=4148471&ModuleId=705&PortalId=3) · [FY2026 assignments](https://www.ssc.spaceforce.mil/DesktopModules/ArticleCS/Print.aspx?Article=4348694&ModuleId=560&PortalId=3) · [GAO, p. 182](https://www.gao.gov/assets/gao-26-108457.pdf)
-- NASA flew Lucy on an Atlas V in 2021, Europa Clipper on a Falcon Heavy in 2024, and both ESCAPADE spacecraft on one New Glenn in 2025. For ESCAPADE, NASA's Heliophysics Division funded the mission and a civil procurement paid for the launch. A science agency can be an early customer while a launch company still pursues defence certification. These three flights establish that different suppliers can serve science. They span different dates and missions from the future scoring windows. [Civil customers and their completed launches](../wiki/society/launch-service-procurement.md) · [NASA launch archive](https://www.nasa.gov/reference/lsp-primary-launches-archive/) · [ESCAPADE deployment and procurement](https://science.nasa.gov/blogs/escapade/2025/11/13/nasas-twin-escapade-spacecraft-have-deployed/)
-
-## Observable milestones
-
-| Deadline | What counts |
-|---|---|
-| 2031 | Count separately controlled launch operators that successfully completed at least one **Phase 3 Lane 2** launch between 1 January 2027 and 31 December 2031. Use the buyer's public assignment and confirmation of successful service. |
-| 2041 | Count operators with a successful US NSSL launch, either lane or an explicitly designated successor programme, from 1 January 2032 through the day before their qualifying civil launch in **2037–2041**. Two or more such operators meets the threshold. |
-| 2051 | Repeat the 2041 test with fresh records. The security flight must occur from 1 January 2042 and before the civil flight in **2047–2051**. Score two or more operators, exactly one or zero. |
-
-A qualifying civil flight delivers a robotic science spacecraft to its contracted initial orbit or trajectory for a funded mission to a named planet other than Earth, one of its moons, an asteroid or a comet. The science buyer can be foreign. A ride shared with another payload counts if the science mission and delivery are documented. A Moon-only flight or a launch award alone is outside the test. A company counts once in a window regardless of its missions, vehicles or subsidiaries. Require the same controlling business for both flights and consolidate firms under common control at the deadline. Document a merger before crediting continuity. Incomplete buyer records that could change the count leave the fork `unresolved`. Destination arrival and returned measurements are evaluated in the [international exploration tree](./international-space-exploration.md).
-
 ## Tree overview
 
 ```text
@@ -51,6 +36,21 @@ A qualifying civil flight delivers a robotic science spacecraft to its contracte
         ├── 2051 · Exactly one also delivers science missions: one-final-fewer-science-after-fewer (40% | path 8.8%) [pending] *
         └── 2051 · None delivers both types of mission: none-final-fewer-science-after-fewer (15% | path 3.3%) [pending] *
 ```
+
+## Dated evidence
+
+- On 4 April 2025 the US Space Force selected three providers for Phase 3 Lane 2 of National Security Space Launch (NSSL). It projected roughly two years from assignment to launch, with flights extending into FY2032. In the FY2025 and FY2026 assignment rounds combined, SpaceX received 12 missions, ULA four and Blue Origin zero. In its 2026 assessment GAO reported that New Glenn certification was still in progress at the time of review. These are distinct stages at which the third supplier could fall behind. [Awards, assignments and certification](../wiki/society/launch-service-procurement.md) · [Three contracts](https://www.spaceforce.mil/News/Article-Display/Article/4146459/space-systems-command-awards-national-security-space-launch-phase-3-lane-2-cont/) · [FY2025 assignments](https://www.ssc.spaceforce.mil/DesktopModules/ArticleCS/Print.aspx?Article=4148471&ModuleId=705&PortalId=3) · [FY2026 assignments](https://www.ssc.spaceforce.mil/DesktopModules/ArticleCS/Print.aspx?Article=4348694&ModuleId=560&PortalId=3) · [GAO, p. 182](https://www.gao.gov/assets/gao-26-108457.pdf)
+- NASA flew Lucy on an Atlas V in 2021, Europa Clipper on a Falcon Heavy in 2024, and both ESCAPADE spacecraft on one New Glenn in 2025. For ESCAPADE, NASA's Heliophysics Division funded the mission and a civil procurement paid for the launch. A science agency can be an early customer while a launch company still pursues defence certification. These three flights establish that different suppliers can serve science. They span different dates and missions from the future scoring windows. [Civil customers and their completed launches](../wiki/society/launch-service-procurement.md) · [NASA launch archive](https://www.nasa.gov/reference/lsp-primary-launches-archive/) · [ESCAPADE deployment and procurement](https://science.nasa.gov/blogs/escapade/2025/11/13/nasas-twin-escapade-spacecraft-have-deployed/)
+
+## Observable milestones
+
+| Deadline | What counts |
+|---|---|
+| 2031 | Count separately controlled launch operators that successfully completed at least one **Phase 3 Lane 2** launch between 1 January 2027 and 31 December 2031. Use the buyer's public assignment and confirmation of successful service. |
+| 2041 | Count operators with a successful US NSSL launch, either lane or an explicitly designated successor programme, from 1 January 2032 through the day before their qualifying civil launch in **2037–2041**. Two or more such operators meets the threshold. |
+| 2051 | Repeat the 2041 test with fresh records. The security flight must occur from 1 January 2042 and before the civil flight in **2047–2051**. Score two or more operators, exactly one or zero. |
+
+A qualifying civil flight delivers a robotic science spacecraft to its contracted initial orbit or trajectory for a funded mission to a named planet other than Earth, one of its moons, an asteroid or a comet. The science buyer can be foreign. A ride shared with another payload counts if the science mission and delivery are documented. A Moon-only flight or a launch award alone is outside the test. A company counts once in a window regardless of its missions, vehicles or subsidiaries. Require the same controlling business for both flights and consolidate firms under common control at the deadline. Document a merger before crediting continuity. Incomplete buyer records that could change the count leave the fork `unresolved`. Destination arrival and returned measurements are evaluated in the [international exploration tree](./international-space-exploration.md).
 
 ## Near term
 

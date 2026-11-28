@@ -13,6 +13,28 @@ This tree asks what customers actually buy as governments begin procuring destin
 
 [Annual to year 5](#near-term) · [Every five years to year 25](#medium-term) · [Every 25 years to year 125](#long-term)
 
+## Tree overview
+
+All weights are subjective. The middle estimate is 65% × 30% + 35% × 15% = 24.75%. For the final gate we use the same weights for histories with the same 2051 result. Combining them gives 24.75% × 40% + 75.25% × 15% ≈ 21%. The difference between these conditional weights is a judgment about the chances of selling services to independent customers over many years. We assume neither the survival of specific firms nor a causal requirement for private stations before private interplanetary missions. Exact values below are for checking the arithmetic.
+
+```text
+2026 baseline (index)
+├── 2031 · A paying customer uses a crewed commercial station: paid-station-visit (65% | path 65%) [pending]
+│   ├── 2051 · One station earns a majority from nongovernment customers: majority-private-station-visit (30% | path 19.5%) [pending]
+│   │   ├── 2151 · Nongovernment buyers fund two deep-space exploration deliveries: repeat-deep-space-private-station-visit (40% | path 7.8%) [pending] *
+│   │   └── 2151 · Fewer than two qualifying deep-space deliveries: no-repeat-deep-space-private-station-visit (60% | path 11.7%) [pending] *
+│   └── 2051 · No station meets the private-revenue test: other-revenue-station-visit (70% | path 45.5%) [pending]
+│       ├── 2151 · Nongovernment buyers fund two deep-space exploration deliveries: repeat-deep-space-other-station-visit (15% | path 6.825%) [pending] *
+│       └── 2151 · Fewer than two qualifying deep-space deliveries: no-repeat-deep-space-other-station-visit (85% | path 38.675%) [pending] *
+└── 2031 · No qualifying crewed station visit yet: no-paid-station-visit (35% | path 35%) [pending]
+    ├── 2051 · One station earns a majority from nongovernment customers: majority-private-station-delay (15% | path 5.25%) [pending]
+    │   ├── 2151 · Nongovernment buyers fund two deep-space exploration deliveries: repeat-deep-space-private-station-delay (40% | path 2.1%) [pending] *
+    │   └── 2151 · Fewer than two qualifying deep-space deliveries: no-repeat-deep-space-private-station-delay (60% | path 3.15%) [pending] *
+    └── 2051 · No station meets the private-revenue test: other-revenue-station-delay (85% | path 29.75%) [pending]
+        ├── 2151 · Nongovernment buyers fund two deep-space exploration deliveries: repeat-deep-space-other-station-delay (15% | path 4.4625%) [pending] *
+        └── 2151 · Fewer than two qualifying deep-space deliveries: no-repeat-deep-space-other-station-delay (85% | path 25.2875%) [pending] *
+```
+
 ## What would count as a commercial transition?
 
 | Horizon | Observable result | Estimate across all paths |
@@ -43,28 +65,6 @@ In June 2026 GAO reported that one NASA official expected the budget might suppo
 2. **Private station demand by 2051.** The same privately controlled crew-capable LEO station earns more than 50% of realised station-service sales from independent, nongovernment end buyers in **each** of the last three calendar years. Qualifying sales include berths and lab time. Trace public grants and sovereign seats resold through an intermediary back to the public buyer. Exclude owner contributions, equity, loans and undelivered bookings from sales. A positive result speaks to customer mix and can coexist with subsidised capital expenditure and operating losses.
 3. **Private deep-space demand by 2151.** During 2142–2151 inclusive, two distinct civil missions each deliver new observations, survey results or physical samples acquired at a primary natural target beyond the Earth–Moon system. An independent private end buyer or buyers must pay for the result, with realised payments covering more than half of each mission’s direct costs from hardware and launch through delivery. Count the identifiable value of contributed agency hardware, launch or operations in costs. The same repeat customer may qualify. Exclude donations, equity, public contracts passed through a prime contractor and a company’s internal transfer. The deliveries and customer acceptance must fall inside the window.
 4. Resolve using flight logs, acceptance records and contracts or accounts sufficient to attribute the ultimate payer. Inadequate financial disclosure leaves a gate `unresolved`. Operators worldwide can qualify. A commercial flight on a government-owned ISS and a national station with no private operator are outside the station gates.
-
-## Tree overview
-
-All weights are subjective. The middle estimate is 65% × 30% + 35% × 15% = 24.75%. For the final gate we use the same weights for histories with the same 2051 result. Combining them gives 24.75% × 40% + 75.25% × 15% ≈ 21%. The difference between these conditional weights is a judgment about the chances of selling services to independent customers over many years. We assume neither the survival of specific firms nor a causal requirement for private stations before private interplanetary missions. Exact values below are for checking the arithmetic.
-
-```text
-2026 baseline (index)
-├── 2031 · A paying customer uses a crewed commercial station: paid-station-visit (65% | path 65%) [pending]
-│   ├── 2051 · One station earns a majority from nongovernment customers: majority-private-station-visit (30% | path 19.5%) [pending]
-│   │   ├── 2151 · Nongovernment buyers fund two deep-space exploration deliveries: repeat-deep-space-private-station-visit (40% | path 7.8%) [pending] *
-│   │   └── 2151 · Fewer than two qualifying deep-space deliveries: no-repeat-deep-space-private-station-visit (60% | path 11.7%) [pending] *
-│   └── 2051 · No station meets the private-revenue test: other-revenue-station-visit (70% | path 45.5%) [pending]
-│       ├── 2151 · Nongovernment buyers fund two deep-space exploration deliveries: repeat-deep-space-other-station-visit (15% | path 6.825%) [pending] *
-│       └── 2151 · Fewer than two qualifying deep-space deliveries: no-repeat-deep-space-other-station-visit (85% | path 38.675%) [pending] *
-└── 2031 · No qualifying crewed station visit yet: no-paid-station-visit (35% | path 35%) [pending]
-    ├── 2051 · One station earns a majority from nongovernment customers: majority-private-station-delay (15% | path 5.25%) [pending]
-    │   ├── 2151 · Nongovernment buyers fund two deep-space exploration deliveries: repeat-deep-space-private-station-delay (40% | path 2.1%) [pending] *
-    │   └── 2151 · Fewer than two qualifying deep-space deliveries: no-repeat-deep-space-private-station-delay (60% | path 3.15%) [pending] *
-    └── 2051 · No station meets the private-revenue test: other-revenue-station-delay (85% | path 29.75%) [pending]
-        ├── 2151 · Nongovernment buyers fund two deep-space exploration deliveries: repeat-deep-space-other-station-delay (15% | path 4.4625%) [pending] *
-        └── 2151 · Fewer than two qualifying deep-space deliveries: no-repeat-deep-space-other-station-delay (85% | path 25.2875%) [pending] *
-```
 
 ## Near term
 

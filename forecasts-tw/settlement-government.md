@@ -13,12 +13,6 @@ lifecycle: "active"
 
 [中期（25 年內，每 5 年）](#中期預測) · [長期（125 年內，每 25 年）](#長期預測)
 
-## 證據與判定
-
-- **居住。** 至少一人在地球以外，由民營公司營運的軌道或天體表面設施，以不定期或可續期的居住身分，連續滿 12 個月以此為主要住所。員工、眷屬都可計入。須同時有居住身分證明及實際入住紀錄。延長任務或接連輪值，只能確認值勤時間。NASA 完成的 Ax-4 任務與 Vast 為 Haven-1 規劃的兩週訪問，提供了任務紀錄的對照。[太空站任務訪問與居留紀錄](../wiki-tw/society/space-station-occupancy.md) · [NASA 任務紀錄](https://www.nasa.gov/humans-in-space/fourth-nasa-enabled-private-flight-to-space-station-completes-safely/) · [Vast 設施設計](https://www.vastspace.com/haven-1)
-- **受委託的公共治理權。** 在作成決定前，該設施已符合上述居住門檻。公法上的授權允許公司自行制定普遍適用的續居規則，或對聚落居民課徵強制性公費。須找到授權文件、公司訂定的規則，以及至少一位非該公司員工的居民實際適用的紀錄。收租、事故時的安全命令、公司主管以民選市長身分行事、公家機關訂好費率再交由公司代收，都不能單獨滿足判準。公司作的決定仍可接受司法審查。德州 Starbase 的實例說明，查明一個人以哪個職務作決定很重要。[公司城鎮與授權治理](../wiki-tw/society/company-government.md) · [Starbase 市府官員名錄](https://www.starbase.texas.gov/city-commission-and-staff) · [《外太空條約》第六、八條](https://treaties.un.org/doc/Publication/UNTS/Volume%20610/volume-610-I-8843-English.pdf)
-- 計入證據截點後至期限當日發生的事，即使該設施後來關閉或治理權移轉。兩次里程碑可以分別出現在不同聚落，但實際行使公權力的地點本身也須符合居住門檻。判為未達時，須有足以涵蓋候選聚落與其治理安排的資料。若關鍵紀錄有缺口，兩個結果均保留為 `unresolved`。
-
 ## 預測樹總覽
 
 ```text
@@ -30,6 +24,12 @@ lifecycle: "active"
     ├── 2076 · 公司在較晚形成的聚落實際行使此項公權力: company-rule-after-delay (5% | 路徑 4%) [pending] *
     └── 2076 · 未有公司行使此項公權力: no-company-rule-after-delay (95% | 路徑 76%) [pending] *
 ```
+
+## 證據與判定
+
+- **居住。** 至少一人在地球以外，由民營公司營運的軌道或天體表面設施，以不定期或可續期的居住身分，連續滿 12 個月以此為主要住所。員工、眷屬都可計入。須同時有居住身分證明及實際入住紀錄。延長任務或接連輪值，只能確認值勤時間。NASA 完成的 Ax-4 任務與 Vast 為 Haven-1 規劃的兩週訪問，提供了任務紀錄的對照。[太空站任務訪問與居留紀錄](../wiki-tw/society/space-station-occupancy.md) · [NASA 任務紀錄](https://www.nasa.gov/humans-in-space/fourth-nasa-enabled-private-flight-to-space-station-completes-safely/) · [Vast 設施設計](https://www.vastspace.com/haven-1)
+- **受委託的公共治理權。** 在作成決定前，該設施已符合上述居住門檻。公法上的授權允許公司自行制定普遍適用的續居規則，或對聚落居民課徵強制性公費。須找到授權文件、公司訂定的規則，以及至少一位非該公司員工的居民實際適用的紀錄。收租、事故時的安全命令、公司主管以民選市長身分行事、公家機關訂好費率再交由公司代收，都不能單獨滿足判準。公司作的決定仍可接受司法審查。德州 Starbase 的實例說明，查明一個人以哪個職務作決定很重要。[公司城鎮與授權治理](../wiki-tw/society/company-government.md) · [Starbase 市府官員名錄](https://www.starbase.texas.gov/city-commission-and-staff) · [《外太空條約》第六、八條](https://treaties.un.org/doc/Publication/UNTS/Volume%20610/volume-610-I-8843-English.pdf)
+- 計入證據截點後至期限當日發生的事，即使該設施後來關閉或治理權移轉。兩次里程碑可以分別出現在不同聚落，但實際行使公權力的地點本身也須符合居住門檻。判為未達時，須有足以涵蓋候選聚落與其治理安排的資料。若關鍵紀錄有缺口，兩個結果均保留為 `unresolved`。
 
 ## 中期預測
 

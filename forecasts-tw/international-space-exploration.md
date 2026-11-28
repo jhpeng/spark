@@ -13,6 +13,32 @@ lifecycle: "active"
 
 [短期（5 年內，逐年）](#短期預測) · [中期（25 年內，每 5 年）](#中期預測) · [長期（125 年內，每 25 年）](#長期預測)
 
+## 樹狀總覽
+
+每列列出條件機率與整條路徑的累積機率。十二條終端路徑合計恰為 100%。
+
+```text
+2026 年基準（index）
+├── 2031 · 夥伴儀器傳回新的月面量測: partner-lunar-science (75% | 路徑 75%) [pending]
+│   ├── 2051 · 兩個獨立主導的任務各自回傳行星科學資料: two-programmes-after-lunar-data (80% | 路徑 60%) [pending]
+│   │   ├── 2151 · 2147–2151 年火星地表持續有人: continuous-mars-two-lunar-data (30% | 路徑 18%) [pending] *
+│   │   ├── 2151 · 曾有人登陸火星，期末未連續駐留五年: episodic-mars-two-lunar-data (45% | 路徑 27%) [pending] *
+│   │   └── 2151 · 尚無人登陸火星: no-mars-landing-two-lunar-data (25% | 路徑 15%) [pending] *
+│   └── 2051 · 符合條件的行星任務少於兩項: fewer-programmes-after-lunar-data (20% | 路徑 15%) [pending]
+│       ├── 2151 · 2147–2151 年火星地表持續有人: continuous-mars-fewer-lunar-data (15% | 路徑 2.25%) [pending] *
+│       ├── 2151 · 曾有人登陸火星，期末未連續駐留五年: episodic-mars-fewer-lunar-data (40% | 路徑 6%) [pending] *
+│       └── 2151 · 尚無人登陸火星: no-mars-landing-fewer-lunar-data (45% | 路徑 6.75%) [pending] *
+└── 2031 · 跨國月面量測仍未達標: no-partner-lunar-science (25% | 路徑 25%) [pending]
+    ├── 2051 · 兩個獨立主導的任務各自回傳行星科學資料: two-programmes-after-lunar-miss (75% | 路徑 18.75%) [pending]
+    │   ├── 2151 · 2147–2151 年火星地表持續有人: continuous-mars-two-lunar-miss (30% | 路徑 5.625%) [pending] *
+    │   ├── 2151 · 曾有人登陸火星，期末未連續駐留五年: episodic-mars-two-lunar-miss (45% | 路徑 8.4375%) [pending] *
+    │   └── 2151 · 尚無人登陸火星: no-mars-landing-two-lunar-miss (25% | 路徑 4.6875%) [pending] *
+    └── 2051 · 符合條件的行星任務少於兩項: fewer-programmes-after-lunar-miss (25% | 路徑 6.25%) [pending]
+        ├── 2151 · 2147–2151 年火星地表持續有人: continuous-mars-fewer-lunar-miss (15% | 路徑 0.9375%) [pending] *
+        ├── 2151 · 曾有人登陸火星，期末未連續駐留五年: episodic-mars-fewer-lunar-miss (40% | 路徑 2.5%) [pending] *
+        └── 2151 · 尚無人登陸火星: no-mars-landing-fewer-lunar-miss (45% | 路徑 2.8125%) [pending] *
+```
+
 ## 五年、二十五年與一百二十五年後會看到什麼？
 
 | 到哪一年 | 合計所有路徑的估計 | 達標能說明什麼 |
@@ -50,32 +76,6 @@ lifecycle: "active"
 到 2031 年，中國能提供天宮席位，日本則以加壓月球車換取太空人參加美方登月的機會。印度可同步開發自主載人運輸、使用外國的追蹤或搜救支援。美國經費若延後，三方受影響的程度各異。到 2051 年，若政府持續購買後續航班，我預期月球無人貨運會更頻繁，也會有間歇性的載人輪班。若有第二個客戶出錢租用通訊或運輸服務，兩趟旗艦任務之間仍有收入維持營運。若各聯盟僅讓自己的成員使用設施，建造平行月面站可能吃掉大部分可用預算，排擠前往其他天體的航班。火星與小行星科學仍可經由獨立計畫繼續發展。[政府出資的乘員席次與運輸](../wiki-tw/society/state-funded-space-industry.md) · [天宮首次接待外籍太空人](https://www.cmse.gov.cn/xwzx/202611/t20261125_57903.html) · [日美協議](https://www.mofa.go.jp/fp/msp/pagewe_000001_00069.html) · [印度載人航太合作夥伴](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294771&lang=1&reg=48) · [月球營運情境](./lunar-expansion.md)
 
 推到 2151 年，若每一代機構都願意更換探測器及天線，小行星與外行星可以有跨世代的長期觀測。若出資方退出，即使探測器仍能正常工作，觀測也可能就此中斷。火星只有短期訪客或已經有人駐站，都容得下這兩種前景。可觀察資料取用規則是否公開、第二代硬體有無接班，以及首趟任務結束後是否仍有維運預算。
-
-## 樹狀總覽
-
-每列列出條件機率與整條路徑的累積機率。十二條終端路徑合計恰為 100%。
-
-```text
-2026 年基準（index）
-├── 2031 · 夥伴儀器傳回新的月面量測: partner-lunar-science (75% | 路徑 75%) [pending]
-│   ├── 2051 · 兩個獨立主導的任務各自回傳行星科學資料: two-programmes-after-lunar-data (80% | 路徑 60%) [pending]
-│   │   ├── 2151 · 2147–2151 年火星地表持續有人: continuous-mars-two-lunar-data (30% | 路徑 18%) [pending] *
-│   │   ├── 2151 · 曾有人登陸火星，期末未連續駐留五年: episodic-mars-two-lunar-data (45% | 路徑 27%) [pending] *
-│   │   └── 2151 · 尚無人登陸火星: no-mars-landing-two-lunar-data (25% | 路徑 15%) [pending] *
-│   └── 2051 · 符合條件的行星任務少於兩項: fewer-programmes-after-lunar-data (20% | 路徑 15%) [pending]
-│       ├── 2151 · 2147–2151 年火星地表持續有人: continuous-mars-fewer-lunar-data (15% | 路徑 2.25%) [pending] *
-│       ├── 2151 · 曾有人登陸火星，期末未連續駐留五年: episodic-mars-fewer-lunar-data (40% | 路徑 6%) [pending] *
-│       └── 2151 · 尚無人登陸火星: no-mars-landing-fewer-lunar-data (45% | 路徑 6.75%) [pending] *
-└── 2031 · 跨國月面量測仍未達標: no-partner-lunar-science (25% | 路徑 25%) [pending]
-    ├── 2051 · 兩個獨立主導的任務各自回傳行星科學資料: two-programmes-after-lunar-miss (75% | 路徑 18.75%) [pending]
-    │   ├── 2151 · 2147–2151 年火星地表持續有人: continuous-mars-two-lunar-miss (30% | 路徑 5.625%) [pending] *
-    │   ├── 2151 · 曾有人登陸火星，期末未連續駐留五年: episodic-mars-two-lunar-miss (45% | 路徑 8.4375%) [pending] *
-    │   └── 2151 · 尚無人登陸火星: no-mars-landing-two-lunar-miss (25% | 路徑 4.6875%) [pending] *
-    └── 2051 · 符合條件的行星任務少於兩項: fewer-programmes-after-lunar-miss (25% | 路徑 6.25%) [pending]
-        ├── 2151 · 2147–2151 年火星地表持續有人: continuous-mars-fewer-lunar-miss (15% | 路徑 0.9375%) [pending] *
-        ├── 2151 · 曾有人登陸火星，期末未連續駐留五年: episodic-mars-fewer-lunar-miss (40% | 路徑 2.5%) [pending] *
-        └── 2151 · 尚無人登陸火星: no-mars-landing-fewer-lunar-miss (45% | 路徑 2.8125%) [pending] *
-```
 
 ## 短期預測
 

@@ -13,6 +13,28 @@ A fire agency can pay to receive a hotspot alert sooner when the satellite proce
 
 [Annual to year 5](#near-term) · [Every five years to year 25](#medium-term)
 
+## Tree overview
+
+Across histories, the 2041 probability is 80% × 55% + 20% × 40% = **52%**. For 2051 the sum is 52% × 20% + 48% × 5% = **12.8%**. We treat observation renewals as an early source of operating experience. By 2041 we use private computing sales as the predictor for the last stage. Decimals below preserve the weighting arithmetic.
+
+```text
+2026 baseline (index)
+├── 2031 · An observation buyer renews: observation-renewal (80% | path 80%) [pending]
+│   ├── 2041 · Private buyer pays for three months of Earth-origin jobs: private-jobs-after-renewal (55% | path 44%) [pending]
+│   │   ├── 2051 · Paid Earth-origin jobs average 1 MW in both years: megawatt-after-both-sales (20% | path 8.8%) [pending] *
+│   │   └── 2051 · Paid Earth-origin jobs fall below the two-year threshold: below-megawatt-after-both-sales (80% | path 35.2%) [pending] *
+│   └── 2041 · No qualifying three-month buyer: no-private-jobs-after-renewal (45% | path 36%) [pending]
+│       ├── 2051 · Paid Earth-origin jobs average 1 MW in both years: megawatt-after-observation-only (5% | path 1.8%) [pending] *
+│       └── 2051 · Paid Earth-origin jobs fall below the two-year threshold: below-megawatt-after-observation-only (95% | path 34.2%) [pending] *
+└── 2031 · No qualifying observation renewal: no-observation-renewal (20% | path 20%) [pending]
+    ├── 2041 · Private buyer pays for three months of Earth-origin jobs: private-jobs-without-renewal (40% | path 8%) [pending]
+    │   ├── 2051 · Paid Earth-origin jobs average 1 MW in both years: megawatt-after-private-only (20% | path 1.6%) [pending] *
+    │   └── 2051 · Paid Earth-origin jobs fall below the two-year threshold: below-megawatt-after-private-only (80% | path 6.4%) [pending] *
+    └── 2041 · No qualifying three-month buyer: no-private-jobs-without-renewal (60% | path 12%) [pending]
+        ├── 2051 · Paid Earth-origin jobs average 1 MW in both years: megawatt-after-delays (5% | path 0.6%) [pending] *
+        └── 2051 · Paid Earth-origin jobs fall below the two-year threshold: below-megawatt-after-delays (95% | path 11.4%) [pending] *
+```
+
 ## Observable milestones
 
 | Deadline | What counts anywhere in Earth orbit |
@@ -42,28 +64,6 @@ If half of installed electrical capacity on average serves qualifying paid jobs,
 The 2031 gate needs one repeat observation buyer, and onboard analysis can already save scarce downlink capacity. The 2041 gate needs one private customer and specifies no minimum job size. We retain both estimates. Scaling to 8.76 GWh of delivered work in each of two years is a much larger step. We lower the conditional estimate to 20% with a qualifying cloud buyer by 2041 and 5% without one. After an observation renewal, an operator could instead build a lasting public fire and disaster monitoring service while terrestrial data centres retain the ground-origin work.
 
 The existing 2026 timeline and shared physical laws permit all branches. Cheaper freight, restrictions on ground power and state underwriting are optional conditions. None requires lunar materials or a crewed station. [Physical laws](../canon/laws.md) · [Timeline](../canon/timeline.md) · [Industrial demand](../wiki/concepts/ai-driven-industrial-demand.md)
-
-## Tree overview
-
-Across histories, the 2041 probability is 80% × 55% + 20% × 40% = **52%**. For 2051 the sum is 52% × 20% + 48% × 5% = **12.8%**. We treat observation renewals as an early source of operating experience. By 2041 we use private computing sales as the predictor for the last stage. Decimals below preserve the weighting arithmetic.
-
-```text
-2026 baseline (index)
-├── 2031 · An observation buyer renews: observation-renewal (80% | path 80%) [pending]
-│   ├── 2041 · Private buyer pays for three months of Earth-origin jobs: private-jobs-after-renewal (55% | path 44%) [pending]
-│   │   ├── 2051 · Paid Earth-origin jobs average 1 MW in both years: megawatt-after-both-sales (20% | path 8.8%) [pending] *
-│   │   └── 2051 · Paid Earth-origin jobs fall below the two-year threshold: below-megawatt-after-both-sales (80% | path 35.2%) [pending] *
-│   └── 2041 · No qualifying three-month buyer: no-private-jobs-after-renewal (45% | path 36%) [pending]
-│       ├── 2051 · Paid Earth-origin jobs average 1 MW in both years: megawatt-after-observation-only (5% | path 1.8%) [pending] *
-│       └── 2051 · Paid Earth-origin jobs fall below the two-year threshold: below-megawatt-after-observation-only (95% | path 34.2%) [pending] *
-└── 2031 · No qualifying observation renewal: no-observation-renewal (20% | path 20%) [pending]
-    ├── 2041 · Private buyer pays for three months of Earth-origin jobs: private-jobs-without-renewal (40% | path 8%) [pending]
-    │   ├── 2051 · Paid Earth-origin jobs average 1 MW in both years: megawatt-after-private-only (20% | path 1.6%) [pending] *
-    │   └── 2051 · Paid Earth-origin jobs fall below the two-year threshold: below-megawatt-after-private-only (80% | path 6.4%) [pending] *
-    └── 2041 · No qualifying three-month buyer: no-private-jobs-without-renewal (60% | path 12%) [pending]
-        ├── 2051 · Paid Earth-origin jobs average 1 MW in both years: megawatt-after-delays (5% | path 0.6%) [pending] *
-        └── 2051 · Paid Earth-origin jobs fall below the two-year threshold: below-megawatt-after-delays (95% | path 11.4%) [pending] *
-```
 
 ## Near term
 

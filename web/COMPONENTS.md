@@ -30,7 +30,7 @@ All components must consume CSS custom properties exclusively from `web/tokens.c
 | Component | Class Prefix | Contract |
 |---|---|---|
 | Global Header | `.sp-header` | Brand link, search trigger (`/` or `Ctrl/Cmd+K`), exact 1:1 language switcher (`EN` / `繁中`), theme toggle (when enabled), mobile nav drawer button. |
-| Navigation Tree | `.sp-nav` | Collapsible groups matching repository taxonomy (`Canon`, `Forecasts`, `Wiki` → `Concepts / Tech / Society / Places / Eras`, `Stories`, `Open Questions`, `Sessions`). Supports filtering by `status` and `grounding`. |
+| Navigation Tree | `.sp-nav` | Collapsible groups matching repository taxonomy (`Forecasts`, `Canon`, `Wiki` → `Concepts / Tech / Society / Places / Eras`, `Stories`, `Open Questions`, `Sessions`). The forecast directory is the first item in its group. Supports filtering by `status` and `grounding`. |
 | Metadata Strip | `.sp-meta` | Displays frontmatter key-value pairs as semantic badges (`status`, `grounding`, `kind`, `lifecycle`, `evidence_cutoff`, `updated`). |
 | Validation Evidence Card | `.sp-validation` | Automatically wraps `## Validation` / `## 驗證` subsections (`Physics` / `物理`, `Consistency` / `一致性`, `Motive` / `動機`) with distinct accent borders (`--val-*-accent`), monospace calculation highlights, and an aggregated citation list. |
 | Dependency & Backlink Panel | `.sp-relations` | Renders outbound `depends_on` / `uses` links and build-computed inbound backlinks with each target's `status` and `grounding` indicator. |

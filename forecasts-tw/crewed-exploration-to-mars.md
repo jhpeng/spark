@@ -13,30 +13,6 @@ lifecycle: "active"
 
 [短期（5 年內，逐年）](#短期預測) · [中期（25 年內，每 5 年）](#中期預測)
 
-## 可觀測里程碑
-
-| 期限 | 判定方式 |
-|---|---|
-| 2031-12-31 | 2026-11-28 之後至少一人隨太空船著陸於地球的月球，且著陸時仍生還。地點、國籍與出資者不限。進入軌道、近距飛越與無人著陸另計。 |
-| 2041-12-31 | 基準日後至少有一艘無人太空船受控著陸於火星，**單次送達至少 10 公噸有效載荷**。按任務裝載清單計算預定在火星表面使用的設備與物資，扣除進入大氣層及下降設備、著陸結構、壓艙物與剩餘下降推進劑。須有著陸報告及可查證的載荷質量。 |
-| 2046-12-31 與 2051-12-31 | 以第一位乘員隨太空船在火星表面著陸時仍生還的日期判定，分為 2046 年底以前、2047–2051 年，或截至 2051 年底仍無人登陸。乘員可留在艙內，起飛、返回地球與停留時間各有不同意義。這項登陸定義與[截至 2151 年的火星載人活動預測](./international-space-exploration.md)一致。 |
-
-各國、跨國夥伴或民間營運者都可達標，前後事件可以由不同團隊完成。證據不足時整組維持 `unresolved`。若只知道發射成功，無法查得載荷質量，就不能單憑該次任務判定貨運分岔。
-
-## 證據與物理檢核
-
-- **兩項登月計畫都已有實際投入。** 阿提米絲二號乘員於 2026 年 4 月 10 日完成繞月飛行並返回地球。NASA 11 月 4 日仍以 2027 年地球軌道對接試驗、2028 年登月為目標。中國的載人航太計畫以 2030 年前登月為目標，11 月 24 日的記者會說明長征十號甲與夢舟將在發射場聯合演練，攬月著陸器也在準備首飛。NASA 監察長辦公室 3 月報告指出，NASA 已為著陸器承擔近 70 億美元的支出義務，兩家供應商都遇到時程或整合問題。美國兩種著陸器有實際資金支持，也共同依賴獵戶座太空船與 NASA 預算。[載人登月的飛行與測試紀錄](../wiki-tw/tech/lunar-landing-and-relay-missions.md) · [NASA 飛行紀錄](https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/) · [NASA 任務計畫](https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/) · [中國載人航太計畫目標](https://www.cmse.gov.cn/xwzx/202605/t20260523_57542.html) · [中國載人航太計畫進度](https://www.cmse.gov.cn/xwzx/202611/t20261124_57876.html) · [NASA 監察長報告](https://oig.nasa.gov/news/artemis-lander-program-faces-schedule-delays-and-unmitigated-crew-safety-risks/)
-- **已有政府出資採購火星通訊。** NASA 於 2026 年 9 月 1 日把火星通訊軌道器的固定價格合約授予藍色起源，合約最高可能金額約 7 億美元，預期於 2030 年提供服務。即使只有科學任務，也有理由採購中繼服務。哪些團隊能預訂時段、任務同時運作時有多少備援容量、誰願意買貨運，都還要分別查證。[火星中繼採購](../wiki-tw/tech/mars-expedition-logistics.md) · [NASA 合約公告](https://www.nasa.gov/news-release/nasa-selects-blue-origin-as-mars-telecommunications-network-provider/)
-- **單次載重量決定至少要送幾趟。** NASA 於 2024 年 12 月比較了無人任務單次已送達約一公噸的實績，以及較精簡的載人參考方案所需的至少 75 公噸著陸載荷總量。另一份 NASA 研究評估每艘能帶 20 公噸載荷的設計。若每趟最多送達十公噸有效載荷，參考方案至少要成功八趟。若每趟能送 20 公噸，至少要四趟。這只是按總質量推算的下限。不可拆分的居住艙或上升段可能對單次運量另有更高要求。[火星著陸質量與航班數](../wiki-tw/tech/mars-expedition-logistics.md) · [NASA 架構文件 §3.4.5.2.1](https://www.nasa.gov/wp-content/uploads/2024/12/esdmd-001-add-rev-b.pdf) · [NASA 著陸研究](https://ntrs.nasa.gov/citations/20200002905)
-- **飛行紀錄已回答部分補給問題。** 國際太空站於 2023 年以濃鹵水處理設備示範了 98% 的整體水回收率。工程團隊記載，2023 年 2 月至 2024 年 2 月更換了六個濃鹵水濾器，一組實驗性抽氣幫浦與分離器運轉約 500 小時後性能開始下降。這讓規劃者能列出實際需要準備的維修品項。火星乘組若錯過一次發射窗口，其備品是否足以支撐到下次補給仍有待驗證。[太空站水系統維修紀錄](../wiki-tw/tech/spaceflight-life-support.md) · [NASA 水回收試驗](https://www.nasa.gov/missions/station/nasa-achieves-water-recovery-milestone-on-international-space-station/) · [太空站工程報告](https://ntrs.nasa.gov/citations/20240005472)
-- **錯過一次補給窗口，需要多承擔多少維生負荷？** NASA 的 2025 年架構更新以至少四人登陸火星為規劃前提。假設四人滯留一個額外的飛行機會間隔，約 26 個月、790 天。依 NASA 艙內參考活動量，氧代謝總量約為 4 × 790 × 0.895 公斤 ≈ **2.8 公噸**。實際須補充的質量取決於氧再生率、停機時間、艙體漏氣與太空衣損失，也須另備維修用料。這個量級可用來檢驗備援設計。[乘組耗氧量](../wiki-tw/tech/spaceflight-life-support.md) · [火星補給間隔](../wiki-tw/tech/mars-expedition-logistics.md) · [NASA 乘組假設](https://www.nasa.gov/wp-content/uploads/2025/12/2025-architecture-update-for-publication.pdf) · [維生參考值，表 3-31](https://ntrs.nasa.gov/api/citations/20210024855/downloads/BVAD_2.15.22-final.pdf) · [火星飛行窗口](https://www.nasa.gov/wp-content/uploads/2024/12/acr24-mars-ascent-propellant-considerations.pdf)
-
-## 涵蓋所有路徑的機率
-
-2041 年底前有無人太空船單次送達十公噸火星載荷的機率為 **35%**（75% × 40% + 25% × 20%）。此時四種歷史各占 30%、45%、5% 與 20%。我們估計這四種情況下，2051 年底前載人登陸火星的條件機率依序為 50%、10%、40% 與 5%。加權後為 **22.5%**，其中 **7.6%** 會在 2046 年底以前首次登陸，**14.9%** 會在 2047–2051 年首次登陸。其餘 **77.5%** 涵蓋從只有機器人探測到已有乘組進入火星軌道等情況。保留精確乘積方便核對，對首次載人登陸年份的信心很低。[條件機率的加權方式](../wiki-tw/concepts/conditional-and-joint-probability.md)
-
-若只把兩種登月歷史下的十公噸火星貨運條件機率同時調低或調高十個百分點，2051 年前載人登陸的估計就從 **18.625% 到 26.375%**。這只是針對一項假設的敏感度檢查。未來對任務風險與預算的決策，可能使估計變動更多。
-
 ## 樹狀總覽
 
 每列依序為條件機率與自基準起算的路徑機率。
@@ -64,6 +40,30 @@ lifecycle: "active"
         ├── 2051 · 於 2047–2051 年首次載人登陸火星: later-mars-late-light (4% | 路徑 0.8%) [pending] *
         └── 2051 · 至 2051 年底仍無人登陸火星: no-mars-late-light (95% | 路徑 19%) [pending] *
 ```
+
+## 可觀測里程碑
+
+| 期限 | 判定方式 |
+|---|---|
+| 2031-12-31 | 2026-11-28 之後至少一人隨太空船著陸於地球的月球，且著陸時仍生還。地點、國籍與出資者不限。進入軌道、近距飛越與無人著陸另計。 |
+| 2041-12-31 | 基準日後至少有一艘無人太空船受控著陸於火星，**單次送達至少 10 公噸有效載荷**。按任務裝載清單計算預定在火星表面使用的設備與物資，扣除進入大氣層及下降設備、著陸結構、壓艙物與剩餘下降推進劑。須有著陸報告及可查證的載荷質量。 |
+| 2046-12-31 與 2051-12-31 | 以第一位乘員隨太空船在火星表面著陸時仍生還的日期判定，分為 2046 年底以前、2047–2051 年，或截至 2051 年底仍無人登陸。乘員可留在艙內，起飛、返回地球與停留時間各有不同意義。這項登陸定義與[截至 2151 年的火星載人活動預測](./international-space-exploration.md)一致。 |
+
+各國、跨國夥伴或民間營運者都可達標，前後事件可以由不同團隊完成。證據不足時整組維持 `unresolved`。若只知道發射成功，無法查得載荷質量，就不能單憑該次任務判定貨運分岔。
+
+## 證據與物理檢核
+
+- **兩項登月計畫都已有實際投入。** 阿提米絲二號乘員於 2026 年 4 月 10 日完成繞月飛行並返回地球。NASA 11 月 4 日仍以 2027 年地球軌道對接試驗、2028 年登月為目標。中國的載人航太計畫以 2030 年前登月為目標，11 月 24 日的記者會說明長征十號甲與夢舟將在發射場聯合演練，攬月著陸器也在準備首飛。NASA 監察長辦公室 3 月報告指出，NASA 已為著陸器承擔近 70 億美元的支出義務，兩家供應商都遇到時程或整合問題。美國兩種著陸器有實際資金支持，也共同依賴獵戶座太空船與 NASA 預算。[載人登月的飛行與測試紀錄](../wiki-tw/tech/lunar-landing-and-relay-missions.md) · [NASA 飛行紀錄](https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/) · [NASA 任務計畫](https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/) · [中國載人航太計畫目標](https://www.cmse.gov.cn/xwzx/202605/t20260523_57542.html) · [中國載人航太計畫進度](https://www.cmse.gov.cn/xwzx/202611/t20261124_57876.html) · [NASA 監察長報告](https://oig.nasa.gov/news/artemis-lander-program-faces-schedule-delays-and-unmitigated-crew-safety-risks/)
+- **已有政府出資採購火星通訊。** NASA 於 2026 年 9 月 1 日把火星通訊軌道器的固定價格合約授予藍色起源，合約最高可能金額約 7 億美元，預期於 2030 年提供服務。即使只有科學任務，也有理由採購中繼服務。哪些團隊能預訂時段、任務同時運作時有多少備援容量、誰願意買貨運，都還要分別查證。[火星中繼採購](../wiki-tw/tech/mars-expedition-logistics.md) · [NASA 合約公告](https://www.nasa.gov/news-release/nasa-selects-blue-origin-as-mars-telecommunications-network-provider/)
+- **單次載重量決定至少要送幾趟。** NASA 於 2024 年 12 月比較了無人任務單次已送達約一公噸的實績，以及較精簡的載人參考方案所需的至少 75 公噸著陸載荷總量。另一份 NASA 研究評估每艘能帶 20 公噸載荷的設計。若每趟最多送達十公噸有效載荷，參考方案至少要成功八趟。若每趟能送 20 公噸，至少要四趟。這只是按總質量推算的下限。不可拆分的居住艙或上升段可能對單次運量另有更高要求。[火星著陸質量與航班數](../wiki-tw/tech/mars-expedition-logistics.md) · [NASA 架構文件 §3.4.5.2.1](https://www.nasa.gov/wp-content/uploads/2024/12/esdmd-001-add-rev-b.pdf) · [NASA 著陸研究](https://ntrs.nasa.gov/citations/20200002905)
+- **飛行紀錄已回答部分補給問題。** 國際太空站於 2023 年以濃鹵水處理設備示範了 98% 的整體水回收率。工程團隊記載，2023 年 2 月至 2024 年 2 月更換了六個濃鹵水濾器，一組實驗性抽氣幫浦與分離器運轉約 500 小時後性能開始下降。這讓規劃者能列出實際需要準備的維修品項。火星乘組若錯過一次發射窗口，其備品是否足以支撐到下次補給仍有待驗證。[太空站水系統維修紀錄](../wiki-tw/tech/spaceflight-life-support.md) · [NASA 水回收試驗](https://www.nasa.gov/missions/station/nasa-achieves-water-recovery-milestone-on-international-space-station/) · [太空站工程報告](https://ntrs.nasa.gov/citations/20240005472)
+- **錯過一次補給窗口，需要多承擔多少維生負荷？** NASA 的 2025 年架構更新以至少四人登陸火星為規劃前提。假設四人滯留一個額外的飛行機會間隔，約 26 個月、790 天。依 NASA 艙內參考活動量，氧代謝總量約為 4 × 790 × 0.895 公斤 ≈ **2.8 公噸**。實際須補充的質量取決於氧再生率、停機時間、艙體漏氣與太空衣損失，也須另備維修用料。這個量級可用來檢驗備援設計。[乘組耗氧量](../wiki-tw/tech/spaceflight-life-support.md) · [火星補給間隔](../wiki-tw/tech/mars-expedition-logistics.md) · [NASA 乘組假設](https://www.nasa.gov/wp-content/uploads/2025/12/2025-architecture-update-for-publication.pdf) · [維生參考值，表 3-31](https://ntrs.nasa.gov/api/citations/20210024855/downloads/BVAD_2.15.22-final.pdf) · [火星飛行窗口](https://www.nasa.gov/wp-content/uploads/2024/12/acr24-mars-ascent-propellant-considerations.pdf)
+
+## 涵蓋所有路徑的機率
+
+2041 年底前有無人太空船單次送達十公噸火星載荷的機率為 **35%**（75% × 40% + 25% × 20%）。此時四種歷史各占 30%、45%、5% 與 20%。我們估計這四種情況下，2051 年底前載人登陸火星的條件機率依序為 50%、10%、40% 與 5%。加權後為 **22.5%**，其中 **7.6%** 會在 2046 年底以前首次登陸，**14.9%** 會在 2047–2051 年首次登陸。其餘 **77.5%** 涵蓋從只有機器人探測到已有乘組進入火星軌道等情況。保留精確乘積方便核對，對首次載人登陸年份的信心很低。[條件機率的加權方式](../wiki-tw/concepts/conditional-and-joint-probability.md)
+
+若只把兩種登月歷史下的十公噸火星貨運條件機率同時調低或調高十個百分點，2051 年前載人登陸的估計就從 **18.625% 到 26.375%**。這只是針對一項假設的敏感度檢查。未來對任務風險與預算的決策，可能使估計變動更多。
 
 ## 短期預測
 

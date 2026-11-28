@@ -12,6 +12,7 @@ topic: Organizing forecast books by topic and year
 ## Decisions
 
 - Use annual checkpoints through year 5, five-year checkpoints through year 25 and 25-year checkpoints through year 125. List each fork once, including at the shared boundaries.
+- Open each book with its tree overview. In the site navigation, put the forecast directory first in the first content group.
 - The lunar outpost, industry and settlement models each start from the common baseline. Publishing them together preserves all three sets of probabilities and their distinct conditioning assumptions.
 
 ## Entries created or changed

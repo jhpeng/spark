@@ -13,12 +13,6 @@ An operator might sell every seat to a station while an Earth agency decides who
 
 [Every five years to year 25](#medium-term) · [Every 25 years to year 125](#long-term)
 
-## Evidence and resolution
-
-- **Residence.** At an orbital or surface habitat beyond Earth operated by a private company, at least one person completes 12 consecutive months using it as their primary home under an open-ended or renewable residential arrangement. An employee or dependent can qualify. Require a residence record or attestation as well as evidence of actual occupancy. A mission extension or a succession of crew rotations alone establishes duty time. NASA's completed Ax-4 mission and Vast's proposed two-week Haven-1 visits give examples of what mission records can show. [Station visits and residence records](../wiki/society/space-station-occupancy.md) · [NASA mission record](https://www.nasa.gov/humans-in-space/fourth-nasa-enabled-private-flight-to-space-station-completes-safely/) · [Vast habitat design](https://www.vastspace.com/haven-1)
-- **Delegated civil authority.** At a habitat that has met the residence test by the date of the decision, a public instrument authorises a company to set a generally binding rule on continued residence or a compulsory settlement-wide levy. Require the instrument, the company's rule and a documented application to at least one resident outside its workforce. A rent invoice, a safety order during an incident, a corporate officer acting as an elected mayor, or a company collecting a fee set entirely by the government would each leave the test unmet. The company may face judicial review. Starbase illustrates why identifying the office in which someone acts matters. [Delegated authority and company towns](../wiki/society/company-government.md) · [Starbase city officials](https://www.starbase.texas.gov/city-commission-and-staff) · [Outer Space Treaty, Articles VI and VIII](https://treaties.un.org/doc/Publication/UNTS/Volume%20610/volume-610-I-8843-English.pdf)
-- Count events after the evidence cutoff and through the stated deadline, even if the habitat later closes or the authority changes hands. The two milestones may occur at different sites, provided the site exercising civil authority also meets the residence test. Resolve a negative from sufficient coverage of candidate habitats and their governing arrangements. Material gaps leave the pair `unresolved`.
-
 ## Tree overview
 
 ```text
@@ -30,6 +24,12 @@ An operator might sell every seat to a station while an Earth agency decides who
     ├── 2076 · A later settlement sees a company apply a public rule: company-rule-after-delay (5% | path 4%) [pending] *
     └── 2076 · No company exercises the specified power: no-company-rule-after-delay (95% | path 76%) [pending] *
 ```
+
+## Evidence and resolution
+
+- **Residence.** At an orbital or surface habitat beyond Earth operated by a private company, at least one person completes 12 consecutive months using it as their primary home under an open-ended or renewable residential arrangement. An employee or dependent can qualify. Require a residence record or attestation as well as evidence of actual occupancy. A mission extension or a succession of crew rotations alone establishes duty time. NASA's completed Ax-4 mission and Vast's proposed two-week Haven-1 visits give examples of what mission records can show. [Station visits and residence records](../wiki/society/space-station-occupancy.md) · [NASA mission record](https://www.nasa.gov/humans-in-space/fourth-nasa-enabled-private-flight-to-space-station-completes-safely/) · [Vast habitat design](https://www.vastspace.com/haven-1)
+- **Delegated civil authority.** At a habitat that has met the residence test by the date of the decision, a public instrument authorises a company to set a generally binding rule on continued residence or a compulsory settlement-wide levy. Require the instrument, the company's rule and a documented application to at least one resident outside its workforce. A rent invoice, a safety order during an incident, a corporate officer acting as an elected mayor, or a company collecting a fee set entirely by the government would each leave the test unmet. The company may face judicial review. Starbase illustrates why identifying the office in which someone acts matters. [Delegated authority and company towns](../wiki/society/company-government.md) · [Starbase city officials](https://www.starbase.texas.gov/city-commission-and-staff) · [Outer Space Treaty, Articles VI and VIII](https://treaties.un.org/doc/Publication/UNTS/Volume%20610/volume-610-I-8843-English.pdf)
+- Count events after the evidence cutoff and through the stated deadline, even if the habitat later closes or the authority changes hands. The two milestones may occur at different sites, provided the site exercising civil authority also meets the residence test. Resolve a negative from sufficient coverage of candidate habitats and their governing arrangements. Material gaps leave the pair `unresolved`.
 
 ## Medium term
 

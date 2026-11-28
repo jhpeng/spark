@@ -13,6 +13,32 @@ The five polities in the discussion can influence which experiments fly, which l
 
 [Annual to year 5](#near-term) · [Every five years to year 25](#medium-term) · [Every 25 years to year 125](#long-term)
 
+## Tree overview
+
+Each line gives the conditional and cumulative probability. The twelve terminal paths sum to exactly 100%.
+
+```text
+2026 baseline (index)
+├── 2031 · New lunar data from a partner instrument: partner-lunar-science (75% | path 75%) [pending]
+│   ├── 2051 · Two separately led missions return planetary science: two-programmes-after-lunar-data (80% | path 60%) [pending]
+│   │   ├── 2151 · Continuous Mars surface crew in 2147–2151: continuous-mars-two-lunar-data (30% | path 18%) [pending] *
+│   │   ├── 2151 · Human Mars landing with no final five-year presence: episodic-mars-two-lunar-data (45% | path 27%) [pending] *
+│   │   └── 2151 · No living person has landed on Mars: no-mars-landing-two-lunar-data (25% | path 15%) [pending] *
+│   └── 2051 · Fewer than two qualifying planetary missions: fewer-programmes-after-lunar-data (20% | path 15%) [pending]
+│       ├── 2151 · Continuous Mars surface crew in 2147–2151: continuous-mars-fewer-lunar-data (15% | path 2.25%) [pending] *
+│       ├── 2151 · Human Mars landing with no final five-year presence: episodic-mars-fewer-lunar-data (40% | path 6%) [pending] *
+│       └── 2151 · No living person has landed on Mars: no-mars-landing-fewer-lunar-data (45% | path 6.75%) [pending] *
+└── 2031 · Cross-border lunar measurement still pending: no-partner-lunar-science (25% | path 25%) [pending]
+    ├── 2051 · Two separately led missions return planetary science: two-programmes-after-lunar-miss (75% | path 18.75%) [pending]
+    │   ├── 2151 · Continuous Mars surface crew in 2147–2151: continuous-mars-two-lunar-miss (30% | path 5.625%) [pending] *
+    │   ├── 2151 · Human Mars landing with no final five-year presence: episodic-mars-two-lunar-miss (45% | path 8.4375%) [pending] *
+    │   └── 2151 · No living person has landed on Mars: no-mars-landing-two-lunar-miss (25% | path 4.6875%) [pending] *
+    └── 2051 · Fewer than two qualifying planetary missions: fewer-programmes-after-lunar-miss (25% | path 6.25%) [pending]
+        ├── 2151 · Continuous Mars surface crew in 2147–2151: continuous-mars-fewer-lunar-miss (15% | path 0.9375%) [pending] *
+        ├── 2151 · Human Mars landing with no final five-year presence: episodic-mars-fewer-lunar-miss (40% | path 2.5%) [pending] *
+        └── 2151 · No living person has landed on Mars: no-mars-landing-fewer-lunar-miss (45% | path 2.8125%) [pending] *
+```
+
 ## What could happen over five, twenty-five and 125 years?
 
 | By | Estimate across all paths | What the result would tell us |
@@ -50,32 +76,6 @@ Apply the published mission results and crew records against these criteria. If 
 Through 2031, China can offer places on Tiangong while Japan exchanges a pressurised rover contribution for opportunities for its astronauts in the US lunar programme. India can develop its own crew transport and use foreign tracking or recovery support. A US funding delay would affect these partners differently. By 2051, I expect more frequent uncrewed lunar deliveries and occasional crew rotations if governments buy repeat flights. A second customer that pays for communications or freight can keep a service alive between flagship missions. If each coalition restricts access, parallel lunar stations can consume the available budgets and leave fewer flights for other destinations. Mars and asteroid science can still advance through independent programmes. [State-funded crew access and transport](../wiki/society/state-funded-space-industry.md) · [China’s first international station visitor](https://www.cmse.gov.cn/xwzx/202611/t20261125_57903.html) · [Japan–US agreement](https://www.mofa.go.jp/fp/msp/pagewe_000001_00069.html) · [India’s human-spaceflight partners](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294771&lang=1&reg=48) · [Lunar operating scenarios](./lunar-expansion.md)
 
 Through 2151, replacement spacecraft and antennas purchased by successive generations could sustain surveys of asteroids and the outer planets. If sponsoring institutions withdraw, even a technically successful observatory can fall silent. These alternatives remain possible whether people on Mars make short visits or maintain a station. Published data-access rules, a second generation of flight hardware and a budget for operations after the first mission would distinguish durable cooperation from a one-off flight.
-
-## Tree overview
-
-Each line gives the conditional and cumulative probability. The twelve terminal paths sum to exactly 100%.
-
-```text
-2026 baseline (index)
-├── 2031 · New lunar data from a partner instrument: partner-lunar-science (75% | path 75%) [pending]
-│   ├── 2051 · Two separately led missions return planetary science: two-programmes-after-lunar-data (80% | path 60%) [pending]
-│   │   ├── 2151 · Continuous Mars surface crew in 2147–2151: continuous-mars-two-lunar-data (30% | path 18%) [pending] *
-│   │   ├── 2151 · Human Mars landing with no final five-year presence: episodic-mars-two-lunar-data (45% | path 27%) [pending] *
-│   │   └── 2151 · No living person has landed on Mars: no-mars-landing-two-lunar-data (25% | path 15%) [pending] *
-│   └── 2051 · Fewer than two qualifying planetary missions: fewer-programmes-after-lunar-data (20% | path 15%) [pending]
-│       ├── 2151 · Continuous Mars surface crew in 2147–2151: continuous-mars-fewer-lunar-data (15% | path 2.25%) [pending] *
-│       ├── 2151 · Human Mars landing with no final five-year presence: episodic-mars-fewer-lunar-data (40% | path 6%) [pending] *
-│       └── 2151 · No living person has landed on Mars: no-mars-landing-fewer-lunar-data (45% | path 6.75%) [pending] *
-└── 2031 · Cross-border lunar measurement still pending: no-partner-lunar-science (25% | path 25%) [pending]
-    ├── 2051 · Two separately led missions return planetary science: two-programmes-after-lunar-miss (75% | path 18.75%) [pending]
-    │   ├── 2151 · Continuous Mars surface crew in 2147–2151: continuous-mars-two-lunar-miss (30% | path 5.625%) [pending] *
-    │   ├── 2151 · Human Mars landing with no final five-year presence: episodic-mars-two-lunar-miss (45% | path 8.4375%) [pending] *
-    │   └── 2151 · No living person has landed on Mars: no-mars-landing-two-lunar-miss (25% | path 4.6875%) [pending] *
-    └── 2051 · Fewer than two qualifying planetary missions: fewer-programmes-after-lunar-miss (25% | path 6.25%) [pending]
-        ├── 2151 · Continuous Mars surface crew in 2147–2151: continuous-mars-fewer-lunar-miss (15% | path 0.9375%) [pending] *
-        ├── 2151 · Human Mars landing with no final five-year presence: episodic-mars-fewer-lunar-miss (40% | path 2.5%) [pending] *
-        └── 2151 · No living person has landed on Mars: no-mars-landing-fewer-lunar-miss (45% | path 2.8125%) [pending] *
-```
 
 ## Near term
 

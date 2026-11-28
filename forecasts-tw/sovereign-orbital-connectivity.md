@@ -13,22 +13,6 @@ lifecycle: "active"
 
 [短期（5 年內，逐年）](#短期預測) · [中期（25 年內，每 5 年）](#中期預測)
 
-## 證據截點時的觀察
-
-- 歐盟太空計畫署（EUSPA）於 2026 年 3 月 10 日證實，賽普勒斯已透過 GOVSATCOM 中心使用希臘的衛星通訊容量。該中心彙整五國既有容量。同月稍後，歐盟與挪威、冰島簽訂協議，讓兩國得以加入 GOVSATCOM 與 IRIS²。前者有跨國交付紀錄，後者則確認歐盟以外的夥伴已有參與管道。[共用頻寬與夥伴使用資格](../wiki-tw/society/pooled-satellite-connectivity.md) · [EUSPA 服務紀錄](https://www.euspa.europa.eu/pressroom/press-releases/cyprus-completes-first-operational-use-eu-govsatcom-hub-services-marking) · [三月參與協議](https://www.eeas.europa.eu/delegations/iceland/eu-boosts-space-cooperation-norway-and-iceland-secure-connectivity-agreement_en)
-- 歐盟執委會於 2024 年 12 月簽訂第一期 IRIS² 特許合約，為期 12 年。2026 年 8 月與 SpaceRISE 簽訂的執行協議規劃在較高的低地球軌道部署 330 顆衛星，另在中地球軌道部署 18 顆。目標是 2029 年開始發射，2030 年起提供初期服務。EUSPA 公布波蘭已承諾出資 6.56 億歐元、匈牙利 5 億歐元，另有待編列的歐盟預算。實際撥款、驗收衛星與認證終端設備各有進度。[執行協議與時程](https://eu-space.europa.eu/news/observer-how-european-union-accelerating-and-reinforcing-iris2) · [特許合約與各國承諾](https://www.euspa.europa.eu/newsroom-events/news/commission-accelerates-iris2-deployment-enhanced-security-and-expanded)
-- 截至 2026 年 6 月的會計年度，Eutelsat 既有低軌業務營收達 2.97 億歐元。該公司預計在 2027–2034 年投入 33.9 億歐元，用於 IRIS² 的共用及商業設施。前者已入帳，後者是公司預估。民用買家也能選擇其他業者。馬士基於 2023 年簽約，計畫在逾 330 艘自有船舶上部署 Starlink。赫伯羅德則在 2025 年年報記載船上已實際使用該服務。這些資料確認了終端用途與競爭者，未來的利潤率、續約價與衛星汰換成本仍待查明。[Eutelsat 財報](https://www.eutelsat.com/media-press/media-centre/news/full-year-2025-26-results) · [Eutelsat 年報，第 22 頁](https://www.eutelsat.com/system/files/2026-10/DOC_Group_URD-Eutelsat-2025-26_EN_261025.pdf) · [馬士基訂單](https://www.maersk.com/news/articles/2023/10/12/maersk-signs-deal-with-starlink-for-its-ocean-fleet) · [赫伯羅德年報，第 133 頁](https://www.hapag-lloyd.com/content/dam/website/downloads/ir/HLAG_FY_2025_EN.pdf)
-
-- 2025 年 6 月整編的 GOVSATCOM 執行規則規定，供應合約或協議須在共用池保留危機容量。2026 年 8 月的 IRIS² 部署方案亦納入國防、安全及緊急服務專用容量。安全需求可留住網路預算，民用單位在資源短缺時實際分得多少，仍須查調度紀錄。[危機預備容量與使用紀錄](../wiki-tw/society/pooled-satellite-connectivity.md) · [GOVSATCOM 共用與優先規則](https://eur-lex.europa.eu/eli/dec_impl/2023/1055/2025-06-28/eng) · [IRIS² 部署協議](https://eu-space.europa.eu/news/observer-how-european-union-accelerating-and-reinforcing-iris2)
-
-## 判定規則
-
-1. **至 2031 年底首次民用。** 2027–2031 年間，至少一個歐盟會員國的民政機關執行日常公務或實際應變時，使用過由 IRIS² 計畫部署且已啟用的衛星提供的政府通訊服務。僅有示範、認證或繼續使用 GOVSATCOM 原先匯集的容量都未達標。無須等到 348 顆衛星全數部署。
-2. **至 2041 年底以新公款購買並交付後續服務。** 歐盟機構或參與國政府在原特許合約義務之外，另行承諾公款支應 IRIS² 或由歐盟治理的後繼系統繼續營運，且有歐盟會員國的民政機關於 2037–2041 年依這筆承諾取得服務。實際行使選擇權增購服務亦可計入，供應商可更換。核對訂單、終端用戶及服務日期。第一期合約及未行使的選擇權皆無法證明已有續購。
-3. **2050、2051 兩年都回來使用的民政機關是哪幾國？** 同一國的民政機關須連續兩個曆年每年至少一次實際使用此歐盟計畫的服務，通訊經過為 IRIS² 或後繼系統部署的衛星。會員國或境外夥伴須在這兩年均具備該身分。先看是否有至少一個會員國與一個境外參與國都達標。其餘情形再分為至少一個會員國持續使用、沒有會員國持續使用。向業者購買零售服務或向歐盟計畫以外的國家網路採購，都是其他可行選擇。同一筆公共預算也可能支應兩類國家的用戶。
-4. **境外夥伴動用危機預留容量。** 僅對已在 2050、2051 兩年均有會員國與境外夥伴民用的路徑，再查持續使用的境外國家中，是否至少一國的民政機關在這兩年任一年，因具名的真實緊急事件，啟用該歐盟計畫明定的危機預留容量或後繼配額，並收到服務。一般優先權或演習各自登記。須有值勤紀錄或買方驗收可連結事件、境外使用者與額外配額。若可能左右判定的紀錄保密，記為 `unresolved`。
-5. 以服務報告、用戶或採購驗收及預算或查核紀錄判定。若匿名報告無法辨識用戶國別或使用的衛星容量，分岔可維持 `unresolved`。判定未達標也須有可佐證其餘結果的資料。
-
 ## 樹狀總覽
 
 這些機率是主觀估計。合計所有路徑，2037–2041 年有後續公款訂單交付的機率為 60% × 80% ＋ 40% × 50% ＝ **68%**。對 2041 年結果相同的路徑，我們給予相同的期末條件機率。2050、2051 兩年都有會員國與境外夥伴使用的機率為 68% × 70% ＋ 32% × 35% ＝ **58.8%**。另有 **24.8%** 是會員國持續使用但沒有境外夥伴持續使用，**16.4%** 沒有會員國持續使用。這些數字反映所假設的採購與准入決策。
@@ -64,6 +48,22 @@ lifecycle: "active"
 ```
 
 在兩側均連續使用的路徑下，2041 年已有續購者占總體 47.6%，其餘占 11.2%。對已續購的境外夥伴，估計期末兩年間啟用危機配額的機率為 40%；續購未達標則估 25%，因為較短的準備時間影響訓練、配額與可用終端設備。這些是對服務準備情況與緊急事件出現機會的主觀判斷，尚無實際使用頻率可供校準。跨境連續服務且啟用危機容量的合計機率為 47.6% × 40% ＋ 11.2% × 25% ＝ **21.84%**。
+
+## 證據截點時的觀察
+
+- 歐盟太空計畫署（EUSPA）於 2026 年 3 月 10 日證實，賽普勒斯已透過 GOVSATCOM 中心使用希臘的衛星通訊容量。該中心彙整五國既有容量。同月稍後，歐盟與挪威、冰島簽訂協議，讓兩國得以加入 GOVSATCOM 與 IRIS²。前者有跨國交付紀錄，後者則確認歐盟以外的夥伴已有參與管道。[共用頻寬與夥伴使用資格](../wiki-tw/society/pooled-satellite-connectivity.md) · [EUSPA 服務紀錄](https://www.euspa.europa.eu/pressroom/press-releases/cyprus-completes-first-operational-use-eu-govsatcom-hub-services-marking) · [三月參與協議](https://www.eeas.europa.eu/delegations/iceland/eu-boosts-space-cooperation-norway-and-iceland-secure-connectivity-agreement_en)
+- 歐盟執委會於 2024 年 12 月簽訂第一期 IRIS² 特許合約，為期 12 年。2026 年 8 月與 SpaceRISE 簽訂的執行協議規劃在較高的低地球軌道部署 330 顆衛星，另在中地球軌道部署 18 顆。目標是 2029 年開始發射，2030 年起提供初期服務。EUSPA 公布波蘭已承諾出資 6.56 億歐元、匈牙利 5 億歐元，另有待編列的歐盟預算。實際撥款、驗收衛星與認證終端設備各有進度。[執行協議與時程](https://eu-space.europa.eu/news/observer-how-european-union-accelerating-and-reinforcing-iris2) · [特許合約與各國承諾](https://www.euspa.europa.eu/newsroom-events/news/commission-accelerates-iris2-deployment-enhanced-security-and-expanded)
+- 截至 2026 年 6 月的會計年度，Eutelsat 既有低軌業務營收達 2.97 億歐元。該公司預計在 2027–2034 年投入 33.9 億歐元，用於 IRIS² 的共用及商業設施。前者已入帳，後者是公司預估。民用買家也能選擇其他業者。馬士基於 2023 年簽約，計畫在逾 330 艘自有船舶上部署 Starlink。赫伯羅德則在 2025 年年報記載船上已實際使用該服務。這些資料確認了終端用途與競爭者，未來的利潤率、續約價與衛星汰換成本仍待查明。[Eutelsat 財報](https://www.eutelsat.com/media-press/media-centre/news/full-year-2025-26-results) · [Eutelsat 年報，第 22 頁](https://www.eutelsat.com/system/files/2026-10/DOC_Group_URD-Eutelsat-2025-26_EN_261025.pdf) · [馬士基訂單](https://www.maersk.com/news/articles/2023/10/12/maersk-signs-deal-with-starlink-for-its-ocean-fleet) · [赫伯羅德年報，第 133 頁](https://www.hapag-lloyd.com/content/dam/website/downloads/ir/HLAG_FY_2025_EN.pdf)
+
+- 2025 年 6 月整編的 GOVSATCOM 執行規則規定，供應合約或協議須在共用池保留危機容量。2026 年 8 月的 IRIS² 部署方案亦納入國防、安全及緊急服務專用容量。安全需求可留住網路預算，民用單位在資源短缺時實際分得多少，仍須查調度紀錄。[危機預備容量與使用紀錄](../wiki-tw/society/pooled-satellite-connectivity.md) · [GOVSATCOM 共用與優先規則](https://eur-lex.europa.eu/eli/dec_impl/2023/1055/2025-06-28/eng) · [IRIS² 部署協議](https://eu-space.europa.eu/news/observer-how-european-union-accelerating-and-reinforcing-iris2)
+
+## 判定規則
+
+1. **至 2031 年底首次民用。** 2027–2031 年間，至少一個歐盟會員國的民政機關執行日常公務或實際應變時，使用過由 IRIS² 計畫部署且已啟用的衛星提供的政府通訊服務。僅有示範、認證或繼續使用 GOVSATCOM 原先匯集的容量都未達標。無須等到 348 顆衛星全數部署。
+2. **至 2041 年底以新公款購買並交付後續服務。** 歐盟機構或參與國政府在原特許合約義務之外，另行承諾公款支應 IRIS² 或由歐盟治理的後繼系統繼續營運，且有歐盟會員國的民政機關於 2037–2041 年依這筆承諾取得服務。實際行使選擇權增購服務亦可計入，供應商可更換。核對訂單、終端用戶及服務日期。第一期合約及未行使的選擇權皆無法證明已有續購。
+3. **2050、2051 兩年都回來使用的民政機關是哪幾國？** 同一國的民政機關須連續兩個曆年每年至少一次實際使用此歐盟計畫的服務，通訊經過為 IRIS² 或後繼系統部署的衛星。會員國或境外夥伴須在這兩年均具備該身分。先看是否有至少一個會員國與一個境外參與國都達標。其餘情形再分為至少一個會員國持續使用、沒有會員國持續使用。向業者購買零售服務或向歐盟計畫以外的國家網路採購，都是其他可行選擇。同一筆公共預算也可能支應兩類國家的用戶。
+4. **境外夥伴動用危機預留容量。** 僅對已在 2050、2051 兩年均有會員國與境外夥伴民用的路徑，再查持續使用的境外國家中，是否至少一國的民政機關在這兩年任一年，因具名的真實緊急事件，啟用該歐盟計畫明定的危機預留容量或後繼配額，並收到服務。一般優先權或演習各自登記。須有值勤紀錄或買方驗收可連結事件、境外使用者與額外配額。若可能左右判定的紀錄保密，記為 `unresolved`。
+5. 以服務報告、用戶或採購驗收及預算或查核紀錄判定。若匿名報告無法辨識用戶國別或使用的衛星容量，分岔可維持 `unresolved`。判定未達標也須有可佐證其餘結果的資料。
 
 ## 短期預測
 

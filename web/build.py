@@ -610,11 +610,10 @@ def render_markdown(
                 skipped_h1 = True
                 i += 1
                 continue
-            if level == 2:
-                section_title = strip_markdown_inline(raw_title)
             hid = unique_id(raw_title)
             if level in (2, 3):
-                toc.append((level, hid, strip_markdown_inline(raw_title)))
+                section_title = strip_markdown_inline(raw_title)
+                toc.append((level, hid, section_title))
             out.append(f'<h{level} id="{hid}">{render_inline(raw_title)}</h{level}>')
             i += 1
             continue
@@ -1058,6 +1057,10 @@ def build_top_nav_html(lang: str, current_out: str, active_section: str, i18n: d
     return "\n".join(links)
 
 
+def is_forecast_directory(doc: DocPage) -> bool:
+    return doc.section == "forecasts" and doc.meta.get("id") == "index"
+
+
 def build_sidebar_html(docs: list[DocPage], lang: str, current_out: str, i18n: dict[str, Any]) -> str:
     lang_docs = [d for d in docs if d.lang == lang]
     sessions_docs = [d for d in docs if d.section == "sessions"]
@@ -1067,9 +1070,14 @@ def build_sidebar_html(docs: list[DocPage], lang: str, current_out: str, i18n: d
         cls = "sp-nav-link sp-nav-link--active" if d.out_rel == current_out else "sp-nav-link"
         return f'<li><a class="{cls}" href="{html.escape(href)}">{html.escape(d.title)}</a></li>'
 
+    forecast_pages = sorted(
+        (d for d in lang_docs if d.section == "forecasts"),
+        key=is_forecast_directory,
+        reverse=True,
+    )
     groups: list[tuple[str, list[DocPage]]] = [
+        (i18n["nav"]["forecasts"], forecast_pages),
         (i18n["nav"]["canon"], [d for d in lang_docs if d.section == "canon"]),
-        (i18n["nav"]["forecasts"], [d for d in lang_docs if d.section == "forecasts"]),
         (f'{i18n["nav"]["wiki"]} · {i18n["nav"]["concepts"]}', [d for d in lang_docs if d.section == "wiki" and d.subsection == "concepts"]),
         (f'{i18n["nav"]["wiki"]} · {i18n["nav"]["tech"]}', [d for d in lang_docs if d.section == "wiki" and d.subsection == "tech"]),
         (f'{i18n["nav"]["wiki"]} · {i18n["nav"]["society"]}', [d for d in lang_docs if d.section == "wiki" and d.subsection == "society"]),
@@ -1094,12 +1102,13 @@ def build_sidebar_html(docs: list[DocPage], lang: str, current_out: str, i18n: d
             continue
         is_active_group = any(d.out_rel == current_out for d in items)
         open_attr = " open" if is_active_group else ""
+        item_count = sum(not is_forecast_directory(d) for d in items)
         lis = "\n".join(link_item(d) for d in items)
         blocks.append(
             f'<details class="sp-nav-group" name="sp-nav-accordion"{open_attr}>'
             f'<summary class="sp-nav-heading">'
             f'<span>{html.escape(heading)}</span>'
-            f'<span class="sp-nav-meta"><span class="sp-nav-count">{len(items)}</span><span class="sp-nav-chevron" aria-hidden="true">›</span></span>'
+            f'<span class="sp-nav-meta"><span class="sp-nav-count">{item_count}</span><span class="sp-nav-chevron" aria-hidden="true">›</span></span>'
             f"</summary>"
             f'<ul class="sp-nav-list">{lis}</ul>'
             f"</details>"
@@ -1359,10 +1368,10 @@ def build() -> None:
             f'<a class="sp-btn" href="{html.escape(laws_href)}">{html.escape(i18n["nav"]["laws"])}</a>',
         ])
 
-        forecast_nodes_count = sum(doc.forecast_node_count for doc in forecast_docs)
+        forecast_book_count = sum(not is_forecast_directory(d) for d in forecast_docs)
         stats_metrics_html = "\n".join([
+            f'<div class="sp-metric"><div class="sp-metric-value">{forecast_book_count}</div><div class="sp-metric-label">{html.escape(i18n["nav"]["forecasts"])}</div></div>',
             f'<div class="sp-metric"><div class="sp-metric-value">{len(wiki_docs)}</div><div class="sp-metric-label">{html.escape(i18n["nav"]["wiki"])}</div></div>',
-            f'<div class="sp-metric"><div class="sp-metric-value">{forecast_nodes_count}</div><div class="sp-metric-label">{html.escape(i18n["nav"]["forecasts"])}</div></div>',
             f'<div class="sp-metric"><div class="sp-metric-value">{len(canon_docs)}</div><div class="sp-metric-label">{html.escape(i18n["nav"]["canon"])}</div></div>',
             f'<div class="sp-metric"><div class="sp-metric-value">EN / 繁中</div><div class="sp-metric-label">{html.escape(i18n["site"]["language_label"])}</div></div>',
         ])

@@ -13,21 +13,6 @@ lifecycle: "active"
 
 [短期（5 年內，逐年）](#短期預測) · [中期（25 年內，每 5 年）](#中期預測)
 
-## 有日期的證據
-
-- 2025 年 4 月 4 日，美國太空軍為「國家安全太空發射」（NSSL）第三階段第二類別（Lane 2）選出三家供應商，估計任務分配到發射約需兩年，部分飛行將落在 2032 財年。合計 2025、2026 兩財年的分配，SpaceX 取得十二趟、聯合發射聯盟（ULA）四趟、藍色起源零趟。美國政府問責署 2026 年評估指出，審查當時新葛倫火箭仍在認證。第三家業者從取得資格、分到任務到實際升空，每一步都可能延遲。[授標、任務分配與認證](../wiki-tw/society/launch-service-procurement.md) · [三份合約](https://www.spaceforce.mil/News/Article-Display/Article/4146459/space-systems-command-awards-national-security-space-launch-phase-3-lane-2-cont/) · [2025 財年分配](https://www.ssc.spaceforce.mil/DesktopModules/ArticleCS/Print.aspx?Article=4148471&ModuleId=705&PortalId=3) · [2026 財年分配](https://www.ssc.spaceforce.mil/DesktopModules/ArticleCS/Print.aspx?Article=4348694&ModuleId=560&PortalId=3) · [問責署報告第 182 頁](https://www.gao.gov/assets/gao-26-108457.pdf)
-- NASA 在 2021 年以擎天神五號發射 Lucy、2024 年以獵鷹重型發射 Europa Clipper、2025 年以一枚新葛倫火箭發射兩艘 ESCAPADE 探測器。ESCAPADE 由 NASA 太陽物理部門出資，透過民用合約購買發射服務。即使業者仍在爭取國防認證，科學機構也可能先成為客戶。這三次實績顯示科學任務已有多家業者能承運，預測結算時另查指定年份內的新任務。[民用客戶與已完成的發射](../wiki-tw/society/launch-service-procurement.md) · [NASA 發射紀錄](https://www.nasa.gov/reference/lsp-primary-launches-archive/) · [ESCAPADE 部署與採購](https://science.nasa.gov/blogs/escapade/2025/11/13/nasas-twin-escapade-spacecraft-have-deployed/)
-
-## 可觀察的里程碑
-
-| 期限 | 計數方式 |
-|---|---|
-| 2031 | 計算在 2027 年 1 月 1 日至 2031 年 12 月 31 日間，至少完成一趟 **NSSL 第三階段第二類別**發射的獨立業者。須有買方公開的任務分配與發射成功紀錄。 |
-| 2041 | 業者須從 2032 年 1 月 1 日起至合格民用發射的前一天，先成功完成美國 NSSL 任一類別或正式後繼計畫的發射，再於 **2037–2041 年**完成民用任務。至少兩家達標即成立。 |
-| 2051 | 取新時段重做 2041 年的檢驗。國安發射須在 2042 年 1 月 1 日以後（含當日），並早於 **2047–2051 年**的民用發射。分為至少兩家、恰好一家、零家。 |
-
-合格民用發射須將無人科學探測器送至約定的初始軌道或轉移軌跡，任務已有經費且目標為地球以外的行星、這些行星的衛星、小行星或彗星。科學買家可來自外國。有科學任務與交付紀錄的共乘也可計入。僅飛往月球或僅取得發射訂單不計。每家業者在同一時段只計一次，旗下火箭或子公司合併計算。兩次發射須由同一事業體控制，到期時將控制權相同的業者合併計數。遇到併購須有紀錄能證明營運延續。買方紀錄若不完整到足以改變結果，整個分岔標為 `unresolved`。抵達目的地與回傳量測另見[國際探索預測](./international-space-exploration.md)。
-
 ## 樹狀總覽
 
 ```text
@@ -51,6 +36,21 @@ lifecycle: "active"
         ├── 2051 · 恰好一家也交付行星任務：one-final-fewer-science-after-fewer (40% | 路徑 8.8%) [pending] *
         └── 2051 · 兩類任務都交付的業者為零家：none-final-fewer-science-after-fewer (15% | 路徑 3.3%) [pending] *
 ```
+
+## 有日期的證據
+
+- 2025 年 4 月 4 日，美國太空軍為「國家安全太空發射」（NSSL）第三階段第二類別（Lane 2）選出三家供應商，估計任務分配到發射約需兩年，部分飛行將落在 2032 財年。合計 2025、2026 兩財年的分配，SpaceX 取得十二趟、聯合發射聯盟（ULA）四趟、藍色起源零趟。美國政府問責署 2026 年評估指出，審查當時新葛倫火箭仍在認證。第三家業者從取得資格、分到任務到實際升空，每一步都可能延遲。[授標、任務分配與認證](../wiki-tw/society/launch-service-procurement.md) · [三份合約](https://www.spaceforce.mil/News/Article-Display/Article/4146459/space-systems-command-awards-national-security-space-launch-phase-3-lane-2-cont/) · [2025 財年分配](https://www.ssc.spaceforce.mil/DesktopModules/ArticleCS/Print.aspx?Article=4148471&ModuleId=705&PortalId=3) · [2026 財年分配](https://www.ssc.spaceforce.mil/DesktopModules/ArticleCS/Print.aspx?Article=4348694&ModuleId=560&PortalId=3) · [問責署報告第 182 頁](https://www.gao.gov/assets/gao-26-108457.pdf)
+- NASA 在 2021 年以擎天神五號發射 Lucy、2024 年以獵鷹重型發射 Europa Clipper、2025 年以一枚新葛倫火箭發射兩艘 ESCAPADE 探測器。ESCAPADE 由 NASA 太陽物理部門出資，透過民用合約購買發射服務。即使業者仍在爭取國防認證，科學機構也可能先成為客戶。這三次實績顯示科學任務已有多家業者能承運，預測結算時另查指定年份內的新任務。[民用客戶與已完成的發射](../wiki-tw/society/launch-service-procurement.md) · [NASA 發射紀錄](https://www.nasa.gov/reference/lsp-primary-launches-archive/) · [ESCAPADE 部署與採購](https://science.nasa.gov/blogs/escapade/2025/11/13/nasas-twin-escapade-spacecraft-have-deployed/)
+
+## 可觀察的里程碑
+
+| 期限 | 計數方式 |
+|---|---|
+| 2031 | 計算在 2027 年 1 月 1 日至 2031 年 12 月 31 日間，至少完成一趟 **NSSL 第三階段第二類別**發射的獨立業者。須有買方公開的任務分配與發射成功紀錄。 |
+| 2041 | 業者須從 2032 年 1 月 1 日起至合格民用發射的前一天，先成功完成美國 NSSL 任一類別或正式後繼計畫的發射，再於 **2037–2041 年**完成民用任務。至少兩家達標即成立。 |
+| 2051 | 取新時段重做 2041 年的檢驗。國安發射須在 2042 年 1 月 1 日以後（含當日），並早於 **2047–2051 年**的民用發射。分為至少兩家、恰好一家、零家。 |
+
+合格民用發射須將無人科學探測器送至約定的初始軌道或轉移軌跡，任務已有經費且目標為地球以外的行星、這些行星的衛星、小行星或彗星。科學買家可來自外國。有科學任務與交付紀錄的共乘也可計入。僅飛往月球或僅取得發射訂單不計。每家業者在同一時段只計一次，旗下火箭或子公司合併計算。兩次發射須由同一事業體控制，到期時將控制權相同的業者合併計數。遇到併購須有紀錄能證明營運延續。買方紀錄若不完整到足以改變結果，整個分岔標為 `unresolved`。抵達目的地與回傳量測另見[國際探索預測](./international-space-exploration.md)。
 
 ## 短期預測
 

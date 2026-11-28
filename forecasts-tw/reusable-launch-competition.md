@@ -13,28 +13,6 @@ lifecycle: "active"
 
 [短期（5 年內，逐年）](#短期預測) · [中期（25 年內，每 5 年）](#中期預測)
 
-## 至 2026 年 11 月的飛行紀錄
-
-比對[飛過的節體與酬載交付紀錄](../wiki-tw/tech/orbital-launch-stage-reuse.md)，可區分單次回收、節體複飛，以及送達約定軌道。
-
-| 計畫 | 紀錄已能證實的成果 |
-|---|---|
-| 美國業者 | SpaceX 在 2026 年 6 月的公開說明書記載，2025 年以飛過的助推器執行了 159 次發射。2026 年 8 月 25 日，一枚獵鷹火箭第一節第 37 次飛行，該次發射把 29 顆 Starlink 衛星送至低地球軌道。藍色起源的 NG-2 在 2025 年 11 月交付 NASA 的 ESCAPADE 衛星後回收第一節。該節於 2026 年 4 月參加 NG-3 再次飛行，但據酬載業主說明，上面級把「藍鳥 7 號」送入過低的軌道，無法持續運作。助推器可以複飛成功，同一次任務的酬載交付仍然失敗。[SpaceX 公開說明書](https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20%28Approved%20by%20Bafin%29%20-%20June%205%2C%202026.pdf) · [獵鷹飛行紀錄](https://www.spacex.com/launches/sl-10-49) · [藍色起源 NG-2](https://www.blueorigin.com/news/new-glenn-launches-nasa-escapade-lands-fully-reusable-booster) · [藍色起源 NG-3 任務實況](https://www.blueorigin.com/missions/ng-3) · [AST SpaceMobile 四月申報](https://www.sec.gov/Archives/edgar/data/1780312/000149315226018012/ex99-1.htm) |
-| 中國業者 | 中國航天科技集團公布，2026 年 7 月 10 日長征十號乙首飛將衛星送入軌道，第一節在海上回收。藍箭航天則在 8 月 19 日以朱雀三號遙二交付入軌酬載，第一節在陸地著陸。11 月 20 日已有九具回收引擎經過檢修與地面驗收試車的紀錄。要確認能以商業頻率複飛，仍須在後續每次交付辨識真正飛過的火箭節體。[航天科技集團飛行紀錄](https://www.spacechina.com/n25/n2014789/n2014804/c4646845/content.html) · [藍箭航天飛行紀錄](https://www.landspace.com/news-detail.html?itemid=76) · [十一月實地採訪引擎團隊](https://tv.cctv.com/2026/11/20/VIDERvRFVySq9qlHaKReCem1261120.shtml) |
-| 歐洲業者 | Eutelsat 在 2026 年 1 月與 MaiaSpace 簽訂多次發射協議。歐洲太空總署的 Prometheus 計畫於 10 月 29 日在 P5 測試臺完成引擎點火。前者證實有客戶，後者證實工程進度。實際發射與回收仍須依飛行紀錄判斷。[客戶合約](https://www.eutelsat.com/media-press/media-centre/news/eutelsat-signs-launch-agreement-maiaspace-future-leo-satellite) · [歐洲太空總署試車報告](https://www.esa.int/media/about-us/directorates/space-transportation/space-transportation-strategy/first-prometheus-hot-fire-at-p5) |
-
-2026 年 11 月 14 日，SpaceX 也成功以發射塔接回星艦上面級。同次飛行的第一節改在海上濺落。這次回收證實的是另一個節體的進展，營運者與獵鷹火箭相同。[SpaceX 第十五次飛行實況](https://www.spacex.com/launches/starship-flight-15) · [上面級回收](https://x.com/SpaceX/status/2121715216597827756) · [第一節改降海面](https://x.com/SpaceX/status/2121376372576915909)
-
-2026 年 5 月 28 日 New Glenn 地面點火測試出事，Blue Origin 公布發射台重建計畫。11 月 10 日公司回報改良的閥門通過驗證。修復進度支持恢復飛行的可能性，但同一座發射台的停用會一起延後多班酬載交付。中國兩家計畫已回收第一節，仍須跨過用舊節級成功入軌並在同一曆年重複六次的門檻。這些共同瓶頸使我們把 2031 年有兩家達標的機率下調十個百分點。[節體與發射臺的可用狀態](../wiki-tw/tech/orbital-launch-stage-reuse.md) · [Blue Origin 發射台重建](https://www.blueorigin.com/news/new-glenn-return-to-flight) · [11 月測試紀錄](https://www.blueorigin.com/news/gs1-3-hotfire-updates)
-
-## 可觀察的里程碑
-
-一次發射須將酬載送入預定軌道或約定的轉移軌跡，且火箭使用曾參加入軌發射任務並回收的主體第一節。更換引擎後仍可算作同一節體。僅重用單具引擎、側掛助推器、整流罩或太空艙，以及地面試車與次軌道跳躍，皆不足以證明主體第一節複飛。每次發射計一趟，無論搭載多少酬載。全球有公開紀錄的公部門、商業客戶及業者自有酬載皆可計入。
-
-業者須能決定發射任務排程及回收節體能否再次飛行。同一發射組織控制下的各種火箭、持照單位及子公司合併計算。同一國家內的機隊若上述決策權確實獨立，可分別計入。外部客戶可能受資格限制，或酬載介面不相容，仍無法使用兩家火箭。依業者飛行歷程、主管機關或客戶驗收紀錄、控制權揭露判定。若紀錄不全且可能改變結果，分岔保留 `unresolved`。
-
-**2031 年、2036 年**各計算該曆年內完成至少六趟合格航班的業者數。第一項門檻為兩家，第二項為三家。**2050 與 2051 年**則須有相同的至少三家業者，每家在這兩年都各完成至少十二趟。兩年合計至少 72 趟交付。航班間隔可以不均勻，也可由多枚節體分擔。
-
 ## 樹狀總覽
 
 2031 年至少兩家達標的主觀估計為 **70%**。對早期達標與延遲加權，2036 年至少三家達標為 70% × 70% ＋ 30% × 30% ＝ **58%**。若 2036 年結果相同，2051 年採用相同條件機率。兩年連續達標的機率為 58% × 80% ＋ 42% × 55% ＝ **69.5%**。
@@ -58,6 +36,28 @@ lifecycle: "active"
         ├── 2051 · 至少三家業者連續兩年每年各完成十二趟複飛交付: sustained-fewer-late (55% | 路徑 11.55%) [pending] *
         └── 2051 · 達到兩年班次門檻者少於三家: below-cadence-fewer-late (45% | 路徑 9.45%) [pending] *
 ```
+
+## 至 2026 年 11 月的飛行紀錄
+
+比對[飛過的節體與酬載交付紀錄](../wiki-tw/tech/orbital-launch-stage-reuse.md)，可區分單次回收、節體複飛，以及送達約定軌道。
+
+| 計畫 | 紀錄已能證實的成果 |
+|---|---|
+| 美國業者 | SpaceX 在 2026 年 6 月的公開說明書記載，2025 年以飛過的助推器執行了 159 次發射。2026 年 8 月 25 日，一枚獵鷹火箭第一節第 37 次飛行，該次發射把 29 顆 Starlink 衛星送至低地球軌道。藍色起源的 NG-2 在 2025 年 11 月交付 NASA 的 ESCAPADE 衛星後回收第一節。該節於 2026 年 4 月參加 NG-3 再次飛行，但據酬載業主說明，上面級把「藍鳥 7 號」送入過低的軌道，無法持續運作。助推器可以複飛成功，同一次任務的酬載交付仍然失敗。[SpaceX 公開說明書](https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20%28Approved%20by%20Bafin%29%20-%20June%205%2C%202026.pdf) · [獵鷹飛行紀錄](https://www.spacex.com/launches/sl-10-49) · [藍色起源 NG-2](https://www.blueorigin.com/news/new-glenn-launches-nasa-escapade-lands-fully-reusable-booster) · [藍色起源 NG-3 任務實況](https://www.blueorigin.com/missions/ng-3) · [AST SpaceMobile 四月申報](https://www.sec.gov/Archives/edgar/data/1780312/000149315226018012/ex99-1.htm) |
+| 中國業者 | 中國航天科技集團公布，2026 年 7 月 10 日長征十號乙首飛將衛星送入軌道，第一節在海上回收。藍箭航天則在 8 月 19 日以朱雀三號遙二交付入軌酬載，第一節在陸地著陸。11 月 20 日已有九具回收引擎經過檢修與地面驗收試車的紀錄。要確認能以商業頻率複飛，仍須在後續每次交付辨識真正飛過的火箭節體。[航天科技集團飛行紀錄](https://www.spacechina.com/n25/n2014789/n2014804/c4646845/content.html) · [藍箭航天飛行紀錄](https://www.landspace.com/news-detail.html?itemid=76) · [十一月實地採訪引擎團隊](https://tv.cctv.com/2026/11/20/VIDERvRFVySq9qlHaKReCem1261120.shtml) |
+| 歐洲業者 | Eutelsat 在 2026 年 1 月與 MaiaSpace 簽訂多次發射協議。歐洲太空總署的 Prometheus 計畫於 10 月 29 日在 P5 測試臺完成引擎點火。前者證實有客戶，後者證實工程進度。實際發射與回收仍須依飛行紀錄判斷。[客戶合約](https://www.eutelsat.com/media-press/media-centre/news/eutelsat-signs-launch-agreement-maiaspace-future-leo-satellite) · [歐洲太空總署試車報告](https://www.esa.int/media/about-us/directorates/space-transportation/space-transportation-strategy/first-prometheus-hot-fire-at-p5) |
+
+2026 年 11 月 14 日，SpaceX 也成功以發射塔接回星艦上面級。同次飛行的第一節改在海上濺落。這次回收證實的是另一個節體的進展，營運者與獵鷹火箭相同。[SpaceX 第十五次飛行實況](https://www.spacex.com/launches/starship-flight-15) · [上面級回收](https://x.com/SpaceX/status/2121715216597827756) · [第一節改降海面](https://x.com/SpaceX/status/2121376372576915909)
+
+2026 年 5 月 28 日 New Glenn 地面點火測試出事，Blue Origin 公布發射台重建計畫。11 月 10 日公司回報改良的閥門通過驗證。修復進度支持恢復飛行的可能性，但同一座發射台的停用會一起延後多班酬載交付。中國兩家計畫已回收第一節，仍須跨過用舊節級成功入軌並在同一曆年重複六次的門檻。這些共同瓶頸使我們把 2031 年有兩家達標的機率下調十個百分點。[節體與發射臺的可用狀態](../wiki-tw/tech/orbital-launch-stage-reuse.md) · [Blue Origin 發射台重建](https://www.blueorigin.com/news/new-glenn-return-to-flight) · [11 月測試紀錄](https://www.blueorigin.com/news/gs1-3-hotfire-updates)
+
+## 可觀察的里程碑
+
+一次發射須將酬載送入預定軌道或約定的轉移軌跡，且火箭使用曾參加入軌發射任務並回收的主體第一節。更換引擎後仍可算作同一節體。僅重用單具引擎、側掛助推器、整流罩或太空艙，以及地面試車與次軌道跳躍，皆不足以證明主體第一節複飛。每次發射計一趟，無論搭載多少酬載。全球有公開紀錄的公部門、商業客戶及業者自有酬載皆可計入。
+
+業者須能決定發射任務排程及回收節體能否再次飛行。同一發射組織控制下的各種火箭、持照單位及子公司合併計算。同一國家內的機隊若上述決策權確實獨立，可分別計入。外部客戶可能受資格限制，或酬載介面不相容，仍無法使用兩家火箭。依業者飛行歷程、主管機關或客戶驗收紀錄、控制權揭露判定。若紀錄不全且可能改變結果，分岔保留 `unresolved`。
+
+**2031 年、2036 年**各計算該曆年內完成至少六趟合格航班的業者數。第一項門檻為兩家，第二項為三家。**2050 與 2051 年**則須有相同的至少三家業者，每家在這兩年都各完成至少十二趟。兩年合計至少 72 趟交付。航班間隔可以不均勻，也可由多枚節體分擔。
 
 ## 短期預測
 

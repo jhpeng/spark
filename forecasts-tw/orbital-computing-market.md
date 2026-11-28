@@ -13,6 +13,28 @@ lifecycle: "active"
 
 [短期（5 年內，逐年）](#短期預測) · [中期（25 年內，每 5 年）](#中期預測)
 
+## 樹狀總覽
+
+全樹合計，2041 年的機率為 80% × 55% + 20% × 40% = **52%**。2051 年為 52% × 20% + 48% × 5% = **12.8%**。早期觀測產品的續單能讓業者較早練習營運。到了 2041 年，有沒有民間運算客戶直接左右最後一段的估值。小數點只用來核對各條路徑的加權。
+
+```text
+2026 基準 (index)
+├── 2031 · 觀測產品買方續購: observation-renewal (80% | 路徑 80%) [pending]
+│   ├── 2041 · 民間買方連續三個月付費處理地面工作: private-jobs-after-renewal (55% | 路徑 44%) [pending]
+│   │   ├── 2051 · 付費地面工作連續兩年平均各達 1 MW: megawatt-after-both-sales (20% | 路徑 8.8%) [pending] *
+│   │   └── 2051 · 付費地面工作未達連續兩年的門檻: below-megawatt-after-both-sales (80% | 路徑 35.2%) [pending] *
+│   └── 2041 · 尚無連續三個月付費的合格買方: no-private-jobs-after-renewal (45% | 路徑 36%) [pending]
+│       ├── 2051 · 付費地面工作連續兩年平均各達 1 MW: megawatt-after-observation-only (5% | 路徑 1.8%) [pending] *
+│       └── 2051 · 付費地面工作未達連續兩年的門檻: below-megawatt-after-observation-only (95% | 路徑 34.2%) [pending] *
+└── 2031 · 尚無合格的觀測產品續購: no-observation-renewal (20% | 路徑 20%) [pending]
+    ├── 2041 · 民間買方連續三個月付費處理地面工作: private-jobs-without-renewal (40% | 路徑 8%) [pending]
+    │   ├── 2051 · 付費地面工作連續兩年平均各達 1 MW: megawatt-after-private-only (20% | 路徑 1.6%) [pending] *
+    │   └── 2051 · 付費地面工作未達連續兩年的門檻: below-megawatt-after-private-only (80% | 路徑 6.4%) [pending] *
+    └── 2041 · 尚無連續三個月付費的合格買方: no-private-jobs-without-renewal (60% | 路徑 12%) [pending]
+        ├── 2051 · 付費地面工作連續兩年平均各達 1 MW: megawatt-after-delays (5% | 路徑 0.6%) [pending] *
+        └── 2051 · 付費地面工作未達連續兩年的門檻: below-megawatt-after-delays (95% | 路徑 11.4%) [pending] *
+```
+
 ## 可觀察的里程碑
 
 | 期限 | 地球軌道內均適用的判定標準 |
@@ -42,28 +64,6 @@ Google 的 2025 年研究假設每公斤發射價為 200 美元。以一款壽�
 2031 年只需一位民用觀測產品買主續購，且已有在地快速判讀能節省下傳容量的實證。2041 年也只需一位自費客戶，不設最低工作量，故保留兩層估計。2051 年則要求連續兩年交付足量工作，每年都達 8.76 GWh。依 2041 年前有無合格雲端買主，把該層條件機率分別降至 20% 或 5%。影像服務續購後，業者也可能靠政府購買火警與災害判讀服務維生，星上運算繼續發展，地面工作卻仍由地面資料中心承接。
 
 各分支符合既有 2026 年時間軸與共同物理定律。廉價運輸、地面用電受限、政府承擔初期成本都是可選條件。各分支均可在未採購月球材料、未使用載人太空站的情況下成立。[物理定律](../canon/laws-tw.md) · [時間軸](../canon/timeline-tw.md) · [工業需求](../wiki-tw/concepts/ai-driven-industrial-demand.md)
-
-## 樹狀總覽
-
-全樹合計，2041 年的機率為 80% × 55% + 20% × 40% = **52%**。2051 年為 52% × 20% + 48% × 5% = **12.8%**。早期觀測產品的續單能讓業者較早練習營運。到了 2041 年，有沒有民間運算客戶直接左右最後一段的估值。小數點只用來核對各條路徑的加權。
-
-```text
-2026 基準 (index)
-├── 2031 · 觀測產品買方續購: observation-renewal (80% | 路徑 80%) [pending]
-│   ├── 2041 · 民間買方連續三個月付費處理地面工作: private-jobs-after-renewal (55% | 路徑 44%) [pending]
-│   │   ├── 2051 · 付費地面工作連續兩年平均各達 1 MW: megawatt-after-both-sales (20% | 路徑 8.8%) [pending] *
-│   │   └── 2051 · 付費地面工作未達連續兩年的門檻: below-megawatt-after-both-sales (80% | 路徑 35.2%) [pending] *
-│   └── 2041 · 尚無連續三個月付費的合格買方: no-private-jobs-after-renewal (45% | 路徑 36%) [pending]
-│       ├── 2051 · 付費地面工作連續兩年平均各達 1 MW: megawatt-after-observation-only (5% | 路徑 1.8%) [pending] *
-│       └── 2051 · 付費地面工作未達連續兩年的門檻: below-megawatt-after-observation-only (95% | 路徑 34.2%) [pending] *
-└── 2031 · 尚無合格的觀測產品續購: no-observation-renewal (20% | 路徑 20%) [pending]
-    ├── 2041 · 民間買方連續三個月付費處理地面工作: private-jobs-without-renewal (40% | 路徑 8%) [pending]
-    │   ├── 2051 · 付費地面工作連續兩年平均各達 1 MW: megawatt-after-private-only (20% | 路徑 1.6%) [pending] *
-    │   └── 2051 · 付費地面工作未達連續兩年的門檻: below-megawatt-after-private-only (80% | 路徑 6.4%) [pending] *
-    └── 2041 · 尚無連續三個月付費的合格買方: no-private-jobs-without-renewal (60% | 路徑 12%) [pending]
-        ├── 2051 · 付費地面工作連續兩年平均各達 1 MW: megawatt-after-delays (5% | 路徑 0.6%) [pending] *
-        └── 2051 · 付費地面工作未達連續兩年的門檻: below-megawatt-after-delays (95% | 路徑 11.4%) [pending] *
-```
 
 ## 短期預測
 
