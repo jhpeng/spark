@@ -2,6 +2,16 @@
 
 const STORAGE_KEY = "spark-theme";
 
+function localizeLastModified() {
+  const time = document.querySelector(".sp-last-modified time");
+  if (!time) return;
+  time.textContent = new Date(time.dateTime).toLocaleString(document.documentElement.lang, {
+    year: "numeric", month: "2-digit", day: "2-digit",
+    hour: "2-digit", minute: "2-digit", second: "2-digit",
+    hourCycle: "h23", timeZoneName: "shortOffset"
+  });
+}
+
 function applyTheme(theme) {
   document.documentElement.setAttribute("data-theme", theme);
   const meta = document.querySelector('meta[name="color-scheme"]');
@@ -83,6 +93,7 @@ async function navigateSmooth(url, pushHistory = true) {
 
     document.title = doc.title;
     document.documentElement.lang = doc.documentElement.lang || "en";
+    localizeLastModified();
     ["data-archetype", "data-lang", "data-root"].forEach((attr) => {
       const val = doc.body.getAttribute(attr);
       if (val !== null) document.body.setAttribute(attr, val);
@@ -118,6 +129,7 @@ async function navigateSmooth(url, pushHistory = true) {
 }
 
 (function initApp() {
+  localizeLastModified();
   try {
     const saved = localStorage.getItem(STORAGE_KEY);
     if (saved === "light" || saved === "dark") {

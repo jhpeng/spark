@@ -912,7 +912,7 @@ def find_counterpart_src(src_rel: str) -> str | None:
     return None
 
 
-def page_modification_dates() -> dict[str, str]:
+def page_modification_times() -> dict[str, str]:
     """Map output pages to the last change to their content on the published branch."""
     try:
         shallow = subprocess.check_output(
@@ -923,26 +923,26 @@ def page_modification_dates() -> dict[str, str]:
         show_root = "false" if shallow == "true" else "true"
         history = subprocess.check_output(
             ["git", "-c", f"log.showRoot={show_root}", "log", "--first-parent", "--no-renames",
-             "--format=@%cs", "--name-only", "--", *CONTENT_ROOTS, *ROOT_DOCS],
+             "--format=@%cI", "--name-only", "--", *CONTENT_ROOTS, *ROOT_DOCS],
             cwd=REPO_ROOT, stderr=subprocess.DEVNULL, encoding="utf-8",
         )
     except (FileNotFoundError, subprocess.CalledProcessError):
         return {}
 
-    dates: dict[str, str] = {}
+    timestamps: dict[str, str] = {}
     for line in history.splitlines():
         if line.startswith("@"):
-            commit_date = line[1:]
+            commit_time = line[1:]
         elif line.endswith(".md") and not line.endswith("/AGENTS.md"):
             # Newest commit first. Removed sources also change the aggregate pages.
-            dates.setdefault(line[:-3] + ".html", commit_date)
+            timestamps.setdefault(line[:-3] + ".html", commit_time)
             lang, _, section, _ = classify_source(line)
             prefix = "zh-tw/" if lang == "zh-tw" else ""
             if section in ("wiki", "forecasts", "canon"):
-                dates.setdefault(prefix + "index.html", commit_date)
+                timestamps.setdefault(prefix + "index.html", commit_time)
             if section != "sessions":
-                dates.setdefault(prefix + "graph.html", commit_date)
-    return dates
+                timestamps.setdefault(prefix + "graph.html", commit_time)
+    return timestamps
 
 
 def discover_docs(i18n_map: dict[str, dict[str, Any]]) -> list[DocPage]:
@@ -1013,11 +1013,11 @@ def render_template(name: str, context: dict[str, str]) -> str:
     return tpl
 
 
-def render_last_modified(date: str | None, i18n: dict[str, Any]) -> str:
-    if date:
-        value = f'<time class="sp-mono" datetime="{date}">{date}</time>'
+def render_last_modified(timestamp: str | None, i18n: dict[str, Any]) -> str:
+    if timestamp:
+        value = f'<time class="sp-mono" datetime="{timestamp}">{timestamp.replace("T", " ")}</time>'
     else:
-        value = html.escape(i18n["meta"]["date_unavailable"])
+        value = html.escape(i18n["meta"]["time_unavailable"])
     return f'<p class="sp-last-modified">{html.escape(i18n["meta"]["last_modified"])} {value}</p>'
 
 
@@ -1180,7 +1180,7 @@ def build() -> None:
         shutil.copytree(REPO_ROOT / "assets", DIST_DIR / "assets")
 
     docs = discover_docs(i18n_map)
-    modified_dates = page_modification_dates()
+    modified_times = page_modification_times()
     src_map = {d.src_rel: d for d in docs}
     src_to_out = {d.src_rel: d.out_rel for d in docs}
 
@@ -1232,7 +1232,7 @@ def build() -> None:
         extra_scripts = ""
         heading = {
             "page_title": html.escape(d.title),
-            "last_modified_html": render_last_modified(modified_dates.get(d.out_rel), i18n),
+            "last_modified_html": render_last_modified(modified_times.get(d.out_rel), i18n),
         }
 
         if d.archetype == "wiki-entry":
@@ -1400,7 +1400,7 @@ def build() -> None:
         home_shell = render_template("home.html", {
             "home_eyebrow": html.escape(i18n["site"]["name"] + " · " + i18n["nav"]["home"]),
             "hero_headline": html.escape(i18n["site"]["hero_headline"]),
-            "last_modified_html": render_last_modified(modified_dates.get(out_rel), i18n),
+            "last_modified_html": render_last_modified(modified_times.get(out_rel), i18n),
             "site_tagline": html.escape(i18n["site"]["tagline"]),
             "hero_actions_html": hero_actions_html,
             "stats_metrics_html": stats_metrics_html,
@@ -1512,7 +1512,7 @@ def build() -> None:
             "nav_html": build_sidebar_html(docs, lang, out_rel, i18n),
             "log_eyebrow": html.escape(f'{i18n["site"]["name"]} · {i18n["nav"]["knowledge_graph"]}'),
             "page_title": html.escape(i18n["graph"]["title"]),
-            "last_modified_html": render_last_modified(modified_dates.get(out_rel), i18n),
+            "last_modified_html": render_last_modified(modified_times.get(out_rel), i18n),
             "notice_html": "",
             "filter_bar_html": "",
             "content_html": kg_body,

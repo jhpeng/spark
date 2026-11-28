@@ -43,7 +43,7 @@
     "evidence_cutoff": "Evidence Cutoff",
     "updated": "Forecast updated",
     "last_modified": "Last modified",
-    "date_unavailable": "Date unavailable",
+    "time_unavailable": "Time unavailable",
     "lifecycle": "Lifecycle",
     "depends_on": "Depends On",
     "backlinks": "Referenced By",

@@ -19,7 +19,7 @@ Every generated HTML page in `dist/` must use one of these six templates under `
 | `story` | `stories/*.md`, `stories-tw/*.md` | Distraction-minimized narrative reading column paired with a collapsible "Worldbuilding Basis" panel listing `uses` dependencies, branch scope, and canon/draft status of referenced entries. |
 | `index-log` | `open-questions*.md`, `sessions/*.md`, Knowledge Graph page | Filterable registry or archival log view: filter controls (by branch, category, or date) + structured table/list view. English-only `sessions/` pages display an explicit language notice when viewed from the `zh-tw` UI. |
 
-Every archetype displays a localized last-modified line below its main heading, with the date in an HTML `time` element. Document pages use the Git commit date of their Markdown source. Home and graph pages use the most recent content change in the sections they include for that language, including additions and removals. If the build has no recorded date, it displays a localized “unavailable” value.
+Every archetype displays the last modification time below its main heading. The HTML `time` element carries the Git commit timestamp with seconds and its original UTC offset. On page load and navigation, the browser displays it in the reader’s time zone with the local offset, formatted in the page language. Document pages use the last commit affecting their Markdown source. Home and graph pages use the most recent content change in the sections they include for that language, including additions and removals. If the build has no recorded time, it displays a localized “unavailable” value.
 
 ---
 
