@@ -1,0 +1,159 @@
+---
+title: "Who buys orbital computing through 2051?"
+id: "orbital-computing-market"
+period: "2027-01-01/2051-12-31"
+evidence_cutoff: "2026-11-28"
+updated: "2026-11-28"
+lifecycle: "active"
+---
+
+# Who buys orbital computing through 2051?
+
+A fire agency can pay to receive a hotspot alert sooner when the satellite processes its own image. A cloud customer uploading a job from Earth has a different reason to choose an orbital computer. We estimate an **80%** chance of a repeat purchase of a product processed near its sensor by 2031, **52%** for three months of paid processing of Earth-originating jobs by 2041, and **about 23%** for one provider to average a megawatt on such jobs in each of 2050 and 2051. These are our judgments in response to the user's 25-year question. [Common baseline](./index.md) · [Orbital data centers](../wiki/tech/orbital-data-centers.md)
+
+## Observable milestones
+
+| Deadline | What counts anywhere in Earth orbit |
+|---|---|
+| End of 2031 | After accepting a paid civil Earth-observation product whose onboard analysis changed the delivered content (for example a hotspot alert or a radar image formed in orbit), the same independent end buyer places or exercises a follow-on order for that product and receives and pays for another delivery under it. The follow-on order and delivery must fall in 2027–2031. A government agency can buy. Routine telemetry, packet compression alone and instalments under the original commitment do not qualify. |
+| End of 2041 | In three consecutive calendar months during 2027–2041, one independent private end buyer pays for and receives a result each month from orbital computing on a job whose principal input data originated on Earth. A ground prompt or synthetic batch job qualifies. Relaying traffic, storing a file, operating a satellite or sending an orbital image through a ground station and back does not. Use the same job and buyer definitions for 2051. |
+| End of 2051 | One provider, aggregating its spacecraft, averages at least **1 MW** of IT electrical load attributable to the qualifying paid jobs in **each of 2050 and 2051**. Divide the metered energy attributable to delivered paid jobs by all hours of the year. More than one independent private end buyer may contribute. Exclude idle power, spacecraft services, nameplate power, affiliate transfers and orders paid out of government grants. Capital subsidies are possible. |
+
+For both private-buyer tests, trace the payment to a nongovernment end user outside the provider's corporate group spending its own funds. Resolve from customer acceptance, flight and billing records, and for the last test metering or equivalent audited evidence. Insufficient evidence leaves the fork `unresolved`. The last test measures sustained scale and customer use. Sales at a subsidized price can qualify even if the operator loses money.
+
+## What has flown, and what customers bought
+
+- Japan's August 2024 assessment reports that forming and compressing radar images aboard two QPS satellites reduced downlink data volume to about one-thousandth in that demonstration. This measures a communications saving for a specific product. Its value depends on link congestion and the buyer's need for the raw data. [JAXA FY2023 evaluation, printed p. 105](https://www.jaxa.jp/about/finance/pdf/2023dokuhouhyoukakekka.pdf#page=106)
+- A purchaser for rapid wildfire monitoring can already be identified. Greece used EU recovery funds for its national programme. ESA reported first imagery from its four-satellite fire system in July 2026. Separately, supplier OroraTech documents a closed beta that uses onboard processing on eight of its own satellites to deliver fire detections. The Greek procurement identifies a public budget. The beta describes a processing method. Neither record discloses a renewal price for individual alerts. [ESA mission report](https://www.esa.int/Applications/Observing_the_Earth/Hellenic_Fire_System_achieves_first_light) · [OroraTech product documentation](https://help.ororatech.com/nrt-data-beta-info)
+- Google reported a model response from its prototype in October 2026. Crusoe's October 2025 agreement with Starcloud set a target to offer capacity to cloud users. The FCC conditionally approved parts of SpaceX's Starmind application on 25 November 2026. These records document a completed computation, a route to customers and a regulatory decision, respectively. Buyer acceptance and the cost of each useful paid job require separate evidence. [Google flight result](https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response/) · [Crusoe agreement](https://www.crusoe.ai/resources/newsroom/crusoe-to-become-first-cloud-operator-in-space-through-partnership-with-starcloud) · [FCC order](https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltf4cdf2af47159e12/6b071c5f5506bb38bca5b0ec/FCC_report_and_order_on_SpaceX_Starmind_AI_constellation_11-25-2026.pdf)
+
+## Validation
+
+One megawatt of IT operating all year uses **8.76 GWh** in either scoring year. With 1,361 W/m² of incident light, hypothetical 30% efficient arrays facing the Sun continuously need 1,000,000 / (1,361 × 0.30) ≈ **2,450 m²** before losses. If 1 MW becomes heat, a 350 K radiator of emissivity 0.9 facing cold space requires 1,000,000 / (0.9 × 5.6704 × 10⁻⁸ × 350⁴) ≈ **1,310 m² of emitting surface**. At 300 K it needs about **2,420 m²**. Sharing the load across many satellites divides the area among them. Eclipses, heat from Earth, auxiliary loads, failure reserves and replacement equipment add requirements. [NASA solar irradiance](https://data.giss.nasa.gov/modelforce/solar.irradiance/) · [NIST radiation constant](https://physics.nist.gov/cuu/pdf/wallet_2022.pdf) · [Thermal assumptions](../wiki/tech/orbital-data-centers.md)
+
+Google's 2025 study modeled a launch price of $200/kg. In one five-year spacecraft example this gave about $810 per kW of launched capacity per year, within the study's $570–3,000 per kW-year terrestrial electricity range. The two sides measure launch expenditure and terrestrial electricity respectively. To price a completed job, also count hardware, links, spacecraft operations, financing, failed jobs and fleet replacement, then divide by paid output. [Google system study, section 4.4 and table 1](https://services.google.com/fh/files/misc/suncatcher_paper.pdf)
+
+The existing 2026 timeline and shared physical laws permit all branches. Cheaper freight, restrictions on ground power and state underwriting are optional conditions. None requires lunar materials or a crewed station. [Physical laws](../canon/laws.md) · [Timeline](../canon/timeline.md) · [Industrial demand](../wiki/concepts/ai-driven-industrial-demand.md)
+
+## Tree overview
+
+Across histories, the 2041 probability is 80% × 55% + 20% × 40% = **52%**. For 2051 the sum is 52% × 35% + 48% × 10% = **23%**. We treat observation renewals as an early source of operating experience. By 2041 we use private computing sales as the predictor for the last stage. Decimals below preserve the weighting arithmetic.
+
+```text
+2026 baseline (index)
+├── 2031 · An observation buyer renews: observation-renewal (80% | path 80%) [pending]
+│   ├── 2041 · Private buyer pays for three months of Earth-origin jobs: private-jobs-after-renewal (55% | path 44%) [pending]
+│   │   ├── 2051 · Paid Earth-origin jobs average 1 MW in both years: megawatt-after-both-sales (35% | path 15.4%) [pending] *
+│   │   └── 2051 · Paid Earth-origin jobs fall below the two-year threshold: below-megawatt-after-both-sales (65% | path 28.6%) [pending] *
+│   └── 2041 · No qualifying three-month buyer: no-private-jobs-after-renewal (45% | path 36%) [pending]
+│       ├── 2051 · Paid Earth-origin jobs average 1 MW in both years: megawatt-after-observation-only (10% | path 3.6%) [pending] *
+│       └── 2051 · Paid Earth-origin jobs fall below the two-year threshold: below-megawatt-after-observation-only (90% | path 32.4%) [pending] *
+└── 2031 · No qualifying observation renewal: no-observation-renewal (20% | path 20%) [pending]
+    ├── 2041 · Private buyer pays for three months of Earth-origin jobs: private-jobs-without-renewal (40% | path 8%) [pending]
+    │   ├── 2051 · Paid Earth-origin jobs average 1 MW in both years: megawatt-after-private-only (35% | path 2.8%) [pending] *
+    │   └── 2051 · Paid Earth-origin jobs fall below the two-year threshold: below-megawatt-after-private-only (65% | path 5.2%) [pending] *
+    └── 2041 · No qualifying three-month buyer: no-private-jobs-without-renewal (60% | path 12%) [pending]
+        ├── 2051 · Paid Earth-origin jobs average 1 MW in both years: megawatt-after-delays (10% | path 1.2%) [pending] *
+        └── 2051 · Paid Earth-origin jobs fall below the two-year threshold: below-megawatt-after-delays (90% | path 10.8%) [pending] *
+```
+
+## Forks
+
+### 2031 — Follow-on orders for processed observations
+
+- **Inherited path**: `index`
+- **Question**: Will an independent buyer renew its purchase of an observation product processed in orbit?
+- **Deadline**: `2031-12-31` · **Evidence cutoff**: `2026-11-28`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `observation-renewal` | An observation buyer renews | 80% | 80% | `medium` | `pending` | `active` |
+| `no-observation-renewal` | No qualifying observation renewal | 20% | 20% | `medium` | `pending` | `active` |
+
+The public fire programme and the flown radar processor make a repeat order plausible within five years. False alerts, raw-data requirements or agencies bringing analysis in-house could instead keep follow-on money on the ground. Check the next order against the product actually accepted.
+
+### 2041 — Ground customers after an observation renewal
+
+- **Inherited path**: `observation-renewal`
+- **Question**: Will a private buyer purchase three months of orbital processing for Earth-origin work?
+- **Deadline**: `2041-12-31` · **Evidence cutoff**: `2026-11-28`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `private-jobs-after-renewal` | Private buyer pays for three months of Earth-origin jobs | 55% | 44% | `low` | `pending` | `active` |
+| `no-private-jobs-after-renewal` | No qualifying three-month buyer | 45% | 36% | `low` | `pending` | `active` |
+
+A renewal could finance shared communications and operations staff. Earth-origin jobs get no saving from processing next to the sensor, so the odds are only slightly above even. A buyer with compact inputs and a long batch job could try the service while terrestrial capacity is constrained. Check where inputs originate and who pays after trial credits run out.
+
+### 2041 — Ground customers without an observation renewal
+
+- **Inherited path**: `no-observation-renewal`
+- **Question**: Will a private buyer purchase three months of orbital processing for Earth-origin work?
+- **Deadline**: `2041-12-31` · **Evidence cutoff**: `2026-11-28`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `private-jobs-without-renewal` | Private buyer pays for three months of Earth-origin jobs | 40% | 8% | `low` | `pending` | `active` |
+| `no-private-jobs-without-renewal` | No qualifying three-month buyer | 60% | 12% | `low` | `pending` | `active` |
+
+A cloud operator can run a separate trial even if no observation buyer renews. Missing an early customer removes one source of operating experience and funding. A developer can still finance a demonstration that attracts no paying end buyer. Check three months of completed work and payment.
+
+### 2051 — Scale after both types of sales
+
+- **Inherited path**: `private-jobs-after-renewal`
+- **Question**: Will one provider average 1 MW on qualifying paid jobs in each of 2050 and 2051?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `megawatt-after-both-sales` | Paid Earth-origin jobs average 1 MW in both years | 35% | 15.4% | `very-low` | `pending` | `active` |
+| `below-megawatt-after-both-sales` | Paid Earth-origin jobs fall below the two-year threshold | 65% | 28.6% | `very-low` | `pending` | `active` |
+
+With both markets already paying, repeat workloads could support standardised replacement flights. One early cloud customer can also leave once local capacity catches up. Look for replacement orders financed against renewed private usage.
+
+### 2051 — Scale after an observation renewal without three months of cloud sales
+
+- **Inherited path**: `no-private-jobs-after-renewal`
+- **Question**: Will one provider average 1 MW on qualifying paid jobs in each of 2050 and 2051?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `megawatt-after-observation-only` | Paid Earth-origin jobs average 1 MW in both years | 10% | 3.6% | `very-low` | `pending` | `active` |
+| `below-megawatt-after-observation-only` | Paid Earth-origin jobs fall below the two-year threshold | 90% | 32.4% | `very-low` | `pending` | `active` |
+
+A large customer's late commitment could fund an integrated constellation. Success would require selling repeated jobs and deploying enough capacity within the remaining decade. Otherwise a healthy satellite-imagery business can coexist with little ground-origin computing. Watch for private take-up as new capacity is launched.
+
+### 2051 — Scale after cloud sales without an observation renewal
+
+- **Inherited path**: `private-jobs-without-renewal`
+- **Question**: Will one provider average 1 MW on qualifying paid jobs in each of 2050 and 2051?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `megawatt-after-private-only` | Paid Earth-origin jobs average 1 MW in both years | 35% | 2.8% | `very-low` | `pending` | `active` |
+| `below-megawatt-after-private-only` | Paid Earth-origin jobs fall below the two-year threshold | 65% | 5.2% | `very-low` | `pending` | `active` |
+
+A private buyer established by 2041 gives the same 35% estimate as on the other cloud-sales path. The ability to win and retain such jobs matters more at this point than early imagery sales. Test whether paid utilisation survives the first hardware replacement cycle.
+
+### 2051 — Scale after both early purchases are delayed
+
+- **Inherited path**: `no-private-jobs-without-renewal`
+- **Question**: Will one provider average 1 MW on qualifying paid jobs in each of 2050 and 2051?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `megawatt-after-delays` | Paid Earth-origin jobs average 1 MW in both years | 10% | 1.2% | `very-low` | `pending` | `active` |
+| `below-megawatt-after-delays` | Paid Earth-origin jobs fall below the two-year threshold | 90% | 10.8% | `very-low` | `pending` | `active` |
+
+A cheaper launch service and a buyer with unmet ground demand could still arrive together. The provider has to commission the fleet and retain work through both scoring years. The 10% estimate gives a late entrant the same chance as on the other path lacking a cloud buyer. Watch procurement and metered jobs after the first flight.
+
+## What would change the estimates?
+
+At the 2036 checkpoint, look for buyers accepting invoices after a trial ends, compare time to a usable alert against a ground pipeline, and record missed events. At the 2046 checkpoint, seek paid job logs, service availability, launched kg/kW and the date and cost of replacing the first chips. If a buyer can get the same result sooner or more cheaply on Earth, the market may stay small even as governments keep specialist sensors flying. The unresolved question is the delivered cost at equal accuracy and availability. [Open questions](../open-questions.md) · [Commercial service buyers](./commercial-space-services.md)
+
+## Revision history
+
+- **2026-11-28** Introduced the three milestones and retained late entry after either earlier milestone is missed. [Session record](../sessions/2026-11-28-space-events-to-2051.md)

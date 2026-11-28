@@ -12,11 +12,17 @@ Unresolved evidence, feasibility checks, and decisions within branches. Each que
 
 The lunar-led [forecast tree](./forecasts/lunar-expansion.md) (baseline: [forecasts/index](./forecasts/index.md)) reuses the checks below for public commitments, shared lunar services, local resource production, and permanent residence or independent survival. Assigning a branch probability does not resolve those checks.
 
+## Who commissions the next removal of a legacy orbital object?
+
+- Scope and evidence — `public-cleanup-orders`, `commercial-cleanup-orders` and `cleanup-demonstrations-only`. Japan, ESA and the UK have named public demonstration projects. The UK's first programme targets two old satellites under one purchase.
+- Still needed — Identify a verified target reentry, the date of a binding subsequent order, the ultimate payer and the accepted price. A second target on the first order cannot establish renewal. [Purchasing arrangements](./wiki/society/orbital-debris-removal-procurement.md) · [Removal forecast](./forecasts/orbital-debris-removal.md)
+- Raised: [Space events through 2051](./sessions/2026-11-28-space-events-to-2051.md)
+
 ## Which program records could calibrate lunar milestone probabilities?
 
 - Blocks: [forecasts/index](./forecasts/index.md), [forecasts/lunar-expansion](./forecasts/lunar-expansion.md).
 - Scope: the lunar-led forecast tree; each estimate is conditional on its own ancestral scenario, not a probability for every route to off-Earth expansion.
-- Established so far — The recent awards, delays and changes in government give reasons to revise particular forks. Each observation comes from a named program. A frequency estimate still needs a denominator of comparable attempts. [Medium-term forecast](./forecasts/lunar-industrial-mid-term.md)
+- First audited cohort — All three May 2019 commercial lunar delivery orders missed the proposed 2020–2021 dates. By the end of 2024 one had delivered operating instruments to the Moon, one had failed in flight and one had been cancelled. Expand the sample to later rounds and other buyers, preserving the original award denominator and scoring landing and delivery separately. [Cohort, original dates and NASA audit](./wiki/society/state-funded-space-industry.md)
 - Still needed — Build a cohort of funded programs with similar goals and hardware maturity. Include cancellations, late deliveries and outstanding missions. Score each against its original deadline and threshold, test sensitivity to those choices, and leave outcomes unresolved when records are missing.
 - Raised: [sessions/2026-11-19-initial-forecast-tree](./sessions/2026-11-19-initial-forecast-tree.md)
 
@@ -25,6 +31,7 @@ The lunar-led [forecast tree](./forecasts/lunar-expansion.md) (baseline: [foreca
 - Blocks: [International space exploration](./forecasts/international-space-exploration.md).
 - Scope: the 2047–2051 robotic missions and the crewed Mars outcomes through 2151. Each has a different support requirement.
 - Established so far — ESA reported on 2026-11-19 that its DSA 4 antenna in Western Australia sent commands to Mars Express and the ExoMars Trace Gas Orbiter simultaneously. Where two spacecraft fall within the same beam, one dish can serve both. [ESA demonstration at New Norcia](https://www.esa.int/articles/about-us/directorates/operations/esa-ground-stations/two-birds-with-one-antenna-esa-s-deep-space-antenna-4-uplinks-to-two-deep-space-missions)
+- A prospective payer for a Mars relay is known. NASA selected Blue Origin on 1 September 2026 for a contract with a potential maximum of about $700 million. When assessing independence, check that the relay flew, who reserved service hours, and which link would remain if it failed. ISS maintenance records also identify six brine-filter replacements in one year. A crew dependent on Earth-built spares still needs a tested reserve through a missed supply window. [NASA relay award](https://www.nasa.gov/news-release/nasa-selects-blue-origin-as-mars-telecommunications-network-provider/) · [ISS maintenance record](https://ntrs.nasa.gov/citations/20240005472) · [Crewed-flight forecast](./forecasts/crewed-exploration-to-mars.md)
 - Still needed — For each robotic mission, identify who funds and leads it, its launch vehicle family, its reserved tracking hours and any backup during a scheduling conflict. For crewed Mars flights, look for measured failure and repair rates, stocked spares and consumables sufficient to cover a missed supply opportunity. The 2051 forecast can count two missions that use the same ground station.
 - Raised: [2026-11-28 international space exploration](./sessions/2026-11-28-international-space-exploration.md)
 
@@ -77,6 +84,7 @@ The lunar-led [forecast tree](./forecasts/lunar-expansion.md) (baseline: [foreca
 - Scope: `ai-industrial-expansion`, `climate-adaptation-pressure`, `earth-development-limits`; comparison with `earth-centered-development`.
 - Options: quantify household assistance, care, housing, interactive experiences, and physical projects separately; identify private or public payers, affordability, price response, saturation, sharing, and efficiency gains. Test whether adoption increases total computation or material stocks rather than assuming unlimited demand or that infrastructure purchases are final demand.
 - Identified payers — Starlink subscribers buy connectivity on Earth and Amazon Leo ordered additional launches to deploy satellites. Lunar deliveries and orbital AI each need their own paying end customer. [Commercial services and exploration](./wiki/concepts/commercial-space-exploration.md)
+- A named private end user — Maersk signed for Starlink connectivity on more than 330 owned ships in 2023. Hapag-Lloyd separately reported onboard use in 2025. The individual contracts’ renewal prices and net earnings after fleet replacement remain open. [Maersk order](https://www.maersk.com/news/articles/2023/10/12/maersk-signs-deal-with-starlink-for-its-ocean-fleet) · [Hapag-Lloyd annual report, p. 133](https://www.hapag-lloyd.com/content/dam/website/downloads/ir/HLAG_FY_2025_EN.pdf) · [Connectivity buyers](./forecasts/sovereign-orbital-connectivity.md)
 - Raised: [sessions/2026-11-19-drivers-of-space-expansion](./sessions/2026-11-19-drivers-of-space-expansion.md)
 
 ## What physical automation and manufacturing capabilities can support expansion?
@@ -93,6 +101,7 @@ The lunar-led [forecast tree](./forecasts/lunar-expansion.md) (baseline: [foreca
 - Established so far — ESA's Φ-sat-1 demonstrated onboard cloud filtering. On 2026-11-25 the FCC conditionally granted parts of SpaceX's Starmind application. These establish one flown workload and one regulatory step. [Orbital data centers](./wiki/tech/orbital-data-centers.md)
 - Still needed — For filtering, price the downlink capacity saved and useful images lost. For a larger service, identify the buyer and compare cost per useful result, latency, availability, communication, power, heat rejection, launch, replacement and retirement against terrestrial processing. Count lunar demand only after a customer funds an order naming the product and delivery orbit.
 - New flight evidence — Φsat-2 is delivering processed Earth observations and Google’s single prototype answered an AI query in orbit. Compare the cost per useful ground and orbital result, paid utilisation and renewals. [Orbital tests and thermal budget](./wiki/tech/orbital-data-centers.md)
+- A measured benefit — Radar-image formation and compression aboard two Japanese satellites reduced the downlinked data volume to about one thousandth in that demonstration. A public customer for rapid fire observations is identifiable in Greece. Price the saved downlink and time, rejected useful observations and repeated paid delivery at comparable accuracy. [Satellite measurements and purchasing evidence](./forecasts/orbital-computing-market.md)
 - Raised: [sessions/2026-11-19-drivers-of-space-expansion](./sessions/2026-11-19-drivers-of-space-expansion.md)
 
 ## Which off-Earth supplier can deliver at a competitive cost?
@@ -138,6 +147,7 @@ The lunar-led [forecast tree](./forecasts/lunar-expansion.md) (baseline: [foreca
 - Scope: `lunar-local-supply`, including explicitly adopted `state-funded-expansion` or other customers.
 - For the delayed-services branch, what do funded flight schedules, losses between production and vehicle acceptance, and loading-slot contracts imply about annual sales? Identify which buyers could still fly if the anchor program withdrew. [Lunar expansion forecast](./forecasts/lunar-expansion.md)
 - Established so far — At 2% water by mass and an assumed 80% recovery, 10 tonnes of water per year requires 625 tonnes of feed. At 1% it takes 1,250 tonnes. The 2% figure is a sample-planning upper estimate for specific candidate landing regions. LCROSS measured a different site. A dry-regolith extraction reaction has also been demonstrated on Earth with simulant. [Lunar resource utilization](./wiki/tech/lunar-resource-utilization.md)
+- The PRIME-1 drill on IM-2 could not reach the regolith after its 2025 landing near Mons Mouton. In 2026 the instrument team attributed most water detected by the mass spectrometer to spacecraft outgassing, provisionally. These spectra leave the subsurface grade unknown. [Flight evidence and site limits](./wiki/tech/lunar-resource-utilization.md)
 - Planned measurement — The Japan–India LUPEX rover carries a 1.5 m auger in its design. Its planned water analyses could constrain local concentration and depth once a site is sampled. [JAXA mission and instruments](https://humans-in-space.jaxa.jp/en/biz-lab/tech/lupex/)
 - Still needed — Obtain depth-resolved samples along feasible excavation routes. Measure recovery, uptime, consumables, power and losses to delivery. Compare accepted water or oxygen at a named customer's site against recurring imports. Assess bulk earthworks separately.
 - Raised: [sessions/2026-11-19-lunar-bases-and-cargo](./sessions/2026-11-19-lunar-bases-and-cargo.md)
@@ -186,5 +196,6 @@ The lunar-led [forecast tree](./forecasts/lunar-expansion.md) (baseline: [foreca
 
 - Blocks: [wiki/concepts/earth-development-limits](./wiki/concepts/earth-development-limits.md), [wiki/concepts/space-expansion-motives](./wiki/concepts/space-expansion-motives.md), [wiki/society/state-funded-space-industry](./wiki/society/state-funded-space-industry.md)
 - Scope: `earth-development-limits` and explicitly combined commercial/public-support scenarios.
+- Reflight terms — NASA's inspector general documented one cargo customer accepting in-kind services for using a flown booster, and a later contract permitting a marginal price discount. An operator may pass on savings in schedule or services. Compare paid prices for the same orbit and payload, spare manifest capacity and hardware turnaround. [Cargo audit and dated flight records](./forecasts/reusable-launch-competition.md)
 - Options: model capital recovery, utilization, learning, contracts, interoperability, switching costs, access to logistics, and competing terrestrial efficiency gains. Distinguish production cost from sale price and market power. Identify conditions for durable concentration, open competition, or excess capacity; these outcomes remain viable alternatives rather than decisions that must be resolved to one future.
 - Raised: [sessions/2026-11-19-drivers-of-space-expansion](./sessions/2026-11-19-drivers-of-space-expansion.md)

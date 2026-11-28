@@ -50,6 +50,8 @@ depends_on:
 
 2025 年 3 月 6 日，PRIME-1 著陸器在 Mons Mouton 側倒，鑽頭水平展開，未能鑽入月壤。當地次表層的含水率仍待量測。NASA 於 2026 年 10 月 21 日表示，VIPER 探測車已完成組裝、正在做最後測試，預定 2027 年赴南極探勘。如果能沿可通行路線取得多個位置及深度的樣品，才有依據重估開採條件。[TRIDENT 鑽具團隊](https://doi.org/10.3847/PSJ/ae0b51) · [NASA 探測車進度](https://www.nasa.gov/missions/moon-base/nasa-provides-progress-update-on-moon-base-rovers/)
 
+IM-2 於 2025 年 3 月在穆頓山附近著陸，但著陸後的姿態使 PRIME-1 鑽具無法觸及月壤。儀器團隊在 2026 年 3 月的研討會報告中指出，質譜儀在月面取得 40 份完整光譜；團隊初步研判，量得的水多半來自太空船自身逸氣。這趟任務留下儀器運作及污染來源的紀錄，當地地下含水濃度仍未知，這些資料也無法為極區採礦計畫增加可計量的儲量。[NASA 任務資料庫](https://pds.nasa.gov/ds-view/pds/viewContext.jsp?identifier=urn:nasa:pds:context:instrument_host:spacecraft.clps_to_prime1_athena&version=1.0) · [PRIME-1 團隊報告](https://www.hou.usra.edu/meetings/lpsc2026/pdf/1956.pdf)
+
 ### 示意取水處理量
 
 僅為比較，假設原料按質量含 **5% 水**，取水回收率為 **80%**。每生產一公噸水需要：

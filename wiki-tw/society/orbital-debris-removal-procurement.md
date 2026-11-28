@@ -1,0 +1,29 @@
+---
+title: "誰付費清除軌道廢棄物？"
+kind: society
+era: null
+status: draft
+grounding: plausible
+depends_on:
+  - "[國家資助的太空產業](./state-funded-space-industry.md)"
+---
+
+# 誰付費清除軌道廢棄物？
+
+## 摘要
+
+一顆失效衛星可能危及多家營運商，但清除費用得由特定買家承擔。政府可能基於維護軌道環境與培養本國產業而支付首筆費用。這項推演追蹤的是，誰能授權、出資並驗收下一次清除。
+
+## 首批買家購買了什麼？
+
+日本 JAXA 先出資觀測，再簽訂清除示範合約。ESA 於 2026 年 11 月簽訂製造合約，準備清除自家的 Proba-1。英國已為清除兩顆退役衛星的任務核准逾 6,000 萬英鎊，並將國內供應商與就業列為投資理由。這些紀錄指出了願意購買示範任務的公共買家。[JAXA 計畫](https://www.ard.jaxa.jp/eng/crd2/) · [ESA 合約](https://www.esa.int/articles/about-us/directorates/operations/space-safety/clean-space/clearspace-1-ready-to-be-built) · [英國公告](https://www.gov.uk/government/news/world-first-mission-puts-uk-expertise-to-work-to-help-clean-up-space)
+
+## 驗證
+
+日本的目標質量約 3,000 公斤，ESA 的目標約 95 公斤。若速度變化相同，單算目標物所需的衝量，日本案例約為 ESA 案例的 3,000 / 95 ≈ 32 倍。實際軌道與載具各異，比較成本時應一併列出目標物、軌道與最終處置結果。英國公布的經費除以兩件預定目標，平均每件逾 3,000 萬英鎊，其中含首趟任務的開發費。常態服務的單價仍需後續任務的帳目。[日本任務說明](https://www.astroscale.com/en/news/astroscale-japan-selects-isar-aerospace-to-launch-adras-j2) · [ESA 目標](https://www.esa.int/missions/about-us/directorates/operations/space-safety/clearspace-1) · [英國預算](https://www.gov.uk/government/news/world-first-mission-puts-uk-expertise-to-work-to-help-clean-up-space)
+
+## 誰會委託下一趟任務？
+
+- **`public-cleanup-orders`**。政府考量對多家營運商的共同效益，或希望留住本國供應商，而為第二趟任務編列預算。若每個機構只清除自己名下的物體，找不到出資者的老舊廢棄物仍會留在軌道上。
+- **`commercial-cleanup-orders`**。衛星星系的所有者或保險公司，預期清除能為自己承擔風險的資產帶來足夠效益，因而願意自付費用。民間出資的訂單可與規模大得多的公共計畫並存。業者出資自我展示與民間承包商代收公款，對判斷需求的意義各異。
+- **`cleanup-demonstrations-only`**。製造商改善新衛星的離軌設計，但少有人再為老舊廢棄物下單。三條分支都需要物主同意、安全飛行及實際完成處置的紀錄。這些可能的制度安排可獨立於月球開發而發展。[至 2051 年的預測](../../forecasts-tw/orbital-debris-removal.md) · [尚待查證的採購問題](../../open-questions-tw.md)

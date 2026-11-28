@@ -61,6 +61,8 @@ Google 的 Project Suncatcher 研究在太陽能衛星上搭載張量處理器�
 
 2026 年 11 月 25 日，美國聯邦通訊委員會（FCC）附條件核准 SpaceX 的 Starmind 部分申請，規模上限為一百萬個軌道運算模組。要判斷商業服務能否成立，可查獨立客戶的續約、實際交付的可用運算時數，以及每份有效結果的完整成本。若要進一步把這套系統算作月球工業的客戶，還須看到業者採購具體的月產貨物、指定交付軌道，並證明到貨成本可與地球發射競爭。[FCC 命令 DA 26-1273](https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltf4cdf2af47159e12/6b071c5f5506bb38bca5b0ec/FCC_report_and_order_on_SpaceX_Starmind_AI_constellation_11-25-2026.pdf)
 
+日本 2023 會計年度的評估記載了一項具體產品的工程實績。兩顆 QPS-SAR 衛星在軌將雷達資料製成影像並壓縮，回傳資料量降至原來的約千分之一。需要原始觀測資料的買家無法獲得同樣的效益。[軌道運算市場預測](../../forecasts-tw/orbital-computing-market.md)先看處理後的觀測產品有無續購，再追蹤源自地面的付費工作及其實際用電量。[JAXA 績效評估，第 105 頁](https://www.jaxa.jp/about/finance/pdf/2023dokuhouhyoukakekka.pdf#page=106)
+
 ### 一致性與環境核算
 
 在[2026-11-19 太空擴張動機討論](../../sessions/2026-11-19-drivers-of-space-expansion.md)期間，已檢查[物理定律](../../canon/laws-tw.md)、[時間軸](../../canon/timeline-tw.md)與儲存庫相關條目。能量守恆、輻射散熱、光速限制與軌道運輸成本都予以保留；沒有新增正史部署或日期。既有的[軌道運輸網路](./orbital-transportation-network.md)與[模組化軌道加速器](./modular-orbital-accelerator.md)仍是獨立的推測方案，不是必要基礎設施或已證實的降本來源。

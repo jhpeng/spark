@@ -1,0 +1,96 @@
+---
+title: "Who will pay to remove old satellites and rocket stages?"
+id: "orbital-debris-removal"
+period: "2026-11-28/2051-12-31"
+evidence_cutoff: "2026-11-28"
+updated: "2026-11-28"
+lifecycle: "active"
+---
+
+# Who will pay to remove old satellites and rocket stages?
+
+The user asked for political, commercial and environmental paths through 2051. This forecast follows a public good in low Earth orbit. An agency can buy a demonstration for industrial policy reasons. Returning for another object requires someone with money and a reason to spend it. The probabilities are the authors’ estimates at the [shared baseline](./index.md).
+
+## Dated evidence
+
+- Japan’s first ADRAS-J flight inspected an old rocket stage. In September 2026 the contractor named a launcher for the removal flight and targeted April 2027–March 2028. ESA signed its construction-phase contract for ClearSpace-1 on 17 November 2026 and gave a 2030 launch target. The UK announced over £60 million in support for removing two defunct satellites by 2032. ESA and the UK both use ClearSpace in their industrial teams, so their risks overlap. [JAXA flight record](https://www.ard.jaxa.jp/eng/crd2/) · [ADRAS-J2 launch selection](https://www.astroscale.com/en/news/astroscale-japan-selects-isar-aerospace-to-launch-adras-j2) · [ESA construction contract](https://www.esa.int/articles/about-us/directorates/operations/space-safety/clean-space/clearspace-1-ready-to-be-built) · [UK funding](https://www.gov.uk/government/news/world-first-mission-puts-uk-expertise-to-work-to-help-clean-up-space)
+- In October 2026 the UK government told Parliament it would abort if an operation risked damaging the target. An inspection can succeed under exactly the conditions in which a removal is called off. [Parliamentary answer](https://questions-statements.parliament.uk/written-questions/detail/2026-10-19/36100)
+
+## Observable milestones
+
+**A verified removal by the end of 2036.** Starting 29 November 2026, an authorized civil mission causes an intact, defunct payload or rocket stage in low Earth orbit to reenter the atmosphere. The object must have flown for another operational purpose, without a dedicated removal interface. Require the client or agency’s mission record and confirmation of reentry from tracking or an official reentry report. A projected decay date, the servicer’s own reentry and a purpose-built test target are insufficient.
+
+**Repeat orders in 2047–2051.** At least three distinct qualifying objects reenter in those five calendar years under at least two separate funded orders. At least one of these orders must become binding after a qualifying reentry since baseline. Exercised options qualify if the buyer could decline them. One multi-object order counts once. Classify all qualifying orders delivering in the window by whether any was paid more than half from an independent commercial end buyer’s own funds. Public pass-through money and provider equity are excluded from the private share. If the flight or payment records cannot distinguish the outcomes, leave the fork unresolved.
+
+## Tree overview
+
+```text
+2026 baseline (index)
+├── 2036 · A legacy object reenters after an authorized removal: legacy-reentry (75% | path 75%) [pending]
+│   ├── 2051 · Repeat removals include a privately financed order: private-order-after-reentry (20% | path 15%) [pending] *
+│   ├── 2051 · Repeat removals with no majority-private order: other-orders-after-reentry (40% | path 30%) [pending] *
+│   └── 2051 · Too few repeat removals or orders in the final five years: few-orders-after-reentry (40% | path 30%) [pending] *
+└── 2036 · No qualifying reentry by 2036: no-legacy-reentry (25% | path 25%) [pending]
+    ├── 2051 · Repeat removals include a privately financed order after delay: private-order-after-delay (5% | path 1.25%) [pending] *
+    ├── 2051 · Repeat removals with no majority-private order after delay: other-orders-after-delay (20% | path 5%) [pending] *
+    └── 2051 · Too few repeat removals or orders after delay: few-orders-after-delay (75% | path 18.75%) [pending] *
+```
+
+Across both histories, the probability of repeat removal in the final five years is 75% × 60% + 25% × 25% = **51.25%**. A majority-private order contributes **16.25%** across all paths. **35%** reach repeat service with all orders at most half privately financed, and **48.75%** miss the repeat-service threshold. Raising or lowering only the early success estimate by ten percentage points changes the repeat-service estimate by 3.5 points.
+
+### 2036 — A first verified removal
+
+- **Inherited path**: `index`
+- **Question**: Does an eligible derelict reenter by the deadline?
+- **Deadline**: `2036-12-31` · **Evidence cutoff**: `2026-11-28`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `legacy-reentry` | A legacy object reenters after an authorized removal | 75% | 75% | `medium` | `pending` | `active` |
+| `no-legacy-reentry` | No qualifying reentry by 2036 | 25% | 25% | `medium` | `pending` | `active` |
+
+- **`legacy-reentry`**: Three funded programmes give different owners a route to a flight. The deadline allows several years beyond their targets.
+- **`no-legacy-reentry`**: A launch delay, safety abort or slow orbital decay can leave a successful inspection as the strongest result.
+- **Validation & revision signals**: Review launch and mission results in 2031 and check the target’s eventual reentry separately.
+
+### 2051 — Buyers after a timely demonstration
+
+- **Inherited path**: `legacy-reentry`
+- **Question**: Which buyers, if any, sustain repeat removals under the five-year test?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `private-order-after-reentry` | Repeat removals include a privately financed order | 20% | 15% | `very-low` | `pending` | `active` |
+| `other-orders-after-reentry` | Repeat removals with no majority-private order | 40% | 30% | `low` | `pending` | `active` |
+| `few-orders-after-reentry` | Too few repeat removals or orders in the final five years | 40% | 30% | `low` | `pending` | `active` |
+
+- **`private-order-after-reentry`**: Flight experience could let a fleet owner or insurer buy removal for an identifiable avoided loss. Most of the benefit may still accrue to other operators.
+- **`other-orders-after-reentry`**: National agencies can repeatedly clear their own objects and share results even when firms prefer to spend on preventive design.
+- **`few-orders-after-reentry`**: A technically successful demonstration can exhaust the demonstration budget. Later missions may favour self-disposal or prepared vehicles.
+- **Validation & revision signals**: By 2041 and 2046 look for a newly obligated order, an accepting customer and evidence of who pays the invoice.
+
+### 2051 — Buyers after a delayed demonstration
+
+- **Inherited path**: `no-legacy-reentry`
+- **Question**: Which buyers, if any, sustain repeat removals after a 2036 miss?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `private-order-after-delay` | Repeat removals include a privately financed order after delay | 5% | 1.25% | `very-low` | `pending` | `active` |
+| `other-orders-after-delay` | Repeat removals with no majority-private order after delay | 20% | 5% | `very-low` | `pending` | `active` |
+| `few-orders-after-delay` | Too few repeat removals or orders after delay | 75% | 18.75% | `low` | `pending` | `active` |
+
+- **`private-order-after-delay`**: A late success plus a large fleet with directly exposed assets can still bring an independently financed order within the window.
+- **`other-orders-after-delay`**: Agencies could finance a redesign and later a follow-on order. A fifteen-year interval leaves time for recovery.
+- **`few-orders-after-delay`**: A prolonged gap makes it harder to retain launch funding, staff and a second customer before the final window closes.
+- **Validation & revision signals**: Check whether redesigned or replacement missions have funded flights by 2041 and whether there is time for a new order and reentry by 2051.
+
+## Dependencies
+
+NASA and lunar procurement are not dependencies. Orbit owners, service providers and beneficiaries can be different parties. Lower launch costs would help a servicer and also make fleet replacement cheaper. Track actual disposal, new obligations and the source of payments at each step. [Purchasing orbital debris removal](../wiki/society/orbital-debris-removal-procurement.md) · [Open questions](../open-questions.md)
+
+## Revision history
+
+- `2026-11-28` Created this forecast of verified removal and repeat purchasing. [Session record](../sessions/2026-11-28-space-events-to-2051.md)

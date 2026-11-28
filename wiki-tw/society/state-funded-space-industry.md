@@ -74,6 +74,12 @@ ISS 退役會讓美俄團隊少掉一個每天都得共同維持關鍵機能的�
 
 **對 `state-funded-expansion` 的推演。** 若自主使用權比成本更重要，即使各自都有剩餘容量，競爭的計畫也可能各自出資建一套中繼。若夥伴能互相保留時段並支付維護費，同樣的科研預算也可能支撐共用網路。另一條路徑是持續派機器探勘，同時延後載人任務。要區分這些走向，可以查各自有預算的任務是否實際驗收服務、誰有權分配剩餘容量，以及首位贊助者退出後維護經費是否還在。
 
+NASA 首批商業月球運送訂單提供了一組分母已知的小樣本。2019 年 5 月公告時，Orbit Beyond 提出 2020 年 9 月，Astrobotic 和 Intuitive Machines 則提出 2021 年 7 月交付。保留後來取消的一單，按三份訂單公開提出的日期，查核是否有儀器抵達月面並運作，結果是 **0/3**。將期限放寬至 2024 年底，仍以月面任一地點有儀器運作為準，結果是 **1/3**。Orbit Beyond 退出，Peregrine 未抵達月面，IM-1 在 2024 年 2 月取得月面量測。若只計算有發射的兩趟任務，後者就會被高估為 1/2。NASA 監察長另將兩筆存續合約原訂的「發射」時間列為 2021 年 9 月，採這個日期也沒有一趟準時。這組樣本能說明首批商業登陸器的時程風險；估計載人登月或月面工廠仍需另外建立可比較的樣本。[NASA 原始公告](https://www.nasa.gov/news-release/nasa-selects-first-commercial-moon-landing-services-for-artemis-program/) · [退出紀錄](https://www.nasa.gov/commercial-lunar-payload-services/commercial-lunar-payload-services-update/) · [NASA 稽核報告表 2](https://oig.nasa.gov/wp-content/uploads/2024/06/final-report-ig-24-013-nasas-commercial-lunar-payload-services-initiative.pdf) · [IM-1 月面科學結果](https://www.nasa.gov/missions/artemis/clps/nasa-collects-first-surface-science-in-decades-via-commercial-moon-mission/)
+
+### 新衛星升空前也能共用容量
+
+2026 年 3 月，賽普勒斯透過歐盟 GOVSATCOM 中心取得希臘的衛星通訊容量。以既有衛星即可開始共用調度。[歐洲通訊預測](../../forecasts-tw/sovereign-orbital-connectivity.md)另行追蹤新部署的 IRIS² 衛星有無民政機關實際使用，以及政府是否另行編列經費續購。[軌道廢棄物清除](./orbital-debris-removal-procurement.md)則有不同的出資誘因，即使只有一家付款，多個星系都可能受益。[EUSPA 交付紀錄](https://www.euspa.europa.eu/pressroom/press-releases/cyprus-completes-first-operational-use-eu-govsatcom-hub-services-marking)
+
 ### 2026 年美國期中選舉如何影響 Artemis？
 
 **截至 2026-11-28 的觀測。** 民主黨贏得下屆第 120 屆國會的參眾兩院多數。11 月 10 日，現任共和黨籍眾院議長公布該黨選出的下屆少數黨領袖。11 月 17 日，民主黨參院領袖宣布下屆多數陣營有 56 席。11 月 24 日，眾院民主黨領袖傑佛瑞斯預估計票結束後將有 260 席。各州另有正式認證時程，例如加州訂於 12 月 11 日認證。[眾院共和黨領袖公告](https://mikejohnson.house.gov/news/documentsingle.aspx?DocumentID=2953) · [參院民主黨領袖聲明](https://www.dscc.org/article/dscc-statement-congratulating-senator-elect-peltola/) · [傑佛瑞斯對眾院席次的估計](https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-fox-5-new-york-were-going-focus-aggressively) · [加州選務時程](https://www.sos.ca.gov/elections/upcoming-elections/general-election-november-3-2026/)

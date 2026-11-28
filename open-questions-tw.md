@@ -12,11 +12,17 @@
 
 以月球為主線的[預測樹](./forecasts-tw/lunar-expansion.md)（基準：[forecasts-tw/index](./forecasts-tw/index.md)）沿用下列公共承諾、共用月球服務、在地資源生產，以及永久居住或獨立存續的檢查。給予分支機率並不代表這些問題已解決。
 
+## 誰會續購既有軌道廢棄物的清除服務？
+
+- 範圍與既有證據 — `public-cleanup-orders`、`commercial-cleanup-orders`、`cleanup-demonstrations-only`。日本、ESA 與英國皆有具名的公共示範計畫，英國首輪採購一筆涵蓋兩顆老衛星。
+- 待查 — 確認目標物實際再入、下一筆具約束力的訂單日期、最終出資者與驗收價格。首份訂單涵蓋第二件目標，仍無法據此判定已有續購。[採購方式](./wiki-tw/society/orbital-debris-removal-procurement.md) · [清除服務預測](./forecasts-tw/orbital-debris-removal.md)
+- 提出於：[至 2051 年的太空事件討論](./sessions/2026-11-28-space-events-to-2051.md)
+
 ## 哪些計畫紀錄可用來校準月球里程碑的機率？
 
 - 影響條目：[forecasts-tw/index](./forecasts-tw/index.md)、[forecasts-tw/lunar-expansion](./forecasts-tw/lunar-expansion.md)。
 - 範圍：以月球為主線的預測樹；每個估計都以自身沿途情境為條件，不代表所有地外擴張途徑的機率。
-- 已有證據支持的部分 — 近期採購、延期與政局變化已提供調整個別分岔的理由。各項觀察都來自特定計畫，要估計發生頻率，還須知道有多少次可比較的嘗試。[月球工業中程預測](./forecasts-tw/lunar-industrial-mid-term.md)
+- 第一組可稽核的樣本 — 2019 年 5 月的三筆商業月球運送訂單都錯過原提的 2020–2021 年期限。追蹤至 2024 年底，一筆成功把可運作的儀器送到月面，一筆飛行失敗，一筆取消。接下來要擴充至之後的採購輪次與其他買方，保留原始訂單分母，分別評估登陸與交付。[樣本、原訂日期與 NASA 稽核](./wiki-tw/society/state-funded-space-industry.md)
 - 待查 — 蒐集目標與硬體成熟度相近、已獲資金的計畫，納入取消、延遲交付和尚未到期的任務。依原定期限與門檻評分，檢查改變這些設定對估計的影響，資料不足者保留未定。
 - 提出於：[sessions/2026-11-19-initial-forecast-tree](./sessions/2026-11-19-initial-forecast-tree.md)
 
@@ -25,6 +31,7 @@
 - 影響條目：[國際太空探索](./forecasts-tw/international-space-exploration.md)。
 - 範圍：2047–2051 年的機器人探測任務，以及到 2151 年底的各種載人火星結果。兩者所需的支援條件各異。
 - 已有證據支持的部分 — ESA 於 2026-11-19 公布，位在西澳的 DSA 4 天線已同時向「火星快車」與 ExoMars 微量氣體軌道探測器傳送指令。兩艘太空船位於同一天線波束範圍內時，可以共用一面天線。[ESA 在新諾西亞的實測](https://www.esa.int/articles/about-us/directorates/operations/esa-ground-stations/two-birds-with-one-antenna-esa-s-deep-space-antenna-4-uplinks-to-two-deep-space-missions)
+- 已知一個火星中繼服務的潛在付款者。NASA 於 2026 年 9 月 1 日選定藍色起源，合約金額上限約 7 億美元。要判斷任務獨立性，還要查中繼器是否已飛行、誰預約時數，以及中繼器失效時還有哪些鏈路。國際太空站維修紀錄也指出一年內更換了六次濃鹵水濾芯。仰賴地球製備件的乘員，仍須驗證庫存能否撐過錯失的補給窗口。[NASA 中繼器採購](https://www.nasa.gov/news-release/nasa-selects-blue-origin-as-mars-telecommunications-network-provider/) · [太空站維修紀錄](https://ntrs.nasa.gov/citations/20240005472) · [載人飛行預測](./forecasts-tw/crewed-exploration-to-mars.md)
 - 待查 — 機器人任務應分別查明誰出資、誰主導、使用哪一種發射載具家族、預約多少追蹤時數，以及時段衝突時有何備援。載人火星任務則要查實際故障與修復頻率，以及備件與耗材庫存能否撐過錯失一次補給機會。2051 年的預測允許兩項任務共用地面站。
 - 提出於：[2026-11-28 國際太空探索](./sessions/2026-11-28-international-space-exploration.md)
 
@@ -77,6 +84,7 @@
 - 範圍：`ai-industrial-expansion`、`climate-adaptation-pressure`、`earth-development-limits`；與 `earth-centered-development` 比較。
 - 選項：分別量化家務協助、照護、住宅、互動體驗與實體計畫；指出私人或公共付款者、負擔能力、價格反應、飽和、共享與效率改善。檢查採用後是否增加總運算量或材料存量，不假設需求無限，也不把基礎設施採購當成終端需求。
 - 已可辨認的買家 — Starlink 訂戶購買地球連網，Amazon Leo 為部署衛星增購發射服務。探月與在軌 AI 要分別找出為月面交付或實際運算付款的客戶。[商業服務與探索](./wiki-tw/concepts/commercial-space-exploration.md)
+- 民間終端用戶已有具名案例。馬士基於 2023 年簽約為逾 330 艘自有船舶採購 Starlink 連線，赫伯羅德亦在 2025 年年報中記載船上已在使用。個別訂單的續約價格、業者汰換衛星後的淨收益仍待查證。[馬士基訂單](https://www.maersk.com/news/articles/2023/10/12/maersk-signs-deal-with-starlink-for-its-ocean-fleet) · [赫伯羅德年報，第 133 頁](https://www.hapag-lloyd.com/content/dam/website/downloads/ir/HLAG_FY_2025_EN.pdf) · [通訊服務買方](./forecasts-tw/sovereign-orbital-connectivity.md)
 - 提出於：[sessions/2026-11-19-drivers-of-space-expansion](./sessions/2026-11-19-drivers-of-space-expansion.md)
 
 ## 哪些實體自動化與製造能力能支持擴張？
@@ -93,6 +101,7 @@
 - 已有證據支持的部分 — ESA 的 Φ-sat-1 已在軌辨識受雲遮蔽的影像。FCC 於 2026-11-25 附條件核准 SpaceX 的部分 Starmind 申請。前者驗證一種工作負載，後者確認一項監管進展。[軌道資料中心](./wiki-tw/tech/orbital-data-centers.md)
 - 待查 — 對影像篩選，估算省下的下傳成本與誤棄可用影像的損失。對較大規模的服務，確認買方，比較每份有效結果的成本、延遲、可用性、通訊、供電、散熱、發射、更換及退役支出與地面處理方案。要計入月球工業需求，還須看到已出資且列明產品與交付軌道的訂單。
 - 新實測 — Φsat-2 已提供經處理的地球觀測資料，Google 的單顆原型衛星已在軌回覆 AI 提問。可接著查地面與在軌每件有效結果的成本、付費使用量與續約。[在軌實測與供電散熱](./wiki-tw/tech/orbital-data-centers.md)
+- 已量得的效益 — 兩顆日本衛星在軌將雷達資料製成影像並壓縮，該次實證的回傳量降至約千分之一。希臘亦有公共預算採購快速火情觀測。仍須在相當準確度下，為節省的下傳量與時間、誤棄的有用觀測及付費續購逐項估價。[衛星量測與採購證據](./forecasts-tw/orbital-computing-market.md)
 - 提出於：[sessions/2026-11-19-drivers-of-space-expansion](./sessions/2026-11-19-drivers-of-space-expansion.md)
 
 ## 哪些地外供應商能以可競爭的成本交貨？
@@ -138,6 +147,7 @@
 - 範圍：`lunar-local-supply`，包含明確採用的 `state-funded-expansion` 或其他客戶。
 - 在共用服務延後建成的路徑上，根據已編列預算的航班、從生產到載具驗收之間的損耗，以及加注時段合約，每年能賣出多少液氧？若主要採購計畫撤資，哪些買家還有能力繼續飛行？[月球擴張預測樹](./forecasts-tw/lunar-expansion.md)
 - 已有證據支持的部分 — 採 2% 含水質量比及假設的 80% 回收率，每年取水 10 公噸需要處理 625 公噸原料。降到 1% 就需要 1,250 公噸。2% 是特定候選著陸區規劃採樣時的上限估值，LCROSS 實測的是另一處場址。乾月壤的提氧反應也已用模擬月壤在地面驗證。[月球就地資源利用](./wiki-tw/tech/lunar-resource-utilization.md)
+- IM-2 於 2025 年在穆頓山附近著陸後，PRIME-1 鑽具未能觸及月壤。儀器團隊於 2026 年初步研判，質譜儀測得的水多半來自太空船自身逸氣。地下品位仍無法由這批光譜判定。[任務實測與場址限制](./wiki-tw/tech/lunar-resource-utilization.md)
 - 已規劃的量測 — 日印 LUPEX 探測車的設計配有 1.5 公尺長的鑽具。待選址取樣後，規劃中的水分分析可縮小該處含水濃度與分布深度的不確定範圍。[JAXA 任務與儀器](https://humans-in-space.jaxa.jp/en/biz-lab/tech/lupex/)
 - 待查 — 沿可行的採掘路線做分深度取樣，量測收率、可用工時、耗材、用電與交付前損失。依指定客戶所在地的水或氧實收量與持續進口比較。大宗土方施工須另行評估。
 - 提出於：[sessions/2026-11-19-lunar-bases-and-cargo](./sessions/2026-11-19-lunar-bases-and-cargo.md)
@@ -186,5 +196,6 @@
 
 - 影響條目：[wiki-tw/concepts/earth-development-limits](./wiki-tw/concepts/earth-development-limits.md)、[wiki-tw/concepts/space-expansion-motives](./wiki-tw/concepts/space-expansion-motives.md)、[wiki-tw/society/state-funded-space-industry](./wiki-tw/society/state-funded-space-industry.md)
 - 範圍：`earth-development-limits`，以及明確組合商業活動與公共支援的情境。
+- 復飛交易條件 — NASA 監察長記載，一次貨運任務接受已飛過的火箭時，買方取得額外服務；後續合約則容許小幅降價。業者也可能把節省的成本反映在排程或服務上。須比對同軌道與同酬載的實付價格、可預約的空餘班次及硬體整備時間。[貨運稽核與飛行紀錄](./forecasts-tw/reusable-launch-competition.md)
 - 選項：建立投資回收、使用率、經驗累積、合約、互通性、轉換成本、物流取得與地面效率改善的模型。區分生產成本、售價與市場力量。找出持久集中、開放競爭或產能過剩的條件；這些結果保留為可行替代未來，不必收斂成單一答案。
 - 提出於：[sessions/2026-11-19-drivers-of-space-expansion](./sessions/2026-11-19-drivers-of-space-expansion.md)

@@ -50,6 +50,8 @@ The 2009 LCROSS impact at Cabeus gave an estimated **5.6 ± 2.9% water by mass**
 
 At Mons Mouton on 6 March 2025, PRIME-1's drill deployed horizontally after the lander tipped and could not penetrate the soil. The local subsurface grade remained undetermined. On 21 October 2026 NASA reported that VIPER was built and in final testing for a planned 2027 polar survey. Depth-resolved samples at several points on an accessible route would change the case for a mine. [TRIDENT instrument team](https://doi.org/10.3847/PSJ/ae0b51) · [NASA rover update](https://www.nasa.gov/missions/moon-base/nasa-provides-progress-update-on-moon-base-rovers/)
 
+IM-2 landed near Mons Mouton in March 2025. Its final attitude left the PRIME-1 drill unable to reach the soil. In a March 2026 conference report the instrument team reported 40 complete surface spectra and provisionally attributed most measured water to spacecraft outgassing. This is a flight test of instruments and contamination, with the local subsurface concentration still unknown. It adds no measured tonnes to a polar mining plan. [NASA PDS lander record](https://pds.nasa.gov/ds-view/pds/viewContext.jsp?identifier=urn:nasa:pds:context:instrument_host:spacecraft.clps_to_prime1_athena&version=1.0) · [PRIME-1 team report](https://www.hou.usra.edu/meetings/lpsc2026/pdf/1956.pdf)
+
 ### Illustrative water throughput
 
 Assume, solely for comparison, **5% feedstock water by mass** and **80% recovery**. Producing one tonne of water requires:
