@@ -2,8 +2,8 @@
 title: "Lunar South Pole outpost buildup: 5-year annual roadmap (2027–2031)"
 id: "lunar-outpost-near-term"
 period: "2026-11-24/2031-12-31"
-evidence_cutoff: "2026-11-24"
-updated: "2026-11-24"
+evidence_cutoff: "2026-11-28"
+updated: "2026-11-28"
 lifecycle: "active"
 ---
 
@@ -11,32 +11,32 @@ lifecycle: "active"
 
 Baseline: [forecasts/index](./index.md) · Long-horizon companion tree: [forecasts/lunar-expansion](./lunar-expansion.md)
 
-This near-term thematic tree populates the **annual (`Y0+1` to `Y0+5`: `2027–2031`)** tier of the rolling 100-year forecast grid. Crucially, **2027–2031 is NOT a lunar factory era**: real-world 2026 schedules (NASA's 2029–2032 initial infrastructure phase, PROMISE late-2028 recon rover, China's pre-2030 crewed goal and 2035 basic station) and current demand drivers (`state-funded-expansion` and geopolitical competition, not commercial industrial off-take) only support **landing reliability, polar reconnaissance, lunar-night survival, and initial government-funded utilities** in this 5-year window. Industrial factories belong to the **2036–2051+** medium/long-term horizons, conditional on an exogenous paying demand driver (such as `ai-industrial-expansion` → orbital computing, `earth-development-limits`, or sustained public subsidy) actually materializing.
+The annual tier of the rolling 125-year grid follows the path from polar landings and reconnaissance to a utility shared by several programs. Governments already buy exploration and transport. The business case for sustained lunar production depends on what customers will actually use and what they would pay for Earth deliveries.
 
 ## Tree overview
 
-Percentages show `(conditional probability | cumulative path probability)` under the 2026-11-24 evidence cutoff. All 10 active leaves (`*`) sum to exactly **100.0%** (both exact products and rounded display values). On-schedule shared-service contract lock-in by 2031 is **10.6%**, while 2-year slip-and-recover paths total **53.1%** (combined **63.7%**, consistent with reaching [lunar-services-2036](./lunar-expansion.md) at ~65%), and stall / isolated flags-and-footprints paths total **36.3%** (consistent with `no-lunar-services-2036` at ~35%).
+At the 2026-11-28 evidence cutoff, percentages show conditional probability and cumulative path probability. The 10 active leaves sum to 100% before rounding and 99.9% as displayed. The path meeting every milestone on time and securing shared utility contracts by 2031 contributes **6.2%**. Other histories can also secure contracts. The near-term tree therefore gives only a lower bound for that event. Its recovery leaves reach different technical milestones, and the [medium-term tree](./lunar-industrial-mid-term.md) estimates actual shared-service operations in 2036 separately.
 
 ```text
 2026 baseline (index)
-├── 2027 · Repeatable uncrewed South Pole landings & relay established: south-pole-access-2027 (60% | path 60.0%) [pending]
-│   ├── 2028 · Crewed lunar return or polar recon rover launched: crewed-or-recon-2028 (70% | path 42.0%) [pending]
-│   │   ├── 2029 · In-situ polar volatile survey & basic night survival: polar-survey-night-survival-2029 (65% | path 27.3%) [pending]
-│   │   │   ├── 2030 · First initial surface utility deployed (power/comms/mobility): initial-utility-deployed-2030 (60% | path 16.4%) [pending]
-│   │   │   │   ├── 2031 · Multi-year shared utility contracts locked in: shared-service-contracts-2031 (65% | path 10.6%) [pending] *
-│   │   │   │   └── 2031 · Missions stay isolated without shared contracts: isolated-missions-only-2031 (35% | path 5.7%) [pending] *
-│   │   │   └── 2030 · No initial surface utility deployed by 2030: no-initial-utility-2030 (40% | path 10.9%) [pending]
-│   │   │       ├── 2031 · Initial surface utility recovered by 2031: delayed-utility-2031 (60% | path 6.6%) [pending] *
-│   │   │       └── 2031 · Return to short flags-and-footprints visits only: flags-and-footprints-only-2031 (40% | path 4.4%) [pending] *
-│   │   └── 2029 · Polar volatile survey or night-survival demo missed: no-polar-survey-2029 (35% | path 14.7%) [pending]
-│   │       ├── 2031 · Polar survey & night survival recovered by 2031: delayed-survey-2031 (60% | path 8.8%) [pending] *
-│   │       └── 2031 · Persistent polar-operations bottleneck through 2031: polar-ops-bottleneck-2031 (40% | path 5.9%) [pending] *
-│   └── 2028 · Neither crewed return nor polar recon rover launched: no-crewed-or-recon-2028 (30% | path 18.0%) [pending]
-│       ├── 2030 · Crewed return or polar recon recovered by 2030: delayed-crewed-or-recon-2030 (65% | path 11.7%) [pending] *
-│       └── 2030 · Major program stretch-out or cancellation through 2030: program-stretchout-2030 (35% | path 6.3%) [pending] *
-└── 2027 · No reliable South Pole landings or relay by 2027: no-south-pole-access-2027 (40% | path 40.0%) [pending]
-    ├── 2029 · Uncrewed South Pole access recovered by 2029 (2-yr slip): delayed-access-recovery-2029 (65% | path 26.0%) [pending] *
-    └── 2029 · Chronic landing/funding stall through 2029: chronic-access-stall-2029 (35% | path 14.0%) [pending] *
+├── 2027 · Repeatable uncrewed South Pole landings & relay established: south-pole-access-2027 (35% | path 35.0%) [pending]
+│   ├── 2028 · Crewed lunar return or polar recon rover launched: crewed-or-recon-2028 (70% | path 24.5%) [pending]
+│   │   ├── 2029 · In-situ polar volatile survey & basic night survival: polar-survey-night-survival-2029 (65% | path 15.9%) [pending]
+│   │   │   ├── 2030 · First initial surface utility deployed (power/comms/mobility): initial-utility-deployed-2030 (60% | path 9.6%) [pending]
+│   │   │   │   ├── 2031 · Multi-year shared utility contracts locked in: shared-service-contracts-2031 (65% | path 6.2%) [pending] *
+│   │   │   │   └── 2031 · No qualifying multi-year shared utility commitment: isolated-missions-only-2031 (35% | path 3.3%) [pending] *
+│   │   │   └── 2030 · No initial surface utility deployed by 2030: no-initial-utility-2030 (40% | path 6.4%) [pending]
+│   │   │       ├── 2031 · Initial surface utility recovered by 2031: delayed-utility-2031 (60% | path 3.8%) [pending] *
+│   │   │       └── 2031 · Multi-mission surface utility still absent at end of 2031: flags-and-footprints-only-2031 (40% | path 2.5%) [pending] *
+│   │   └── 2029 · Polar volatile survey or night-survival demo missed: no-polar-survey-2029 (35% | path 8.6%) [pending]
+│   │       ├── 2031 · Polar survey & night survival recovered by 2031: delayed-survey-2031 (60% | path 5.1%) [pending] *
+│   │       └── 2031 · Persistent polar-operations bottleneck through 2031: polar-ops-bottleneck-2031 (40% | path 3.4%) [pending] *
+│   └── 2028 · Neither crewed landing nor polar recon launch achieved: no-crewed-or-recon-2028 (30% | path 10.5%) [pending]
+│       ├── 2030 · Crewed return or polar recon recovered by 2030: delayed-crewed-or-recon-2030 (65% | path 6.8%) [pending] *
+│       └── 2030 · Neither crewed landing nor polar recon launch by end of 2030: program-stretchout-2030 (35% | path 3.7%) [pending] *
+└── 2027 · Polar landing, payload or relay threshold missed: no-south-pole-access-2027 (65% | path 65.0%) [pending]
+    ├── 2029 · Uncrewed South Pole access recovered by 2029 (2-yr slip): delayed-access-recovery-2029 (65% | path 42.3%) [pending] *
+    └── 2029 · Polar access threshold still missed by end of 2029: chronic-access-stall-2029 (35% | path 22.8%) [pending] *
 ```
 
 ## Observable milestones
@@ -87,27 +87,24 @@ Percentages show `(conditional probability | cumulative path probability)` under
 
 All outcomes are evaluated against stated criteria and deadlines under the shared resolution policy in [forecasts/index](./index.md); missing or unverifiable records leave a sibling pair `unresolved`. Milestones apply to any national, international, or commercial actor operating at the lunar South Pole (NASA/Artemis, CNSA/ILRS, or private operators).
 
-### Real-world 2027–2031 agency & commercial manifest (checked 2026-11-24)
+### Evidence for the 2027–2031 milestones, checked 2026-11-28
 
-These are **dated published targets and commercial plans**, not guaranteed deliveries. Almost all funded 2027–2031 revenue is "picks-and-shovels" logistics, communications, and mobility purchased by governments (not heavy lunar factories):
-
-| Actor / Company | Business or program model | Published 2027–2031 targets | Who pays / main limit |
-|---|---|---|---|
-| **NASA (Artemis & CLPS 2)** | Public exploration & $10B ceiling commercial delivery framework | **2027**: Artemis III Earth-orbit docking test with Starship/Blue Moon; **2028**: Artemis IV crewed landing target & late-2028 PROMISE recon rover; **2029–2032**: Moon Base Phase I initial utilities. | US appropriations; heavy-lander readiness and schedule slips. |
-| **CNSA (Chang'e & ILRS)** | State robotic recon, ISRU demo, crewed landing, and research station | **2027**: Chang'e 7 (orbiter, lander, rover, PSR water-ice hopper) & Long March 10 / Mengzhou / Lanyue tests; **2028**: Chang'e 8 (South Pole ISRU & regolith 3D-printing demo); **2029**: lunar-orbit docking rehearsal; **2030**: crewed landing → 2035 basic ILRS. | Chinese state funding; integration of heavy launcher and lander. |
-| **SpaceX / Blue Origin** | Heavy multi-tonne cargo & human lunar landers | **2027**: Starship HLS uncrewed landing demo, Blue Moon Mk1 (~3 t) Flights 1–2 & Mk2 test; **2028+**: Starship commercial lunar cargo debut (~$100M/t commercial pricing) & Blue Moon Mk1 Flight 3 / Mk2 demos. | NASA HLS contracts + early commercial heavy payloads (e.g., Astrolab); LEO propellant transfer (Starship) and New Glenn cadence. |
-| **Intuitive Machines / Firefly** | Medium robotic cargo, comms relay, and night-survival R&D | **2027–2029**: IM-3 (Reiner Gamma), IM-4 (South Pole), Blue Ghost 2/3 under CLPS 2; Intuitive Machines Stirling nuclear night-survival R&D (with AFRL) and lunar relay network. | NASA CLPS 2 & defense/agency R&D; commercial landing reliability. |
-| **ispace** | Commercial landers & orbital communications/positioning | Mission 3 / Draper South Pole deliveries; targeting a ≥5-satellite **Lunar Connect** relay and positioning constellation by **2030**. | Government payloads & commercial lunar mission operators. |
-| **Venturi Astrolab** | Multi-tonne surface logistics & astronaut rover (**FLEX**) | Contracted for Starship commercial lunar cargo delivery (NET **2028**) to provide surface transport and logistics. | NASA LTV competition + commercial payload customers; depends on Starship landing readiness. |
-| **Interlune** | Niche Earth-return resource harvesting (**Helium-3** & volatiles) | Plans precursor robotic harvesting demos once 2027–2030 commercial landers mature, targeting high-value-per-gram quantum cooling / medical imaging markets rather than bulk lunar factories. | Venture capital & future niche off-takers; unproven extraction economics and transport cost. |
+| Program | Observed commitment or reported test | Forecast implication |
+|---|---|---|
+| NASA, SpaceX and Blue Origin | NASA's Nov 4 update targets an Artemis III rendezvous and docking test in low Earth orbit in 2027 and a crewed Artemis IV landing in 2028. [NASA architecture](https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/) | Contractor tests can reduce risk for the crewed branch. The Earth-orbit flight contributes zero surface payload to the 2027 gate. |
+| Lunar deliveries | On Nov 24 Voyager reported Griffin-1 environmental tests complete and a January 2027 launch target. NASA lists IM-3 at Reiner Gamma, with a separate relay deployment. [Voyager test report](https://voyagertechnologies.com/insights/testing-like-we-fly/) · [NASA missions](https://www.nasa.gov/moonbase-phases/) | Griffin targets a site near Mons Mouton. [Site selection](https://voyagertechnologies.com/insights/how-voyager-chose-griffins-lunar-landing-site/) IM-3 can advance relay service, but its landing site falls outside 80°S. Count actual touchdown coordinates and accepted payload mass for each mission. |
+| Chinese lunar program | On Aug 23 the China Manned Space Agency reported that Chang’e-7 missed its 2026 launch window. The notice gives no replacement date. CNSA selected Chang’e-8 cooperative payloads in April 2025 and targeted a launch around 2029. [Chang’e-7 notice](https://www.cmse.gov.cn/xwzx/202608/t20260823_57750.html) · [Chang’e-8 selections](https://www.cnsa.gov.cn/n6758823/n6758838/c10663391/content.html) | A successful 2027 Chang’e-7 polar landing remains possible. The later probe could support resource surveys and test equipment for shared use, including a mobile charging station. |
+| NASA cargo and power | On Nov 7 NASA named eight firms eligible for the ten-year, $10 billion CLPS 2 ceiling. It awarded Blue Origin a $94 million base contract for PROMISE delivery with a $140 million option and separately selected miniCAST component providers. [NASA awards](https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/) | PROMISE targets a late-2028 launch. Follow option exercise, integration and actual deployment. Published award values do not establish a commercial freight tariff. |
+| ESA, JAXA and ispace | ESA and ispace announced the signing for the MAGPIE polar rover on Sept 2. ESA supports the rover and the JAXA-supported ispace Mission 4 lander targets 2029. [ESA signing](https://www.esa.int/ESA_Multimedia/Images/2026/09/MAGPIE_signing_ceremony) · [ispace mission scope](https://www.ispace-inc.com/2026/09/02/esa-and-ispace-europe-mark-official-signing-of-europes-first-lunar-polar-ice-exploration-rover-mission/) | This introduces another funded path to volatile measurements and another potential delay shared by the rover and its ride. |
+| Industrial customers | Bluefors has announced a helium-3 supply agreement with Interlune, which has demonstrated separation from terrestrial helium. [Lunar customer and alternatives](../wiki/concepts/lunar-base-development.md) | A customer for high-value gas can support a prospecting payload while the economics of returning lunar gas remain open. |
 
 | Year | Milestone | Why this year (evidence anchor) | Criterion |
 |---|---|---|---|
-| **2027** | **Uncrewed South Pole access & relay** | Anchored to **Chang'e 7** (South Pole orbiter/lander/PSR hopper), **Blue Moon Mk1** Flights 1–2, **Starship HLS** uncrewed landing demo, **CLPS** (Griffin-1, IM-3/IM-4, Blue Ghost 2/3), and Artemis III LEO docking tests. | At least two successful uncrewed soft landings in the South Pole region (≥80°S) delivering ≥500 kg cumulative payload across 2026–2027, plus ≥1 operational lunar relay/navigation node. |
-| **2028** | **Crewed return or polar recon launch** | Anchored to **Artemis IV** (late-2028 crewed target), **PROMISE** recon rover (late-2028), **Chang'e 8** (ISRU & regolith 3D-printing brick demo), **Starship** commercial cargo debut (**Astrolab FLEX**), and **Blue Moon Mk1** Flight 3. | Either a crewed lunar surface landing is completed, OR a dedicated polar volatile-prospecting / ISRU-demo rover/lander launches successfully on a trans-lunar trajectory. |
-| **2029** | **In-situ polar survey & night survival** | Matches **PROMISE**'s 18-month mission window (late 2028 → 2029–2030), **Chang'e 7/8** surface data, **Mengzhou–Lanyue** lunar-orbit docking rehearsal, and Intuitive Machines/AFRL night-survival tech maturation. | Direct surface measurements of South Pole regolith/volatile composition are returned, AND at least one surface asset survives and resumes operations after a full lunar night or multi-day polar eclipse. |
-| **2030** | **First initial surface utility deployed** | Matches NASA's 2029–2032 Moon Base Phase I initial power/comms/mobility window, China's **pre-2030 crewed landing** goal, and **ispace**'s 5-satellite **Lunar Connect** 2030 constellation target. | At least one dedicated multi-mission surface utility element (small kW-class power station, surface comms hub, or shared mobility/cargo asset) is deployed and operating at the South Pole. |
-| **2031** | **Shared utility contracts locked in** | Matches the `+5 yr` (`2031`) leading-indicator checkpoint in [forecasts/lunar-expansion](./lunar-expansion.md) and **CLPS 2** multi-year service scaling, testing whether government competition converts into funded shared services for 2032–2036. | Funded multi-year contracts or appropriations commit ≥2 independent programs to use shared South Pole power, comms, or cargo handling across 2032–2036. (Does **not** require a factory or ISRU plant.) |
+| **2027** | **Uncrewed South Pole access & relay** | Griffin-1, Chang’e-7 and Blue Moon Mark 1 (targeting Shackleton Connecting Ridge) are candidate polar landings. An existing relay may qualify if operational at the deadline. | At least two successful uncrewed soft landings in the South Pole region (≥80°S) delivering ≥500 kg cumulative payload across 2026–2027, plus ≥1 operational lunar relay/navigation node. |
+| **2028** | **Crewed return or polar recon launch** | Either the Artemis IV landing or a dedicated prospecting mission such as PROMISE could meet the criterion. | Either a crewed lunar surface landing is completed, OR a dedicated polar volatile-prospecting / ISRU-demo rover/lander launches successfully on a trans-lunar trajectory. |
+| **2029** | **In-situ polar survey & night survival** | With a late-2028 launch, PROMISE could return data during its planned 18-month mission. A second asset could independently meet the survival test. | Direct surface measurements of South Pole regolith/volatile composition are returned, AND at least one surface asset survives and resumes operations after a full lunar night or multi-day polar eclipse. |
+| **2030** | **First initial surface utility deployed** | NASA’s Phase Two spans 2029–2032. Its Nov 23 solicitation seeks a 20 kW electrical reactor ready for launch by 2030. The deployment test requires service on the surface. [NASA solicitation](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/) | At least one dedicated multi-mission surface utility element (small kW-class power station, surface comms hub, or shared mobility/cargo asset) is deployed and operating at the South Pole. |
+| **2031** | **Shared utility contracts locked in** | Recurring public procurement could fund a shared surface service if two independently funded programs commit to using it. | Funded multi-year contracts or appropriations commit ≥2 independent programs to use shared South Pole power, comms, or cargo handling across 2032–2036. (Does **not** require a factory or ISRU plant.) |
 
 ## Forks
 
@@ -115,16 +112,16 @@ These are **dated published targets and commercial plans**, not guaranteed deliv
 
 - **Inherited path**: `index` (2026 baseline)
 - **Question**: Are repeatable uncrewed South Pole soft landings (≥2 landings, ≥500 kg) and an operational relay node established by `2027-12-31`?
-- **Deadline**: `2027-12-31` · **Evidence cutoff**: `2026-11-24`
+- **Deadline**: `2027-12-31` · **Evidence cutoff**: `2026-11-28`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `south-pole-access-2027` | Repeatable uncrewed South Pole landings & relay established | 60% | 60.0% | `low` | `pending` | `active` |
-| `no-south-pole-access-2027` | No reliable South Pole landings or relay by 2027 | 40% | 40.0% | `low` | `pending` | `active` |
+| `south-pole-access-2027` | Repeatable uncrewed South Pole landings & relay established | 35% | 35.0% | `low` | `pending` | `active` |
+| `no-south-pole-access-2027` | Polar landing, payload or relay threshold missed | 65% | 65.0% | `low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
-  - **`south-pole-access-2027` (60%)**: Multiple scheduled 2026–2027 commercial and national uncrewed missions make two soft landings and one relay plausible if early guidance lessons are applied.
-  - **`no-south-pole-access-2027` (40%)**: Polar terrain hazards, low-angle shadows, and commercial lander reliability still carry high failure and slip risk.
+  - **`south-pole-access-2027` (35%)**: Griffin-1's ground tests and China's polar mission hardware make qualifying landings plausible. Queqiao-2 completed relay tests in 2024. An existing relay can satisfy the operational requirement if it is still in service at the deadline. [Relay tests](https://english.www.gov.cn/news/202404/12/content_WS6618a4a4c6d0868f4e8e5f98.html)
+  - **`no-south-pole-access-2027` (65%)**: Two soft landings at or beyond 80°S and 500 kg of cumulative payload must coincide with relay availability. Another missed launch window or too little landed payload can defeat this combined test even if several missions fly elsewhere. The 35/65 split is a low-confidence judgment.
 - **Validation & revision signals**: Track CLPS, Artemis prep, and Chang'e-7 landing outcomes, delivered mass, and relay uptime.
 
 ---
@@ -133,16 +130,16 @@ These are **dated published targets and commercial plans**, not guaranteed deliv
 
 - **Inherited path**: `index` → `no-south-pole-access-2027`
 - **Question**: If 2027 access is missed, is repeatable uncrewed South Pole access recovered by `2029-12-31`?
-- **Deadline**: `2029-12-31` · **Evidence cutoff**: `2026-11-24`
+- **Deadline**: `2029-12-31` · **Evidence cutoff**: `2026-11-28`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `delayed-access-recovery-2029` | Uncrewed South Pole access recovered by 2029 (2-yr slip) | 65% | 26.0% | `low` | `pending` | `active` |
-| `chronic-access-stall-2029` | Chronic landing/funding stall through 2029 | 35% | 14.0% | `low` | `pending` | `active` |
+| `delayed-access-recovery-2029` | Uncrewed South Pole access recovered by 2029 (2-yr slip) | 65% | 42.3% | `low` | `pending` | `active` |
+| `chronic-access-stall-2029` | Polar access threshold still missed by end of 2029 | 35% | 22.8% | `low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
-  - **`delayed-access-recovery-2029` (65%)**: Typical 2-year aerospace slip — hazard-avoidance and lander fixes restore polar delivery by 2029, delaying initial utilities into the early 2030s while keeping `lunar-services-2036` viable.
-  - **`chronic-access-stall-2029` (35%)**: Repeated failures erode legislative and commercial support, shifting activity back toward isolated orbital/science missions (`earth-centered-development`).
+  - **`delayed-access-recovery-2029` (65%)**: Two extra years give funded follow-on missions time to test fixes and complete polar deliveries. Meeting the access test still leaves future demand and utility contracts open.
+  - **`chronic-access-stall-2029` (35%)**: A thin payload manifest or one delayed polar landing can keep the combined test out of reach. Lost funding is one possible cause.
 - **Validation & revision signals**: Monitor lander failure reviews, contract renewals, and agency budget changes.
 
 ---
@@ -151,15 +148,15 @@ These are **dated published targets and commercial plans**, not guaranteed deliv
 
 - **Inherited path**: `index` → `south-pole-access-2027`
 - **Question**: Does either a crewed lunar landing succeed OR a dedicated polar resource-prospecting rover launch by `2028-12-31`?
-- **Deadline**: `2028-12-31` · **Evidence cutoff**: `2026-11-24`
+- **Deadline**: `2028-12-31` · **Evidence cutoff**: `2026-11-28`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `crewed-or-recon-2028` | Crewed lunar return or polar recon rover launched | 70% | 42.0% | `low` | `pending` | `active` |
-| `no-crewed-or-recon-2028` | Neither crewed return nor polar recon rover launched | 30% | 18.0% | `low` | `pending` | `active` |
+| `crewed-or-recon-2028` | Crewed lunar return or polar recon rover launched | 70% | 24.5% | `low` | `pending` | `active` |
+| `no-crewed-or-recon-2028` | Neither crewed landing nor polar recon launch achieved | 30% | 10.5% | `low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
-  - **`crewed-or-recon-2028` (70%)**: Because either a crewed landing (NASA 2028 target) OR a robotic recon rover launch (PROMISE late-2028 target) satisfies the gate, the joint probability is relatively high once 2027 access works. Driven purely by public exploration and geopolitical commitments ([wiki/concepts/geopolitical-drivers-of-space-expansion](../wiki/concepts/geopolitical-drivers-of-space-expansion.md)).
+  - **`crewed-or-recon-2028` (70%)**: After a successful 2027 access milestone there are two routes through the 2028 gate. Artemis IV targets a crewed landing and PROMISE targets a dedicated probe launch. Shared dependence on launchers, landers and funding can delay both.
   - **`no-crewed-or-recon-2028` (30%)**: Heavy-lander development delays (HLS) combined with rover payload slips can push both past 2028.
 - **Validation & revision signals**: Track HLS uncrewed flight tests, Artemis crewed readiness, and PROMISE integration milestones ([wiki/concepts/lunar-base-development](../wiki/concepts/lunar-base-development.md)).
 
@@ -168,13 +165,13 @@ These are **dated published targets and commercial plans**, not guaranteed deliv
 ### 2030 (Recovery fork) — Consequences of missing 2028 crewed/recon gate
 
 - **Inherited path**: `index` → `south-pole-access-2027` → `no-crewed-or-recon-2028`
-- **Question**: After missing 2028, is crewed return or polar recon recovered by `2030-12-31`, or does the program suffer a major stretch-out/cancellation?
-- **Deadline**: `2030-12-31` · **Evidence cutoff**: `2026-11-24`
+- **Question**: After missing 2028, is either the crewed landing or the polar recon launch achieved by `2030-12-31`?
+- **Deadline**: `2030-12-31` · **Evidence cutoff**: `2026-11-28`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `delayed-crewed-or-recon-2030` | Crewed return or polar recon recovered by 2030 | 65% | 11.7% | `low` | `pending` | `active` |
-| `program-stretchout-2030` | Major program stretch-out or cancellation through 2030 | 35% | 6.3% | `low` | `pending` | `active` |
+| `delayed-crewed-or-recon-2030` | Crewed return or polar recon recovered by 2030 | 65% | 6.8% | `low` | `pending` | `active` |
+| `program-stretchout-2030` | Neither crewed landing nor polar recon launch by end of 2030 | 35% | 3.7% | `low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
   - **`delayed-crewed-or-recon-2030` (65%)**: Parallel US and Chinese lunar programs create strong political incentives to recover within two years (matching China's pre-2030 crewed goal).
@@ -187,15 +184,15 @@ These are **dated published targets and commercial plans**, not guaranteed deliv
 
 - **Inherited path**: `index` → `south-pole-access-2027` → `crewed-or-recon-2028`
 - **Question**: Are direct South Pole regolith/volatile measurements returned AND at least one surface asset survives a lunar night/eclipse by `2029-12-31`?
-- **Deadline**: `2029-12-31` · **Evidence cutoff**: `2026-11-24`
+- **Deadline**: `2029-12-31` · **Evidence cutoff**: `2026-11-28`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `polar-survey-night-survival-2029` | In-situ polar volatile survey & basic night survival | 65% | 27.3% | `low` | `pending` | `active` |
-| `no-polar-survey-2029` | Polar volatile survey or night-survival demo missed | 35% | 14.7% | `low` | `pending` | `active` |
+| `polar-survey-night-survival-2029` | In-situ polar volatile survey & basic night survival | 65% | 15.9% | `low` | `pending` | `active` |
+| `no-polar-survey-2029` | Polar volatile survey or night-survival demo missed | 35% | 8.6% | `low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
-  - **`polar-survey-night-survival-2029` (65%)**: Directly resolves the first real-world unknown flagged in [wiki/tech/lunar-resource-utilization](../wiki/tech/lunar-resource-utilization.md) — whether polar ice exists at usable concentrations/depths — while proving small-scale hardware can survive polar cold traps and dark periods.
+  - **`polar-survey-night-survival-2029` (65%)**: A timely reconnaissance mission could return measurements for the particular soil and depth it sampled. A documented restart tests survival under the darkness actually experienced there. Mine-scale continuity and industrial uptime require additional observations.
   - **`no-polar-survey-2029` (35%)**: Extreme <40 K thermal environments, abrasive lunar dust, or short lander battery life can prevent night survival or volatile sampling.
 - **Validation & revision signals**: Track PROMISE / polar rover telemetry, volatile assay papers, and post-eclipse wake-up records.
 
@@ -205,12 +202,12 @@ These are **dated published targets and commercial plans**, not guaranteed deliv
 
 - **Inherited path**: `index` → `south-pole-access-2027` → `crewed-or-recon-2028` → `no-polar-survey-2029`
 - **Question**: After missing 2029, are polar survey data and basic night survival recovered by `2031-12-31`, or do polar-operations bottlenecks persist?
-- **Deadline**: `2031-12-31` · **Evidence cutoff**: `2026-11-24`
+- **Deadline**: `2031-12-31` · **Evidence cutoff**: `2026-11-28`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `delayed-survey-2031` | Polar survey & night survival recovered by 2031 | 60% | 8.8% | `very-low` | `pending` | `active` |
-| `polar-ops-bottleneck-2031` | Persistent polar-operations bottleneck through 2031 | 40% | 5.9% | `very-low` | `pending` | `active` |
+| `delayed-survey-2031` | Polar survey & night survival recovered by 2031 | 60% | 5.1% | `very-low` | `pending` | `active` |
+| `polar-ops-bottleneck-2031` | Persistent polar-operations bottleneck through 2031 | 40% | 3.4% | `very-low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
   - **`delayed-survey-2031` (60%)**: Follow-on robotic missions recover volatile measurements and night survival ~2 years late, delaying infrastructure siting decisions into the early 2030s.
@@ -223,12 +220,12 @@ These are **dated published targets and commercial plans**, not guaranteed deliv
 
 - **Inherited path**: `index` → `south-pole-access-2027` → `crewed-or-recon-2028` → `polar-survey-night-survival-2029`
 - **Question**: Is at least one dedicated multi-mission surface utility element (small kW-class power, comms hub, or shared mobility) deployed and operating at the South Pole by `2030-12-31`?
-- **Deadline**: `2030-12-31` · **Evidence cutoff**: `2026-11-24`
+- **Deadline**: `2030-12-31` · **Evidence cutoff**: `2026-11-28`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `initial-utility-deployed-2030` | First initial surface utility deployed (power/comms/mobility) | 60% | 16.4% | `very-low` | `pending` | `active` |
-| `no-initial-utility-2030` | No initial surface utility deployed by 2030 | 40% | 10.9% | `very-low` | `pending` | `active` |
+| `initial-utility-deployed-2030` | First initial surface utility deployed (power/comms/mobility) | 60% | 9.6% | `very-low` | `pending` | `active` |
+| `no-initial-utility-2030` | No initial surface utility deployed by 2030 | 40% | 6.4% | `very-low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
   - **`initial-utility-deployed-2030` (60%)**: Aligns with NASA's 2029–2032 initial infrastructure phase (e.g., miniCAST-derived power/comms node, vertical solar array, or pressurized rover) and early ILRS basic-station elements. Still exploration-scale (kW-class), not an industrial factory.
@@ -240,17 +237,17 @@ These are **dated published targets and commercial plans**, not guaranteed deliv
 ### 2031 (Recovery fork) — Consequences of missing 2030 initial utility deployment
 
 - **Inherited path**: `index` → `south-pole-access-2027` → `crewed-or-recon-2028` → `polar-survey-night-survival-2029` → `no-initial-utility-2030`
-- **Question**: After missing 2030, is an initial surface utility deployed by `2031-12-31`, or do lunar missions revert to short flags-and-footprints visits only?
-- **Deadline**: `2031-12-31` · **Evidence cutoff**: `2026-11-24`
+- **Question**: After missing 2030, is a qualifying multi-mission surface utility operating by `2031-12-31`?
+- **Deadline**: `2031-12-31` · **Evidence cutoff**: `2026-11-28`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `delayed-utility-2031` | Initial surface utility recovered by 2031 | 60% | 6.6% | `very-low` | `pending` | `active` |
-| `flags-and-footprints-only-2031` | Return to short flags-and-footprints visits only | 40% | 4.4% | `very-low` | `pending` | `active` |
+| `delayed-utility-2031` | Initial surface utility recovered by 2031 | 60% | 3.8% | `very-low` | `pending` | `active` |
+| `flags-and-footprints-only-2031` | Multi-mission surface utility still absent at end of 2031 | 40% | 2.5% | `very-low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
-  - **`delayed-utility-2031` (60%)**: A 1-year hardware/launch slip still places the first utility on the surface within NASA's 2029–2032 phase, preserving a path to `lunar-services-2036`.
-  - **`flags-and-footprints-only-2031` (40%)**: After achieving symbolic crewed return milestones, political will shifts away from expensive surface infrastructure, leaving only brief scientific visits.
+  - **`delayed-utility-2031` (60%)**: One extra year for integrated hardware and delivery still falls inside NASA’s Phase Two. A late utility can be used by a single mission or serve later shared demand.
+  - **`flags-and-footprints-only-2031` (40%)**: Short science visits, a single-purpose installation or repeated hardware delays can all leave the shared utility undeployed.
 - **Validation & revision signals**: Distinguish crewed-landing publicity budgets from sustained surface-infrastructure line items.
 
 ---
@@ -259,23 +256,21 @@ These are **dated published targets and commercial plans**, not guaranteed deliv
 
 - **Inherited path**: `index` → `south-pole-access-2027` → `crewed-or-recon-2028` → `polar-survey-night-survival-2029` → `initial-utility-deployed-2030`
 - **Question**: Are funded multi-year contracts committing ≥2 independent programs to shared South Pole utilities across 2032–2036 signed by `2031-12-31`?
-- **Deadline**: `2031-12-31` · **Evidence cutoff**: `2026-11-24`
+- **Deadline**: `2031-12-31` · **Evidence cutoff**: `2026-11-28`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `shared-service-contracts-2031` | Multi-year shared utility contracts locked in | 65% | 10.6% | `very-low` | `pending` | `active` |
-| `isolated-missions-only-2031` | Missions stay isolated without shared contracts | 35% | 5.7% | `very-low` | `pending` | `active` |
+| `shared-service-contracts-2031` | Multi-year shared utility contracts locked in | 65% | 6.2% | `very-low` | `pending` | `active` |
+| `isolated-missions-only-2031` | No qualifying multi-year shared utility commitment | 35% | 3.3% | `very-low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
-  - **`shared-service-contracts-2031` (65%)**: Directly operationalizes the `2031 checkpoint` in [forecasts/lunar-expansion](./lunar-expansion.md). Converts one-off exploration hardware into a shared South Pole beachhead (power, comms, cargo handling) for 2032–2036. Whether this beachhead later evolves into an **industrial factory (2036–2051+)** still depends on a separate external demand check: e.g., whether `ai-industrial-expansion` (such as commercially viable [orbital data centers](../wiki/tech/orbital-data-centers.md)) or `earth-development-limits` creates paying off-Earth industrial customers.
+  - **`shared-service-contracts-2031` (65%)**: An operating surface utility can draw commitments from two funded programs that need compatible power, communications or cargo handling. Whether those commitments become sustained operations or induce a paying industrial customer is assessed in the [medium-term tree](./lunar-industrial-mid-term.md).
   - **`isolated-missions-only-2031` (35%)**: Geopolitical rivalry or security restrictions prevent cross-program sharing, forcing agencies to duplicate isolated equipment rather than building a shared base.
 - **Validation & revision signals**: Track cross-program service agreements, interoperability standards, cancellation terms, and — separately for post-2031 industrial demand — whether Earth AI/energy trends and orbital-compute economics justify off-Earth supply ([wiki/concepts/ai-driven-industrial-demand](../wiki/concepts/ai-driven-industrial-demand.md)).
 
-## Why factories are NOT placed in 2027–2031
+## From an outpost to an industrial buyer
 
-1. **Schedule & hardware lead times**: As of 2026-11-24, NASA's own published phases reserve 2027–2029 for access/reconnaissance and 2029–2032 for *initial* exploration infrastructure, with longer-stay assembly starting only from 2032 ([wiki/concepts/lunar-base-development](../wiki/concepts/lunar-base-development.md)). China's basic research station targets 2035.
-2. **Absence of commercial factory demand in 2027–2031**: As noted in [wiki/concepts/ai-driven-industrial-demand](../wiki/concepts/ai-driven-industrial-demand.md) (IEA 2026 projection: global data centers ~950 TWh or ~3% of electricity by 2030), terrestrial energy and manufacturing are nowhere near forcing commercial lunar factories within five years. Without an explosive new demand driver (such as commercial orbital compute or binding Earth development limits), there is no paying customer for a megawatt-class lunar factory in 2031.
-3. **Where factories enter the grid**: Pilot civil works ("Factory #0") and small-scale ISRU demonstrations belong in the **2036–2051** medium-term grid (`Y0+10` to `Y0+25`), conditional on `lunar-services-2036` AND an explicit paying industrial motive; MW-class nuclear/hybrid factories ([wiki/tech/lunar-south-pole-industrial-power](../wiki/tech/lunar-south-pole-industrial-power.md)) follow only once that demand is funded.
+The funded delivery, rover and component projects above support prospecting and utilities. Bluefors' agreement names a buyer for helium-3 on Earth. A costly material also requires a functioning return service and must compete with terrestrial production at the purity the buyer accepts. For local water or oxygen, receipts from an independently funded flight or habitat program would establish a different source of demand. The [medium-term tree](./lunar-industrial-mid-term.md) tests a funded pilot and later scale-up.
 
 ## Dependencies and unresolved validation
 
@@ -284,4 +279,5 @@ These are **dated published targets and commercial plans**, not guaranteed deliv
 
 ## Revision history
 
+- `2026-11-28` revised the 2027 combined access judgment from 60% to 35% after checking the eligible sites, Chang’e-7 delay and status of cargo awards. Downstream conditional estimates retain their 2026-11-24 values. Recalculated path products reduce the all-on-time contracts path from 10.6% to 6.2%. The old 63.7% sum pooled different recovery outcomes and cannot estimate 2036 operations. [Session](../sessions/2026-11-28-lunar-development-outlook.md)
 - `2026-11-24`: Created realistic 5-year annual South Pole outpost buildup tree (`2027–2031`) grounded in 2026 NASA/CNSA schedules and state-funded exploration motives, explicitly deferring industrial factories to 2036–2051+ conditional on paying demand (such as AI/orbital compute).

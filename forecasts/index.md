@@ -2,7 +2,7 @@
 title: "Forecasts: dated baseline and active trees"
 id: "index"
 period: "2026-11-19/2151-12-31"
-evidence_cutoff: "2026-11-24"
+evidence_cutoff: "2026-11-28"
 updated: "2026-11-28"
 lifecycle: "active"
 ---
@@ -15,13 +15,13 @@ This directory holds evidence-based prediction trees built from the repository's
 
 | Tree | Horizon (5 steps) | Evidence cutoff | Lifecycle | Scope |
 |---|---|---|---|---|
-| [Lunar South Pole outpost buildup (5-year)](./lunar-outpost-near-term.md) | 2027–2031 (every 1 yr) | 2026-11-24 | `active` | Near-term annual milestones anchored to 2026 NASA, CNSA, and commercial plans: uncrewed landings/relays, crewed return or recon launch, polar volatile survey & night survival, initial kW-class utilities, and 2032–2036 shared-service contracts. |
-| [Lunar industrialization & factory scaling (25-year)](./lunar-industrial-mid-term.md) | 2031–2051 (every 5 yr) | 2026-11-24 | `active` | Medium-term 5-year milestones bridging outpost utilities (2031) to shared services + external demand (2036), Factory #0 & pilot ISRU (2041), MW-class nuclear/hybrid park (2046), and scaled cislunar industry / Mare annex (2051). |
-| [Lunar-led expansion (125-year)](./lunar-expansion.md) | 2051–2151 (every 25 yr) | 2026-11-24 | `active` | Shared services (2051), local water/O2 (2076), multi-site industry (2101), households (2126) and a resilient lunar society (2151). The delayed-services branch tracks liquid oxygen deliveries to spacecraft (2101) and the share taken by the largest buyer (2126). |
+| [Lunar South Pole outpost buildup (5-year)](./lunar-outpost-near-term.md) | 2027–2031 (every 1 yr) | 2026-11-28 | `active` | Near-term annual milestones anchored to 2026 NASA, CNSA, and commercial plans: uncrewed landings/relays, crewed return or recon launch, polar volatile survey & night survival, initial kW-class utilities, and 2032–2036 shared-service contracts. |
+| [Lunar industrialization & factory scaling (25-year)](./lunar-industrial-mid-term.md) | 2031–2051 (every 5 yr) | 2026-11-28 | `active` | Medium-term 5-year milestones bridging outpost utilities (2031) to shared services + external demand (2036), Factory #0 & pilot ISRU (2041), MW-class nuclear/hybrid park (2046), and scaled cislunar industry / Mare annex (2051). |
+| [Lunar-led expansion (125-year)](./lunar-expansion.md) | 2051–2151 (every 25 yr) | 2026-11-28 | `active` | Shared services (2051), local water/O2 (2076), multi-site industry (2101), households (2126) and a resilient lunar society (2151). The delayed-services branch tracks liquid oxygen deliveries to spacecraft (2101) and the share taken by the largest buyer (2126). Another branch tracks separately operated civil outposts (2101). |
 
 ## Dated baseline and evidence
 
-Recorded and selectively checked on **2026-11-19**; this is the evidence cutoff, not a claim to have surveyed every event through that date. [canon/timeline](../canon/timeline.md) supplies the repository's 2026 starting setting; [canon/laws](../canon/laws.md) binds every path. Future wiki scenarios remain assumptions, not observations of the real world.
+Evidence was first recorded on **2026-11-19** and selectively rechecked through **2026-11-28**. The dates below distinguish operating results, procurement, proposals and future targets. [2026 baseline](../canon/timeline.md) · [Physical laws](../canon/laws.md)
 
 | Dated evidence | Supported conclusion and limit |
 |---|---|
@@ -29,7 +29,20 @@ Recorded and selectively checked on **2026-11-19**; this is the evidence cutoff,
 | A 2025-04-25 interview with China's lunar-program chief designer, published by CNSA, described a basic research station before 2035 and expansion before 2045, with long autonomous operation and short human visits. [Station plan](https://www.cnsa.gov.cn/n6758823/n6758844/n10663475/n10663416/c10666366/content.html) | A stated program direction supports considering repeated operations; its dates and residence model are goals, not achieved capability. |
 | NASA's 2026-11-07 release reported awards for miniCAST power-related components, with integration and testing still ahead. [NASA awards](https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/) | Procurement is more concrete than ambition, but component awards do not demonstrate a working shared service. |
 | NASA's phases page, checked 2026-11-19, describes infrastructure deployment in 2029–2032 and outpost assembly from 2032. [NASA phases](https://www.nasa.gov/moonbase-phases/) | A published sequence helps define milestones; it does not warrant treating the schedule as certain. |
-| Agency and commercial lunar manifest reviewed 2026-11-24: NASA CLPS 2 ($10B ceiling), SpaceX Starship HLS/commercial cargo (NET 2028, ~$100M/t, Astrolab FLEX), Blue Origin Blue Moon Mk1/Mk2 (2027–2028), Intuitive Machines (IM-3/4, relay, Stirling night-survival R&D), Firefly (Blue Ghost), ispace (5-sat Lunar Connect by 2030), Interlune (He-3 precursor), and China's Chang'e 7 (2027) & Chang'e 8 (2028 regolith 3D-printing demo). | Confirms an active 2027–2031 commercial "picks-and-shovels" logistics/comms/mobility market funded mostly by governments, while heavy lunar factories remain post-2031 and contingent on external paying demand. |
+| NASA's 2026-06-30 announcement covers four cargo deliveries with an announced value of $590.4 million. One supplier disclosed that its $148.3 million order included $79.7 million in unexercised options as of September 30. [NASA awards](https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/) · [Intuitive Machines 10-Q](https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/lunr-20260930.htm) | Three suppliers can still depend on one public buyer. Contract ceilings, options, cash paid and payloads accepted answer different questions. |
+| CMSA reported on 2026-08-23 that Chang'e 7 would miss its 2026 window. On 2026-11-04 NASA described Artemis III as an Earth-orbit test targeted for 2027, with a 2028 crewed surface landing targeted for Artemis IV. [CMSA notice](https://www.cmse.gov.cn/xwzx/202608/t20260823_57750.html) · [NASA mission update](https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/) | Delivery dates can move while the underlying exploration programs persist. Verify the site and payload of each flight. |
+| On 2026-11-21 NASA completed its 35th SpaceX ISS resupply mission. On 2026-11-23 NASA solicited a 20 kWe lunar reactor with a goal of launch readiness in 2030. [Completed orbital resupply](https://www.nasa.gov/blogs/spacestation/2026/11/21/dragon-returns-to-earth-packed-with-science-and-cargo/) · [Lunar reactor solicitation](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/) | Earth orbit has a repeat logistics customer. On the Moon, comparable demand and sustained power at the customer site still need separate evidence. |
+| Ahead of the new Democratic congressional majorities taking office, NASA's FY2027 request was $18.83 billion and the outgoing Senate appropriators' November draft proposed $24.9 billion. Democratic committee members backed Artemis and also challenged proposed cuts to space science. [President's request](https://www.nasa.gov/wp-content/uploads/2026/04/fiscal-year-2027-full-budget-request.pdf) · [Senate draft](https://www.appropriations.senate.gov/imo/media/doc/fy27_cjs_bill_summary.pdf) · [Cantwell on Artemis](https://www.commerce.senate.gov/press/dem/release/cantwell-statement-on-successful-artemis-ii-launch/) · [Lofgren on science funding](https://democrats-science.house.gov/news/press-releases/ranking-member-zoe-lofgren-opening-statement-at-space-weather-hearing) | The program mix, conditions on spending, and enacted funding for the next flight matter more to launch cadence than party labels. |
+
+## What the combined evidence implies for lunar development
+
+| Period | Central judgment and alternative | Evidence that would distinguish them |
+|---|---|---|
+| 2027–2031 | Earth orbit already supports repeat logistics. At the Moon, national budgets can buy reconnaissance, cargo and communications while a crewed landing slips. Rival programs may buy overlapping services or share selected interfaces. | Check actual landing latitude, delivered payload and relay uptime. For a service, look for a second program with its own budget and usage rights. |
+| 2031–2051 | A research outpost can stay busy for years without a buyer for tonnes of oxygen. A fleet that needs repeat surface refuelling or a public buyer that values supply security could finance a pilot. Cheaper Earth freight also supplies the competing outpost without mining. | Verify funded follow-on flights, metered continuous power, accepted deliveries and the contract price at the same point of use. Our 2036 assessment for at least two services shared by two independent programs for three years is 51%, including delayed deployments. [Medium-term tree](./lunar-industrial-mid-term.md) |
+| 2051–2151 | Parallel nationally funded sites, a shared industrial network, an automated outpost with visiting crews, and household settlement are different futures. Paying for transport and a first landing offers little evidence about who would support residents across several election cycles. | Compare access rules across sites, equipment replacement after the first sponsor exits, primary-residence records, and supplies available during an interruption. [Long-term tree](./lunar-expansion.md) |
+
+The November 2026 US election changes the next Congress. The immediate funding deadline falls within the outgoing Congress. A Russia-favorable settlement, a Ukraine-favorable settlement and an unresolved conflict change which partners can supply a payload, how much governments value independent access and which budgets they protect. We treat these as conditions on procurement, with no probabilities assigned to battlefield outcomes. [US appropriations and transition](../wiki/society/state-funded-space-industry.md) · [War scenarios and the ESA lunar precedent](../wiki/concepts/geopolitical-drivers-of-space-expansion.md)
 
 ## Shared conventions
 
@@ -41,6 +54,8 @@ Recorded and selectively checked on **2026-11-19**; this is the evidence cutoff,
 - **Scope and authority**: Forecast revisions neither promote content to canon nor alter approved claims in `canon/`.
 
 ## Revision history
+
+- `2026-11-28` Updated the baseline for the congressional transition, public procurement, flight plans and power. Revised near- and medium-term estimates and added a long-term outcome for separately operated outposts. [Session record](../sessions/2026-11-28-lunar-development-outlook.md)
 
 - `2026-11-24`: Adopted the tiered 100-year forecast cadence (`2027–2031` annual, `2036–2051` every 5 years, `2051–2126` every 25 years; capped at +100 years / `2126`) and retired the 1000-year (`3026`) horizon from active trees.
 - `2026-11-24`: Reorganized `forecasts/` from one-node-per-file into one-tree-per-topic-file; moved the lunar-led tree into [lunar-expansion.md](./lunar-expansion.md) without changing probabilities, criteria, or evidence cutoff.

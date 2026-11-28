@@ -2,7 +2,7 @@
 title: "預測總覽：有日期的基準與活躍預測樹"
 id: "index"
 period: "2026-11-19/2151-12-31"
-evidence_cutoff: "2026-11-24"
+evidence_cutoff: "2026-11-28"
 updated: "2026-11-28"
 lifecycle: "active"
 ---
@@ -15,13 +15,13 @@ lifecycle: "active"
 
 | 預測樹 | 時間尺度（各 5 期） | 證據截點 | 生命週期 | 範圍 |
 |---|---|---|---|---|
-| [月球南極前哨建置（未來 5 年）](./lunar-outpost-near-term.md) | 2027–2031（每 1 年） | 2026-11-24 | `active` | 對齊 2026 年 NASA、CNSA 與商業公司計畫的逐年里程碑：無人著陸與中繼、載人重返／探勘發射、揮發分實測與越夜存活、初期數 kW 公用設施，以及 2032–2036 共用服務合約。 |
-| [月球工業化與工廠擴張（未來 25 年）](./lunar-industrial-mid-term.md) | 2031–2051（每 5 年） | 2026-11-24 | `active` | 中程每 5 年里程碑：初期設施（2031）、共用服務＋外部工業需求（2036）、第零號工廠與試驗 ISRU（2041）、兆瓦級核能／混合園區（2046），以及規模化軌道供應／月海分區（2051）。 |
-| [以月球為起點的擴張（未來 125 年）](./lunar-expansion.md) | 2051–2151（每 25 年） | 2026-11-24 | `active` | 共用服務（2051）、在地水氧（2076）、多據點工業（2101）、家戶居住（2126）與具多年韌性的月球社會（2151）。共用服務延後建成的分支另追蹤太空船液氧交付量（2101）與最大買家的採購占比（2126）。 |
+| [月球南極前哨建置（未來 5 年）](./lunar-outpost-near-term.md) | 2027–2031（每 1 年） | 2026-11-28 | `active` | 對齊 2026 年 NASA、CNSA 與商業公司計畫的逐年里程碑：無人著陸與中繼、載人重返／探勘發射、揮發分實測與越夜存活、初期數 kW 公用設施，以及 2032–2036 共用服務合約。 |
+| [月球工業化與工廠擴張（未來 25 年）](./lunar-industrial-mid-term.md) | 2031–2051（每 5 年） | 2026-11-28 | `active` | 中程每 5 年里程碑：初期設施（2031）、共用服務＋外部工業需求（2036）、第零號工廠與試驗 ISRU（2041）、兆瓦級核能／混合園區（2046），以及規模化軌道供應／月海分區（2051）。 |
+| [以月球為起點的擴張（未來 125 年）](./lunar-expansion.md) | 2051–2151（每 25 年） | 2026-11-28 | `active` | 共用服務（2051）、在地水氧（2076）、多據點工業（2101）、家戶居住（2126）與具多年韌性的月球社會（2151）。共用服務延後建成的分支另追蹤太空船液氧交付量（2101）與最大買家的採購占比（2126）。另追蹤各自營運的民用據點（2101）。 |
 
 ## 有日期的基準與證據
 
-記錄並選擇性查核於 **2026-11-19**；這是證據截點，不表示已調查截至當天的每件事件。[canon/timeline-tw](../canon/timeline-tw.md) 提供 repo 的 2026 年起始設定；所有路徑均遵守 [canon/laws-tw](../canon/laws-tw.md)。wiki 中的未來情境仍是假設，不是現實世界的觀測事實。
+本基準首度記錄於 **2026-11-19**，本次選擇性查核至 **2026-11-28**。下表按日期區分運作實績、採購、提案與未來目標。[2026 年起點](../canon/timeline-tw.md) · [物理定律](../canon/laws-tw.md)
 
 | 有日期的證據 | 支持的判斷與限制 |
 |---|---|
@@ -29,7 +29,20 @@ lifecycle: "active"
 | 國家航天局刊載的 2025-04-25 探月工程總設計師訪談，提出 2035 年前建成基本型科研站、2045 年前拓展，採長期自主運作、短期有人參與的方式。[科研站計畫](https://www.cnsa.gov.cn/n6758823/n6758844/n10663475/n10663416/c10666366/content.html) | 公布的方向支持探討重複運作；日期與居住模式仍是目標，並非已具備的能力。 |
 | NASA 於 2026-11-07 公布 miniCAST 電力相關組件的採購結果，整合與測試仍在後續階段。[NASA 採購公告](https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/) | 採購比願景具體，但組件合約不代表共用服務已能運作。 |
 | 於 2026-11-19 查核的 NASA 階段頁面，描述 2029–2032 年部署基礎設施，2032 年起組裝前哨站。[NASA 階段規劃](https://www.nasa.gov/moonbase-phases/) | 公布的順序可協助定義里程碑；時程並非確定會實現。 |
-| 2026-11-24 查核之機構與商業登月計畫：NASA CLPS 2（百億美元上限）、SpaceX Starship HLS 與商業貨運（2028+，~$100M/噸，含 Astrolab FLEX）、Blue Origin Blue Moon Mk1/Mk2（2027–2028）、Intuitive Machines（IM-3/4、中繼與史特林越夜研發）、Firefly（Blue Ghost）、ispace（2030 前 5 衛星 Lunar Connect）、Interlune（氦-3 前導示範），以及中國嫦娥七號（2027）與嫦娥八號（2028 月壤 3D 列印驗證）。 | 證實 2027–2031 年已形成由政府採購支撐的商業物流／通訊／移動「賣鏟子」市場，但重型月球工廠仍屬 2031 年之後且取決於外部付費需求。 |
+| NASA 於 2026-06-30 公告四項月面貨運，公布金額合計 5.904 億美元。依承包商申報，其中一筆 1.483 億美元訂單截至 9 月底仍含 7,970 萬美元未行使的選擇權。[NASA 採購公告](https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/) · [Intuitive Machines 季報](https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/lunr-20260930.htm) | 三家廠商仍可能仰賴同一個公部門買家。合約上限、選擇權、已支付金額與已驗收酬載各自回答不同問題。 |
+| 中國載人航天工程辦公室於 2026-08-23 證實嫦娥七號錯過原訂 2026 年窗口。NASA 於 2026-11-04 說明 Artemis III 以 2027 年地球軌道測試為目標，Artemis IV 則以 2028 年載人登月為目標。[中方公告](https://www.cmse.gov.cn/xwzx/202608/t20260823_57750.html) · [NASA 任務更新](https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/) | 探索計畫可以持續，個別交付仍可能延後。判定時要核對每趟實際的地點與酬載。 |
+| NASA 於 2026-11-21 完成第 35 次 SpaceX 國際太空站商業補給任務，又於 2026-11-23 為 20 kWe 月面反應爐徵案，目標為 2030 年達可發射狀態。[已完成的軌道補給](https://www.nasa.gov/blogs/spacestation/2026/11/21/dragon-returns-to-earth-packed-with-science-and-cargo/) · [月面反應爐徵案](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/) | 地球軌道已有重複採購的物流客戶。月球能否形成同樣需求、能否在使用地點連續供電，仍要分別查證。 |
+| 民主黨取得下屆國會多數前後，白宮對 NASA 的 2027 財年總經費請求為 188.3 億美元，現屆參院撥款委員會 11 月草案為 249 億美元。民主黨議員有支持 Artemis 的紀錄，也有人質疑削減太空科學經費。[白宮預算案](https://www.nasa.gov/wp-content/uploads/2026/04/fiscal-year-2027-full-budget-request.pdf) · [參院草案](https://www.appropriations.senate.gov/imo/media/doc/fy27_cjs_bill_summary.pdf) · [坎特威爾談 Artemis](https://www.commerce.senate.gov/press/dem/release/cantwell-statement-on-successful-artemis-ii-launch/) · [洛夫格倫談科學經費](https://democrats-science.house.gov/news/press-releases/ranking-member-zoe-lofgren-opening-statement-at-space-weather-hearing) | 預測航班頻率，要看經費分給哪些任務、撥款條件，以及下一趟是否拿到可支用的錢。 |
+
+## 把政治、需求與技術放在一起看，月球計畫會怎麼走？
+
+| 期間 | 主要判斷與可能的分歧 | 如何分辨走上哪一條路 |
+|---|---|---|
+| 2027–2031 | 地球軌道已有固定補給。月球方面，即使載人登月延後，各國仍可先買探勘、投送與通訊。競爭的計畫可能重複建設，也可能開放部分介面共用。 | 查實際著陸緯度、送達質量與中繼可用率。若要算成共用服務，要看第二個計畫是否有自己的預算與使用權。 |
+| 2031–2051 | 即使沒有買家願意採購公噸級的氧氣，科研前哨仍可能運作多年。需要反覆在月面加注的船隊，或重視補給安全的政府，才有理由出資建試驗廠。地球貨運若持續降價，也能讓前哨在維持進口的情況下擴張。 | 看後續航班經費、連續供電實績、客戶驗收量，以及在同一使用地點比較的到貨價格。到 2036 年至少兩個獨立計畫連續三年共用兩類服務的估計為 51%，已計入延後建成的路徑。[中程預測樹](./lunar-industrial-mid-term.md) |
+| 2051–2151 | 各國並行營運、跨據點工業網、偶有人員到訪的自動基地與家戶定居，走的是不同路徑。政府願意支付首次登月或運輸的費用，對誰會跨越數次選舉持續負擔居民生活費，能提供的證據很少。 | 查據點間的使用資格、首位贊助者退出後誰負責更換設備、主要住所紀錄，以及斷補期間能取得的物資。[長程預測樹](./lunar-expansion.md) |
+
+美國 2026 年 11 月的選舉改變下一屆國會，眼前的撥款期限仍在現屆任期內。俄方得勢、烏方得勢與衝突懸而未決三種情境，會改變哪些夥伴能提供酬載、各國多重視自主能力，以及哪些預算優先保留。我們把這些當成採購條件，未替戰爭勝敗指定機率。[美國撥款與國會交接](../wiki-tw/society/state-funded-space-industry.md) · [俄烏情境與歐洲月球任務先例](../wiki-tw/concepts/geopolitical-drivers-of-space-expansion.md)
 
 ## 共用規範
 
@@ -41,6 +54,8 @@ lifecycle: "active"
 - **範圍與權限**：修訂預測不會將內容提升為正史，也不會變更 `canon/` 中已核准的設定。
 
 ## 修訂紀錄
+
+- `2026-11-28` 更新國會交接、民用採購、航班與能源基準，重估近、中程機率並加入月面據點各自營運的長程分支。 [討論紀錄](../sessions/2026-11-28-lunar-development-outlook.md)
 
 - `2026-11-24`：改採分層 100 年預測時間網格（`2027–2031` 每年、`2036–2051` 每 5 年、`2051–2126` 每 25 年，上限 +100 年至 `2126`），並將原本 1000 年（`3026`）尺度自活躍預測樹中退役。
 - `2026-11-24`：將 `forecasts-tw/` 由「一節點一檔」重整為「一主題一檔」；月球擴張預測樹整合至 [lunar-expansion.md](./lunar-expansion.md)，未更動機率、判定標準或證據截點。

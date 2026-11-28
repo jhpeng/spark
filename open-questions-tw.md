@@ -12,11 +12,12 @@
 
 以月球為主線的[預測樹](./forecasts-tw/lunar-expansion.md)（基準：[forecasts-tw/index](./forecasts-tw/index.md)）沿用下列公共承諾、共用月球服務、在地資源生產，以及永久居住或獨立存續的檢查。給予分支機率並不代表這些問題已解決。
 
-## 哪些證據能校準第一版預測機率？
+## 哪些計畫紀錄可用來校準月球里程碑的機率？
 
 - 影響條目：[forecasts-tw/index](./forecasts-tw/index.md)、[forecasts-tw/lunar-expansion](./forecasts-tw/lunar-expansion.md)。
 - 範圍：以月球為主線的預測樹；每個估計都以自身沿途情境為條件，不代表所有地外擴張途徑的機率。
-- 選項：蒐集可比較的計畫交付與取消紀錄、已有資金的持續採購、服務使用資格與使用率、生產可靠度與完整成本，以及居住與供應鏈證據。檢查結果判定門檻改變時的敏感度，區分主觀估計與經實證校準的機率。用未來結果評估有日期的估計；保留原始判定標準，記錄證據缺口，不因缺乏消息就判定事件未發生。
+- 已有證據支持的部分 — 近期採購、延期與政局變化已提供調整個別分岔的理由。各項觀察都來自特定計畫，要估計發生頻率，還須知道有多少次可比較的嘗試。[月球工業中程預測](./forecasts-tw/lunar-industrial-mid-term.md)
+- 待查 — 蒐集目標與硬體成熟度相近、已獲資金的計畫，納入取消、延遲交付和尚未到期的任務。依原定期限與門檻評分，檢查改變這些設定對估計的影響，資料不足者保留未定。
 - 提出於：[sessions/2026-11-19-initial-forecast-tree](./sessions/2026-11-19-initial-forecast-tree.md)
 
 ## 哪種磁作用方式能讓獨立加速模組實際可行？
@@ -69,18 +70,20 @@
 - 選項：指明機器能可靠完成哪些工作，以及所需維修、人員介入與供應依賴。區分開採、精煉、晶片製造、記憶體、封裝與設備瓶頸；驗證維修與回收假設，不把 AI 改善或更多礦石視為完整製造鏈。
 - 提出於：[sessions/2026-11-19-drivers-of-space-expansion](./sessions/2026-11-19-drivers-of-space-expansion.md)
 
-## 具體的軌道運算服務在完整生命週期內能否競爭？
+## 哪些軌道運算工作有足夠收入支付完整生命週期成本？
 
 - 影響條目：[wiki-tw/tech/orbital-data-centers](./wiki-tw/tech/orbital-data-centers.md)、[wiki-tw/concepts/ai-driven-industrial-demand](./wiki-tw/concepts/ai-driven-industrial-demand.md)、[wiki-tw/concepts/earth-development-limits](./wiki-tw/concepts/earth-development-limits.md)、[wiki-tw/society/state-funded-space-industry](./wiki-tw/society/state-funded-space-industry.md)
 - 範圍：`ai-industrial-expansion`、`earth-development-limits`、`climate-adaptation-pressure` 或 `state-funded-expansion` 的軌道運算實作；各分支不自動繼承其他分支的前提。
-- 選項：選定工作負載、軌道、可用性目標、通訊架構、耐輻射能力、屏蔽、熱設計、硬體壽命、更換排程與發射／退役方案。衡量實際交付的有效運算，將完整成本、融資、可靠性與延遲和獲准的地面或本地端替代方案比較。10 MW 示例只估算理想化的集光與輻射面積。
+- 已有證據支持的部分 — ESA 的 Φ-sat-1 已在軌辨識受雲遮蔽的影像。FCC 於 2026-11-25 附條件核准 SpaceX 的部分 Starmind 申請。前者驗證一種工作負載，後者確認一項監管進展。[軌道資料中心](./wiki-tw/tech/orbital-data-centers.md)
+- 待查 — 對影像篩選，估算省下的下傳成本與誤棄可用影像的損失。對較大規模的服務，確認買方，比較每份有效結果的成本、延遲、可用性、通訊、供電、散熱、發射、更換及退役支出與地面處理方案。要計入月球工業需求，還須看到已出資且列明產品與交付軌道的訂單。
 - 提出於：[sessions/2026-11-19-drivers-of-space-expansion](./sessions/2026-11-19-drivers-of-space-expansion.md)
 
-## 哪條地外資源供應鏈有付費客戶與成本優勢？
+## 哪些地外供應商能以可競爭的成本交貨？
 
 - 影響條目：[wiki-tw/concepts/space-expansion-motives](./wiki-tw/concepts/space-expansion-motives.md)、[wiki-tw/concepts/ai-driven-industrial-demand](./wiki-tw/concepts/ai-driven-industrial-demand.md)、[wiki-tw/tech/orbital-data-centers](./wiki-tw/tech/orbital-data-centers.md)、[wiki-tw/concepts/earth-development-limits](./wiki-tw/concepts/earth-development-limits.md)、[wiki-tw/society/state-funded-space-industry](./wiki-tw/society/state-funded-space-industry.md)
 - 範圍：`ai-industrial-expansion`、`earth-development-limits`、`climate-adaptation-pressure` 與 `state-funded-expansion` 的資源供應延伸。
-- 選項：確定資源濃度、地點、開採與加工收率、能源、設備進口、維修、運輸、產品品質、產量及最終付款者。比較供應既有太空使用者與地球運入、回收、替代材料及地面生產；輸回地球的供應鏈須另外評估。指出初期哪些能力仍須依靠地球製造，以及使用中材料存量增加如何影響回收供應。
+- 已有證據支持的部分 — 已有地球低溫設備客戶點名採購氦-3。月面液氧、送達地球的氦與軌道運算各有不同的交付地點及替代方案。[月球產品與客戶](./wiki-tw/concepts/lunar-base-development.md)
+- 待查 — 分別依客戶規格與交貨地點比較每年驗收量，計入礦床品位、收率、進口設備與備件、電力、運輸及融資成本。太空客戶須比較從地球發射的運費，地面客戶須比較地球供應及回收。
 - 提出於：[sessions/2026-11-19-drivers-of-space-expansion](./sessions/2026-11-19-drivers-of-space-expansion.md)
 
 ## 哪種環境核算能支持具體的開發限制？
@@ -104,40 +107,45 @@
 - 選項：選定區域氣候、作物、水、冷房、電力供應與排放假設。以相同條件比較調適、減緩、作物調整、環控生產、地球內遷移與所提議的地外服務。確定成本與付款者，並考慮危機是否削弱投資能力；不能由局部壓力推出整個地球不宜居，或室內主糧生產必然可行。
 - 提出於：[sessions/2026-11-19-drivers-of-space-expansion](./sessions/2026-11-19-drivers-of-space-expansion.md)
 
-## 什麼條件能支持永久居住或可獨立存續的聚落？
+## 哪些實測與安排能支持家戶長住，以及補給中斷時的存續？
 
 - 影響條目：[wiki-tw/concepts/space-expansion-motives](./wiki-tw/concepts/space-expansion-motives.md)、[wiki-tw/society/state-funded-space-industry](./wiki-tw/society/state-funded-space-industry.md)、[wiki-tw/concepts/earth-development-limits](./wiki-tw/concepts/earth-development-limits.md)、[wiki-tw/concepts/lunar-base-development](./wiki-tw/concepts/lunar-base-development.md)、[wiki-tw/society/community-led-settlement](./wiki-tw/society/community-led-settlement.md)、[wiki-tw/society/migration-contracts-and-resident-rights](./wiki-tw/society/migration-contracts-and-resident-rights.md)、[wiki-tw/concepts/geopolitical-drivers-of-space-expansion](./wiki-tw/concepts/geopolitical-drivers-of-space-expansion.md)
 - 範圍：`community-led-settlement`、`civilization-backup`，以及明確選擇加入各工業分支的定居延伸。
-- 選項：比較自動化營運、輪調與永久居住；具體訂定健康、輻射、重力、食物、水、維修、醫療、家庭生活、權利、負擔能力與返回選項。檢查契約可執行性、扣除生活成本的淨收入、贊助終止後的退出安排、社群治理與共用服務的持續供應。文明備援還需要在失去地球支援後，能維持明確期間的可信工業與生物供應鏈，並考慮不同據點的共同失效依賴；98% 水回收的示例不代表生態系封閉或獨立自給。月球設施的影響另於[sessions/2026-11-19-lunar-bases-and-cargo](./sessions/2026-11-19-lunar-bases-and-cargo.md)探索。對國家資助基礎設施的定居延伸，須指出哪些工作適合長住而非輪班或遠端操作，以及第一位贊助者撤資後，由誰支付家庭生活服務。此地緣政治延伸討論於[sessions/2026-11-19-geopolitical-drivers-of-space-expansion](./sessions/2026-11-19-geopolitical-drivers-of-space-expansion.md)。
+- 已有證據支持的部分 — 嫦娥四號在儀器自身屏蔽條件下，量得帶電宇宙射線的劑量當量率為 57.1 ± 10.6 µSv/小時。特定居住艙內的人體劑量，以及長期月球重力對人體的影響，仍待驗證。[嫦娥四號實測](https://doi.org/10.1126/sciadv.aaz1334) · [月球家戶預測](./forecasts-tw/lunar-expansion.md)
+- 待查 — 量測艙內劑量與艙外活動時間，取得月球重力下的長期健康追蹤資料。比較輪班與家戶長住的實際生活成本、權利、照護、食物、返程安排及贊助者撤資後的工作機會。要驗證獨立存續，須指定斷補期間，檢查備糧、維修、醫療供應及多個據點可能共同失效的環節。原始討論見[設施需求](./sessions/2026-11-19-lunar-bases-and-cargo.md)與[定居贊助者](./sessions/2026-11-19-geopolitical-drivers-of-space-expansion.md)。
 - 提出於：[sessions/2026-11-19-drivers-of-space-expansion](./sessions/2026-11-19-drivers-of-space-expansion.md)
 
-## 哪個月球地點與生產製程能替代持續進口？
+## 哪一處可開採礦床能持續交貨，替代月面進口？
 
 - 影響條目：[wiki-tw/tech/lunar-resource-utilization](./wiki-tw/tech/lunar-resource-utilization.md)、[wiki-tw/concepts/lunar-base-development](./wiki-tw/concepts/lunar-base-development.md)、[wiki-tw/tech/lunar-south-pole-industrial-power](./wiki-tw/tech/lunar-south-pole-industrial-power.md)
 - 範圍：`lunar-local-supply`，包含明確採用的 `state-funded-expansion` 或其他客戶。
 - 在共用服務延後建成的路徑上，根據已編列預算的航班、從生產到載具驗收之間的損耗，以及加注時段合約，每年能賣出多少液氧？若主要採購計畫撤資，哪些買家還有能力繼續飛行？[月球擴張預測樹](./forecasts-tw/lunar-expansion.md)
-- 選項：選定礦區、濃度與深度、產品規格、客戶需求與回收率；分別比較取水、月壤提氧、大宗土木作業與進口。[wiki-tw/tech/lunar-south-pole-industrial-power](./wiki-tw/tech/lunar-south-pole-industrial-power.md) 已建立南極 1 MWe 分區與核能／軌道雷射／儲熱的初步能源與散熱基準，但設備壽命、耗材、維修、月塵磨損、實際礦區品質與完整財務收支仍待驗證。25／125 公噸原料示例未確立實際礦區或工廠可行性。
+- 已有證據支持的部分 — 採 2% 含水質量比及假設的 80% 回收率，每年取水 10 公噸需要處理 625 公噸原料。降到 1% 就需要 1,250 公噸。2% 是特定候選著陸區規劃採樣時的上限估值，LCROSS 實測的是另一處場址。乾月壤的提氧反應也已用模擬月壤在地面驗證。[月球就地資源利用](./wiki-tw/tech/lunar-resource-utilization.md)
+- 待查 — 沿可行的採掘路線做分深度取樣，量測收率、可用工時、耗材、用電與交付前損失。依指定客戶所在地的水或氧實收量與持續進口比較。大宗土方施工須另行評估。
 - 提出於：[sessions/2026-11-19-lunar-bases-and-cargo](./sessions/2026-11-19-lunar-bases-and-cargo.md)
 
-## 兆瓦級月球核能園區與軌道雷射輸能受哪些工程、治理與規模門檻限制？
+## 兆瓦級月面供電系統能否取得核准、供應與持續的工業訂單？
 
 - 影響條目：[wiki-tw/tech/lunar-south-pole-industrial-power](./wiki-tw/tech/lunar-south-pole-industrial-power.md)、[wiki-tw/concepts/lunar-base-development](./wiki-tw/concepts/lunar-base-development.md)、[wiki-tw/tech/lunar-resource-utilization](./wiki-tw/tech/lunar-resource-utilization.md)、[wiki-tw/concepts/geopolitical-drivers-of-space-expansion](./wiki-tw/concepts/geopolitical-drivers-of-space-expansion.md)
 - 範圍：`lunar-local-supply`、`state-funded-expansion` 與商業分支的南極前進基地工業延伸，並與遠期高鈦月海重工業園區比較。
-- 選項：界定 HALEU 核燃料發射審批、自動化換料或放射性封存隔離區，以及多方在極區陰影與火箭羽流安全區上的協調規則。計入軌道質量、散熱面積與軍民兩用定向能治理成本後，量化永久陰影坑供電中 ELFO 軌道雷射星座與耐月塵月面高壓鋁纜的交叉門檻。確立在何種電力或產量規模下，南極地形、擁擠與缺鐵鈦會迫使業者另開高鈦月海重工業園區。
+- 已有證據支持的部分 — NASA 核能飛航安全審查程序已生效。2026-11-23 的 LR-1 徵案規格為 20 kWe，目標在 2030 年達可發射狀態。一兆瓦相當於其額定輸出的 50 倍。在 NASA 的極區場址案例中，若連續 150 小時無日照期間要維持 10 kW，就需要 1.5 MWh 可用電能。[南極工業供電](./wiki-tw/tech/lunar-south-pole-industrial-power.md)
+- 待查 — 查核得標、個別任務核准、無日照時的實際供電、維護及退役保管責任，以及足以支持擴建的已出資用電需求。對同一條陰影區輸電路線，比較電纜與遠距供電的備援、部署、散熱和營運成本。月海增設據點則須比較新增年固定成本與扣除跨站貨運後的每噸製程節省額。
 - 提出於：進行中的月球工廠討論（2026-11-24；見 [wiki-tw/tech/lunar-south-pole-industrial-power](./wiki-tw/tech/lunar-south-pole-industrial-power.md)）
 
-## 哪些共用月球服務足以支持基礎設施擴張？
+## 有獨立預算的客戶能否支持共用月球服務持續營運？
 
 - 影響條目：[wiki-tw/concepts/lunar-base-development](./wiki-tw/concepts/lunar-base-development.md)、[wiki-tw/tech/lunar-resource-utilization](./wiki-tw/tech/lunar-resource-utilization.md)、[wiki-tw/concepts/geopolitical-drivers-of-space-expansion](./wiki-tw/concepts/geopolitical-drivers-of-space-expansion.md)
 - 範圍：`state-funded-expansion`、`ai-industrial-expansion`、`earth-development-limits` 與 `climate-adaptation-pressure` 的月球延伸；與 `earth-centered-development` 比較。
-- 選項：明確訂定獨立客戶、合約、使用率、服務壽命與贊助者撤資後的應對。比較共用維修、貨物處理、公共供應、遠端無人節點、獨立有人據點及任務專用設備。建立完整成本與營運收支；抵銷假設運入質量的 3.75 年，不是財務回收期或經驗證的工廠壽命。對 `state-funded-expansion` 中的地緣政治動機，須訂定使用資格、相容性、可用容量、定價與優先順序；檢查安全限制或專用合約是否迫使後來使用者重複建設。延伸討論見[sessions/2026-11-19-geopolitical-drivers-of-space-expansion](./sessions/2026-11-19-geopolitical-drivers-of-space-expansion.md)。
+- 已有證據支持的部分 — ESA 的 Lunar Pathfinder 協議以 NASA 的運輸交換預定月球軌道中繼服務的使用權，已可確認採購方與支付方式。多個計畫的實際月使用量，以及月面服務供應，仍須各自取得紀錄。[公共採購與中繼交換](./wiki-tw/society/state-funded-space-industry.md)
+- 待查 — 量測誰有使用資格、誰實際使用、剩餘容量、費率及服務中斷時間，確認維護與續約由誰付費。月面公用設施、貨物處理及維修須與任務專用設備比較，並檢查優先權或安全規則是否迫使第二個客戶自行建設。[地緣政治討論](./sessions/2026-11-19-geopolitical-drivers-of-space-expansion.md)
 - 提出於：[sessions/2026-11-19-lunar-bases-and-cargo](./sessions/2026-11-19-lunar-bases-and-cargo.md)
 
-## 哪種產品與完整交貨服務足以支持月球出口地球地面？
+## 月球氦-3 能否以有競爭力的價格交到地球客戶手中？
 
 - 影響條目：[wiki-tw/concepts/lunar-earth-cargo](./wiki-tw/concepts/lunar-earth-cargo.md)、[wiki-tw/concepts/lunar-base-development](./wiki-tw/concepts/lunar-base-development.md)、[wiki-tw/tech/lunar-earth-cargo-system](./wiki-tw/tech/lunar-earth-cargo-system.md)
 - 範圍：`lunar-earth-export`；公共支援、AI 需求或開發限制假設均須明確採用。
-- 選項：訂定採購者、產品品質與形式、每年合格貨量及替代方案。比較完整生產、包裝、離站、導航、航程時間、再入、回收、損失及硬體更換或重複使用。指出試驗資金及科學樣品返回以外的後續需求；若主張環境效益，須評估生命週期影響。月球逃逸能量與 Apollo 樣品返回都不能證明出口市場或低送達成本。
+- 已有證據支持的部分 — 低溫設備商 Bluefors 公布 2028–2037 年每年最多 10,000 公升氦-3 的採購協議。Interlune 在 2026 年也報告以地球來源氦進行氦-3 分離試驗。這已能指出買方、用途以及一項替代來源。[月球出口案例](./wiki-tw/concepts/lunar-earth-cargo.md)
+- 待查 — 查核最低承購量、價格、純度及收貨時對月球來源的獨立驗證。用每公升驗收品的完整成本比較月球開採、包裝、飛行、再入、回收、損失與設備更換，以及地球提取或舊氣體回用。其他候選產品也須評估全程交付與環境成本。
 - 提出於：[sessions/2026-11-19-lunar-bases-and-cargo](./sessions/2026-11-19-lunar-bases-and-cargo.md)
 
 ## 固定月球發射器何時能優於火箭貨運？
@@ -147,11 +155,12 @@
 - 選項：比較貨量、資本成本、場址施工、基礎結構負荷、貨物介面與加速度耐受、精度、設備磨耗、儲能、電力效率、散熱、維修及完整抵達成本。確立營運壽命及運量交叉門檻；固定發射器把反作用力傳給月球，但不代表工業發射器已驗證，也不會移除導引與回收設備。
 - 提出於：[sessions/2026-11-19-lunar-bases-and-cargo](./sessions/2026-11-19-lunar-bases-and-cargo.md)
 
-## 什麼公共目的與承諾能維持國家資助的基礎設施？
+## 首輪合約結束或政權交替後，誰會續購公共月球服務？
 
 - 影響條目：[wiki-tw/society/state-funded-space-industry](./wiki-tw/society/state-funded-space-industry.md)、[wiki-tw/concepts/geopolitical-drivers-of-space-expansion](./wiki-tw/concepts/geopolitical-drivers-of-space-expansion.md)
 - 範圍：`state-funded-expansion`；另行檢查 `lunar-military-industrialization`。
-- 選項：指出公共目標、採購者、預算期限、撤資後的應對與替代方案。對獨立的月球軍事假說，在非操作層次確立其條約情境、政治後果、公共理由與完整工業成本。低成本與戰略優勢仍未獲證實；記錄這項不確定性不需要武器設計、瞄準或效能最佳化。對 `state-funded-expansion` 中的地緣政治動機，須區分宣布目標與已有資金的持續採購，並確立可信的合約期限、取消條款、維護責任與政治支持改變後的資金來源。延伸討論見[sessions/2026-11-19-geopolitical-drivers-of-space-expansion](./sessions/2026-11-19-geopolitical-drivers-of-space-expansion.md)。
+- 已有證據支持的部分 — NASA 於 2026 年 6 月公告四項月面科學運輸採購，公告金額合計 5.904 億美元。尚未行使的選擇權與 CLPS 2 上限均不能列為已採購金額。民主黨取得兩院多數的新一屆美國國會於 2027-01-03 就任，12 月的撥款期限仍由本屆國會處理。[公共承諾與預算程序](./wiki-tw/society/state-funded-space-industry.md)
+- 待查 — 跨預算週期追蹤實際通過的科目、已下單任務、續約、取消條款與維護責任。針對和解條件有利俄方、有利烏方，以及衝突持續未定三種情境，追蹤 ESA 成員國是否出資支持特定酬載、發射安排是否改變，以及俄方承擔的具名中國主導科研站設備是否進入驗收測試。這些紀錄可區分實際合作、重複建設與單次象徵性任務。獨立的軍事假說仍須說明公共理由、條約條件、政治後果與完整公共成本。[地緣政治分支分析](./wiki-tw/concepts/geopolitical-drivers-of-space-expansion.md)
 - 提出於：[sessions/2026-11-19-drivers-of-space-expansion](./sessions/2026-11-19-drivers-of-space-expansion.md)
 
 ## 早期太空產能何時能帶來持久的商業優勢？

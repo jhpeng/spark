@@ -61,6 +61,16 @@ The 2026 architecture redefined Artemis III as an Earth-orbit test and targeted 
 
 Oxygen extraction and manufacturing appear in technology solicitations, not as guaranteed early production services. [NASA: lunar technology solicitation](https://www.nasa.gov/news-release/nasa-calls-for-proposals-to-accelerate-lunar-surface-technologies/)
 
+### Who has bought lunar services or materials? Evidence through 2026-11-28
+
+**Surface deliveries.** NASA reported on 2025-03-14 that all ten instruments delivered by Firefly's Blue Ghost 1 had operated and collected data. On 2026-06-30 NASA announced four further delivery awards to three suppliers, with a combined announced value of $590.4 million. These records identify a repeat buyer for science logistics. They leave demand from independent industrial customers open. [NASA flight results](https://www.nasa.gov/blogs/missions/2025/03/14/nasa-science-data-received-blue-ghost-captures-eclipse-from-moon/) · [NASA delivery awards](https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/)
+
+**Revenue and exposure.** In its 2026-11-13 filing, Intuitive Machines broke its June IM-5 award into a $68.6 million base period and a $79.7 million option still unexercised on September 30. It recognized $12.9 million in IM-5 revenue in the quarter and reported estimated losses on the IM-3 and IM-4 contracts. For `state-funded-expansion`, a second flight from the same customer can keep production running, while a canceled option could leave the supplier bearing its own fixed costs. Order value, recognized revenue and profit answer different questions. [Intuitive Machines quarterly filing, pp. 52–53](https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/lunr-20260930.htm)
+
+**A prospective Earth customer.** On 2025-09-16, cryogenic equipment maker Bluefors announced an agreement with Interlune for **up to 10,000 litres of helium-3 annually in 2028–2037**. Interlune also reported on 2025-05-07 that the US Department of Energy had agreed to buy **three litres of lunar-origin gas delivered on Earth by April 2029**. The first figure is a ceiling. The second provides a test of origin and delivery at a specified destination. The announcements supply neither accepted lunar shipments nor the cost per litre after recovery on Earth. [Bluefors purchase announcement](https://bluefors.com/press-releases/bluefors-to-source-helium-3-from-the-moon-with-interlune-to-power-next-phase-of-quantum-industry-growth/) · [Interlune account of the DOE agreement](https://www.interlune.space/press-release/u-s-department-of-energy-buys-helium-3-from-u-s-space-resources-company-interlune-in-historic-agreement)
+
+**An alternative available to the same buyer.** On 2026-07-20 Interlune reported demonstrating 99% helium-3 from terrestrial helium. Bluefors specifies 99.9% purity for customer-supplied gas and permits reuse of gas from older dilution refrigerators. We infer that `lunar-earth-export` must compete on delivered purity, price and availability. Growth in the stock of refrigerators, losses and recovery determine how much fresh gas buyers need. An independently verified lunar shipment and comparable terrestrial quotes would narrow this question. [Interlune separation test](https://www.interlune.space/press-release/interlune-produces-pure-helium-3-from-domestic-helium-using-novel-cryogenic-technology) · [Bluefors equipment specifications and FAQ](https://bluefors.com/products/dilution-refrigerator-measurement-systems/)
+
 ### Illustrative imported-mass comparison
 
 Assume a local plant requires **30 tonnes** of imported equipment, including added power, heat rejection, and initial spares. At steady operation it replaces **10 tonnes/year** of deliveries to the same surface site while needing **2 tonnes/year** of imported consumables and spares:
@@ -68,6 +78,8 @@ Assume a local plant requires **30 tonnes** of imported equipment, including add
 **t = 30 / (10 − 2) = 3.75 years.**
 
 This is the time to offset additional imported mass after steady production starts, not financial payback or calendar time from investment. It assumes all output is used, unchanged demand and performance, and adequate equipment life. It excludes startup time and does not establish capital, operating, financing, failure, or transport-price costs. A short mission may not use enough output; a long contract or an explicitly funded resilience benefit may strengthen the case. These are hypothetical quantities, not a plant design.
+
+For the same hypothetical plant, assume five productive years and fixed annual spare imports. The plant must displace at least **30/5 + 2 = 8 tonnes/year** of Earth deliveries to match imported mass over its life, or 80% of its assumed annual output. If customer demand falls to 5 tonnes/year, mass payback takes 10 years. An orbital buyer requires a separate calculation for cargo accepted in its target orbit, including ascent, transfer and losses.
 
 ### Consistency and remaining physical checks
 

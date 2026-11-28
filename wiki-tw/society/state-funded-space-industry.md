@@ -50,6 +50,24 @@ depends_on:
 
 NASA 將科學、啟發與國家地位列為載人探索動機。其商業近地軌道計畫希望以多個客戶之一的身分購買服務。這支持公共採購作為動機與政策機制，不能證明所有受支持設施都能取得足夠的獨立需求。[NASA：探索策略](https://www.nasa.gov/humans-in-space/nasa-details-strategy-behind-blueprint-for-moon-to-mars-exploration/)、[NASA：商業太空常見問題](https://www.nasa.gov/humans-in-space/leo-economy-frequently-asked-questions/)
 
+### 誰已承諾購買月球服務？
+
+**截至 2026-11-28 的觀測。** NASA 於 2026-06-30 公布由三家業者承接四次月面科學酬載投送，合約總額 5.904 億美元，目標為 2028 年末。11 月 7 日公布的 CLPS 2 則讓八家業者取得未來十年的競標資格，整份框架合約上限為 100 億美元。前四次投送已有具名買方與合約金額。下一次何時訂購、金額多少，仍要看個別訂單。NASA 監察長辦公室在 2024 年查核早期 CLPS 任務時發現，每張任務訂單平均至少延期 14 個月。[6 月投送合約](https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/) · [11 月採購公告](https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/) · [監察長查核結果](https://oig.nasa.gov/news/examining-the-commercial-lander-services-powering-nasas-return-to-the-moon/)
+
+美國政府可以同時壓低整體太空預算、提高探索項目的優先順序。NASA 於 2026 年 4 月公布的預算表中，2026 會計年度通過的全署金額為 244.4 億美元，其中探索項目占 77.8 億美元。總統對 2027 年度提出的全署請求降至 188.3 億美元，探索項目請求卻升至 85.1 億美元。這兩年的探索項目都包含月面以外的業務。2026-09-02 生效的臨時撥款法，對適用業務提供過渡資金，直到相關年度撥款生效或 12 月 11 日，以較早者為準。對規劃定期航班的月球業者，應追蹤其個別任務獲得的經費與續約。[NASA 預算表 BUD-1](https://www.nasa.gov/wp-content/uploads/2026/04/fiscal-year-2027-full-budget-request.pdf) · [美國公法 119-103，A 部第 101、106 節](https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm)
+
+國際客戶也能以服務交換。ESA 在 2026-10-12 說明，NASA 為 Lunar Pathfinder 安排運輸，換取 ESA 與合作夥伴提供的月球通訊中繼使用權。當時有十個任務計畫使用，衛星仍在進行環境測試，預定 2027 年發射。首筆交換的對價和潛在使用者已可辨認。實際用量、各任務的獨立營運預算及交換期滿後誰接手付款，仍待查證。中國國際月球科研站則以長期自主科研、短期有人參與為目標，總設計師提出 2035 年前建成基本型。後續在 2026 年 8 月 23 日，中國載人航天工程辦公室公告嫦娥七號無法使用原訂的當年發射窗口。[ESA 任務與交換安排](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/lunar-science-tech-demos/lunar-pathfinder) · [國際月球科研站總設計師訪談](https://www.cnsa.gov.cn/n6758823/n6758844/n10663475/n10663416/c10666366/content.html) · [嫦娥七號發射公告](https://www.cmse.gov.cn/xwzx/202608/t20260823_57750.html)
+
+**對 `state-funded-expansion` 的推演。** 若自主使用權比成本更重要，即使各自都有剩餘容量，競爭的計畫也可能各自出資建一套中繼。若夥伴能互相保留時段並支付維護費，同樣的科研預算也可能支撐共用網路。另一條路徑是持續派機器探勘，同時延後載人任務。要區分這些走向，可以查各自有預算的任務是否實際驗收服務、誰有權分配剩餘容量，以及首位贊助者退出後維護經費是否還在。
+
+### 2026 年美國期中選舉如何影響 Artemis？
+
+**截至 2026-11-28 的觀測。** 民主黨贏得下屆第 120 屆國會的參眾兩院多數。11 月 10 日，現任共和黨籍眾院議長公布該黨選出的下屆少數黨領袖。11 月 17 日，民主黨參院領袖宣布下屆多數陣營有 56 席。11 月 24 日，眾院民主黨領袖傑佛瑞斯預估計票結束後將有 260 席。各州另有正式認證時程，例如加州訂於 12 月 11 日認證。[眾院共和黨領袖公告](https://mikejohnson.house.gov/news/documentsingle.aspx?DocumentID=2953) · [參院民主黨領袖聲明](https://www.dscc.org/article/dscc-statement-congratulating-senator-elect-peltola/) · [傑佛瑞斯對眾院席次的估計](https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-fox-5-new-york-were-going-focus-aggressively) · [加州選務時程](https://www.sos.ca.gov/elections/upcoming-elections/general-election-november-3-2026/)
+
+共和黨籍總統川普繼續執政。新一屆國會議員的任期在 2027 年 1 月 3 日中午開始，因此 12 月 11 日的臨時撥款期限先由現屆國會面對。現屆參院撥款委員會在 11 月 12 日公布的草案中，給 NASA 249 億美元，其中 83 億美元用於 Artemis。若談判延至 1 月，這項提案已為新國會提供具體的議價基礎。[總統任期](https://www.whitehouse.gov/presidents/donald-j-trump/) · [憲法第二十條修正案](https://www.archives.gov/founding-docs/amendments-11-27) · [參院委員會提案](https://www.appropriations.senate.gov/imo/media/doc/fy27_cjs_bill_summary.pdf)
+
+**推演。** 載人重返月球曾跨越白宮政黨輪替。川普在 2017 年指示推動載人重返月球，拜登政府也支持 2022 年延續月球至火星探索的 NASA 授權法。在分立政府下，兩黨可能同意維持登月目標，同時對科學經費或個別合約各有主張。若國會出資再登月一次，卻延後採購後續貨運與中繼，即使太空人登月成功，航班間隔仍可能很長。可觀察最終撥款科目、後續任務訂單及續約情形。[2017 年總統指令](https://www.nasa.gov/news-release/new-space-policy-directive-calls-for-human-expansion-across-solar-system/) · [NASA 對 2022 年授權法的說明](https://www.nasa.gov/news-release/nasa-administrator-statement-on-agency-authorization-bill/)
+
 ### 物理與成本界線
 
 一般性的地月物資運輸不需要新物理。這項一般敘述不能驗證可靠的軍事系統、任意可達性、低成本，或優於其他戰略選項。由於沒有選定任務參數或完整工業設計，航程、能源、質量、輻射與熱收支仍未解決，不能視為已通過。月球情境僅保留在動機、制度假設與總成本檢討層次；不提出武器工程或性能計算。
@@ -75,7 +93,7 @@ NASA 將科學、啟發與國家地位列為載人探索動機。其商業近地
 
 ## 待解問題
 
-- 對 `state-funded-expansion` 而言，何種服務、預算期間、採購條件與客戶組合足以支持初期投資？
+- 對 `state-funded-expansion` 而言，科學酬載投送合約與中繼交換已可辨認初期買方。這些承諾期滿後，哪個有獨立預算的任務會支付營運與維護費？
 - 公共採購在何種條件下建立可重複使用的服務，而非依賴單一合約的設施？
 - 對 `lunar-military-industrialization` 而言，何種高層次戰略理由能在與既有替代方案比較後，支持完整工業與政治成本？目前未證明其優勢。
 - 軍事分支假設何種條約改變或違約？外交、經濟與衝突升級的後果是什麼？

@@ -14,13 +14,14 @@ depends_on:
 
 ## Summary
 
-Scaling a lunar South Pole research outpost (10–40 kW) into a continuous industrial factory (1–50+ MW) requires crossing a 25×–1,000× power gap while managing rugged terrain, horizontal polar shadows, rocket plume ejecta, and 40 K permanently shadowed craters. This draft explores a radial zoning model expanding from an initial South Pole beachhead, combining a megawatt-class nuclear power park as baseload, orbital laser power beaming for shadowed extraction sites, and regolith thermal energy storage for direct heat buffering.
+A 1 MWe plant would need 50 times the electrical output specified for NASA's proposed 20 kWe Lunar Reactor-1. The gap depends on the product, the process and the share of power reserved for the outpost. This draft explores a radial zoning model expanding from an initial South Pole beachhead, combining a megawatt-class nuclear power park as baseload, orbital laser power beaming for shadowed extraction sites, and regolith thermal energy storage for direct heat buffering.
 
 ## Reasoning
 
 ### Epistemic provenance and scope
 
-- **Real-world observations:** NASA's published 2026 South Pole plans target 10–40 kW exploration infrastructure (vertical solar arrays and a 40 kWe fission surface power target), not megawatt-scale manufacturing ([wiki/concepts/lunar-base-development](../concepts/lunar-base-development.md)). Lunar south-polar ridges offer ~80–90% illumination with 3–5 day (~70–120 hr) eclipses and near-horizontal sunlight ($\pm 1.54^\circ$ axial tilt), while adjacent permanently shadowed regions (PSRs) drop below 40–50 K. The Moon has no atmosphere and no lunar-synchronous orbit (the theoretical synchronous radius of ~88,000 km lies outside the ~61,500 km lunar Hill sphere).
+- **Observed procurement** — On 23 November 2026 NASA sought proposals for LR-1, a 20 kWe fission system. The target is launch readiness by 2030 and at least five years of operation after deployment. Bids are due 21 December 2026. The earlier Fission Surface Power study examined a 40 kWe concept. [NASA LR-1 solicitation announcement](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/) · [Earlier NASA FSP study](https://www.nasa.gov/exploration-systems-development-mission-directorate/fission-surface-power/)
+- **Site-dependent limits** — Local terrain and array height determine the time spent in shadow. NASA's 2023 Lunar Surface Data Book uses a winter case of about 150 continuous hours without sunlight for selected southern ridges. A surface system drawing a steady 10 kW then needs 1.5 MWh of usable stored electricity or another source. A unit shut down for the night has a different requirement. JAXA confirmed in August 2024 that SLIM survived three lunar nights and resumed contact. Continuous power delivery to a customer remains a separate test. [NASA data book §6.3](https://ntrs.nasa.gov/citations/20230007818) · [JAXA mission results](https://global.jaxa.jp/press/2024/08/20240826-1_e.html)
 - **User premises:** Early factories expand outward from NASA's South Pole outpost as an existing beachhead rather than duplicating baseline communications, navigation, and landing infrastructure elsewhere from scratch; a nuclear power park is a primary candidate; solar plus thermal storage remains uncertain; and atmosphere-free orbital optical or electromagnetic power beaming from lunar orbit is evaluated alongside them.
 - **Agent extrapolations:** Radial four-zone spatial layout; quantitative 1 MWe comparison across nuclear, solar-thermal, and orbital-beaming architectures; nuclear waste-heat co-generation for ice baking and feedstock preheating; diffraction-limit divergence favoring orbital near-IR lasers over microwaves; dual-use directed-energy governance risks; and a long-term South Pole saturation ceiling that may spin off heavy metallurgy and mass drivers to flat, high-titanium mare plains.
 
@@ -49,18 +50,22 @@ If later factories achieve local production of low-efficiency (10–15%) lunar s
 
 ### Long-term South Pole saturation fork
 
-Even with nuclear and orbital-laser power, scaling beyond ~10–50 MWe confronts South Pole geological and geometric limits: scarce flat land, steep slopes, ridge shading disputes among competing actors, anorthositic highlands poor in iron and titanium, and polar orbital inclination unfavorable for equatorial cislunar traffic or kilometer-scale fixed electromagnetic mass drivers ([wiki/tech/lunar-earth-cargo-system](./lunar-earth-cargo-system.md)). A mature South Pole beachhead may therefore remain a logistics, water, and research hub while spinning off a second-phase automated nuclear heavy-industry annex on flat, high-titanium mare plains (e.g., for ilmenite oxygen, iron/titanium metallurgy, direct Earth line-of-sight, and mass drivers).
+The proposed **10–50 MWe** range is a scenario assumption. Deciding whether to open a mare site requires a cost per tonne delivered to the same customer. Let the second site add an annual fixed cost for power, maintenance and logistics. If richer ore saves money on each tonne after including intersite freight, dividing the added annual cost by that saving gives the annual tonnage needed to break even. If freight absorbs the full saving, increasing tonnage alone cannot justify the move. Site assays and customer orders would allow the calculation. [Grade sensitivity in the oxygen production model](https://doi.org/10.1073/pnas.2306146122)
+
+A mature South Pole beachhead may therefore remain a logistics, water, and research hub while spinning off a second-phase automated nuclear heavy-industry annex on flat, high-titanium mare plains (e.g., for ilmenite oxygen, iron/titanium metallurgy, direct Earth line-of-sight, and mass drivers).
 
 ## Validation
 
-### 1. Why exploration power (40 kW) cannot run a factory
+### 1. Electric power for liquid oxygen from dry regolith
 
-Thermodynamic reduction of lunar oxides ($\text{SiO}_2$, $\text{Al}_2\text{O}_3$, $\text{FeO}$) requires ~5–10 MWh/tonne of $\text{O}_2$; including regolith heating to 1,000–1,600°C, furnace thermal losses, electrolysis inefficiency, and liquefaction, practical plant demand is roughly **15–25 MWh per tonne of LOX**.
+Leger et al. modeled the chain from excavating regolith containing **10% ilmenite by mass** through hydrogen reduction, electrolysis, liquefaction and storage. Their 2025 estimate was **24.3 ± 5.8 kWh per kilogram of liquid oxygen**. Ore grade, beneficiation and the choice of process matter. Applying the central estimate to a specific site requires evidence about its feedstock. [Production model, published 18 February 2025](https://doi.org/10.1073/pnas.2306146122)
 
-- A continuous **40 kWe** reactor (NASA FSP scale) yields $40\text{ kW} \times 8,760\text{ hr} \approx \mathbf{350\text{ MWh/yr}}$ total — at most **14–23 tonnes LOX/yr** if 100% of base power went to the smelter.
-- A modest **500 tonnes/yr** propellant-and-metal factory requires **~1–2 MWe continuous** (25×–50× FSP); a **10,000 tonnes/yr** industrial complex requires **~20–50 MWe**.
+- At that energy intensity, producing **10 tonnes/year** would consume 243 MWh/year, averaging **27.7 kW**. A hypothetical LR-1 delivering its full rated 20 kW for 8,760 hours would provide 175.2 MWh. Habitats, rovers and communications would also draw on that supply. Daytime solar process power or a smaller pilot plant could fit a different budget.
+- Applying the same intensity to **500 tonnes of liquid oxygen/year** gives 12.15 GWh/year or **1.39 MW** on average. These linear comparisons illustrate energy scale. They assume equal efficiency across plant sizes and exclude reserve capacity, outages and transfer losses beyond storage. They do not apply to an equivalent mass of unrefined metal or ice.
 
 ### 2. Nuclear power park (1 MWe baseline)
+
+For NASA missions, NPR 8715.26A took effect on 28 July 2026. It defines a tiered process for nuclear flight safety analysis, review and launch authorization. The LR-1 solicitation also requires compliance with DOE nuclear operating safety standards. These give a concrete review path for a proposed flight. Repeated deployments still need funded missions, and a lunar operator would need arrangements for end-of-life custody. [NASA nuclear flight safety requirements](https://nodis3.gsfc.nasa.gov/displayDir.cfm?Internal_ID=N_PR_8715_026A_&page_name=main) · [LR-1 solicitation announcement](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/)
 
 Assume **1 MWe** continuous output at **28% thermal-to-electric efficiency** → **3.57 MWth** total thermal power and **2.57 MWth** waste heat.
 
@@ -96,7 +101,7 @@ Checked [canon/laws](../../canon/laws.md), [canon/timeline](../../canon/timeline
 ## Consequences
 
 - Piggybacking on an existing South Pole outpost lowers Stage 0–1 startup costs but forces strict radial zoning for rocket plumes, horizontal shadows, and nuclear shielding.
-- Nuclear fission is the most mass-efficient path to continuous MW-class industrial baseload, and its 650 K waste heat creates a natural co-generation synergy with polar ice extraction or regolith preheating.
+- Fission could supply a continuous industrial load. Whether it saves landed mass depends on the site's darkness, the load during those hours, and the delivered mass and lifetime of each system. Using waste heat for ice extraction also requires a practical heat-transfer route.
 - Lack of a lunar atmosphere makes **ELFO orbital laser beaming** physically superior to microwaves for powering shadowed craters, while introducing dual-use directed-energy governance tensions ([wiki/concepts/geopolitical-drivers-of-space-expansion](../concepts/geopolitical-drivers-of-space-expansion.md)).
 - South Pole topographic and geochemical limits create a plausible long-term split between a polar logistics/water hub and a flat high-titanium mare heavy-industry annex ([wiki/tech/lunar-earth-cargo-system](./lunar-earth-cargo-system.md)).
 

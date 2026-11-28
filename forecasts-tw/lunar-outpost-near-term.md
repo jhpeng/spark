@@ -2,8 +2,8 @@
 title: "月球南極前哨建置：未來五年逐年推演（2027–2031）"
 id: "lunar-outpost-near-term"
 period: "2026-11-24/2031-12-31"
-evidence_cutoff: "2026-11-24"
-updated: "2026-11-24"
+evidence_cutoff: "2026-11-28"
+updated: "2026-11-28"
 lifecycle: "active"
 ---
 
@@ -11,32 +11,32 @@ lifecycle: "active"
 
 基準：[forecasts-tw/index](./index.md) · 長期伴隨預測樹：[forecasts-tw/lunar-expansion](./lunar-expansion.md)
 
-本近期主題預測樹填補滾動式 100 年預測網格的**逐年層（`Y0+1` 至 `Y0+5`：`2027–2031`）**。一個關鍵前提必須先講明：**2027–2031 年並不是月球工廠時代**。依 2026 年現實進度（NASA 2029–2032 年才部署初期基礎設施、PROMISE 探勘車預計 2028 年底發射、中國 2030 年前載人登月與 2035 年基本型科研站）以及目前唯一有資金的驅動力（`state-funded-expansion` 國家科研與地緣政治競爭，而非商業工廠需求），未來五年真正在發生的只是**著陸可靠度、極區資源探勘、月夜存活與初期公共公用設施建置**。真正的月球工廠屬於 **2036–2051+ 年**的中長期尺度，且取決於外部付費需求（例如 `ai-industrial-expansion` 爆發帶動軌道算力供應、`earth-development-limits`，或持續的國家戰略補貼）是否真的出現。
+這是滾動式 125 年預測的逐年層，從極區著陸與探勘，推演至多個計畫共用一套設施。各國政府已在購買科研與運輸服務。月球能否持續生產物資，還取決於客戶的實際用量及從地球運送的替代成本。
 
 ## 樹狀總覽
 
-括號內為 2026-11-24 證據截點下的 `（條件機率 | 累計路徑機率）`。全部 10 個活躍葉節點（標註 `*`）精確乘積與四捨五入顯示值均合計 **100.0%**。2031 年準時鎖定多年期共用服務合約的路徑為 **10.6%**，各類延後 2 年復原路徑合計 **53.1%**（兩者合計 **63.7%**，與長期預測樹 [lunar-services-2036](./lunar-expansion.md) 的 ~65% 高度一致）；停滯或退回孤立插旗任務的路徑合計 **36.3%**（與 `no-lunar-services-2036` 的 ~35% 吻合）。
+截至 2026-11-28，括號依序列出條件機率與累計路徑機率。10 個活躍葉節點按精確值合計 100%，按顯示值合計 99.9%。逐年如期達標、至 2031 年取得共用設施合約的這一條路徑占 **6.2%**。其他路徑也可能簽約，因此這只給出 2031 年簽約機率的下限。各個補進度的分岔達成的是不同技術里程碑，2036 年共用服務實際營運的機率另見[中程樹](./lunar-industrial-mid-term.md)。
 
 ```text
 2026 基準 (index)
-├── 2027 · 可重複無人南極軟著陸與中繼到位：south-pole-access-2027 (60% | 路徑 60.0%) [pending]
-│   ├── 2028 · 載人重返月球或極區探勘車發射：crewed-or-recon-2028 (70% | 路徑 42.0%) [pending]
-│   │   ├── 2029 · 極區揮發分原位實測與基礎越夜存活：polar-survey-night-survival-2029 (65% | 路徑 27.3%) [pending]
-│   │   │   ├── 2030 · 首座初期月面公用設施部署（電／訊／移動）：initial-utility-deployed-2030 (60% | 路徑 16.4%) [pending]
-│   │   │   │   ├── 2031 · 鎖定多年期共用公用設施合約：shared-service-contracts-2031 (65% | 路徑 10.6%) [pending] *
-│   │   │   │   └── 2031 · 各國任務維持孤立，無共用合約：isolated-missions-only-2031 (35% | 路徑 5.7%) [pending] *
-│   │   │   └── 2030 · 2030 年前未部署初期月面公用設施：no-initial-utility-2030 (40% | 路徑 10.9%) [pending]
-│   │   │       ├── 2031 · 2031 年前補完初期公用設施部署：delayed-utility-2031 (60% | 路徑 6.6%) [pending] *
-│   │   │       └── 2031 · 退回僅限短期插旗式科學造訪：flags-and-footprints-only-2031 (40% | 路徑 4.4%) [pending] *
-│   │   └── 2029 · 極區探勘數據或越夜存活示範未達標：no-polar-survey-2029 (35% | 路徑 14.7%) [pending]
-│   │       ├── 2031 · 2031 年前補齊極區探勘與越夜存活：delayed-survey-2031 (60% | 路徑 8.8%) [pending] *
-│   │       └── 2031 · 極區運作瓶頸持續至 2031 年：polar-ops-bottleneck-2031 (40% | 路徑 5.9%) [pending] *
-│   └── 2028 · 載人重返與極區探勘車皆未發射：no-crewed-or-recon-2028 (30% | 路徑 18.0%) [pending]
-│       ├── 2030 · 2030 年前恢復載人登月或極區探勘：delayed-crewed-or-recon-2030 (65% | 路徑 11.7%) [pending] *
-│       └── 2030 · 計畫大幅拉長或取消持續至 2030 年：program-stretchout-2030 (35% | 路徑 6.3%) [pending] *
-└── 2027 · 2027 年前未建立可靠南極無人著陸或中繼：no-south-pole-access-2027 (40% | 路徑 40.0%) [pending]
-    ├── 2029 · 2029 年前恢復南極無人著陸（延遲 2 年）：delayed-access-recovery-2029 (65% | 路徑 26.0%) [pending] *
-    └── 2029 · 著陸失敗／預算停滯持續至 2029 年：chronic-access-stall-2029 (35% | 路徑 14.0%) [pending] *
+├── 2027 · 可重複無人南極軟著陸與中繼到位：south-pole-access-2027 (35% | 路徑 35.0%) [pending]
+│   ├── 2028 · 載人重返月球或極區探勘車發射：crewed-or-recon-2028 (70% | 路徑 24.5%) [pending]
+│   │   ├── 2029 · 極區揮發分原位實測與基礎越夜存活：polar-survey-night-survival-2029 (65% | 路徑 15.9%) [pending]
+│   │   │   ├── 2030 · 首座初期月面公用設施部署（電／訊／移動）：initial-utility-deployed-2030 (60% | 路徑 9.6%) [pending]
+│   │   │   │   ├── 2031 · 鎖定多年期共用公用設施合約：shared-service-contracts-2031 (65% | 路徑 6.2%) [pending] *
+│   │   │   │   └── 2031 · 未達成符合條件的多年期共用服務承諾：isolated-missions-only-2031 (35% | 路徑 3.3%) [pending] *
+│   │   │   └── 2030 · 2030 年前未部署初期月面公用設施：no-initial-utility-2030 (40% | 路徑 6.4%) [pending]
+│   │   │       ├── 2031 · 2031 年前補完初期公用設施部署：delayed-utility-2031 (60% | 路徑 3.8%) [pending] *
+│   │   │       └── 2031 · 至 2031 年底仍無符合條件的多任務月面設施：flags-and-footprints-only-2031 (40% | 路徑 2.5%) [pending] *
+│   │   └── 2029 · 極區探勘數據或越夜存活示範未達標：no-polar-survey-2029 (35% | 路徑 8.6%) [pending]
+│   │       ├── 2031 · 2031 年前補齊極區探勘與越夜存活：delayed-survey-2031 (60% | 路徑 5.1%) [pending] *
+│   │       └── 2031 · 極區運作瓶頸持續至 2031 年：polar-ops-bottleneck-2031 (40% | 路徑 3.4%) [pending] *
+│   └── 2028 · 載人著陸與極區探勘發射均未達成：no-crewed-or-recon-2028 (30% | 路徑 10.5%) [pending]
+│       ├── 2030 · 2030 年前恢復載人登月或極區探勘：delayed-crewed-or-recon-2030 (65% | 路徑 6.8%) [pending] *
+│       └── 2030 · 至 2030 年底仍未達成載人著陸或極區探勘發射：program-stretchout-2030 (35% | 路徑 3.7%) [pending] *
+└── 2027 · 極區著陸次數、酬載量或中繼未達門檻：no-south-pole-access-2027 (65% | 路徑 65.0%) [pending]
+    ├── 2029 · 2029 年前恢復南極無人著陸（延遲 2 年）：delayed-access-recovery-2029 (65% | 路徑 42.3%) [pending] *
+    └── 2029 · 至 2029 年底仍未達成極區運輸與中繼門檻：chronic-access-stall-2029 (35% | 路徑 22.8%) [pending] *
 ```
 
 ## 可觀察的里程碑
@@ -87,27 +87,24 @@ lifecycle: "active"
 
 所有結果均依 [forecasts-tw/index](./index.md) 的共用判定規範，僅按原訂期限與標準評估；缺乏可核實紀錄時整組維持 `unresolved`。以下里程碑適用於在月球南極運作的任何國家、國際聯盟或商業主體（NASA／Artemis、CNSA／ILRS 或民間業者）。
 
-### 2027–2031 現實世界機構與商業公司計畫盤點（2026-11-24 查核）
+### 2027–2031 里程碑的證據，查核至 2026-11-28
 
-以下皆為**有日期的公開目標與商業計畫**，而非保證如期交付。2027–2031 年幾乎所有有資金支撐的商業收入都是賣給政府機構的「物流、通訊與移動載具（賣鏟子）」，而非重型月球工廠：
-
-| 機構／商業公司 | 商業模式或計畫定位 | 2027–2031 公開目標 | 付款者與主要瓶頸 |
-|---|---|---|---|
-| **NASA（Artemis 與 CLPS 2）** | 國家探測與上限 100 億美元的商業貨運採購框架 | **2027**：Artemis III 近地軌道與 Starship／Blue Moon 對接測試；**2028**：Artemis IV 載人登月目標與年底 PROMISE 探勘車；**2029–2032**：Moon Base Phase I 初期公用設施。 | 美國國會撥款；重型登月器成熟度與時程延期。 |
-| **中國 CNSA（嫦娥與 ILRS）** | 國家機器人探勘、ISRU 驗證、載人登月與科研站 | **2027**：嫦娥七號（軌道器／著陸器／巡視器／PSR 找水飛躍器）與長征十號／夢舟／攬月無人測試；**2028**：嫦娥八號（南極 ISRU 與月壤 3D 列印製磚驗證）；**2029**：月軌交會對接彩排；**2030**：載人登月 → 2035 基本型 ILRS。 | 中國國家預算；重型火箭與登月器系統整合。 |
-| **SpaceX／Blue Origin** | 多噸級重型貨運與載人登月器 | **2027**：Starship HLS 無人登月示範、Blue Moon Mk1（~3 噸）Flight 1–2 與 Mk2 測試；**2028+**：Starship 商業月球貨運首飛（商業報價約每噸 1 億美元）與 Blue Moon Mk1 Flight 3／Mk2 示範。 | NASA HLS 合約＋早期商業重載（如 Astrolab）；軌道加注（Starship）與 New Glenn 發射頻率。 |
-| **Intuitive Machines／Firefly** | 中小型商業貨運、月面中繼與越夜技術 | **2027–2029**：CLPS 2 下執行 IM-3（雷納伽瑪）、IM-4（南極）與 Blue Ghost 2/3；Intuitive Machines 與美國空軍（AFRL）合作史特林核能越夜研發並建置月面數據中繼網。 | NASA CLPS 2 與國防／機構研發合約；商業軟著陸可靠度。 |
-| **ispace** | 商業登月器與月軌通訊定位服務 | 執行 Mission 3 與 Draper 南極任務；目標 **2030 年前部署至少 5 顆衛星的 Lunar Connect 中繼與定位星座**。 | 政府任務酬載與商業登月客戶。 |
-| **Venturi Astrolab** | 多噸級月面物流與載人車（**FLEX**） | 已簽約搭 Starship（不早於 **2028**）登月，提供月面重載搬運與後勤服務。 | NASA LTV 競標＋商業酬載客戶；依賴 Starship 著陸進度。 |
-| **Interlune** | 高單價利基資源回運（**氦-3** 與揮發分） | 計畫待 2027–2030 商業登月器成熟後部署前導採掘示範機，瞄準量子計算冷卻／醫療影像等每公克高單價市場，而非大宗月球工廠。 | 創投資金與未來利基買家；開採經濟性與回運成本未驗證。 |
+| 計畫 | 已觀察到的承諾或試驗 | 對分岔的意義 |
+|---|---|---|
+| NASA、SpaceX 與 Blue Origin | NASA 11 月 4 日的更新將 Artemis III 訂為 2027 年近地軌道交會與對接試驗，Artemis IV 的載人登月目標為 2028 年。[NASA 任務架構](https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/) | 承包商試驗可降低載人任務風險。地球軌道試飛對 2027 月面交貨門檻的貢獻為零。 |
+| 月面運送 | Voyager 11 月 24 日報告 Griffin-1 已完成環境測試，目標於 2027 年 1 月發射。NASA 將 IM-3 的著陸區列為 Reiner Gamma，另規劃部署中繼衛星。[Voyager 試驗報告](https://voyagertechnologies.com/insights/testing-like-we-fly/) · [NASA 任務說明](https://www.nasa.gov/moonbase-phases/) | Griffin 的落點目標在穆頓山附近。[場址選擇](https://voyagertechnologies.com/insights/how-voyager-chose-griffins-lunar-landing-site/)IM-3 可協助部署中繼，預定著陸區則在南緯 80 度以北。每次任務須按實際著陸座標與驗收酬載質量計算。 |
+| 中國探月計畫 | 中國載人航天工程辦公室 8 月 23 日公告嫦娥七號錯過 2026 年預定窗口，未給出替代日期。國家航天局於 2025 年 4 月選定嫦娥八號國際合作酬載，目標為 2029 年前後發射。[嫦娥七號公告](https://www.cmse.gov.cn/xwzx/202608/t20260823_57750.html) · [嫦娥八號遴選公告](https://www.cnsa.gov.cn/n6758823/n6758838/c10663391/content.html) | 仍保留七號於 2027 年極區著陸的可能。八號可支援資源探勘，並測試行動充電站等可供共用的設備。 |
+| NASA 貨運與供電 | NASA 於 11 月 7 日宣布八家業者可競爭 CLPS 2 訂單，十年總額上限為 100 億美元。另授予 Blue Origin 運送 PROMISE 的 9,400 萬美元基本合約，另有 1.4 億美元選擇權，並選定 miniCAST 的零組件供應商。[NASA 採購公告](https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/) | PROMISE 目標於 2028 年底發射。應追蹤選擇權行使、整合與實際部署。從採購案總額無法得出商用貨運的每噸運價。 |
+| ESA、JAXA 與 ispace | ESA 與 ispace 於 9 月 2 日公布 MAGPIE 極區探勘車簽約消息。ESA 支持探勘車，JAXA 支持的 ispace 第四次任務登月器目標於 2029 年出發。[ESA 簽約紀錄](https://www.esa.int/ESA_Multimedia/Images/2026/09/MAGPIE_signing_ceremony) · [ispace 任務範圍](https://www.ispace-inc.com/2026/09/02/esa-and-ispace-europe-mark-official-signing-of-europes-first-lunar-polar-ice-exploration-rover-mission/) | 這為揮發分實測增加一條有資金的路徑，探勘車仍可能因搭載它的登月器延期而一起延後。 |
+| 工業買家 | Bluefors 已宣布與 Interlune 簽訂氦-3 供應協議，後者也已示範從地球氦氣原料分離氦-3。[買家與地球替代來源](../wiki-tw/concepts/lunar-base-development.md) | 高價氣體的買家可能支持先導探勘，月球產氣運返地球的成本仍待查證。 |
 
 | 年份 | 里程碑 | 為什麼放在這一年（現實依據） | 判定標準 |
 |---|---|---|---|
-| **2027** | **無人南極著陸與中繼到位** | 對應 **嫦娥七號**（南極軌道／著陸／PSR 飛躍器）、**Blue Moon Mk1** Flight 1–2、**Starship HLS** 無人登月示範、**CLPS**（Griffin-1、IM-3/IM-4、Blue Ghost 2/3）與 Artemis III 近地軌道對接測試。 | 2026–2027 年於南極區（南緯 80° 以南）完成 ≥2 次無人軟著陸（累計酬載 ≥500 kg），且 ≥1 個月球通訊／導航中繼節點運作。 |
-| **2028** | **載人重返或極區探勘車發射** | 對應 **Artemis IV**（2028 底載人目標）、**PROMISE** 探勘車（2028 底）、**嫦娥八號**（ISRU 與月壤 3D 列印製磚驗證）、**Starship** 商業貨運首飛（**Astrolab FLEX**）與 **Blue Moon Mk1** Flight 3。 | 完成載人登月著陸，或專用極區揮發分探勘／ISRU 驗證載具成功發射進入地月轉移軌道。 |
-| **2029** | **極區揮發分實測與基礎越夜存活** | 對應 **PROMISE** 18 個月任務視窗（2028 底 → 2029–2030）、**嫦娥七／八號**月面實測數據、**夢舟－攬月**月軌對接彩排，以及 Intuitive Machines／AFRL 越夜技術驗證。 | 回傳南極地表月壤／揮發分原位實測成分數據，且至少一套月面設備度過完整月夜或數日極區日食並恢復運作。 |
-| **2030** | **首座初期月面公用設施部署** | 對應 NASA 2029–2032 Moon Base Phase I 初期電力／通訊／移動設施部署期、中國 **2030 前載人登月**目標，以及 **ispace** 的 5 衛星 **Lunar Connect** 2030 星座目標。 | 至少一套專為多任務設計的初期公用設施（數 kW 級電力站、月面通訊樞紐或共用加壓／貨運移動載具）於南極部署運作。 |
-| **2031** | **鎖定多年期共用公用設施合約** | 對應 [forecasts-tw/lunar-expansion](./lunar-expansion.md) 既有的 `+5 年（2031）` 領先指標檢查點與 **CLPS 2** 多年期服務擴容，檢驗國家競爭是否轉為 2032–2036 共用服務預算。 | 有正式多年期合約或預算核准 ≥2 個獨立計畫於 2032–2036 年共用南極電力、通訊或貨物處理。（**不要求**工廠或 ISRU 產線。） |
+| **2027** | **無人南極著陸與中繼到位** | Griffin-1、嫦娥七號與以沙克爾頓連接山脊為目標的 Blue Moon Mark 1，都是可能的極區著陸任務。既有中繼若在期限時仍可運作，也能達成中繼條件。 | 2026–2027 年於南極區（南緯 80° 以南）完成 ≥2 次無人軟著陸（累計酬載 ≥500 kg），且 ≥1 個月球通訊／導航中繼節點運作。 |
+| **2028** | **載人重返或極區探勘車發射** | Artemis IV 載人著陸或 PROMISE 等專用探勘任務均可能達標。 | 完成載人登月著陸，或專用極區揮發分探勘／ISRU 驗證載具成功發射進入地月轉移軌道。 |
+| **2029** | **極區揮發分實測與基礎越夜存活** | 若 PROMISE 於 2028 年底發射，預定 18 個月任務期間可能回傳資料。越夜條件也可由另一套設備獨立達成。 | 回傳南極地表月壤／揮發分原位實測成分數據，且至少一套月面設備度過完整月夜或數日極區日食並恢復運作。 |
+| **2030** | **首座初期月面公用設施部署** | NASA 第二階段涵蓋 2029–2032 年。11 月 23 日徵案要求 20 kW 電功率的反應爐於 2030 年達可發射狀態。此里程碑須以月面運作判定。[NASA 徵案](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/) | 至少一套專為多任務設計的初期公用設施（數 kW 級電力站、月面通訊樞紐或共用加壓／貨運移動載具）於南極部署運作。 |
+| **2031** | **鎖定多年期共用公用設施合約** | 若有兩個獨立編列預算的計畫承諾使用，反覆採購就可能發展成月面共用服務。 | 有正式多年期合約或預算核准 ≥2 個獨立計畫於 2032–2036 年共用南極電力、通訊或貨物處理。（**不要求**工廠或 ISRU 產線。） |
 
 ## 分岔
 
@@ -115,16 +112,16 @@ lifecycle: "active"
 
 - **承接路徑**：`index`（2026 基準）
 - **問題**：能否在 `2027-12-31` 前建立可重複的南極無人軟著陸（≥2 次、≥500 kg）與運作中的中繼節點？
-- **期限**：`2027-12-31` · **證據截點**：`2026-11-24`
+- **期限**：`2027-12-31` · **證據截點**：`2026-11-28`
 
 | 結果 ID | 結果 | 條件機率 | 累計路徑機率 | 信心度 | 判定 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `south-pole-access-2027` | 可重複無人南極軟著陸與中繼到位 | 60% | 60.0% | `low` | `pending` | `active` |
-| `no-south-pole-access-2027` | 2027 年前未建立可靠南極無人著陸或中繼 | 40% | 40.0% | `low` | `pending` | `active` |
+| `south-pole-access-2027` | 可重複無人南極軟著陸與中繼到位 | 35% | 35.0% | `low` | `pending` | `active` |
+| `no-south-pole-access-2027` | 極區著陸次數、酬載量或中繼未達門檻 | 65% | 65.0% | `low` | `pending` | `active` |
 
 - **理由與情境**：
-  - **`south-pole-access-2027`（60%）**：2026–2027 年排程有多個商業與國家無人極區任務，若吸收早期導引教訓，達成 2 次軟著陸與 1 個中繼具可行性。
-  - **`no-south-pole-access-2027`（40%）**：極區崎嶇地形、低角度陰影與商業登月器可靠度仍有高失敗與延期風險。
+  - **`south-pole-access-2027`（35%）**：Griffin-1 的地面試驗與中國的極區任務硬體，讓達標仍有可能。鵲橋二號於 2024 年完成在軌中繼測試，若期限屆滿時仍在服役，既有中繼也可滿足運作條件。[中繼測試紀錄](https://english.www.gov.cn/news/202404/12/content_WS6618a4a4c6d0868f4e8e5f98.html)
+  - **`no-south-pole-access-2027`（65%）**：兩次著陸都須達南緯 80 度或更南、合計酬載達 500 公斤，且有中繼可用。即使其他緯度有多次任務，只要再錯過發射窗口或送抵酬載質量不足，此分岔仍會未達標。35%／65% 是低信心的主觀判斷。
 - **驗證與修訂訊號**：追蹤 CLPS、Artemis 前導與嫦娥七號著陸結果、實送質量與中繼可用率。
 
 ---
@@ -133,16 +130,16 @@ lifecycle: "active"
 
 - **承接路徑**：`index` → `no-south-pole-access-2027`
 - **問題**：若 2027 年未達標，能否在 `2029-12-31` 前恢復可重複的南極無人著陸？
-- **期限**：`2029-12-31` · **證據截點**：`2026-11-24`
+- **期限**：`2029-12-31` · **證據截點**：`2026-11-28`
 
 | 結果 ID | 結果 | 條件機率 | 累計路徑機率 | 信心度 | 判定 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `delayed-access-recovery-2029` | 2029 年前恢復南極無人著陸（延遲 2 年） | 65% | 26.0% | `low` | `pending` | `active` |
-| `chronic-access-stall-2029` | 著陸失敗／預算停滯持續至 2029 年 | 35% | 14.0% | `low` | `pending` | `active` |
+| `delayed-access-recovery-2029` | 2029 年前恢復南極無人著陸（延遲 2 年） | 65% | 42.3% | `low` | `pending` | `active` |
+| `chronic-access-stall-2029` | 至 2029 年底仍未達成極區運輸與中繼門檻 | 35% | 22.8% | `low` | `pending` | `active` |
 
 - **理由與情境**：
-  - **`delayed-access-recovery-2029`（65%）**：典型 2 年航太延誤——避障與著陸系統修正後於 2029 恢復運輸，初期設施順延至 2030 年代初期，仍保留 `lunar-services-2036` 機會。
-  - **`chronic-access-stall-2029`（35%）**：連續失敗削弱國會與商業信心，退回零星軌道或單次科研任務（`earth-centered-development`）。
+  - **`delayed-access-recovery-2029`（65%）**：多兩年可讓有資金的後續任務驗證修正並完成極區交貨。補上著陸與中繼門檻後，後續需求與設施合約仍待驗證。
+  - **`chronic-access-stall-2029`（35%）**：即使繼續飛行，搭載的貨量偏少或一次極區著陸延期，仍足以使整組門檻落空，撤資只是可能原因之一。
 - **驗證與修訂訊號**：觀察登月器失事調查、商業合約續約與預算變動。
 
 ---
@@ -151,15 +148,15 @@ lifecycle: "active"
 
 - **承接路徑**：`index` → `south-pole-access-2027`
 - **問題**：能否在 `2028-12-31` 前完成載人登月著陸，或成功發射專用極區揮發分探勘車？
-- **期限**：`2028-12-31` · **證據截點**：`2026-11-24`
+- **期限**：`2028-12-31` · **證據截點**：`2026-11-28`
 
 | 結果 ID | 結果 | 條件機率 | 累計路徑機率 | 信心度 | 判定 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `crewed-or-recon-2028` | 載人重返月球或極區探勘車發射 | 70% | 42.0% | `low` | `pending` | `active` |
-| `no-crewed-or-recon-2028` | 載人重返與極區探勘車皆未發射 | 30% | 18.0% | `low` | `pending` | `active` |
+| `crewed-or-recon-2028` | 載人重返月球或極區探勘車發射 | 70% | 24.5% | `low` | `pending` | `active` |
+| `no-crewed-or-recon-2028` | 載人著陸與極區探勘發射均未達成 | 30% | 10.5% | `low` | `pending` | `active` |
 
 - **理由與情境**：
-  - **`crewed-or-recon-2028`（70%）**：只要載人登月（NASA 2028 目標）或機器人探勘車（PROMISE 2028 底目標）兩者達成其一即過關，在 2027 著陸順利的前提下機率偏高。此階段完全由國家探測與地緣政治承諾驅動（[wiki-tw/concepts/geopolitical-drivers-of-space-expansion](../wiki-tw/concepts/geopolitical-drivers-of-space-expansion.md)）。
+  - **`crewed-or-recon-2028`（70%）**：若 2027 年已達運輸門檻，2028 年有兩條達標路徑：Artemis IV 的載人著陸或 PROMISE 等專用探勘載具的發射。兩者都可能受發射、登月器整備與預算影響而延遲。
   - **`no-crewed-or-recon-2028`（30%）**：重型載人登月器（HLS）研發延誤加上探勘車酬載延期，可能使兩者雙雙滑過 2028。
 - **驗證與修訂訊號**：追蹤 HLS 無人試飛、Artemis 載人整備與 PROMISE 整合進度（[wiki-tw/concepts/lunar-base-development](../wiki-tw/concepts/lunar-base-development.md)）。
 
@@ -168,13 +165,13 @@ lifecycle: "active"
 ### 2030（復原分岔）— 錯過 2028 載人或探勘門檻的後果
 
 - **承接路徑**：`index` → `south-pole-access-2027` → `no-crewed-or-recon-2028`
-- **問題**：錯過 2028 後，能否在 `2030-12-31` 前恢復載人登月或極區探勘，還是計畫大幅拉長或取消？
-- **期限**：`2030-12-31` · **證據截點**：`2026-11-24`
+- **問題**：錯過 2028 年後，到 `2030-12-31` 是否已完成載人登月或極區探勘發射？
+- **期限**：`2030-12-31` · **證據截點**：`2026-11-28`
 
 | 結果 ID | 結果 | 條件機率 | 累計路徑機率 | 信心度 | 判定 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `delayed-crewed-or-recon-2030` | 2030 年前恢復載人登月或極區探勘 | 65% | 11.7% | `low` | `pending` | `active` |
-| `program-stretchout-2030` | 計畫大幅拉長或取消持續至 2030 年 | 35% | 6.3% | `low` | `pending` | `active` |
+| `delayed-crewed-or-recon-2030` | 2030 年前恢復載人登月或極區探勘 | 65% | 6.8% | `low` | `pending` | `active` |
+| `program-stretchout-2030` | 至 2030 年底仍未達成載人著陸或極區探勘發射 | 35% | 3.7% | `low` | `pending` | `active` |
 
 - **理由與情境**：
   - **`delayed-crewed-or-recon-2030`（65%）**：美中並行登月計畫提供強烈政治動機在兩年內復原（對齊中國 2030 前載人目標）。
@@ -187,15 +184,15 @@ lifecycle: "active"
 
 - **承接路徑**：`index` → `south-pole-access-2027` → `crewed-or-recon-2028`
 - **問題**：能否在 `2029-12-31` 前回傳南極原位月壤／揮發分實測數據，且至少一套設備度過完整月夜或極區黑夜？
-- **期限**：`2029-12-31` · **證據截點**：`2026-11-24`
+- **期限**：`2029-12-31` · **證據截點**：`2026-11-28`
 
 | 結果 ID | 結果 | 條件機率 | 累計路徑機率 | 信心度 | 判定 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `polar-survey-night-survival-2029` | 極區揮發分原位實測與基礎越夜存活 | 65% | 27.3% | `low` | `pending` | `active` |
-| `no-polar-survey-2029` | 極區探勘數據或越夜存活示範未達標 | 35% | 14.7% | `low` | `pending` | `active` |
+| `polar-survey-night-survival-2029` | 極區揮發分原位實測與基礎越夜存活 | 65% | 15.9% | `low` | `pending` | `active` |
+| `no-polar-survey-2029` | 極區探勘數據或越夜存活示範未達標 | 35% | 8.6% | `low` | `pending` | `active` |
 
 - **理由與情境**：
-  - **`polar-survey-night-survival-2029`（65%）**：直接驗證 [wiki-tw/tech/lunar-resource-utilization](../wiki-tw/tech/lunar-resource-utilization.md) 中最關鍵的未知數——極區水冰是否具備可用濃度與深度——同時證明小型硬體能熬過極區低溫與黑夜。
+  - **`polar-survey-night-survival-2029`（65%）**：探勘任務若及時運作，可測得採樣點與採樣深度的月壤成分。恢復運作的遙測可驗證硬體度過當地實際黑暗時段。礦床的連續分布與工廠可用率仍需其他實測。
   - **`no-polar-survey-2029`（35%）**：<40 K 極寒陷阱、月塵磨損或電池壽命不足，可能導致探勘或越夜失敗。
 - **驗證與修訂訊號**：追蹤 PROMISE／極區探勘車遙測、揮發分分析論文與黑夜後喚醒紀錄。
 
@@ -205,12 +202,12 @@ lifecycle: "active"
 
 - **承接路徑**：`index` → `south-pole-access-2027` → `crewed-or-recon-2028` → `no-polar-survey-2029`
 - **問題**：錯過 2029 後，能否在 `2031-12-31` 前補齊探勘與越夜存活，還是極區運作瓶頸持續？
-- **期限**：`2031-12-31` · **證據截點**：`2026-11-24`
+- **期限**：`2031-12-31` · **證據截點**：`2026-11-28`
 
 | 結果 ID | 結果 | 條件機率 | 累計路徑機率 | 信心度 | 判定 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `delayed-survey-2031` | 2031 年前補齊極區探勘與越夜存活 | 60% | 8.8% | `very-low` | `pending` | `active` |
-| `polar-ops-bottleneck-2031` | 極區運作瓶頸持續至 2031 年 | 40% | 5.9% | `very-low` | `pending` | `active` |
+| `delayed-survey-2031` | 2031 年前補齊極區探勘與越夜存活 | 60% | 5.1% | `very-low` | `pending` | `active` |
+| `polar-ops-bottleneck-2031` | 極區運作瓶頸持續至 2031 年 | 40% | 3.4% | `very-low` | `pending` | `active` |
 
 - **理由與情境**：
   - **`delayed-survey-2031`（60%）**：後續機器人任務晚約 2 年補齊揮發分數據與越夜能力，選址與設施決策順延至 2030 年代初期。
@@ -223,12 +220,12 @@ lifecycle: "active"
 
 - **承接路徑**：`index` → `south-pole-access-2027` → `crewed-or-recon-2028` → `polar-survey-night-survival-2029`
 - **問題**：能否在 `2030-12-31` 前於南極部署並啟用至少一套多任務初期公用設施（數 kW 級電力、月面通訊樞紐或共用移動載具）？
-- **期限**：`2030-12-31` · **證據截點**：`2026-11-24`
+- **期限**：`2030-12-31` · **證據截點**：`2026-11-28`
 
 | 結果 ID | 結果 | 條件機率 | 累計路徑機率 | 信心度 | 判定 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `initial-utility-deployed-2030` | 首座初期月面公用設施部署（電／訊／移動） | 60% | 16.4% | `very-low` | `pending` | `active` |
-| `no-initial-utility-2030` | 2030 年前未部署初期月面公用設施 | 40% | 10.9% | `very-low` | `pending` | `active` |
+| `initial-utility-deployed-2030` | 首座初期月面公用設施部署（電／訊／移動） | 60% | 9.6% | `very-low` | `pending` | `active` |
+| `no-initial-utility-2030` | 2030 年前未部署初期月面公用設施 | 40% | 6.4% | `very-low` | `pending` | `active` |
 
 - **理由與情境**：
   - **`initial-utility-deployed-2030`（60%）**：對齊 NASA 2029–2032 初期基礎設施部署期（例如 miniCAST 延伸電力／通訊節點、垂直太陽能塔或加壓月球車）與早期 ILRS 基本站組件。仍屬科研前哨等級（數 kW），而非工業工廠。
@@ -240,17 +237,17 @@ lifecycle: "active"
 ### 2031（復原分岔）— 錯過 2030 初期公用設施部署的後果
 
 - **承接路徑**：`index` → `south-pole-access-2027` → `crewed-or-recon-2028` → `polar-survey-night-survival-2029` → `no-initial-utility-2030`
-- **問題**：錯過 2030 後，能否在 `2031-12-31` 前補完初期公用設施部署，還是退回僅限短期插旗式造訪？
-- **期限**：`2031-12-31` · **證據截點**：`2026-11-24`
+- **問題**：錯過 2030 年後，到 `2031-12-31` 是否已有符合條件的多任務月面設施運作？
+- **期限**：`2031-12-31` · **證據截點**：`2026-11-28`
 
 | 結果 ID | 結果 | 條件機率 | 累計路徑機率 | 信心度 | 判定 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `delayed-utility-2031` | 2031 年前補完初期公用設施部署 | 60% | 6.6% | `very-low` | `pending` | `active` |
-| `flags-and-footprints-only-2031` | 退回僅限短期插旗式科學造訪 | 40% | 4.4% | `very-low` | `pending` | `active` |
+| `delayed-utility-2031` | 2031 年前補完初期公用設施部署 | 60% | 3.8% | `very-low` | `pending` | `active` |
+| `flags-and-footprints-only-2031` | 至 2031 年底仍無符合條件的多任務月面設施 | 40% | 2.5% | `very-low` | `pending` | `active` |
 
 - **理由與情境**：
-  - **`delayed-utility-2031`（60%）**：1 年硬體／發射延期仍落在 NASA 2029–2032 階段內，保留達成 `lunar-services-2036` 的機會。
-  - **`flags-and-footprints-only-2031`（40%）**：完成象徵性載人重返後政治意願轉移，不再投入昂貴的月面常設設施，僅保留短期科研造訪。
+  - **`delayed-utility-2031`（60%）**：給整合與交貨多一年，仍落在 NASA 第二階段的時間窗。補建的設施可以暫供單一任務使用，也可能承接後來的共用需求。
+  - **`flags-and-footprints-only-2031`（40%）**：若只有短期科研、單一用途設備，或硬體再次延期，共用設施到期時仍可能尚未部署。
 - **驗證與修訂訊號**：區分載人登月宣傳預算與持續性月面基礎設施預算科目。
 
 ---
@@ -259,23 +256,21 @@ lifecycle: "active"
 
 - **承接路徑**：`index` → `south-pole-access-2027` → `crewed-or-recon-2028` → `polar-survey-night-survival-2029` → `initial-utility-deployed-2030`
 - **問題**：能否在 `2031-12-31` 前簽署有資金支持的多年期合約，讓 ≥2 個獨立計畫於 2032–2036 年共用南極電力、通訊或貨運服務？
-- **期限**：`2031-12-31` · **證據截點**：`2026-11-24`
+- **期限**：`2031-12-31` · **證據截點**：`2026-11-28`
 
 | 結果 ID | 結果 | 條件機率 | 累計路徑機率 | 信心度 | 判定 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `shared-service-contracts-2031` | 鎖定多年期共用公用設施合約 | 65% | 10.6% | `very-low` | `pending` | `active` |
-| `isolated-missions-only-2031` | 各國任務維持孤立，無共用合約 | 35% | 5.7% | `very-low` | `pending` | `active` |
+| `shared-service-contracts-2031` | 鎖定多年期共用公用設施合約 | 65% | 6.2% | `very-low` | `pending` | `active` |
+| `isolated-missions-only-2031` | 未達成符合條件的多年期共用服務承諾 | 35% | 3.3% | `very-low` | `pending` | `active` |
 
 - **理由與情境**：
-  - **`shared-service-contracts-2031`（65%）**：直接落實 [forecasts-tw/lunar-expansion](./lunar-expansion.md) 中的 `2031 檢查點`，把單次探測硬體轉化為 2032–2036 年的南極共用前進基地。至於這個基地之後會不會演進成**月球工廠（2036–2051+）**，還需要另一道獨立的外部需求驗證：例如 `ai-industrial-expansion`（如具備商業競爭力的[軌道資料中心](../wiki-tw/tech/orbital-data-centers.md)）或 `earth-development-limits` 是否真的創造出付費的地外工業買家。
+  - **`shared-service-contracts-2031`（65%）**：一套已運作的月面設施，可能吸引兩個有預算且需要相容電力、通訊或貨物處理服務的計畫簽約。之後能否持續供應、能否吸引付費工業買家，在[中程樹](./lunar-industrial-mid-term.md)另行評估。
   - **`isolated-missions-only-2031`（35%）**：地緣政治對立或安全限制阻礙跨計畫共用，迫使各國各自重複建設孤立設備。
 - **驗證與修訂訊號**：追蹤跨計畫服務協議、介面標準、解約條款，並另行追蹤 2031 年後地球 AI／能源趨勢與軌道算力經濟性是否開始支持地外供應（[wiki-tw/concepts/ai-driven-industrial-demand](../wiki-tw/concepts/ai-driven-industrial-demand.md)）。
 
-## 為什麼不在 2027–2031 年放入「月球工廠」？
+## 從前哨站到工業買家
 
-1. **現實時程與硬體前置期**：截至 2026-11-24，NASA 公布的階段規劃將 2027–2029 年留給著陸與探勘、2029–2032 年才部署「初期」探測基礎設施，2032 年起才開始組裝較長駐留設施（[wiki-tw/concepts/lunar-base-development](../wiki-tw/concepts/lunar-base-development.md)）；中國基本型科研站目標為 2035 年。
-2. **2027–2031 年缺乏商業工廠動機**：如 [wiki-tw/concepts/ai-driven-industrial-demand](../wiki-tw/concepts/ai-driven-industrial-demand.md) 引述 IEA 2026 報告所示，全球資料中心至 2030 年約 950 TWh（僅占全球用電 ~3%），地球能源與製造遠未達到五年內迫使商業月球工廠成立的程度。若無爆發性的外部需求（如商業軌道算力或具約束力的地球開發限制），2031 年不會出現兆瓦級月球工廠的付費買家。
-3. **工廠在時間網格中的合理位置**：試驗性土建（「第零號工廠」）與小規模 ISRU 示範屬於 **2036–2051 年**中程網格（`Y0+10`～`Y0+25`），且須以 `lunar-services-2036` 與明確付費工業動機為前提；兆瓦級核能／混合工廠（[wiki-tw/tech/lunar-south-pole-industrial-power](../wiki-tw/tech/lunar-south-pole-industrial-power.md)）僅在該需求獲資助後才會啟動。
+已有資金的運輸、探勘車及零組件案可支援探勘與初期設施。Bluefors 的協議指認了地球端的氦-3 買家。要從月面出口高價材料，還須完成返運服務，並在買家驗收的純度下與地球來源競爭。若供應月面水或氧，可以獨立編列預算的載具或居住艙計畫實際驗收的採購量來查核需求。[中程樹](./lunar-industrial-mid-term.md)另行檢驗試驗工廠的資金與後續擴產。
 
 ## 依賴與未決驗證
 
@@ -284,4 +279,5 @@ lifecycle: "active"
 
 ## 修訂紀錄
 
+- `2026-11-28` 查核符合緯度條件的場址、嫦娥七號延期與貨運訂單狀態後，將 2027 年複合門檻由 60% 調為 35%。下游條件機率沿用 2026-11-24 的估計。重算路徑乘積後，逐年如期達標並簽約的機率由 10.6% 降至 6.2%。舊版將不同復原結果相加所得的 63.7%，無法用來估計 2036 年服務運作機率。[討論紀錄](../sessions/2026-11-28-lunar-development-outlook.md)
 - `2026-11-24`：建立符合 2026 年 NASA／CNSA 實際時程與國家探測動機的南極前哨五年逐年預測樹（`2027–2031`），並明確將工業工廠推演置於 2036–2051+（以 AI／軌道算力等外部付費需求為條件）。

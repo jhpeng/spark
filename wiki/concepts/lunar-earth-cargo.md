@@ -45,6 +45,10 @@ This order is a candidate, not a requirement to finish a giant launcher before a
 
 Demonstrated returns, prototypes, and departure/arrival energy checks are collected in [wiki/tech/lunar-earth-cargo-system](../tech/lunar-earth-cargo-system.md). These engineering results cannot alone establish a sustained export market, freight price, or investment return.
 
+### A named Earth buyer for helium-3
+
+In September 2025 cryogenics manufacturer Bluefors announced an agreement with Interlune for up to 10,000 litres of helium-3 per year for 2028–2037. Dilution refrigeration supplies an end use even if fusion-power demand never develops. The announcement gives a ceiling. A guaranteed minimum, price, lunar-origin acceptance and repeat delivery remain to be established from contracts and receipts. The same supplier reported separating helium-3 from terrestrial helium in July 2026. Compare both sources at the buyer's specified purity and delivery point. A terrestrial sale would meet a customer's need while leaving lunar export economics untested. [Bluefors purchase announcement](https://bluefors.com/press-releases/bluefors-to-source-helium-3-from-the-moon-with-interlune-to-power-next-phase-of-quantum-industry-growth/) · [Interlune terrestrial demonstration](https://www.interlune.space/press-release/interlune-produces-pure-helium-3-from-domestic-helium-using-novel-cryogenic-technology)
+
 ### Consistency and economic test
 
 Checked [canon/laws](../../canon/laws.md), [canon/timeline](../../canon/timeline.md), motive entries, [wiki/tech/orbital-transportation-network](../tech/orbital-transportation-network.md), and its accelerator during [sessions/2026-11-19-lunar-bases-and-cargo](../../sessions/2026-11-19-lunar-bases-and-cargo.md). No approved route, export commodity, or deployment date conflicts. This branch neither relocates the existing orbital-accelerator draft nor assumes it is available, and it does not adopt the separate military branch.

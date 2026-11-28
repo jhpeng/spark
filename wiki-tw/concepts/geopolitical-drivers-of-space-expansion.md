@@ -59,6 +59,20 @@ depends_on:
 | 美國於 2025-12-18 發布第 14369 號行政命令，明確追求太空優勢與領導地位，以 2028 年重返載人登月、2030 年建立永久月球前哨的初期設施為目標。[白宮：行政命令](https://www.whitehouse.gov/presidential-actions/2025/12/ensuring-american-space-superiority/) | 美國政策意圖的直接證據，落實仍取決於預算與工程。前哨目標不代表家庭定居。 |
 | 美國太空司令部報告，俄羅斯於 2021-11-15 進行反衛星試驗，摧毀自身衛星並產生軌道碎片。[美國太空司令部：報告](https://www.spacecom.mil/Newsroom/News/Article-Display/Article/2842957/russian-direct-ascent-anti-satellite-missile-test-creates-significant-long-last/) | 另一種太空競爭的證據，來源為美國軍方。破壞能力不能證明建立地外聚落的能力或意圖。 |
 
+### 俄烏戰爭的結局如何改變月球任務採購
+
+2026 年 11 月 26 至 27 日，歐盟高峰會同時討論烏克蘭 2027 年的融資需求及歐盟長期預算。歐洲太空總署（ESA）的探索計畫則由參與國另行決定出資。戰爭已經改過一次月球任務的供應鏈。ESA 在 2022 年 4 月終止參與俄國 Luna-25、26、27 任務，並為原定搭乘 Luna-27 的 PROSPECT 鑽探儀取得 NASA 主導的飛行機會。合作也因任務而異。2026 年 9 月，NASA 公布國際太空站 Crew-14 的預定名單，其中仍有俄籍太空人。[歐盟高峰會](https://www.consilium.europa.eu/en/meetings/european-council/2026/11/26-27/) · [ESA 月球酬載決定](https://www.esa.int/Newsroom/Press_Releases/Redirecting_ESA_programmes_in_response_to_geopolitical_crisis) · [NASA 乘組名單](https://www.nasa.gov/blogs/commercialcrew/2026/09/24/nasa-shares-spacex-crew-14-assignments-for-space-station-mission/)
+
+使用者提出俄國勝、敗兩種可能。以下是我們對未來一至兩輪採購的條件推演。「勝敗」以談判籌碼與協議能否持續來界定，各情境均未指定戰果機率。
+
+| 戰爭情境 | 民用太空與月球計畫可能的變化 | 能改變判斷的證據 |
+|---|---|---|
+| `russia-favorable-settlement` 俄方保住重大既得利益，並取得持久的政治讓步 | 若歐洲各國仍認為風險很高，可能優先保住獨立發射與衛星通訊，延後可選的月球酬載。莫斯科可能爭取在中國主導的月球科研站承擔醒目的項目。若採購限制與國內財政壓力持續，提供一項儀器可能比獨立負擔整艘登月器更可行。 | 俄方具名硬體的預算與驗收測試。若協議改變採購限制，可用供應商也會改變。 |
+| `ukraine-favorable-settlement` 烏方取得可執行的安全安排，使俄方主要政治要求落空 | 俄國可能因國內復原而延後月球硬體，也可能在財政吃緊時仍保一個象徵性任務。歐洲仍有重建與安全支出。若協議持久、供應商重新取得資格且有預算，才可能逐步恢復範圍有限的科學合作。 | 已編列預算的替代發射、獲核准的民用科學協議，或參與國實際認繳的探索經費。 |
+| `unsettled-ukraine-conflict` 戰事延續，或停火但未形成持久協議 | 機構有誘因另行驗證供應商，在信任的夥伴之間預留發射時段。相容的夥伴可能因此合資中繼服務。同時，重複開發介面、訂單分散與有限的搭載機會也會拖慢部分科研任務。 | 公共服務是否續約、酬載改搭哪艘載具、是否簽署互惠使用協議，以及服務中斷紀錄。 |
+
+重視登月聲望的政府，可能保住一次飛行，卻不願負擔第二座基地的營運費。反過來，歐洲夥伴也可能共同出資建中繼站，即使某一國的登月任務延後，其他任務仍用得到。美國則要看分立政府下的撥款與監督會保住哪些承諾。三種戰爭情境都容許這些不同結果。[美國制度與國家採購](../society/state-funded-space-industry.md) · [月球擴張預測](../../forecasts-tw/lunar-expansion.md)
+
 ### 物理與一致性
 
 本因果機制討論制度與資金，沒有提出需要數值計算的新物理性能主張。它不能驗證任何運輸成本、工業產能或聚落設計。所選設施仍須完成質量、能源、散熱、維修與供應收支；長住仍受[太空擴張的動機](./space-expansion-motives.md)所列健康及支援條件限制。

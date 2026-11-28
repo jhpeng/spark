@@ -42,11 +42,13 @@ The initial plant could be a small collection of processing modules operated mos
 
 ### Feedstock, demonstrations, and site uncertainty
 
-NASA's lunar technology work includes excavation, construction, power, dust mitigation, and resource utilization. These are development activities rather than evidence of an operating industrial base. [NASA: lunar surface technology](https://www.nasa.gov/lunar-surface-technology/)
+In May 2026 the NASA/Sierra Space team reported that its integrated CaRD prototype used concentrated sunlight on lunar soil simulant at Johnson Space Center. The team detected carbon monoxide, showing that the reactor had removed oxygen bound in the minerals. A customer buying liquid oxygen would still need purification, liquefaction, storage and verified transfer to a tank. [CaRD project results](https://ntrs.nasa.gov/citations/20260004073)
 
 Lunar samples contain roughly **40–45% oxygen by mass**, bound in minerals and glass. ESA reported oxygen extraction from simulant using molten-salt electrolysis at about **950°C**, with metal alloys as another output. This demonstrates a process on Earth; imported reagents, electrodes, energy, product quality, and equipment life still need lunar operating budgets. [ESA: oxygen extraction](https://www.esa.int/articles/esa-opens-oxygen-plant-making-air-out-of-moondust)
 
-Evidence supports ice in lunar polar regions, but concentration, depth, distribution, and contaminants remain critical to a usable resource assessment. Selected southern polar locations have extended illumination, not a universal guarantee of continuous sunlight. [USGS: lunar resource assessment](https://pubs.usgs.gov/circ/1507/cir1507.pdf), [NASA: south polar environment](https://www.nasa.gov/reference/moonbase-environment/)
+The 2009 LCROSS impact at Cabeus gave an estimated **5.6 ± 2.9% water by mass** for the excavated material visible in sunlight. NASA's May 2025 sample-planning assessment used **2% by mass as an upper estimate** for the candidate Artemis landing regions it examined, based on orbital hydrogen measurements. Neither figure establishes the grade and extent of material along a proposed excavation route. [LCROSS team, 2010](https://doi.org/10.1126/science.1186980) · [NASA SMD-LUN-102 Rev. A, pp. 15–16](https://ntrs.nasa.gov/citations/20250006445)
+
+At Mons Mouton on 6 March 2025, PRIME-1's drill deployed horizontally after the lander tipped and could not penetrate the soil. The local subsurface grade remained undetermined. On 21 October 2026 NASA reported that VIPER was built and in final testing for a planned 2027 polar survey. Depth-resolved samples at several points on an accessible route would change the case for a mine. [TRIDENT instrument team](https://doi.org/10.3847/PSJ/ae0b51) · [NASA rover update](https://www.nasa.gov/missions/moon-base/nasa-provides-progress-update-on-moon-base-rovers/)
 
 ### Illustrative water throughput
 
@@ -55,6 +57,8 @@ Assume, solely for comparison, **5% feedstock water by mass** and **80% recovery
 **M_feed = 1 / (0.05 × 0.80) = 25 tonnes.**
 
 At an assumed **1%** water concentration with the same recovery, the requirement becomes **125 tonnes**. Neither concentration is asserted to be a lunar average or a selected deposit. These mass balances exclude excavation losses, overburden, impurities, transport, heating, and heat rejection; they cannot establish plant size or profitability.
+
+For **10 tonnes of recovered water per year**, taking the candidate-region planning value of 2% and the assumed 80% recovery gives **625 tonnes of feed per year**. At 1% it takes **1,250 tonnes**. Even if some survey points reach 2%, the operator must find enough material at accessible depths to keep supplying its plant. If drilling finds only isolated pockets, a base operator could fund prospecting and keep importing water while testing dry-regolith oxygen production. The latter also requires a local mineral assay and a power budget. [Oxygen production power estimate](./lunar-south-pole-industrial-power.md)
 
 ### Consistency and adoption
 

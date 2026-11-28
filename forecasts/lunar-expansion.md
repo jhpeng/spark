@@ -2,7 +2,7 @@
 title: "Lunar-led expansion: 125-year long-term forecast tree (2051–2151)"
 id: "lunar-expansion"
 period: "2026-11-19/2151-12-31"
-evidence_cutoff: "2026-11-24"
+evidence_cutoff: "2026-11-28"
 updated: "2026-11-28"
 lifecycle: "active"
 ---
@@ -15,7 +15,7 @@ This long-horizon **lunar-led tree** covers the **25-year-step (`Y0+25` to `Y0+1
 
 ## Tree overview
 
-Percentages show `(conditional probability | cumulative path probability)` under the 2026-11-24 evidence cutoff. The 10 active leaves (`*`) sum to **100.0%** using exact products and 100.1% at the displayed precision. Later developments beyond each leaf remain open.
+Percentages show `(conditional probability | cumulative path probability)` under the 2026-11-28 evidence cutoff. The 11 active leaves (`*`) sum to **100.0%** using either exact products or the displayed values. Later developments beyond each leaf remain open.
 
 ```text
 2026 baseline (index)
@@ -36,7 +36,9 @@ Percentages show `(conditional probability | cumulative path probability)` under
     │   │   ├── 2126 · Multiple buyers sustain liquid oxygen deliveries: late-hub-diverse-buyers-2126 (35% | path 2.2%) [pending] *
     │   │   └── 2126 · Deliveries fall short of the volume or buyer-diversity threshold: late-hub-no-diverse-buyers-2126 (65% | path 4.1%) [pending] *
     │   └── 2101 · Spacecraft deliveries fall short of the annual threshold: late-hub-no-oxygen-deliveries-2101 (60% | path 9.5%) [pending] *
-    └── 2076 · Still no shared lunar services: still-no-lunar-services-2076 (55% | path 19.3%) [pending] *
+    └── 2076 · Still no shared lunar services: still-no-lunar-services-2076 (55% | path 19.3%) [pending]
+        ├── 2101 · Two national programs sustain sites without routine access to each other's services: separate-civil-outposts-2101 (25% | path 4.8%) [pending] *
+        └── 2101 · No pair of sites meets both the operations and separate-access tests: no-separate-civil-outposts-2101 (75% | path 14.4%) [pending] *
 ```
 
 ## Observable milestones
@@ -101,9 +103,9 @@ On the delayed-services path, count lunar-origin liquid oxygen by the mass that 
 
 ### 2051 — Sustained shared lunar services operating
 
-- **Inherited path**: `index` (2026 baseline; aggregates the 25-year mid-term tree [forecasts/lunar-industrial-mid-term](./lunar-industrial-mid-term.md))
+- **Inherited path**: `index` (2026 baseline). The 65% is a separate, low-confidence judgment about 2049–2051. The companion tree puts 51% on shared services in 2034–2036 across its industrial, science-only and delayed paths. The 2051 test requires two service types for two independently funded customers in its own window and continued operation at year-end. Early services can lapse and late ones can start during the intervening 15 years. [Mid-term tree](./lunar-industrial-mid-term.md)
 - **Question**: Are sustained shared lunar services operating continuously across 2049–2051?
-- **Deadline**: `2051-12-31` · **Period**: `2026-11-24/2051-12-31` · **Evidence cutoff**: `2026-11-24`
+- **Deadline**: `2051-12-31` · **Period**: `2026-11-28/2051-12-31` · **Evidence cutoff**: `2026-11-28`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
@@ -113,7 +115,7 @@ On the delayed-services path, count lunar-origin liquid oxygen by the mass that 
 - **Rationale & scenarios**:
   - **`lunar-services-2051` (65%)**: Gives 25 years for NASA/Artemis, CNSA/ILRS, and commercial logistics providers to establish at least one multi-customer utility hub (whether by 2036 or after a 2040s recovery). Does not require permanent residents, profitability, or MW-class factories.
   - **`no-lunar-services-2051` (35%)**: Missions remain isolated national sorties, budgets contract after symbolic crewed landings, or terrestrial alternatives keep lunar infrastructure unfunded (`earth-centered-development`).
-- **Validation & revision signals**: Recondition directly from the `2036–2051` outcomes in [forecasts/lunar-industrial-mid-term](./lunar-industrial-mid-term.md).
+- **Validation & revision signals**: After the 2036 assessment, track renewals, replacement customers and retirement of equipment at early sites. For late entrants, track funded deployment and acceptance by independent customers. Re-estimate the 2051 fork from those histories and score actual service in its own three-year window.
 
 ---
 
@@ -121,7 +123,7 @@ On the delayed-services path, count lunar-origin liquid oxygen by the mass that 
 
 - **Inherited path**: `index` → `lunar-services-2051`
 - **Question**: Is routine lunar-origin water or oxygen use achieved across 2074–2076?
-- **Deadline**: `2076-12-31` · **Period**: `2052-01-01/2076-12-31` · **Evidence cutoff**: `2026-11-24`
+- **Deadline**: `2076-12-31` · **Period**: `2052-01-01/2076-12-31` · **Evidence cutoff**: `2026-11-28`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
@@ -139,7 +141,7 @@ On the delayed-services path, count lunar-origin liquid oxygen by the mass that 
 
 - **Inherited path**: `index` → `no-lunar-services-2051`
 - **Question**: Are shared lunar services operating across 2074–2076 after missing the 2051 milestone?
-- **Deadline**: `2076-12-31` · **Period**: `2052-01-01/2076-12-31` · **Evidence cutoff**: `2026-11-24`
+- **Deadline**: `2076-12-31` · **Period**: `2052-01-01/2076-12-31` · **Evidence cutoff**: `2026-11-28`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
@@ -148,7 +150,7 @@ On the delayed-services path, count lunar-origin liquid oxygen by the mass that 
 
 - **Rationale & scenarios**:
   - **`delayed-lunar-services-2076` (45%)**: An additional quarter-century allows new funding cycles, improved robotics, or late orbital demand to revive shared lunar infrastructure.
-  - **`still-no-lunar-services-2076` (55%)**: Persistent structural lack of paying demand or geopolitical fragmentation keeps the Moon limited to isolated visits; does not exclude orbital or Martian activity.
+  - **`still-no-lunar-services-2076` (55%)**: Weak demand can limit missions to occasional visits. Separately financed national programs can also operate civil infrastructure for their own missions while falling short of the shared-service threshold.
 - **Validation & revision signals**: Look for newly funded independent customers and multi-year utility contracts after 2051.
 
 ---
@@ -157,7 +159,7 @@ On the delayed-services path, count lunar-origin liquid oxygen by the mass that 
 
 - **Inherited path**: `index` → `lunar-services-2051` → `local-consumables-2076`
 - **Question**: Is a multi-site lunar industrial network (≥2 distinct sites, ≥100 tonnes/year combined output) operating by `2101-12-31`?
-- **Deadline**: `2101-12-31` · **Period**: `2077-01-01/2101-12-31` · **Evidence cutoff**: `2026-11-24`
+- **Deadline**: `2101-12-31` · **Period**: `2077-01-01/2101-12-31` · **Evidence cutoff**: `2026-11-28`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
@@ -175,7 +177,7 @@ On the delayed-services path, count lunar-origin liquid oxygen by the mass that 
 
 - **Inherited path**: `index` → `no-lunar-services-2051` → `delayed-lunar-services-2076`
 - **Question**: Does at least one lunar surface site deliver a combined ≥10 tonnes of local liquid oxygen to flight customers in each of 2099, 2100 and 2101?
-- **Deadline**: `2101-12-31` · **Period**: `2077-01-01/2101-12-31` · **Evidence cutoff**: `2026-11-24`
+- **Deadline**: `2101-12-31` · **Period**: `2077-01-01/2101-12-31` · **Evidence cutoff**: `2026-11-28`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
@@ -192,11 +194,30 @@ Six crew consuming 0.895 kg of oxygen per person-day use about 1.96 tonnes per y
 
 ---
 
+### 2101 — Two national programs sustain civil outposts without routine access to each other's services
+
+- **Inherited path**: `index` → `no-lunar-services-2051` → `still-no-lunar-services-2076`
+- **Question**: Does the same pair of distinct lunar surface sites, each run by a different country or coalition with a separate budget, meet both conditions below throughout 2099–2101?
+- **Deadline**: `2101-12-31` · **Period**: `2077-01-01/2101-12-31` · **Evidence cutoff**: `2026-11-28`
+
+Each site's logs must document civil science or logistics on ≥90 distinct UTC dates in **each** calendar year. Robotic operations qualify. Throughout the three years, neither operator has standing access to the other's power, communications, cargo handling or maintenance. Verify the absence of access from contracts or operator records covering those services. A one-off emergency relay is allowed. A standing agreement granting capacity in either direction disqualifies that pair. Incomplete records leave the fork unresolved under the shared policy.
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `separate-civil-outposts-2101` | Two national programs sustain civil outposts without routine access to each other's services | 25% | 4.8% | `very-low` | `pending` | `active` |
+| `no-separate-civil-outposts-2101` | No pair of sites meets both the operations and separate-access tests | 75% | 14.4% | `very-low` | `pending` | `active` |
+
+- **`separate-civil-outposts-2101` (25%)**: We give this a minority share even after two missed milestones. Independent access can justify two public budgets, but both must fund several years of operations and forgo routine cross-service access. The outcome concerns the qualifying pair. Wider cooperation elsewhere can coexist with it.
+- **`no-separate-civil-outposts-2101` (75%)**: One sponsor may withdraw, both may fund only short sorties, or the programs may buy relay time from one another to avoid duplicating equipment. A shift in European, U.S., Chinese or Russian participation can change each path without determining it.
+- **Validation & revision signals**: Compare each operator's appropriations, equipment-replacement orders, activity logs and agreements granting capacity to other operators. Contemporary examples include the U.S.–European Lunar Pathfinder exchange and China's proposed autonomous research station. The link from these choices to 2101 is an agent extrapolation. [Public procurement evidence](../wiki/society/state-funded-space-industry.md) · [Geopolitical scenarios](../wiki/concepts/geopolitical-drivers-of-space-expansion.md)
+
+---
+
 ### 2126 — Multiple flight programs sustain purchases at a qualifying oxygen site
 
 - **Inherited path**: `index` → `no-lunar-services-2051` → `delayed-lunar-services-2076` → `late-hub-oxygen-deliveries-2101`
 - **Question**: At any one site that qualified in 2101, do deliveries total ≥10 tonnes in each of 2124–2126, with no single buyer taking more than two thirds of that site's delivered mass in any of those years?
-- **Deadline**: `2126-12-31` · **Period**: `2102-01-01/2126-12-31` · **Evidence cutoff**: `2026-11-24`
+- **Deadline**: `2126-12-31` · **Period**: `2102-01-01/2126-12-31` · **Evidence cutoff**: `2026-11-28`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
@@ -213,7 +234,7 @@ Six crew consuming 0.895 kg of oxygen per person-day use about 1.96 tonnes per y
 
 - **Inherited path**: `index` → `lunar-services-2051` → `local-consumables-2076` → `multi-site-industry-2101`
 - **Question**: Is sustained lunar household residence (≥100 residents, ≥10 households across 2117–2126) achieved by `2126-12-31`?
-- **Deadline**: `2126-12-31` · **Period**: `2102-01-01/2126-12-31` · **Evidence cutoff**: `2026-11-24`
+- **Deadline**: `2126-12-31` · **Period**: `2102-01-01/2126-12-31` · **Evidence cutoff**: `2026-11-28`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
@@ -231,7 +252,7 @@ Six crew consuming 0.895 kg of oxygen per person-day use about 1.96 tonnes per y
 
 - **Inherited path**: `index` → `lunar-services-2051` → `no-local-consumables-2076`
 - **Question**: Is sustained lunar household residence achieved across 2117–2126 despite missing the 2076 local water/oxygen milestone?
-- **Deadline**: `2126-12-31` · **Period**: `2077-01-01/2126-12-31` · **Evidence cutoff**: `2026-11-24`
+- **Deadline**: `2126-12-31` · **Period**: `2077-01-01/2126-12-31` · **Evidence cutoff**: `2026-11-28`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
@@ -249,7 +270,7 @@ Six crew consuming 0.895 kg of oxygen per person-day use about 1.96 tonnes per y
 
 - **Inherited path**: `index` → `lunar-services-2051` → `local-consumables-2076` → `multi-site-industry-2101` → `local-supply-households-2126`
 - **Question**: By `2151-12-31`, do lunar settlements reach ≥1,000 continuous residents with broad local manufacturing OR ≥5-year critical-supply autonomy from Earth?
-- **Deadline**: `2151-12-31` · **Period**: `2127-01-01/2151-12-31` · **Evidence cutoff**: `2026-11-24`
+- **Deadline**: `2151-12-31` · **Period**: `2127-01-01/2151-12-31` · **Evidence cutoff**: `2026-11-28`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
@@ -263,10 +284,14 @@ Six crew consuming 0.895 kg of oxygen per person-day use about 1.96 tonnes per y
 
 ## Dependencies and unresolved validation
 
+For the 2126 and 2151 habitation paths, Chang'e-4 data yielded a dose-equivalent rate in water of 57.1 ± 10.6 µSv/h from charged galactic cosmic rays at the lander during the observation period. Estimating residents' doses requires the habitat shielding and occupancy schedule. A 2021 NASA Ames review found no direct long-term human evidence for partial gravity. Family residence and a five-year resupply trial would still leave health across generations an open question. [Chang'e-4 measurements](https://doi.org/10.1126/sciadv.aaz1334) · [NASA partial-gravity review](https://ntrs.nasa.gov/citations/20210019591)
+
 - **Companion near/mid-term trees**: [forecasts/lunar-outpost-near-term](./lunar-outpost-near-term.md) (`2027–2031`) and [forecasts/lunar-industrial-mid-term](./lunar-industrial-mid-term.md) (`2031–2051`).
 - **Physics and open checks**: Radiation, 1/6 g multigenerational health, full ecosystem closure, and industrial "vitamins" substitution remain unresolved in [open-questions](../open-questions.md). [canon/laws](../canon/laws.md) and [canon/timeline](../canon/timeline.md) remain unchanged.
 
 ## Revision history
+
+- `2026-11-28` advanced the evidence cutoff from November 24, retained the independent 65% estimate for 2051 and added the 2101 separate-outposts fork. The former 2076 leaf carried an exact 19.25%. Its two descendants retain that total. [Development outlook session](../sessions/2026-11-28-lunar-development-outlook.md)
 
 - `2026-11-28` added the 2101 liquid oxygen delivery and 2126 buyer-diversity forks beneath delayed shared services. Earlier studies inform the physical scale. Both conditional estimates are agent extrapolations at the existing evidence cutoff. [Session record](../sessions/2026-11-28-lunar-oxygen-buyers.md)
 

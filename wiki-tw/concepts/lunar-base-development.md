@@ -61,6 +61,16 @@ NASA 描述在南極附近分階段累積設施。其系統規劃包含早期短
 
 提氧與製造出現在技術徵案中，不是保證可用的初期生產服務。[NASA：月面技術徵案](https://www.nasa.gov/news-release/nasa-calls-for-proposals-to-accelerate-lunar-surface-technologies/)
 
+### 哪些月球服務或物資已經有買家？截至 2026-11-28 的證據
+
+**月面交貨。** NASA 於 2025-03-14 公布，Firefly「藍色幽靈一號」運抵月面的十件儀器都已運作並取得資料。2026-06-30，NASA 再向三家業者授予四次運送任務，公告金額合計 5.904 億美元。科研運輸已有重複下單的客戶。獨立工業買家的需求仍待查證。[NASA 任務成果](https://www.nasa.gov/blogs/missions/2025/03/14/nasa-science-data-received-blue-ghost-captures-eclipse-from-moon/) · [NASA 運輸採購公告](https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/)
+
+**營收與風險。** Intuitive Machines 於 2026-11-13 申報，六月取得的 IM-5 合約包含 6,860 萬美元的基本期間，以及至 9 月 30 日仍未行使的 7,970 萬美元選擇權。該季公司就 IM-5 認列 1,290 萬美元營收，並估計 IM-3 與 IM-4 兩案均將虧損。在 `state-funded-expansion` 路徑上，同一客戶的第二趟任務可以維持生產線，但客戶若放棄後續採購，供應商仍得負擔固定成本。訂單公告金額、認列營收與利潤須分開看。[Intuitive Machines 季報，第 52–53 頁](https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/lunr-20260930.htm)
+
+**地球端買家。** 低溫設備商 Bluefors 於 2025-09-16 宣布與 Interlune 達成協議，於 **2028–2037 年每年採購至多一萬公升氦-3**。Interlune 亦於 2025-05-07 表示，美國能源部同意購買**三公升月球來源的氦-3，最晚於 2029 年 4 月在地球交貨**。前者公布的是上限，後者可用來檢驗產品來源與送達指定地點的能力。兩份公告都未提供已驗收的月球貨物或地球回收後的每公升成本。[Bluefors 採購公告](https://bluefors.com/press-releases/bluefors-to-source-helium-3-from-the-moon-with-interlune-to-power-next-phase-of-quantum-industry-growth/) · [Interlune 公告能源部採購案](https://www.interlune.space/press-release/u-s-department-of-energy-buys-helium-3-from-u-s-space-resources-company-interlune-in-historic-agreement)
+
+**同一買家的替代來源。** Interlune 於 2026-07-20 公布已從地球氦氣原料製得純度 99% 的氦-3。Bluefors 對客戶自備氣體訂有 99.9% 純度要求，也允許沿用舊稀釋製冷機中的氣體。我們據此推論，`lunar-earth-export` 須在送達時的純度、價格與可取得性上競爭。製冷機數量成長、氣體損耗與回收率，共同決定買家需要多少新氣體。可用經獨立驗收的月球交貨紀錄與同規格地球報價，進一步判斷這個分支。[Interlune 地球分離試驗](https://www.interlune.space/press-release/interlune-produces-pure-helium-3-from-domestic-helium-using-novel-cryogenic-technology) · [Bluefors 設備規格與常見問題](https://bluefors.com/products/dilution-refrigerator-measurement-systems/)
+
 ### 示意運入質量比較
 
 假設當地工廠需進口 **30 公噸**設備，包含新增供電、散熱與初期備件。穩定運作時，每年替代原本送往同一月面據點的 **10 公噸**物資，並需進口 **2 公噸／年**的耗材與備件：
@@ -68,6 +78,8 @@ NASA 描述在南極附近分階段累積設施。其系統規劃包含早期短
 **t = 30 / (10 − 2) = 3.75 年。**
 
 這是穩定生產開始後，抵銷額外運入質量所需的時間，不是財務回收期或投資後的實際日曆時間。假設產品全部使用、需求與效能不變，且設備壽命足夠；不含啟動時間，也未確立資本、營運、融資、故障或運輸價格成本。短期任務可能用不到足夠產量；長期合約或有明確資金的供應韌性價值可能增強理由。數值皆為假設，不是工廠設計。
+
+沿用這組假設，若工廠有五個完整生產年，每年進口備件量固定，平均每年至少要替代 **30/5 + 2 = 8 公噸**地球運輸，相當於假設年產量的 80%，才能在壽命內抵銷運入質量。如果客戶每年只需要 5 公噸，就要 10 年才能抵銷。若買家在軌道上，須改以在指定軌道驗收的貨量計算，並納入從月面起飛、轉移及沿途損耗。
 
 ### 一致性與尚待完成的物理檢查
 

@@ -57,6 +57,8 @@ depends_on:
 
 Google 在 2025 年 11 月公布的 Project Suncatcher，研究以光通訊連結太陽能 TPU 衛星，並把接近持續日照的晨昏太陽同步軌道列為候選。這是研究架構，不能證明工業部署具有經濟效益。Starcloud 公布 Starcloud-1 的 H100 軌道運算與 AI 示範；單次示範不能驗證大型運算衛星群的經濟效益或可靠性。這些是提案方的報告，不是獨立的商業表現稽核。[Google：Project Suncatcher](https://research.google/blog/exploring-a-space-based-scalable-ai-infrastructure-system-design/)、[Starcloud-1](https://www.starcloud.com/starcloud-1)
 
+ESA 的 Φ-sat-1 團隊於 2020 年 10 月報告，衛星已在軌道上辨別出受雲遮蔽與晴空的觀測影像。這項應用可以用省下的下傳容量估價，同時計入誤刪有效影像的損失與處理器成本。2026-11-25，美國聯邦通訊委員會（FCC）附條件核准 SpaceX 的 Starmind 部分申請，規模上限為一百萬個軌道運算模組。這跨過了一道監管門檻。要把這種系統算作月球工業客戶，仍要看到它出資採購具體的月產貨物、指定交付軌道，並比較與從地球發射的到貨成本。[Φ-sat-1 飛行結果](https://indico.esa.int/event/338/contributions/5692/) · [FCC 命令 DA 26-1273](https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltf4cdf2af47159e12/6b071c5f5506bb38bca5b0ec/FCC_report_and_order_on_SpaceX_Starmind_AI_constellation_11-25-2026.pdf)
+
 ### 一致性與環境核算
 
 在[2026-11-19 太空擴張動機討論](../../sessions/2026-11-19-drivers-of-space-expansion.md)期間，已檢查[物理定律](../../canon/laws-tw.md)、[時間軸](../../canon/timeline-tw.md)與儲存庫相關條目。能量守恆、輻射散熱、光速限制與軌道運輸成本都予以保留；沒有新增正史部署或日期。既有的[軌道運輸網路](./orbital-transportation-network.md)與[模組化軌道加速器](./modular-orbital-accelerator.md)仍是獨立的推測方案，不是必要基礎設施或已證實的降本來源。

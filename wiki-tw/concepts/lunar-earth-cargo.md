@@ -45,6 +45,10 @@ depends_on:
 
 已示範的返回、原型與離站／抵達能量計算，集中於[月地貨運系統](../tech/lunar-earth-cargo-system.md)。這些工程依據不能單獨證明持續出口的市場、運費或投資回收。
 
+### 地球上已具名的氦-3 買家
+
+低溫設備商 Bluefors 在 2025 年 9 月公告與 Interlune 達成協議，2028–2037 年每年採購上限為一萬公升氦-3。即使核融合發電需求沒有出現，稀釋冷凍機也有具體用途。公告給的是上限。最低保證採購量、價格、月球來源的驗收與重複交貨仍要看合約與收貨紀錄。2026 年 7 月，同一供應商也報告從地球氦氣中分離出氦-3。兩條供應鏈應按買家要求的純度與交貨地點比較。若買家收到地球製氦-3，需求得到滿足，月球出口是否划算仍待驗證。[Bluefors 採購公告](https://bluefors.com/press-releases/bluefors-to-source-helium-3-from-the-moon-with-interlune-to-power-next-phase-of-quantum-industry-growth/) · [Interlune 地球氣源示範](https://www.interlune.space/press-release/interlune-produces-pure-helium-3-from-domestic-helium-using-novel-cryogenic-technology)
+
 ### 一致性與經濟檢查
 
 於[sessions/2026-11-19-lunar-bases-and-cargo](../../sessions/2026-11-19-lunar-bases-and-cargo.md)檢查[canon/laws-tw](../../canon/laws-tw.md)、[canon/timeline-tw](../../canon/timeline-tw.md)、動機條目、[軌道運輸網路](../tech/orbital-transportation-network.md)及其加速器，沒有衝突的已批准航線、出口商品或部署日期。此分支不更改原軌道加速器草案的位置，也不假設其已可用，且不採用獨立的軍事分支。
