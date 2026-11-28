@@ -27,6 +27,7 @@ lifecycle: "active"
 - **已有政府出資採購火星通訊。** NASA 於 2026 年 9 月 1 日把火星通訊軌道器的固定價格合約授予藍色起源，合約最高可能金額約 7 億美元，預期於 2030 年提供服務。即使只有科學任務，也有理由採購中繼服務。哪些團隊能預訂時段、任務同時運作時有多少備援容量、誰願意買貨運，都還要分別查證。[NASA 合約公告](https://www.nasa.gov/news-release/nasa-selects-blue-origin-as-mars-telecommunications-network-provider/)
 - **單次載重量決定至少要送幾趟。** NASA 於 2024 年 12 月比較了無人任務單次已送達約一公噸的實績，以及較精簡的載人參考方案所需的至少 75 公噸著陸載荷總量。另一份 NASA 研究評估每艘能帶 20 公噸載荷的設計。若每趟最多送達十公噸有效載荷，參考方案至少要成功八趟。若每趟能送 20 公噸，至少要四趟。這只是按總質量推算的下限。不可拆分的居住艙或上升段可能對單次運量另有更高要求。[NASA 架構文件 §3.4.5.2.1](https://www.nasa.gov/wp-content/uploads/2024/12/esdmd-001-add-rev-b.pdf) · [NASA 著陸研究](https://ntrs.nasa.gov/citations/20200002905)
 - **飛行紀錄已回答部分補給問題。** 國際太空站於 2023 年以濃鹵水處理設備示範了 98% 的整體水回收率。工程團隊記載，2023 年 2 月至 2024 年 2 月更換了六個濃鹵水濾器，一組實驗性抽氣幫浦與分離器運轉約 500 小時後性能開始下降。這讓規劃者能列出實際需要準備的維修品項。火星乘組若錯過一次發射窗口，其備品是否足以支撐到下次補給仍有待驗證。[NASA 水回收試驗](https://www.nasa.gov/missions/station/nasa-achieves-water-recovery-milestone-on-international-space-station/) · [太空站工程報告](https://ntrs.nasa.gov/citations/20240005472)
+- **錯過一次補給窗口，需要多承擔多少維生負荷？** NASA 的 2025 年架構更新以至少四人登陸火星為規劃前提。假設四人滯留一個額外的飛行機會間隔，約 26 個月、790 天。依 NASA 艙內參考活動量，氧代謝總量約為 4 × 790 × 0.895 公斤 ≈ **2.8 公噸**。實際須補充的質量取決於氧再生率、停機時間、艙體漏氣與太空衣損失，也須另備維修用料。這個量級可用來檢驗備援設計。[NASA 乘組假設](https://www.nasa.gov/wp-content/uploads/2025/12/2025-architecture-update-for-publication.pdf) · [維生參考值，表 3-31](https://ntrs.nasa.gov/api/citations/20210024855/downloads/BVAD_2.15.22-final.pdf) · [火星飛行窗口](https://www.nasa.gov/wp-content/uploads/2024/12/acr24-mars-ascent-propellant-considerations.pdf)
 
 ## 涵蓋所有路徑的機率
 
@@ -42,7 +43,9 @@ lifecycle: "active"
 2026 基準 (index)
 ├── 2031 · 人類重返月面: crew-back-on-moon (75% | 路徑 75%) [pending]
 │   ├── 2041 · 單次在火星著陸送達十公噸貨物: heavy-cargo-after-moon (40% | 路徑 30%) [pending]
-│   │   ├── 2051 · 最遲於 2046 年首次載人登陸火星: early-mars-moon-cargo (20% | 路徑 6%) [pending] *
+│   │   ├── 2051 · 最遲於 2046 年首次載人登陸火星: early-mars-moon-cargo (20% | 路徑 6%) [pending]
+│   │   │   ├── 2051 · 首次登陸的乘員中至少一人平安返回地球：early-mars-crew-returned-2051 (75% | 路徑 4.5%) [pending] *
+│   │   │   └── 2051 · 截至 2051 年底，首次登陸的乘員中尚無人平安返回地球：early-mars-crew-away-2051 (25% | 路徑 1.5%) [pending] *
 │   │   ├── 2051 · 於 2047–2051 年首次載人登陸火星: later-mars-moon-cargo (30% | 路徑 9%) [pending] *
 │   │   └── 2051 · 至 2051 年底仍無人登陸火星: no-mars-moon-cargo (50% | 路徑 15%) [pending] *
 │   └── 2041 · 單次火星著陸送達量未達十公噸: cargo-late-after-moon (60% | 路徑 45%) [pending]
@@ -157,6 +160,19 @@ lifecycle: "active"
 
 不同瓶頸仍可能在後期解決，也可能有贊助者接受更輕的模組與較高的首航風險，因此保留 5% 的登陸機會，多數落在最後五年。無人探測、載人飛越或入軌都可能成功，而載人登陸仍然延後。若已有資金的載人計畫能展現重複送貨的能力，應重新估計。
 
+### 2051 — 首次登陸提早達成後，乘員能否返回地球
+
+- **承接路徑**：`early-mars-moon-cargo`
+- **問題**：在首次載人登陸火星時生還的乘員中，是否至少有一人於期限前平安著陸地球？依兩次著陸的任務日期紀錄判定。
+- **期限**：`2051-12-31` · **證據截點**：`2026-11-28`
+
+| 結果 ID | 結果 | 條件機率 | 累計路徑機率 | 信心度 | 判定 | 生命週期 |
+|---|---|---:|---:|---|---|---|
+| `early-mars-crew-returned-2051` | 首次登陸的乘員中至少一人平安返回地球 | 75% | 4.5% | `very-low` | `pending` | `active` |
+| `early-mars-crew-away-2051` | 截至 2051 年底，首次登陸的乘員中尚無人平安返回地球 | 25% | 1.5% | `very-low` | `pending` | `active` |
+
+這條歷史已在 2041 年前單次運抵十公噸貨物，又在 2046 年前完成載人登陸。出資者有理由在准許啟程前為上升及返航編列經費，後續還有至少五年可容納延誤。其餘 25% 包括原定長期駐留、錯過運輸窗口或損失載具等多種情況，無法換算成死亡率。NASA 於 2024 年研究火星上升方案，估計飛行機會相隔約 26 個月，並比較地球運入推進劑與乘員抵達前在地生產。NASA 於 2023 年公布 MOXIE 在火星運轉 16 次、合計產氧 122 公克。假設目標是存一公噸氧，未計儲存損失約需其累計產量的 8,200 倍。查到經驗收的推進劑庫存、上升試飛與返航運輸承諾後應重估。4.5% 只是這一條歷史的貢獻。[NASA 上升方案研究](https://www.nasa.gov/wp-content/uploads/2024/12/acr24-mars-ascent-propellant-considerations.pdf) · [MOXIE 實測](https://www.nasa.gov/solar-system/nasas-oxygen-generating-experiment-moxie-completes-mars-mission/)
+
 ## 後續登月任務與待解問題
 
 2032–2036 年應追蹤首次載人重返月面後，贊助者是否出資執行**第二次**載人月面任務，以及乘組是否真的著陸。後續採購有機會維持發射頻率，也可能耗用原本可投入火星的經費。競爭國家可以為了聲望另行登月，無須加入共用基地。企業可能率先為火星任務投入資本與載具，但仍須籌措失敗後再次發射的資金。本樹以可觀察的飛行結果作為條件，不預設商業客運市場一定成立，也不要求前往火星必須途經月球。可對照[政府太空採購](../wiki-tw/society/state-funded-space-industry.md)與[月面公用設施採購](./lunar-industrial-mid-term.md)。
@@ -164,5 +180,7 @@ lifecycle: "active"
 後續檢視時應比較發射承諾、火星地表驗收的貨物、無人上升試驗、備品庫存及乘組維修工時。大宗貨運著陸可釐清其中一項不確定性，長途飛行中的暴露、自主維修和撤離仍待解決。[待解問題](../open-questions-tw.md)持續追蹤這些檢核。2151 年預測另問最後五年內火星表面是否始終有人。兩棵樹共用部分證據，不能假設事件彼此獨立而直接相乘。[國際太空探索](./international-space-exploration.md)
 
 ## 修訂紀錄
+
+- `2026-11-28` 重算原七個條件分岔，並檢視登月進度、貨運參考方案與維修限制，保留載人登陸火星 22.5% 的估計。將占比最大的早期著陸路徑延伸至可另行查證的平安返抵地球。 [複核紀錄](../sessions/2026-11-28-space-exploration-reassessment.md)
 
 - `2026-11-28` 建立預測樹，分別為載人登月、火星貨物著陸與首次載人登陸火星設立時間判準。[討論紀錄](../sessions/2026-11-28-space-events-to-2051.md)

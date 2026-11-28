@@ -15,7 +15,7 @@ The annual tier of the rolling 125-year grid follows the path from polar landing
 
 ## Tree overview
 
-At the 2026-11-28 evidence cutoff, percentages show conditional probability and cumulative path probability. The 10 active leaves sum to 100% before rounding and 99.9% as displayed. The path meeting every milestone on time and securing shared utility contracts by 2031 contributes **6.2%**. Other histories can also secure contracts. The near-term tree therefore gives only a lower bound for that event. Its recovery leaves reach different technical milestones, and the [medium-term tree](./lunar-industrial-mid-term.md) estimates actual shared-service operations in 2036 separately.
+The 11 active leaves sum to 100% before rounding. Two distinct histories secure 2032–2036 contracts by the end of 2031. The all-on-time path contributes 6.2%, and recovery of polar access by 2029 followed by an operating utility and funded users contributes 19.0%. Together they account for about **25.2%** of all histories. Unexpanded paths can also secure contracts. The [medium-term tree](./lunar-industrial-mid-term.md) asks what happens across every history and requires an operating utility at the 2031 deadline.
 
 ```text
 2026 baseline (index)
@@ -35,7 +35,9 @@ At the 2026-11-28 evidence cutoff, percentages show conditional probability and 
 │       ├── 2030 · Crewed return or polar recon recovered by 2030: delayed-crewed-or-recon-2030 (65% | path 6.8%) [pending] *
 │       └── 2030 · Neither crewed landing nor polar recon launch by end of 2030: program-stretchout-2030 (35% | path 3.7%) [pending] *
 └── 2027 · Polar landing, payload or relay threshold missed: no-south-pole-access-2027 (65% | path 65.0%) [pending]
-    ├── 2029 · Uncrewed South Pole access recovered by 2029 (2-yr slip): delayed-access-recovery-2029 (65% | path 42.3%) [pending] *
+    ├── 2029 · Uncrewed South Pole access recovered by 2029 (2-yr slip): delayed-access-recovery-2029 (65% | path 42.3%) [pending]
+    │   ├── 2031 · Surface utility operating with two funded programs after delayed access: late-access-utility-buyers-2031 (45% | path 19.0%) [pending] *
+    │   └── 2031 · Operating utility or two funded commitments missing: late-access-no-utility-buyers-2031 (55% | path 23.2%) [pending] *
     └── 2029 · Polar access threshold still missed by end of 2029: chronic-access-stall-2029 (35% | path 22.8%) [pending] *
 ```
 
@@ -122,6 +124,8 @@ All outcomes are evaluated against stated criteria and deadlines under the share
 - **Rationale & scenarios**:
   - **`south-pole-access-2027` (35%)**: Griffin-1's ground tests and China's polar mission hardware make qualifying landings plausible. Queqiao-2 completed relay tests in 2024. An existing relay can satisfy the operational requirement if it is still in service at the deadline. [Relay tests](https://english.www.gov.cn/news/202404/12/content_WS6618a4a4c6d0868f4e8e5f98.html)
   - **`no-south-pole-access-2027` (65%)**: Two soft landings at or beyond 80°S and 500 kg of cumulative payload must coincide with relay availability. Another missed launch window or too little landed payload can defeat this combined test even if several missions fly elsewhere. The 35/65 split is a low-confidence judgment.
+As a sensitivity check, suppose three candidates each have an independent 45% chance of an eligible soft landing by the deadline. The chance of at least two is 3 × 0.45² × 0.55 + 0.45³ = 42.525%. If those histories have an 80% chance of also meeting the combined mass and relay tests, the whole gate is about 34%. Both inputs are illustrative. Hardware and calendar slips can be shared. The 2019 and 2020 NASA purchase cohorts give a reason to discount early schedules, while Griffin ground tests and a tested relay distinguish the present hardware. Replace these assumptions with updated manifests, launch opportunities and evidence on joint delays. [Lunar procurement cohorts](../wiki/society/state-funded-space-industry.md)
+
 - **Validation & revision signals**: Track CLPS, Artemis prep, and Chang'e-7 landing outcomes, delivered mass, and relay uptime.
 
 ---
@@ -136,6 +140,8 @@ All outcomes are evaluated against stated criteria and deadlines under the share
 |---|---|---:|---:|---|---|---|
 | `delayed-access-recovery-2029` | Uncrewed South Pole access recovered by 2029 (2-yr slip) | 65% | 42.3% | `low` | `pending` | `active` |
 | `chronic-access-stall-2029` | Polar access threshold still missed by end of 2029 | 35% | 22.8% | `low` | `pending` | `active` |
+
+For the 2029 recovery, count eligible landings and payload cumulatively from the start of 2026 through 2029 and verify an operating relay at the 2029 deadline.
 
 - **Rationale & scenarios**:
   - **`delayed-access-recovery-2029` (65%)**: Two extra years give funded follow-on missions time to test fixes and complete polar deliveries. Meeting the access test still leaves future demand and utility contracts open.
@@ -268,6 +274,19 @@ All outcomes are evaluated against stated criteria and deadlines under the share
   - **`isolated-missions-only-2031` (35%)**: Geopolitical rivalry or security restrictions prevent cross-program sharing, forcing agencies to duplicate isolated equipment rather than building a shared base.
 - **Validation & revision signals**: Track cross-program service agreements, interoperability standards, cancellation terms, and — separately for post-2031 industrial demand — whether Earth AI/energy trends and orbital-compute economics justify off-Earth supply ([wiki/concepts/ai-driven-industrial-demand](../wiki/concepts/ai-driven-industrial-demand.md)).
 
+### 2031 — A utility attracts funded users after polar landings recover
+
+- **Inherited path**: `delayed-access-recovery-2029`
+- **Question**: At year-end, is a dedicated South Pole utility operating, with binding multi-year contracts or appropriations for two independently funded programs to use it across 2032–2036?
+- **Deadline**: `2031-12-31` · **Evidence cutoff**: `2026-11-28`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `late-access-utility-buyers-2031` | Surface utility operating with two funded programs after delayed access | 45% | 19.0% | `very-low` | `pending` | `active` |
+| `late-access-no-utility-buyers-2031` | Operating utility or two funded commitments missing | 55% | 23.2% | `very-low` | `pending` | `active` |
+
+ESA’s November 2025 Argonaut industrial agreements identify a separately sponsored cargo system designed to deliver up to 1.5 tonnes per landing. Several suppliers building one ESA lander constitute a single customer budget. A delayed landing leaves two years to put the utility into operation and secure a second user. We assign 45% given the recovery. Revise on signed user commitments, independent appropriations and commissioning reports. [ESA Argonaut agreements](https://www.esa.int/media/argonaut-lunar-lander)
+
 ## From an outpost to an industrial buyer
 
 The funded delivery, rover and component projects above support prospecting and utilities. Bluefors' agreement names a buyer for helium-3 on Earth. A costly material also requires a functioning return service and must compete with terrestrial production at the purity the buyer accepts. For local water or oxygen, receipts from an independently funded flight or habitat program would establish a different source of demand. The [medium-term tree](./lunar-industrial-mid-term.md) tests a funded pilot and later scale-up.
@@ -278,6 +297,8 @@ The funded delivery, rover and component projects above support prospecting and 
 - **Open checks**: Polar deposit quality, shared-service contract continuity, and post-2031 industrial demand remain tracked in [open-questions](../open-questions.md).
 
 ## Revision history
+
+- `2026-11-28` Extended the former 42.25% recovered-access leaf through 2031. Recomputed the original nine forks and retained their conditional estimates. Candidate combined landing, mass and relay success remains a low-confidence 35% at the first gate. [Reassessment](../sessions/2026-11-28-space-exploration-reassessment.md)
 
 - `2026-11-28` revised the 2027 combined access judgment from 60% to 35% after checking the eligible sites, Chang’e-7 delay and status of cargo awards. Downstream conditional estimates retain their 2026-11-24 values. Recalculated path products reduce the all-on-time contracts path from 10.6% to 6.2%. The old 63.7% sum pooled different recovery outcomes and cannot estimate 2036 operations. [Session](../sessions/2026-11-28-lunar-development-outlook.md)
 - `2026-11-24`: Created realistic 5-year annual South Pole outpost buildup tree (`2027–2031`) grounded in 2026 NASA/CNSA schedules and state-funded exploration motives, explicitly deferring industrial factories to 2036–2051+ conditional on paying demand (such as AI/orbital compute).

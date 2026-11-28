@@ -16,11 +16,15 @@ The user asked for political, commercial and environmental paths through 2051. T
 - Japan’s first ADRAS-J flight inspected an old rocket stage. In September 2026 the contractor named a launcher for the removal flight and targeted April 2027–March 2028. ESA signed its construction-phase contract for ClearSpace-1 on 17 November 2026 and gave a 2030 launch target. The UK announced over £60 million in support for removing two defunct satellites by 2032. ESA and the UK both use ClearSpace in their industrial teams, so their risks overlap. [JAXA flight record](https://www.ard.jaxa.jp/eng/crd2/) · [ADRAS-J2 launch selection](https://www.astroscale.com/en/news/astroscale-japan-selects-isar-aerospace-to-launch-adras-j2) · [ESA construction contract](https://www.esa.int/articles/about-us/directorates/operations/space-safety/clean-space/clearspace-1-ready-to-be-built) · [UK funding](https://www.gov.uk/government/news/world-first-mission-puts-uk-expertise-to-work-to-help-clean-up-space)
 - In October 2026 the UK government told Parliament it would abort if an operation risked damaging the target. An inspection can succeed under exactly the conditions in which a removal is called off. [Parliamentary answer](https://questions-statements.parliament.uk/written-questions/detail/2026-10-19/36100)
 
+- In August 2024 Astroscale reported a JAXA Phase II demonstration contract worth about ¥13.2 billion including tax. It targets the same rocket stage inspected in Phase I and was awarded before reentry. This identifies a demonstration buyer and contract value. NASA’s 2025 portfolio analysis finds that preventing debris, improving tracking and removing existing objects can each change the economic return to the others. Public buyers have competing uses for the next appropriation. [Japanese Phase II order](https://www.astroscale.com/en/news/astroscale-japan-secures-contract-for-phase-ii-of-jaxas-commercial-removal) · [NASA portfolio analysis](https://ntrs.nasa.gov/citations/20250005977)
+
 ## Observable milestones
 
 **A verified removal by the end of 2036.** Starting 29 November 2026, an authorized civil mission causes an intact, defunct payload or rocket stage in low Earth orbit to reenter the atmosphere. The object must have flown for another operational purpose, without a dedicated removal interface. Require the client or agency’s mission record and confirmation of reentry from tracking or an official reentry report. A projected decay date, the servicer’s own reentry and a purpose-built test target are insufficient.
 
 **Repeat orders in 2047–2051.** At least three distinct qualifying objects reenter in those five calendar years under at least two separate funded orders. At least one of these orders must become binding after a qualifying reentry since baseline. Exercised options qualify if the buyer could decline them. One multi-object order counts once. Classify all qualifying orders delivering in the window by whether any was paid more than half from an independent commercial end buyer’s own funds. Public pass-through money and provider equity are excluded from the private share. If the flight or payment records cannot distinguish the outcomes, leave the fork unresolved.
+
+**Two countries share a removal bill.** For each repeat-service history with no majority-private order, inspect orders that delivered a removal during 2047–2051. At least one must have two public purchasers from different countries, each committing at least 20% of that order’s price, documented against the named target. This threshold identifies material cost sharing. A multinational industrial team, general membership dues or another beneficiary’s consent alone cannot establish payment. The complement includes single-payer orders and smaller contributions. Undisclosed shares that could change the result leave the fork `unresolved`.
 
 ## Tree overview
 
@@ -28,15 +32,21 @@ The user asked for political, commercial and environmental paths through 2051. T
 2026 baseline (index)
 ├── 2036 · A legacy object reenters after an authorized removal: legacy-reentry (75% | path 75%) [pending]
 │   ├── 2051 · Repeat removals include a privately financed order: private-order-after-reentry (20% | path 15%) [pending] *
-│   ├── 2051 · Repeat removals with no majority-private order: other-orders-after-reentry (40% | path 30%) [pending] *
+│   ├── 2051 · Repeat removals with no majority-private order: other-orders-after-reentry (40% | path 30%) [pending]
+│   │   ├── 2051 · Two countries share a removal bill: shared-public-order-after-reentry (25% | path 7.5%) [pending] *
+│   │   └── 2051 · No order meets the two-country funding threshold: no-shared-public-order-after-reentry (75% | path 22.5%) [pending] *
 │   └── 2051 · Too few repeat removals or orders in the final five years: few-orders-after-reentry (40% | path 30%) [pending] *
 └── 2036 · No qualifying reentry by 2036: no-legacy-reentry (25% | path 25%) [pending]
     ├── 2051 · Repeat removals include a privately financed order after delay: private-order-after-delay (5% | path 1.25%) [pending] *
-    ├── 2051 · Repeat removals with no majority-private order after delay: other-orders-after-delay (20% | path 5%) [pending] *
+    ├── 2051 · Repeat removals with no majority-private order after delay: other-orders-after-delay (20% | path 5%) [pending]
+    │   ├── 2051 · Two countries share a removal bill: shared-public-order-after-delay (15% | path 0.75%) [pending] *
+    │   └── 2051 · No order meets the two-country funding threshold: no-shared-public-order-after-delay (85% | path 4.25%) [pending] *
     └── 2051 · Too few repeat removals or orders after delay: few-orders-after-delay (75% | path 18.75%) [pending] *
 ```
 
 Across both histories, the probability of repeat removal in the final five years is 75% × 60% + 25% × 25% = **51.25%**. A majority-private order contributes **16.25%** across all paths. **35%** reach repeat service with all orders at most half privately financed, and **48.75%** miss the repeat-service threshold. Raising or lowering only the early success estimate by ten percentage points changes the repeat-service estimate by 3.5 points.
+
+The new fork distinguishes two-country cost sharing within repeat service where no order is majority private. The joint event takes 30% × 25% + 5% × 15% = **8.25%** across all paths. Public cost sharing alongside a majority-private order is outside this classification.
 
 ### 2036 — A first verified removal
 
@@ -87,6 +97,36 @@ Across both histories, the probability of repeat removal in the final five years
 - **`few-orders-after-delay`**: A prolonged gap makes it harder to retain launch funding, staff and a second customer before the final window closes.
 - **Validation & revision signals**: Check whether redesigned or replacement missions have funded flights by 2041 and whether there is time for a new order and reentry by 2051.
 
+### 2051 — Joint public purchasing after timely demonstration
+
+- **Inherited path**: `other-orders-after-reentry`
+- **Question**: Did two countries’ public purchasers each cover at least 20% of the same removal order?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `shared-public-order-after-reentry` | Two countries share a removal bill | 25% | 7.5% | `very-low` | `pending` | `active` |
+| `no-shared-public-order-after-reentry` | No order meets the two-country funding threshold | 75% | 22.5% | `very-low` | `pending` | `active` |
+
+- **`shared-public-order-after-reentry`**: Flight heritage leaves time to negotiate authority and a division of the bill.
+- **`no-shared-public-order-after-reentry`**: A domestic purchaser can more readily justify clearing its own object. The benefit is spread among many potential contributors.
+- **Validation & revision signals**: Match the reentry, funding obligations and price of the same order. The 25% and 15% weights are judgments about time available for coordination.
+
+### 2051 — Joint public purchasing after delayed demonstration
+
+- **Inherited path**: `other-orders-after-delay`
+- **Question**: Did two countries’ public purchasers each cover at least 20% of the same removal order?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `shared-public-order-after-delay` | Two countries share a removal bill | 15% | 0.75% | `very-low` | `pending` | `active` |
+| `no-shared-public-order-after-delay` | No order meets the two-country funding threshold | 85% | 4.25% | `very-low` | `pending` | `active` |
+
+- **`shared-public-order-after-delay`**: Agencies with assets exposed in the same orbital region could combine a later purchase after a delayed first success.
+- **`no-shared-public-order-after-delay`**: A delayed first success leaves less time to reconcile national budget calendars. A single purchaser can still renew.
+- **Validation & revision signals**: Match the reentry, funding obligations and price of the same order. The 25% and 15% weights are judgments about time available for coordination.
+
 ## Dependencies
 
 NASA and lunar procurement are not dependencies. Orbit owners, service providers and beneficiaries can be different parties. Lower launch costs would help a servicer and also make fleet replacement cheaper. Track actual disposal, new obligations and the source of payments at each step. [Purchasing orbital debris removal](../wiki/society/orbital-debris-removal-procurement.md) · [Open questions](../open-questions.md)
@@ -94,3 +134,4 @@ NASA and lunar procurement are not dependencies. Orbit owners, service providers
 ## Revision history
 
 - `2026-11-28` Created this forecast of verified removal and repeat purchasing. [Session record](../sessions/2026-11-28-space-events-to-2051.md)
+- **2026-11-28** Verified a Japanese demonstration contract price. Retained the weights on the three existing forks and split both repeat-service histories with no majority-private order by documented international cost sharing. [Reassessment](../sessions/2026-11-28-space-exploration-reassessment.md)

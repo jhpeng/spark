@@ -27,6 +27,7 @@ A country, partnership or private operator can qualify at each fork, even if ano
 - **Mars has a public customer for communications.** On 1 September 2026 NASA awarded Blue Origin a fixed-price contract for a Mars telecommunications orbiter, with a maximum potential value of about $700 million and service expected by 2030. Scientific missions can justify the relay on their own. Reserved service, spare capacity when missions overlap and a customer for cargo need separate evidence. [NASA contract announcement](https://www.nasa.gov/news-release/nasa-selects-blue-origin-as-mars-telecommunications-network-provider/)
 - **Payload mass changes the number of deliveries.** NASA’s December 2024 architecture document contrasted about one tonne landed in a single robotic mission with at least 75 tonnes of total landed payload in its modest human reference case. A NASA study evaluated vehicles carrying 20 tonnes each. If each flight carries at most ten useful tonnes, the reference case needs at least eight successful deliveries. At 20 tonnes it needs at least four. These are mass-only lower bounds. A single indivisible habitat or ascent stage could set a larger minimum for one flight. [NASA architecture, §3.4.5.2.1](https://www.nasa.gov/wp-content/uploads/2024/12/esdmd-001-add-rev-b.pdf) · [NASA landing study](https://ntrs.nasa.gov/citations/20200002905)
 - **Flight records answer part of the resupply question.** In 2023 the ISS demonstrated 98% water recovery with its brine processor. The engineering team reported six brine-filter replacements in February 2023–February 2024 and an experimental purge-pump/separator that degraded after about 500 operating hours. This gives planners actual maintenance items to provision. The reliability of a Mars crew's supply of spares through a missed launch window remains open. [NASA recovery demonstration](https://www.nasa.gov/missions/station/nasa-achieves-water-recovery-milestone-on-international-space-station/) · [ISS engineering report](https://ntrs.nasa.gov/citations/20240005472)
+- **What burden would one missed supply opportunity add?** NASA’s 2025 architecture update assumes at least four people on the Martian surface. If four people stay an extra launch interval of roughly 26 months (790 days), NASA’s nominal in-cabin oxygen uptake gives 4 × 790 × 0.895 kg ≈ **2.8 tonnes** of gross metabolic oxygen consumption. Required makeup stock depends on oxygen regeneration, downtime, leaks and suit losses. Repairs also require spares. This gives a scale against which a proposed reserve can be tested. [NASA crew assumption](https://www.nasa.gov/wp-content/uploads/2025/12/2025-architecture-update-for-publication.pdf) · [Life support baseline, Table 3-31](https://ntrs.nasa.gov/api/citations/20210024855/downloads/BVAD_2.15.22-final.pdf) · [Mars flight opportunities](https://www.nasa.gov/wp-content/uploads/2024/12/acr24-mars-ascent-propellant-considerations.pdf)
 
 ## Estimates across all histories
 
@@ -42,7 +43,9 @@ Each line gives the conditional probability and the cumulative probability from 
 2026 baseline (index)
 ├── 2031 · People return to the lunar surface: crew-back-on-moon (75% | path 75%) [pending]
 │   ├── 2041 · Ten tonnes of cargo landed on Mars in one flight: heavy-cargo-after-moon (40% | path 30%) [pending]
-│   │   ├── 2051 · First human on Mars by 2046: early-mars-moon-cargo (20% | path 6%) [pending] *
+│   │   ├── 2051 · First human on Mars by 2046: early-mars-moon-cargo (20% | path 6%) [pending]
+│   │   │   ├── 2051 · A first-landing crew member returns alive to Earth: early-mars-crew-returned-2051 (75% | path 4.5%) [pending] *
+│   │   │   └── 2051 · No first-landing crew member back on Earth alive by 2051: early-mars-crew-away-2051 (25% | path 1.5%) [pending] *
 │   │   ├── 2051 · First human on Mars in 2047–2051: later-mars-moon-cargo (30% | path 9%) [pending] *
 │   │   └── 2051 · No human on Mars by 2051: no-mars-moon-cargo (50% | path 15%) [pending] *
 │   └── 2041 · Single-flight Mars cargo below ten tonnes: cargo-late-after-moon (60% | path 45%) [pending]
@@ -157,6 +160,19 @@ Demonstrated Mars descent sustains the 40% landing branch even after a lunar del
 
 Independent bottlenecks could clear late, or a sponsor could accept a lighter modular architecture and greater first-flight risk. This leaves a 5% landing chance. Most of those recoveries use the final five years. An uncrewed probe, crewed flyby or orbital mission can all succeed while the surface milestone slips. Revise if a financed crew campaign demonstrates repeated deliveries.
 
+### 2051 — Earth return after an early first landing
+
+- **Inherited path**: `early-mars-moon-cargo`
+- **Question**: Among the people who reached the surface alive on the first crewed Mars landing, has at least one landed alive on Earth by the deadline? Use dated mission records for both landings.
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `early-mars-crew-returned-2051` | A first-landing crew member returns alive to Earth | 75% | 4.5% | `very-low` | `pending` | `active` |
+| `early-mars-crew-away-2051` | No first-landing crew member back on Earth alive by 2051 | 25% | 1.5% | `very-low` | `pending` | `active` |
+
+This history includes a ten-tonne cargo arrival by 2041 and a crew touchdown by 2046. A sponsor that has reached both milestones has reason to finance ascent and return before authorizing departure. Five further years allow a delayed trip home. The 25% residual includes planned longer stays, missed transport windows and loss of a vehicle. A crew staying on Mars can be alive throughout the period. NASA’s 2024 ascent study gives roughly 26 months between Mars mission opportunities and examines both imported propellant and production before the crew arrives. In 2023 NASA reported that MOXIE produced 122 g of oxygen on Mars across 16 runs. A conditional one-tonne inventory is about 8,200 such cumulative outputs before storage losses. Revise on an accepted propellant inventory, ascent test and committed Earth-return transport. The 4.5% is the contribution from this history alone. [NASA ascent study](https://www.nasa.gov/wp-content/uploads/2024/12/acr24-mars-ascent-propellant-considerations.pdf) · [MOXIE flight result](https://www.nasa.gov/solar-system/nasas-oxygen-generating-experiment-moxie-completes-mars-mission/)
+
 ## Subsequent lunar flights and unresolved checks
 
 In 2032–2036, watch whether a sponsor pays for a **second** crewed surface flight after the first and whether the crew actually lands. Repeat purchases can preserve launch cadence or consume funds earmarked for Mars. A competing government can also pursue its own landing for prestige without joining a shared base. A private operator could bring capital and vehicles to Mars first, but it would still need funding for launches after a failure. The tree conditions on observable flight results and assumes neither a commercial passenger market nor a mandatory route through the Moon. Compare [public space procurement](../wiki/society/state-funded-space-industry.md) and [lunar utility purchases](./lunar-industrial-mid-term.md).
@@ -164,5 +180,7 @@ In 2032–2036, watch whether a sponsor pays for a **second** crewed surface fli
 At the next reviews, compare launch commitments, accepted cargo at the surface, uncrewed ascent results, stocks of spares and crew maintenance hours. A cargo landing removes one major uncertainty while leaving exposure in transit, autonomous repair and evacuation unresolved. The [open questions](../open-questions.md) track these checks. The 2151 tree separately asks whether people remain on the surface throughout its final five years. The two estimates share evidence and cannot be multiplied as independent events. [International exploration](./international-space-exploration.md)
 
 ## Revision history
+
+- `2026-11-28` Recomputed the seven original conditional forks. Retained 22.5% for human touchdown after checking lunar programme progress, the cargo reference case and maintenance constraints. Extended the largest early-landing path to a separately verifiable return to Earth. [Reassessment](../sessions/2026-11-28-space-exploration-reassessment.md)
 
 - `2026-11-28` Created the tree with separate dates for lunar crew, landed Mars cargo and first human touchdown. [Session record](../sessions/2026-11-28-space-events-to-2051.md)

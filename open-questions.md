@@ -12,10 +12,17 @@ Unresolved evidence, feasibility checks, and decisions within branches. Each que
 
 The lunar-led [forecast tree](./forecasts/lunar-expansion.md) (baseline: [forecasts/index](./forecasts/index.md)) reuses the checks below for public commitments, shared lunar services, local resource production, and permanent residence or independent survival. Assigning a branch probability does not resolve those checks.
 
+## Does national-security procurement give a planetary mission a second usable launch offer?
+
+- Scope — The US procurement case within `state-funded-expansion`, including civil buyers from other countries. The [launch and science tree](./forecasts/security-launch-and-planetary-science.md) measures deliveries by operators serving both customer groups.
+- Still needed — Find two independently controlled suppliers with binding or evaluated offers for the **same** civil spacecraft, permitted destination and departure window. Compare all-in integration prices, readiness dates and any priority clause. Document a withdrawal, rebooking or award. Two suppliers launching different probes cannot answer the buyer’s pricing question.
+- Raised: [Reassessment through 2051](./sessions/2026-11-28-space-exploration-reassessment.md)
+
 ## Who commissions the next removal of a legacy orbital object?
 
 - Scope and evidence — `public-cleanup-orders`, `commercial-cleanup-orders` and `cleanup-demonstrations-only`. Japan, ESA and the UK have named public demonstration projects. The UK's first programme targets two old satellites under one purchase.
 - Still needed — Identify a verified target reentry, the date of a binding subsequent order, the ultimate payer and the accepted price. A second target on the first order cannot establish renewal. [Purchasing arrangements](./wiki/society/orbital-debris-removal-procurement.md) · [Removal forecast](./forecasts/orbital-debris-removal.md)
+- Japan’s 2024 Phase II contract priced a removal demonstration at approximately ¥13.2 billion including tax. The award followed inspection and preceded target reentry. The order identifies a public payer and contract value. The next purchase after a verified disposal is still the decisive test. [Contract and resolution criteria](./forecasts/orbital-debris-removal.md)
 - Raised: [Space events through 2051](./sessions/2026-11-28-space-events-to-2051.md)
 
 ## Which program records could calibrate lunar milestone probabilities?
@@ -24,6 +31,7 @@ The lunar-led [forecast tree](./forecasts/lunar-expansion.md) (baseline: [foreca
 - Scope: the lunar-led forecast tree; each estimate is conditional on its own ancestral scenario, not a probability for every route to off-Earth expansion.
 - First audited cohort — All three May 2019 commercial lunar delivery orders missed the proposed 2020–2021 dates. By the end of 2024 one had delivered operating instruments to the Moon, one had failed in flight and one had been cancelled. Expand the sample to later rounds and other buyers, preserving the original award denominator and scoring landing and delivery separately. [Cohort, original dates and NASA audit](./wiki/society/state-funded-space-industry.md)
 - Still needed — Build a cohort of funded programs with similar goals and hardware maturity. Include cancellations, late deliveries and outstanding missions. Score each against its original deadline and threshold, test sensitivity to those choices, and leave outcomes unresolved when records are missing.
+- Second cohort — The three new stand-alone 2020 awards also scored 0/3 against their original target years. By year-end 2025 only PRIME-1 had returned data from original hardware on the surface. Six missed dates across two early cohorts help assess schedule risk. Further calibration needs other purchasers and more mature suppliers. [Cohort rules, dates and results](./wiki/society/state-funded-space-industry.md)
 - Raised: [sessions/2026-11-19-initial-forecast-tree](./sessions/2026-11-19-initial-forecast-tree.md)
 
 ## Can separately led exploration programs keep operating when shared support is unavailable?
@@ -32,7 +40,9 @@ The lunar-led [forecast tree](./forecasts/lunar-expansion.md) (baseline: [foreca
 - Scope: the 2047–2051 robotic missions and the crewed Mars outcomes through 2151. Each has a different support requirement.
 - Established so far — ESA reported on 2026-11-19 that its DSA 4 antenna in Western Australia sent commands to Mars Express and the ExoMars Trace Gas Orbiter simultaneously. Where two spacecraft fall within the same beam, one dish can serve both. [ESA demonstration at New Norcia](https://www.esa.int/articles/about-us/directorates/operations/esa-ground-stations/two-birds-with-one-antenna-esa-s-deep-space-antenna-4-uplinks-to-two-deep-space-missions)
 - A prospective payer for a Mars relay is known. NASA selected Blue Origin on 1 September 2026 for a contract with a potential maximum of about $700 million. When assessing independence, check that the relay flew, who reserved service hours, and which link would remain if it failed. ISS maintenance records also identify six brine-filter replacements in one year. A crew dependent on Earth-built spares still needs a tested reserve through a missed supply window. [NASA relay award](https://www.nasa.gov/news-release/nasa-selects-blue-origin-as-mars-telecommunications-network-provider/) · [ISS maintenance record](https://ntrs.nasa.gov/citations/20240005472) · [Crewed-flight forecast](./forecasts/crewed-exploration-to-mars.md)
+- Four surface crew waiting one additional 26-month launch interval would consume about 2.8 tonnes of oxygen metabolically (4 × 790 days × 0.895 kg/day). A makeup-stock estimate still needs the measured regeneration rate, leaks, downtime and spare parts. [NASA assumptions and calculation](./forecasts/crewed-exploration-to-mars.md)
 - Still needed — For each robotic mission, identify who funds and leads it, its launch vehicle family, its reserved tracking hours and any backup during a scheduling conflict. For crewed Mars flights, look for measured failure and repair rates, stocked spares and consumables sufficient to cover a missed supply opportunity. The 2051 forecast can count two missions that use the same ground station.
+- A real interruption now separates command from science. Perseverance maintained direct contact during a relay-radio outage in November 2026, but science operations paused. The 2023 network audit had already recorded demand up to 40% above capacity at times. A future mission needs backup capacity in the required window and at a usable science data rate. [Mars report](https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/) · [Network audit](https://oig.nasa.gov/audits/ig-23-016/)
 - Raised: [2026-11-28 international space exploration](./sessions/2026-11-28-international-space-exploration.md)
 
 ## Who will pay for long-duration research access after ISS retirement?
@@ -40,6 +50,7 @@ The lunar-led [forecast tree](./forecasts/lunar-expansion.md) (baseline: [foreca
 - Blocks: [Commercial space services](./forecasts/commercial-space-services.md), [public buyers and stations](./wiki/society/state-funded-space-industry.md).
 - Established — Ax-4 took a multinational research crew to the ISS. France has arranged flights to the ISS and proposed Haven-1. These identify customers for short visits.
 - Still needed — Track a second independently funded buyer returning, long-duration access for foreign research teams, delivered crew-hours and sample return. Separate state-funded bookings via intermediaries from private end demand and check payment against acceptance.
+- One prospective public user can be quantified. NASA modelled four crew for at least 30 days, or at least 120 crew-days. Its 2026 station solicitation still requires a later award. The model provides a unit against which to compare contracted crew time and sample return. Foreign access and renewal still need buyer records. [Station demand and solicitation](./forecasts/commercial-space-services.md)
 - Raised: [Commercial space services session](./sessions/2026-11-28-commercial-space-services.md)
 
 ## What magnetic interaction makes independent accelerator modules practical?
@@ -102,6 +113,7 @@ The lunar-led [forecast tree](./forecasts/lunar-expansion.md) (baseline: [foreca
 - Still needed — For filtering, price the downlink capacity saved and useful images lost. For a larger service, identify the buyer and compare cost per useful result, latency, availability, communication, power, heat rejection, launch, replacement and retirement against terrestrial processing. Count lunar demand only after a customer funds an order naming the product and delivery orbit.
 - New flight evidence — Φsat-2 is delivering processed Earth observations and Google’s single prototype answered an AI query in orbit. Compare the cost per useful ground and orbital result, paid utilisation and renewals. [Orbital tests and thermal budget](./wiki/tech/orbital-data-centers.md)
 - A measured benefit — Radar-image formation and compression aboard two Japanese satellites reduced the downlinked data volume to about one thousandth in that demonstration. A public customer for rapid fire observations is identifiable in Greece. Price the saved downlink and time, rejected useful observations and repeated paid delivery at comparable accuracy. [Satellite measurements and purchasing evidence](./forecasts/orbital-computing-market.md)
+- Sensitivity to sales volume — In Google’s published two launch-price scenarios, using half the installed power for paying work would put launch alone at about $1,620 or $29,400 per average paid kW-year, even granting all installed power to computing. A contract price and delivered utilisation could test the model. [Assumptions and research paper](./forecasts/orbital-computing-market.md)
 - Raised: [sessions/2026-11-19-drivers-of-space-expansion](./sessions/2026-11-19-drivers-of-space-expansion.md)
 
 ## Which off-Earth supplier can deliver at a competitive cost?

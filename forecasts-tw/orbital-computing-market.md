@@ -9,7 +9,7 @@ lifecycle: "active"
 
 # 到 2051 年，誰會購買軌道運算服務？
 
-消防機關可能願意付費，讓衛星當場判讀影像，提早送出火點警報。從地面上傳工作的雲端客戶，選用軌道電腦的理由則不同。我們估計，2031 年底前有人再次購買在感測器附近處理的觀測產品，機率為 **80%**。到 2041 年，有民間買方連續三個月付費在軌處理源自地面的工作，機率為 **52%**。到 2051 年，有一家業者用於這類工作的負載連續兩年平均各達 1 MW，機率約 **23%**。使用者指定了 25 年的時間尺度，事件與機率是本次推估。[共同基準](./index.md) · [軌道資料中心](../wiki-tw/tech/orbital-data-centers.md)
+消防機關可能願意付費，讓衛星當場判讀影像，提早送出火點警報。從地面上傳工作的雲端客戶，選用軌道電腦的理由則不同。我們估計，2031 年底前有人再次購買在感測器附近處理的觀測產品，機率為 **80%**。到 2041 年，有民間買方連續三個月付費在軌處理源自地面的工作，機率為 **52%**。到 2051 年，有一家業者用於這類工作的負載連續兩年平均各達 1 MW，機率約 **13%**。使用者指定了 25 年的時間尺度，事件與機率是本次推估。[共同基準](./index.md) · [軌道資料中心](../wiki-tw/tech/orbital-data-centers.md)
 
 ## 可觀察的里程碑
 
@@ -27,34 +27,40 @@ lifecycle: "active"
 - 快速野火監測已找到具名的出資者。希臘使用歐盟復甦基金推動國家衛星計畫。歐洲太空總署在 2026 年 7 月公布四星火災監測系統的首張影像。另外，供應商 OroraTech 的封閉測試，運用旗下八枚衛星在軌處理影像並提供火點偵測結果。希臘採購案指出公共預算來源，封閉測試則交代了運算方法，兩份資料都未揭露買方續購單筆警報的價格。[歐洲太空總署任務報告](https://www.esa.int/Applications/Observing_the_Earth/Hellenic_Fire_System_achieves_first_light) · [OroraTech 產品說明](https://help.ororatech.com/nrt-data-beta-info)
 - Google 於 2026 年 10 月報告，已收到原型衛星運行模型產生的回覆。Crusoe 在 2025 年 10 月與 Starcloud 簽訂協議，目標是向雲端用戶提供算力。美國聯邦通訊委員會於 2026 年 11 月 25 日附條件核准 SpaceX 的部分 Starmind 申請。三筆紀錄分別證實一次運算、接觸客戶的管道，以及監管決定。客戶是否驗收、每項付費工作的實際成本仍須查證。[Google 飛行結果](https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response/) · [Crusoe 協議](https://www.crusoe.ai/resources/newsroom/crusoe-to-become-first-cloud-operator-in-space-through-partnership-with-starcloud) · [美國聯邦通訊委員會命令](https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltf4cdf2af47159e12/6b071c5f5506bb38bca5b0ec/FCC_report_and_order_on_SpaceX_Starmind_AI_constellation_11-25-2026.pdf)
 
+- 2026 年 11 月 19 日，Google 公布與 Blue Origin 的合作案，目標在 2029 年第一季以專屬航班發射多枚衛星，每枚設計具約一座機櫃的算力。可在發射後核對部署規模、實際運算與買方收據。即使公司自行吸收費用進行大規模測試，仍有可能完全沒有外部付費工作。[Google 發射合作公告](https://blog.google/innovation-and-ai/models-and-research/google-research/blue-origin-project-suncatcher-partnership/)
+
 ## 驗證
 
 在兩個判定年度，資訊設備年平均功率 1 MW 相當於每年用電 **8.76 GWh**。陽光強度若為 1,361 W/m²，假設太陽能板效率 30%、持續正向受光，未計損耗便需要 1,000,000 / (1,361 × 0.30) ≈ **2,450 m²**。若 1 MW 電力轉成廢熱，假設散熱器溫度 350 K、放射率 0.9，朝向低溫太空，所需的有效放熱表面積為 1,000,000 / (0.9 × 5.6704 × 10⁻⁸ × 350⁴) ≈ **1,310 m²**。降至 300 K 時則需約 **2,420 m²**。工作若分散到多枚衛星，面積也由各星分攤。進入地影、地球熱輻射、輔助設備耗電、備援與替換設備，均會增加需求。[NASA 太陽輻照度](https://data.giss.nasa.gov/modelforce/solar.irradiance/) · [NIST 輻射常數](https://physics.nist.gov/cuu/pdf/wallet_2022.pdf) · [熱平衡假設](../wiki-tw/tech/orbital-data-centers.md)
 
 Google 的 2025 年研究假設每公斤發射價為 200 美元。以一款壽命五年的太空器為例，發射支出攤提後，每送上軌道 1 kW 的供電容量，每年約花 810 美元，落在該研究估計的地面用電成本區間內（每 kW 每年 570–3,000 美元）。這兩個數字分別衡量發射支出與地面電費。要比較每項已完成工作的價格，還須加入硬體、鏈路、太空器營運、融資、執行失敗及衛星汰換成本，再除以交付買方的工作量。[Google 系統研究第 4.4 節與表 1](https://services.google.com/fh/files/misc/suncatcher_paper.pdf)
 
+若僅有一半裝設的供電容量平均用於合格付費工作，達到 1 MW 需有至少 2 MW 的容量。沿用同一研究範例，發射價從每公斤 200 美元改為 3,600 美元，每 kW 裝設容量每年攤提的發射費就從 810 增至 14,700 美元。若付費使用率均為 50%，每年每 kW 平均付費負載的發射費約為 1,620 或 29,400 美元，尚未計入硬體、地面通訊及營運。50% 是用來比較的假設。以兩地在同一服務水準下交付的有效工作量作分母，才算得出每件工作的成本。[Google 研究表 1](https://services.google.com/fh/files/misc/suncatcher_paper.pdf)
+
+2031 年只需一位民用觀測產品買主續購，且已有在地快速判讀能節省下傳容量的實證。2041 年也只需一位自費客戶，不設最低工作量，故保留兩層估計。2051 年則要求連續兩年交付足量工作，每年都達 8.76 GWh。依 2041 年前有無合格雲端買主，把該層條件機率分別降至 20% 或 5%。影像服務續購後，業者也可能靠政府購買火警與災害判讀服務維生，星上運算繼續發展，地面工作卻仍由地面資料中心承接。
+
 各分支符合既有 2026 年時間軸與共同物理定律。廉價運輸、地面用電受限、政府承擔初期成本都是可選條件。各分支均可在未採購月球材料、未使用載人太空站的情況下成立。[物理定律](../canon/laws-tw.md) · [時間軸](../canon/timeline-tw.md) · [工業需求](../wiki-tw/concepts/ai-driven-industrial-demand.md)
 
 ## 樹狀總覽
 
-全樹合計，2041 年的機率為 80% × 55% + 20% × 40% = **52%**。2051 年為 52% × 35% + 48% × 10% = **23%**。早期觀測產品的續單能讓業者較早練習營運。到了 2041 年，有沒有民間運算客戶直接左右最後一段的估值。小數點只用來核對各條路徑的加權。
+全樹合計，2041 年的機率為 80% × 55% + 20% × 40% = **52%**。2051 年為 52% × 20% + 48% × 5% = **12.8%**。早期觀測產品的續單能讓業者較早練習營運。到了 2041 年，有沒有民間運算客戶直接左右最後一段的估值。小數點只用來核對各條路徑的加權。
 
 ```text
 2026 基準 (index)
 ├── 2031 · 觀測產品買方續購: observation-renewal (80% | 路徑 80%) [pending]
 │   ├── 2041 · 民間買方連續三個月付費處理地面工作: private-jobs-after-renewal (55% | 路徑 44%) [pending]
-│   │   ├── 2051 · 付費地面工作連續兩年平均各達 1 MW: megawatt-after-both-sales (35% | 路徑 15.4%) [pending] *
-│   │   └── 2051 · 付費地面工作未達連續兩年的門檻: below-megawatt-after-both-sales (65% | 路徑 28.6%) [pending] *
+│   │   ├── 2051 · 付費地面工作連續兩年平均各達 1 MW: megawatt-after-both-sales (20% | 路徑 8.8%) [pending] *
+│   │   └── 2051 · 付費地面工作未達連續兩年的門檻: below-megawatt-after-both-sales (80% | 路徑 35.2%) [pending] *
 │   └── 2041 · 尚無連續三個月付費的合格買方: no-private-jobs-after-renewal (45% | 路徑 36%) [pending]
-│       ├── 2051 · 付費地面工作連續兩年平均各達 1 MW: megawatt-after-observation-only (10% | 路徑 3.6%) [pending] *
-│       └── 2051 · 付費地面工作未達連續兩年的門檻: below-megawatt-after-observation-only (90% | 路徑 32.4%) [pending] *
+│       ├── 2051 · 付費地面工作連續兩年平均各達 1 MW: megawatt-after-observation-only (5% | 路徑 1.8%) [pending] *
+│       └── 2051 · 付費地面工作未達連續兩年的門檻: below-megawatt-after-observation-only (95% | 路徑 34.2%) [pending] *
 └── 2031 · 尚無合格的觀測產品續購: no-observation-renewal (20% | 路徑 20%) [pending]
     ├── 2041 · 民間買方連續三個月付費處理地面工作: private-jobs-without-renewal (40% | 路徑 8%) [pending]
-    │   ├── 2051 · 付費地面工作連續兩年平均各達 1 MW: megawatt-after-private-only (35% | 路徑 2.8%) [pending] *
-    │   └── 2051 · 付費地面工作未達連續兩年的門檻: below-megawatt-after-private-only (65% | 路徑 5.2%) [pending] *
+    │   ├── 2051 · 付費地面工作連續兩年平均各達 1 MW: megawatt-after-private-only (20% | 路徑 1.6%) [pending] *
+    │   └── 2051 · 付費地面工作未達連續兩年的門檻: below-megawatt-after-private-only (80% | 路徑 6.4%) [pending] *
     └── 2041 · 尚無連續三個月付費的合格買方: no-private-jobs-without-renewal (60% | 路徑 12%) [pending]
-        ├── 2051 · 付費地面工作連續兩年平均各達 1 MW: megawatt-after-delays (10% | 路徑 1.2%) [pending] *
-        └── 2051 · 付費地面工作未達連續兩年的門檻: below-megawatt-after-delays (90% | 路徑 10.8%) [pending] *
+        ├── 2051 · 付費地面工作連續兩年平均各達 1 MW: megawatt-after-delays (5% | 路徑 0.6%) [pending] *
+        └── 2051 · 付費地面工作未達連續兩年的門檻: below-megawatt-after-delays (95% | 路徑 11.4%) [pending] *
 ```
 
 ## 分岔
@@ -106,8 +112,8 @@ Google 的 2025 年研究假設每公斤發射價為 200 美元。以一款壽�
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `megawatt-after-both-sales` | 付費地面工作連續兩年平均各達 1 MW | 35% | 15.4% | `very-low` | `pending` | `active` |
-| `below-megawatt-after-both-sales` | 付費地面工作未達連續兩年的門檻 | 65% | 28.6% | `very-low` | `pending` | `active` |
+| `megawatt-after-both-sales` | 付費地面工作連續兩年平均各達 1 MW | 20% | 8.8% | `very-low` | `pending` | `active` |
+| `below-megawatt-after-both-sales` | 付費地面工作未達連續兩年的門檻 | 80% | 35.2% | `very-low` | `pending` | `active` |
 
 兩類市場都已有買方，重複的工作需求可能撐起標準化的汰換飛行。當地面設施追上需求時，早期雲端客戶也可能離開。應追蹤是否有業者依據民間客戶續用量，籌資訂購替換設備。
 
@@ -119,8 +125,8 @@ Google 的 2025 年研究假設每公斤發射價為 200 美元。以一款壽�
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `megawatt-after-observation-only` | 付費地面工作連續兩年平均各達 1 MW | 10% | 3.6% | `very-low` | `pending` | `active` |
-| `below-megawatt-after-observation-only` | 付費地面工作未達連續兩年的門檻 | 90% | 32.4% | `very-low` | `pending` | `active` |
+| `megawatt-after-observation-only` | 付費地面工作連續兩年平均各達 1 MW | 5% | 1.8% | `very-low` | `pending` | `active` |
+| `below-megawatt-after-observation-only` | 付費地面工作未達連續兩年的門檻 | 95% | 34.2% | `very-low` | `pending` | `active` |
 
 大客戶較晚出現的承諾仍可能支撐整套星系建置，但須在餘下十年內找到重複的工作，部署足夠算力。衛星影像業也可能經營良好，地面工作卻很少上軌。留意新算力升空後是否有民間客戶實際使用。
 
@@ -132,10 +138,10 @@ Google 的 2025 年研究假設每公斤發射價為 200 美元。以一款壽�
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `megawatt-after-private-only` | 付費地面工作連續兩年平均各達 1 MW | 35% | 2.8% | `very-low` | `pending` | `active` |
-| `below-megawatt-after-private-only` | 付費地面工作未達連續兩年的門檻 | 65% | 5.2% | `very-low` | `pending` | `active` |
+| `megawatt-after-private-only` | 付費地面工作連續兩年平均各達 1 MW | 20% | 1.6% | `very-low` | `pending` | `active` |
+| `below-megawatt-after-private-only` | 付費地面工作未達連續兩年的門檻 | 80% | 6.4% | `very-low` | `pending` | `active` |
 
-2041 年前已有民間運算買方，此條路徑和另一條已取得雲端客戶的路徑同估 35%。此時爭取並留住運算工作的能力，較早期影像銷售更能左右規模。應檢查首次硬體汰換後，付費使用量能否維持。
+2041 年前已有民間運算買方，此條路徑和另一條已取得雲端客戶的路徑同估 20%。此時爭取並留住運算工作的能力，較早期影像銷售更能左右規模。應檢查首次硬體汰換後，付費使用量能否維持。
 
 ### 2051 — 兩類早期採購都延後時的規模
 
@@ -145,15 +151,17 @@ Google 的 2025 年研究假設每公斤發射價為 200 美元。以一款壽�
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `megawatt-after-delays` | 付費地面工作連續兩年平均各達 1 MW | 10% | 1.2% | `very-low` | `pending` | `active` |
-| `below-megawatt-after-delays` | 付費地面工作未達連續兩年的門檻 | 90% | 10.8% | `very-low` | `pending` | `active` |
+| `megawatt-after-delays` | 付費地面工作連續兩年平均各達 1 MW | 5% | 0.6% | `very-low` | `pending` | `active` |
+| `below-megawatt-after-delays` | 付費地面工作未達連續兩年的門檻 | 95% | 11.4% | `very-low` | `pending` | `active` |
 
-廉價發射服務與無法在地面取得足夠算力的買方，仍可能同時出現。業者須完成整個星系的試運轉，並在兩個判定年度都留住工作。此處估 10%，和另一條尚未取得雲端客戶的路徑一致。應查核首飛後的採購與工作用電量。
+廉價發射服務與無法在地面取得足夠算力的買方，仍可能同時出現。業者須完成整個星系的試運轉，並在兩個判定年度都留住工作。此處估 5%，和另一條尚未取得雲端客戶的路徑一致。應查核首飛後的採購與工作用電量。
 
 ## 什麼證據會改變機率？
 
 2036 年檢查試用結束後，哪些買方驗收並支付了服務費。將火點警報的取得時間和地面處理流程比較，也要計入漏報。2046 年檢查付費工作紀錄、服務可用率、每 kW 須發射的質量，以及首批晶片的汰換時間與成本。即使各國持續採購專業感測衛星，只要買方在地面取得同一結果更快或更便宜，民間市場仍可能很小。相同準確度、可用率下的實際交付成本是尚待驗證的問題。[待解問題](../open-questions-tw.md) · [商業服務的買方](./commercial-space-services.md)
 
 ## 修訂紀錄
+
+- **2026-11-28** 複核所有分岔。保留 2031 年的 80% 及 2041 年的 55%／40%。加入 Google 專屬發射計畫，並依實際付費使用率重算發射成本。2051 年依早期雲端服務有無成交的條件機率從 35%／10% 降至 20%／5%，總機率由 23% 降至 12.8%。[複核紀錄](../sessions/2026-11-28-space-exploration-reassessment.md)
 
 - **2026-11-28** 建立三項里程碑，在任一早期里程碑未達時，均保留較晚進場的可能。[討論紀錄](../sessions/2026-11-28-space-events-to-2051.md)

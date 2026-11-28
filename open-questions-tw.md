@@ -12,10 +12,17 @@
 
 以月球為主線的[預測樹](./forecasts-tw/lunar-expansion.md)（基準：[forecasts-tw/index](./forecasts-tw/index.md)）沿用下列公共承諾、共用月球服務、在地資源生產，以及永久居住或獨立存續的檢查。給予分支機率並不代表這些問題已解決。
 
+## 國安採購能否讓同一項行星任務取得第二份可用的發射報價？
+
+- 範圍 — `state-funded-expansion` 下的美國採購案例，民用買家可以來自其他國家。[國安發射與行星科學預測](./forecasts-tw/security-launch-and-planetary-science.md)衡量同時服務過兩類客戶的業者。
+- 待查 — 對**同一艘**民用探測器、獲准前往的目的地與出發窗口，找到兩家獨立業者提出的有效報價或正式評選紀錄。比較含整合的總價、可發射日期與優先使用條款，再查撤回、改訂或決標結果。兩家業者分別發射不同探測器，仍無法據此判斷個別買方的議價空間。
+- 提出於：[至 2051 年的複核](./sessions/2026-11-28-space-exploration-reassessment.md)
+
 ## 誰會續購既有軌道廢棄物的清除服務？
 
 - 範圍與既有證據 — `public-cleanup-orders`、`commercial-cleanup-orders`、`cleanup-demonstrations-only`。日本、ESA 與英國皆有具名的公共示範計畫，英國首輪採購一筆涵蓋兩顆老衛星。
 - 待查 — 確認目標物實際再入、下一筆具約束力的訂單日期、最終出資者與驗收價格。首份訂單涵蓋第二件目標，仍無法據此判定已有續購。[採購方式](./wiki-tw/society/orbital-debris-removal-procurement.md) · [清除服務預測](./forecasts-tw/orbital-debris-removal.md)
+- 日本 2024 年第二階段清除示範合約含稅約 132 億日圓。授標在勘查之後、目標再入之前，可確認公共買方與合約金額。真正檢驗續購的，仍是確認處置完成後簽下的下一筆訂單。[合約與判定標準](./forecasts-tw/orbital-debris-removal.md)
 - 提出於：[至 2051 年的太空事件討論](./sessions/2026-11-28-space-events-to-2051.md)
 
 ## 哪些計畫紀錄可用來校準月球里程碑的機率？
@@ -24,6 +31,7 @@
 - 範圍：以月球為主線的預測樹；每個估計都以自身沿途情境為條件，不代表所有地外擴張途徑的機率。
 - 第一組可稽核的樣本 — 2019 年 5 月的三筆商業月球運送訂單都錯過原提的 2020–2021 年期限。追蹤至 2024 年底，一筆成功把可運作的儀器送到月面，一筆飛行失敗，一筆取消。接下來要擴充至之後的採購輪次與其他買方，保留原始訂單分母，分別評估登陸與交付。[樣本、原訂日期與 NASA 稽核](./wiki-tw/society/state-funded-space-industry.md)
 - 待查 — 蒐集目標與硬體成熟度相近、已獲資金的計畫，納入取消、延遲交付和尚未到期的任務。依原定期限與門檻評分，檢查改變這些設定對估計的影響，資料不足者保留未定。
+- 第二批樣本 — 2020 年新增的三項獨立交付，原訂年度內達標的也是 0/3。到 2025 年底，僅 PRIME-1 從月面上的原設備取得資料。兩批早期樣本共六件延遲，可判讀初期時程風險。仍需其他買家及較成熟業者的案例做校準。[樣本規則、日期與結果](./wiki-tw/society/state-funded-space-industry.md)
 - 提出於：[sessions/2026-11-19-initial-forecast-tree](./sessions/2026-11-19-initial-forecast-tree.md)
 
 ## 共同支援服務中斷時，由不同團隊主導的探索計畫能否繼續運作？
@@ -32,7 +40,9 @@
 - 範圍：2047–2051 年的機器人探測任務，以及到 2151 年底的各種載人火星結果。兩者所需的支援條件各異。
 - 已有證據支持的部分 — ESA 於 2026-11-19 公布，位在西澳的 DSA 4 天線已同時向「火星快車」與 ExoMars 微量氣體軌道探測器傳送指令。兩艘太空船位於同一天線波束範圍內時，可以共用一面天線。[ESA 在新諾西亞的實測](https://www.esa.int/articles/about-us/directorates/operations/esa-ground-stations/two-birds-with-one-antenna-esa-s-deep-space-antenna-4-uplinks-to-two-deep-space-missions)
 - 已知一個火星中繼服務的潛在付款者。NASA 於 2026 年 9 月 1 日選定藍色起源，合約金額上限約 7 億美元。要判斷任務獨立性，還要查中繼器是否已飛行、誰預約時數，以及中繼器失效時還有哪些鏈路。國際太空站維修紀錄也指出一年內更換了六次濃鹵水濾芯。仰賴地球製備件的乘員，仍須驗證庫存能否撐過錯失的補給窗口。[NASA 中繼器採購](https://www.nasa.gov/news-release/nasa-selects-blue-origin-as-mars-telecommunications-network-provider/) · [太空站維修紀錄](https://ntrs.nasa.gov/citations/20240005472) · [載人飛行預測](./forecasts-tw/crewed-exploration-to-mars.md)
+- 若四名火星地表乘員多等一個約 26 個月的發射窗口，僅代謝消耗的氧就約 2.8 公噸（4 人 × 790 天 × 每天 0.895 公斤）。要估額外儲備，仍須量到氧再生率、漏失量、停機時間並清點備件。[NASA 假設與計算](./forecasts-tw/crewed-exploration-to-mars.md)
 - 待查 — 機器人任務應分別查明誰出資、誰主導、使用哪一種發射載具家族、預約多少追蹤時數，以及時段衝突時有何備援。載人火星任務則要查實際故障與修復頻率，以及備件與耗材庫存能否撐過錯失一次補給機會。2051 年的預測允許兩項任務共用地面站。
+- 一次實際中斷說明備援的限制。2026 年 11 月毅力號的中繼無線電無法使用時，仍可直聯地球，但科學作業暫停。2023 年的網路稽核則指出尖峰需求曾高於可用時數達 40%。未來任務仍須證明備援能在必要時段提供足夠的科學資料率。[火星作業報告](https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/) · [網路稽核](https://oig.nasa.gov/audits/ig-23-016/)
 - 提出於：[2026-11-28 國際太空探索](./sessions/2026-11-28-international-space-exploration.md)
 
 ## ISS 退役後，誰會支付長期研究的時段？
@@ -40,6 +50,7 @@
 - 影響條目：[商業太空服務預測](./forecasts-tw/commercial-space-services.md)、[政府採購與太空站](./wiki-tw/society/state-funded-space-industry.md)。
 - 已知 — Ax-4 已安排多國乘組到 ISS 研究，法國也已為前往 ISS 與規劃中的 Haven-1 安排任務。誰願意搭乘短程任務，已有具體例子。
 - 待查 — 追蹤第二個獨立出資者是否回購、外國研究團隊能否取得長期實驗時段、實際乘員工時與樣品返地。將公款轉購與民間終端需求分列，核對營收時也要看實際付款與驗收。
+- 一個可能的公共買家已可量化。NASA 曾以四名成員至少執行 30 天建模，合計至少 120 人日。2026 年太空站徵案仍待後續授標。可依此比較實際購得的人員時數與樣本返回服務，並追查外國使用權與續購。[太空站需求與徵案](./forecasts-tw/commercial-space-services.md)
 - 提出於：[商業太空服務討論紀錄](./sessions/2026-11-28-commercial-space-services.md)
 
 ## 哪種磁作用方式能讓獨立加速模組實際可行？
@@ -102,6 +113,7 @@
 - 待查 — 對影像篩選，估算省下的下傳成本與誤棄可用影像的損失。對較大規模的服務，確認買方，比較每份有效結果的成本、延遲、可用性、通訊、供電、散熱、發射、更換及退役支出與地面處理方案。要計入月球工業需求，還須看到已出資且列明產品與交付軌道的訂單。
 - 新實測 — Φsat-2 已提供經處理的地球觀測資料，Google 的單顆原型衛星已在軌回覆 AI 提問。可接著查地面與在軌每件有效結果的成本、付費使用量與續約。[在軌實測與供電散熱](./wiki-tw/tech/orbital-data-centers.md)
 - 已量得的效益 — 兩顆日本衛星在軌將雷達資料製成影像並壓縮，該次實證的回傳量降至約千分之一。希臘亦有公共預算採購快速火情觀測。仍須在相當準確度下，為節省的下傳量與時間、誤棄的有用觀測及付費續購逐項估價。[衛星量測與採購證據](./forecasts-tw/orbital-computing-market.md)
+- 對銷售量的敏感度 — 套用 Google 研究的兩種發射價格，即使把全部裝置功率都算給運算，若只有一半用於付費工作，單是發射，每平均一瓩付費運算一年約需 1,620 或 29,400 美元。合約價格與實際付費使用率可驗證此估計。[假設與研究原文](./forecasts-tw/orbital-computing-market.md)
 - 提出於：[sessions/2026-11-19-drivers-of-space-expansion](./sessions/2026-11-19-drivers-of-space-expansion.md)
 
 ## 哪些地外供應商能以可競爭的成本交貨？

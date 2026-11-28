@@ -23,10 +23,10 @@ Percentages show `(conditional probability | cumulative path probability)` under
 │   ├── 2076 · Routine lunar water/O2 in use: local-consumables-2076 (55% | path 35.8%) [pending]
 │   │   ├── 2101 · Multi-site lunar industrial network operating: multi-site-industry-2101 (55% | path 19.7%) [pending]
 │   │   │   ├── 2126 · Lunar households established (industrial path): local-supply-households-2126 (45% | path 8.8%) [pending]
-│   │   │   │   ├── 2151 · Resilient multi-year-autonomous lunar society: resilient-lunar-society-2151 (40% | path 3.5%) [pending] *
-│   │   │   │   └── 2151 · Lunar households remain Earth-resupply dependent: earth-dependent-households-2151 (60% | path 5.3%) [pending] *
-│   │   │   └── 2126 · Automated/rotational industry without households: local-supply-no-households-2126 (55% | path 10.8%) [pending] *
-│   │   └── 2101 · Single-hub local supply only (no multi-site network): single-hub-industry-2101 (45% | path 16.1%) [pending] *
+│   │   │   │   ├── 2151 · A thousand residents with local supply or five-year critical autonomy: resilient-lunar-society-2151 (40% | path 3.5%) [pending] *
+│   │   │   │   └── 2151 · Neither population-and-supply nor critical autonomy threshold achieved: earth-dependent-households-2151 (60% | path 5.3%) [pending] *
+│   │   │   └── 2126 · Household residence below threshold on the industrial path: local-supply-no-households-2126 (55% | path 10.8%) [pending] *
+│   │   └── 2101 · Multi-site output below threshold or industry ceases: single-hub-industry-2101 (45% | path 16.1%) [pending] *
 │   └── 2076 · No routine lunar water/O2: no-local-consumables-2076 (45% | path 29.3%) [pending]
 │       ├── 2126 · Lunar households established (import/late path): import-path-households-2126 (15% | path 4.4%) [pending] *
 │       └── 2126 · No lunar households (import path): import-path-no-households-2126 (85% | path 24.9%) [pending] *
@@ -95,7 +95,7 @@ These thresholds define forecast categories; they are **not validated engineerin
 | **2076** | **Routine local water/oxygen** | At least one lunar customer has actually used lunar-origin water or oxygen at ≥10 tonnes/year and ≥20% of its total consumption of that same product across 2074–2076. Imported machinery is allowed; sample extraction, earthworks, metals, and Earth exports alone do not qualify. |
 | **2101** | **Multi-site lunar industrial network** | At least two geographically distinct lunar industrial sites (e.g., a South Pole water/logistics hub plus a high-titanium mare metallurgy/manufacturing annex) operate concurrently and produce ≥100 tonnes/year combined of verified propellant, refined metals, or structural/energy components for lunar or orbital customers. |
 | **2126** | **Sustained lunar households** | At least one lunar site has continuously housed ≥100 residents, including ≥10 households whose primary home is there rather than a work rotation, throughout 2117–2126. Turnover is allowed while totals persist; this does not establish reproduction, safe childhood, or independence. |
-| **2151** | **Resilient multi-year-autonomous lunar society** | Lunar habitation and industry either continuously sustain ≥1,000 residents with local food/structural/repair supply chains OR credibly demonstrate ≥5 years of survival without Earth resupply for life support, power, and critical maintenance ("vitamins" buffered or locally substituted). |
+| **2151** | **A thousand residents with local supply or five-year critical autonomy** | Lunar habitation and industry either continuously sustain ≥1,000 residents with local food/structural/repair supply chains OR credibly demonstrate ≥5 years of survival without Earth resupply for life support, power, and critical maintenance ("vitamins" buffered or locally substituted). |
 
 On the delayed-services path, count lunar-origin liquid oxygen by the mass that a paying flight program accepts into a vehicle tank on the lunar surface for propulsion. Count each delivery once. Plant output, stock in a depot, imported oxygen and payments to reserve capacity are excluded. Group contractors paid from the same flight-program budget as one buyer. The quantities below are forecast thresholds chosen for this branch.
 
@@ -104,6 +104,7 @@ On the delayed-services path, count lunar-origin liquid oxygen by the mass that 
 ### 2051 — Sustained shared lunar services operating
 
 - **Inherited path**: `index` (2026 baseline). The 65% is a separate, low-confidence judgment about 2049–2051. The companion tree puts 51% on shared services in 2034–2036 across its industrial, science-only and delayed paths. The 2051 test requires two service types for two independently funded customers in its own window and continued operation at year-end. Early services can lapse and late ones can start during the intervening 15 years. [Mid-term tree](./lunar-industrial-mid-term.md)
+- **Independent cross-check**: Weight the 2036 histories by their prospects for the later three-year window. We estimate 80% if shared services operated in 2036 (51% of histories), 65% after early funded utilities stalled (10%), and 45% after both early gates were missed (39%). That yields 0.51 × 0.80 + 0.10 × 0.65 + 0.39 × 0.45 = **64.85%**, consistent with the rounded 65%. In the last history, changing only recovery from 45% to 25–65% moves the total to roughly 57–73%. The inputs are judgments about retention and late entry. [Medium-term recovery fork](./lunar-industrial-mid-term.md)
 - **Question**: Are sustained shared lunar services operating continuously across 2049–2051?
 - **Deadline**: `2051-12-31` · **Period**: `2026-11-28/2051-12-31` · **Evidence cutoff**: `2026-11-28`
 
@@ -164,11 +165,11 @@ On the delayed-services path, count lunar-origin liquid oxygen by the mass that 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
 | `multi-site-industry-2101` | Multi-site lunar industrial network operating | 55% | 19.7% | `very-low` | `pending` | `active` |
-| `single-hub-industry-2101` | Single-hub local supply only (no multi-site network) | 45% | 16.1% | `very-low` | `pending` | `active` |
+| `single-hub-industry-2101` | Multi-site output below threshold or industry ceases | 45% | 16.1% | `very-low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
   - **`multi-site-industry-2101` (55%)**: Reflects the long-term South Pole saturation fork in [wiki/tech/lunar-south-pole-industrial-power](../wiki/tech/lunar-south-pole-industrial-power.md) — once local propellant and logistics mature, heavy metallurgy, mass-multiplier manufacturing (metals, basalt fibers, local solar), and potential mass drivers expand onto flat high-titanium mare plains alongside the South Pole hub.
-  - **`single-hub-industry-2101` (45%)**: Local water/oxygen production remains viable for one polar base without sufficient cislunar or Earth-export demand to justify opening a second industrial site.
+  - **`single-hub-industry-2101` (45%)**: One polar hub, several low-throughput sites, loss of the earlier customer or closure can each produce this result. The 2076 record establishes operation in that earlier window only.
 - **Validation & revision signals**: Track total MW-scale lunar power deployment, non-volatile metal/structural output, and multi-site surface/suborbital logistics.
 
 ---
@@ -239,7 +240,7 @@ Each site's logs must document civil science or logistics on ≥90 distinct UTC 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
 | `local-supply-households-2126` | Lunar households established (industrial path) | 45% | 8.8% | `very-low` | `pending` | `active` |
-| `local-supply-no-households-2126` | Automated/rotational industry without households | 55% | 10.8% | `very-low` | `pending` | `active` |
+| `local-supply-no-households-2126` | Household residence below threshold on the industrial path | 55% | 10.8% | `very-low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
   - **`local-supply-households-2126` (45%)**: A mature multi-site industrial network lowers housing and supply barriers, enabling employment-led or community-led permanent residence if health, partial gravity, rights, and exit options work ([wiki/society/community-led-settlement](../wiki/society/community-led-settlement.md), [wiki/society/migration-contracts-and-resident-rights](../wiki/society/migration-contracts-and-resident-rights.md)).
@@ -266,7 +267,7 @@ Each site's logs must document civil science or logistics on ≥90 distinct UTC 
 
 ---
 
-### 2151 — Resilient multi-year-autonomous lunar society
+### 2151 — A thousand residents with local supply or five-year critical autonomy
 
 - **Inherited path**: `index` → `lunar-services-2051` → `local-consumables-2076` → `multi-site-industry-2101` → `local-supply-households-2126`
 - **Question**: By `2151-12-31`, do lunar settlements reach ≥1,000 continuous residents with broad local manufacturing OR ≥5-year critical-supply autonomy from Earth?
@@ -274,12 +275,12 @@ Each site's logs must document civil science or logistics on ≥90 distinct UTC 
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `resilient-lunar-society-2151` | Resilient multi-year-autonomous lunar society | 40% | 3.5% | `very-low` | `pending` | `active` |
-| `earth-dependent-households-2151` | Lunar households remain Earth-resupply dependent | 60% | 5.3% | `very-low` | `pending` | `active` |
+| `resilient-lunar-society-2151` | A thousand residents with local supply or five-year critical autonomy | 40% | 3.5% | `very-low` | `pending` | `active` |
+| `earth-dependent-households-2151` | Neither population-and-supply nor critical autonomy threshold achieved | 60% | 5.3% | `very-low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
   - **`resilient-lunar-society-2151` (40%)**: Over 125 years, a populated multi-site lunar economy closes most of the material and agricultural loop (or maintains deep strategic reserves of Earth "vitamins" like chips, catalysts, and enriched fuel), approaching the `civilization-backup` objective without assuming 100% eternal autarky.
-  - **`earth-dependent-households-2151` (60%)**: Even prosperous lunar towns remain economically integrated with Earth for advanced semiconductors, specialized medicine, volatile elements (C, N, Cu), and nuclear fuel — analogous to modern high-tech island economies rather than autarkic fortresses.
+  - **`earth-dependent-households-2151` (60%)**: Several smaller towns could still depend on Earth for specialist medicine, semiconductors or fuel. This outcome also covers the disappearance of the 2126 households. Conversely, the population-and-supply route to the positive outcome can coexist with dependence on imported critical supplies.
 - **Validation & revision signals**: Track local closure of food, pharmaceuticals, electronics/spares, and nuclear fuel cycles, plus total permanent resident population.
 
 ## Dependencies and unresolved validation
@@ -290,6 +291,8 @@ For the 2126 and 2151 habitation paths, Chang'e-4 data yielded a dose-equivalent
 - **Physics and open checks**: Radiation, 1/6 g multigenerational health, full ecosystem closure, and industrial "vitamins" substitution remain unresolved in [open-questions](../open-questions.md). [canon/laws](../canon/laws.md) and [canon/timeline](../canon/timeline.md) remain unchanged.
 
 ## Revision history
+
+- `2026-11-28` Rebuilt the 2051 estimate from three distinct 2036 histories and retained the rounded 65%. Reviewed all ten existing forks and widened residual labels to include loss of earlier infrastructure or households. The 2151 positive result has two qualifying routes, only one of which demonstrates five-year autonomy. [Reassessment](../sessions/2026-11-28-space-exploration-reassessment.md)
 
 - `2026-11-28` advanced the evidence cutoff from November 24, retained the independent 65% estimate for 2051 and added the 2101 separate-outposts fork. The former 2076 leaf carried an exact 19.25%. Its two descendants retain that total. [Development outlook session](../sessions/2026-11-28-lunar-development-outlook.md)
 

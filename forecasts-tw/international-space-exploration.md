@@ -16,10 +16,12 @@ lifecycle: "active"
 | 到哪一年 | 合計所有路徑的估計 | 達標能說明什麼 |
 |---|---|---|
 | 2031 | **75%** 機率有新的無人登月任務用外國夥伴的儀器或探測車回傳月面科學量測。 | 出資一方可以取得搭載機會、提供儀器，主辦方仍掌握班期。日印極區任務與澳洲 Roo-ver 各有不同的運輸安排。 |
-| 2051 | **80%** 機率在 2047–2051 年間，有兩項由不同計畫主導、使用不同火箭家族的無人任務，各自抵達地月系統以外的主要目標並回傳科學資料。 | 多個機構都保有發起行星任務的能力。它們可以競逐先取得樣品，也可以共用地面站。兩項任務成功，仍可能仰賴同一家零件商。 |
-| 2151 | **27%** 機率在最後五年持續有人駐留火星，**44%** 機率曾有人登陸但未達期末連續五年，**29%** 機率尚無人登陸。 | 三種情境都容得下機器人探索。要讓人員在換班及貨運延誤期間持續生活，對財務、工程的要求比單次探險高。 |
+| 2051 | **78.75%** 機率在 2047–2051 年間，有兩項由不同計畫主導、使用不同火箭家族的無人任務，各自抵達地月系統以外的主要目標並回傳科學資料。 | 多個機構都保有發起行星任務的能力。它們可以競逐先取得樣品，也可以共用地面站。兩項任務成功，仍可能仰賴同一家零件商。 |
+| 2151 | 約 **27%** 機率在最後五年持續有人駐留火星，**44%** 機率曾有人登陸但未達期末連續五年，**29%** 機率尚無人登陸。 | 三種情境都容得下機器人探索。要讓人員在換班及貨運延誤期間持續生活，對財務、工程的要求比單次探險高。 |
 
-這些都是主觀估計。2051 年的 80% 來自 75% × 85% ＋ 25% × 65%。百年以後，只要 2051 年的結果相同，我們就給相同的條件機率。若屆時有兩個計畫達標，火星連續駐人的機率估為 30%，其餘情況估為 15%，合計 80% × 30% ＋ 20% × 15% ＝ 27%。如果兩種情況下維持長期載人經費的展望各下降十個百分點，改分給僅有登陸的結果，27% 就降到 17%，無人任務的估計仍相同。下方保留精確乘積供核對，百年權重的信心極低。
+這些都是主觀估計。2051 年兩項行星任務都達標的機率為 75% × 80% ＋ 25% × 75% ＝ 78.75%。百年權重仍以 2051 年結果為條件。火星期末持續駐人的機率為 78.75% × 30% ＋ 21.25% × 15% ≈ 27%。若把兩種情境的持續駐留各移十個百分點至「僅曾登陸」，總數降至約 17%。對百年權重的信心極低。
+
+如果兩種登月結果下都給後續行星任務 80%，合計便是 80%，與目前的 78.75% 接近。但一旦 2031 年登月失利，目前估計仍有 75% 機會在 2047–2051 年取得兩次行星探測成果，原推論只給 65%。查明失利原因究竟是某艘登陸器，還是多項計畫同時失去經費，足以改變屆時的判斷。
 
 ## 可觀測里程碑
 
@@ -39,6 +41,8 @@ lifecycle: "active"
 - **政治會改變哪些服務可以取得。** ESA 於 2022 年退出三項俄方月球任務，另為 PROSPECT 儀器取得由美方主導的飛行機會。2026 年，位於西澳的地面站已展示同時指揮兩艘火星軌道器的能力。外交中斷後，儀器換船有機會保住科學任務，但得重新排期。各方可競逐運輸主導權，同時合作接收資料。保障衛星通訊或載人旗艦任務的政策，也可能壓縮行星科學預算。[ESA 任務改搭安排](https://www.esa.int/Newsroom/Press_Releases/Redirecting_ESA_programmes_in_response_to_geopolitical_crisis) · [ESA 火星通訊試驗](https://www.esa.int/articles/about-us/directorates/operations/esa-ground-stations/two-birds-with-one-antenna-esa-s-deep-space-antenna-4-uplinks-to-two-deep-space-missions) · [美國撥款與採購](../wiki-tw/society/state-funded-space-industry.md)
 - **一百多年後仍適用的物理限制。** 無線電訊號從地球到火星單程約 4 至 22 分鐘，等待地球答覆，光是訊號來回就約需 8 至 44 分鐘。乘組要能在當地判斷、維修，並備有存貨。較省推進能量的地火出發機會約每 26 個月一次。若依此排班並錯過一次，兩次發貨可能相隔約 52 個月，還沒算運輸時間。連續五年有人，可以全程仰賴地球送貨。[NASA 火星車團隊](https://www.nasa.gov/podcasts/on-a-mission/how-to-drive-a-mars-rover-s4e8/) · [NASA 參考軌道研究](https://ntrs.nasa.gov/api/citations/20200001715/downloads/20200001715.pdf)
 
+**深空通訊能保住哪些工作？** 2021 年 11 月，歐洲的火星快車號成功把中國祝融號的資料轉送到地球。兩端的接收頻率限制了反向通訊。NASA 於 2026 年 11 月 19 日報告，毅力號兩部中繼用無線電出現問題，改用直連地球的鏈路後仍能聯絡，卻因頻寬太低而暫停科學觀測。NASA 監察長在 2023 年查得，深空網路的需求有時比容量高出 40%。因此 2041 年檢查各任務是否編列關鍵時段的追蹤費用，2046 年再比對預約時段、備援實測資料率及科學資料交付期限。收到工程狀態訊息與取得目標科學量測應分別登記。[ESA 轉送結果](https://www.esa.int/Enabling_Support/Operations/A_one-way_phone_call_at_Mars) · [NASA 毅力號報告](https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/) · [深空網路查核](https://oig.nasa.gov/audits/ig-23-016/)
+
 ## 競爭與合作會把任務帶往哪裡？
 
 到 2031 年，中國能提供天宮席位，日本則以加壓月球車換取太空人參加美方登月的機會。印度可同步開發自主載人運輸、使用外國的追蹤或搜救支援。美國經費若延後，三方受影響的程度各異。到 2051 年，若政府持續購買後續航班，我預期月球無人貨運會更頻繁，也會有間歇性的載人輪班。若有第二個客戶出錢租用通訊或運輸服務，兩趟旗艦任務之間仍有收入維持營運。若各聯盟僅讓自己的成員使用設施，建造平行月面站可能吃掉大部分可用預算，排擠前往其他天體的航班。火星與小行星科學仍可經由獨立計畫繼續發展。[天宮首次接待外籍太空人](https://www.cmse.gov.cn/xwzx/202611/t20261125_57903.html) · [日美協議](https://www.mofa.go.jp/fp/msp/pagewe_000001_00069.html) · [印度載人航太合作夥伴](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294771&lang=1&reg=48) · [月球營運情境](./lunar-expansion.md)
@@ -52,23 +56,23 @@ lifecycle: "active"
 ```text
 2026 年基準（index）
 ├── 2031 · 夥伴儀器傳回新的月面量測: partner-lunar-science (75% | 路徑 75%) [pending]
-│   ├── 2051 · 兩個獨立主導的任務各自回傳行星科學資料: two-programmes-after-lunar-data (85% | 路徑 63.75%) [pending]
-│   │   ├── 2151 · 2147–2151 年火星地表持續有人: continuous-mars-two-lunar-data (30% | 路徑 19.125%) [pending] *
-│   │   ├── 2151 · 曾有人登陸火星，期末未連續駐留五年: episodic-mars-two-lunar-data (45% | 路徑 28.6875%) [pending] *
-│   │   └── 2151 · 尚無人登陸火星: no-mars-landing-two-lunar-data (25% | 路徑 15.9375%) [pending] *
-│   └── 2051 · 符合條件的行星任務少於兩項: fewer-programmes-after-lunar-data (15% | 路徑 11.25%) [pending]
-│       ├── 2151 · 2147–2151 年火星地表持續有人: continuous-mars-fewer-lunar-data (15% | 路徑 1.6875%) [pending] *
-│       ├── 2151 · 曾有人登陸火星，期末未連續駐留五年: episodic-mars-fewer-lunar-data (40% | 路徑 4.5%) [pending] *
-│       └── 2151 · 尚無人登陸火星: no-mars-landing-fewer-lunar-data (45% | 路徑 5.0625%) [pending] *
+│   ├── 2051 · 兩個獨立主導的任務各自回傳行星科學資料: two-programmes-after-lunar-data (80% | 路徑 60%) [pending]
+│   │   ├── 2151 · 2147–2151 年火星地表持續有人: continuous-mars-two-lunar-data (30% | 路徑 18%) [pending] *
+│   │   ├── 2151 · 曾有人登陸火星，期末未連續駐留五年: episodic-mars-two-lunar-data (45% | 路徑 27%) [pending] *
+│   │   └── 2151 · 尚無人登陸火星: no-mars-landing-two-lunar-data (25% | 路徑 15%) [pending] *
+│   └── 2051 · 符合條件的行星任務少於兩項: fewer-programmes-after-lunar-data (20% | 路徑 15%) [pending]
+│       ├── 2151 · 2147–2151 年火星地表持續有人: continuous-mars-fewer-lunar-data (15% | 路徑 2.25%) [pending] *
+│       ├── 2151 · 曾有人登陸火星，期末未連續駐留五年: episodic-mars-fewer-lunar-data (40% | 路徑 6%) [pending] *
+│       └── 2151 · 尚無人登陸火星: no-mars-landing-fewer-lunar-data (45% | 路徑 6.75%) [pending] *
 └── 2031 · 跨國月面量測仍未達標: no-partner-lunar-science (25% | 路徑 25%) [pending]
-    ├── 2051 · 兩個獨立主導的任務各自回傳行星科學資料: two-programmes-after-lunar-miss (65% | 路徑 16.25%) [pending]
-    │   ├── 2151 · 2147–2151 年火星地表持續有人: continuous-mars-two-lunar-miss (30% | 路徑 4.875%) [pending] *
-    │   ├── 2151 · 曾有人登陸火星，期末未連續駐留五年: episodic-mars-two-lunar-miss (45% | 路徑 7.3125%) [pending] *
-    │   └── 2151 · 尚無人登陸火星: no-mars-landing-two-lunar-miss (25% | 路徑 4.0625%) [pending] *
-    └── 2051 · 符合條件的行星任務少於兩項: fewer-programmes-after-lunar-miss (35% | 路徑 8.75%) [pending]
-        ├── 2151 · 2147–2151 年火星地表持續有人: continuous-mars-fewer-lunar-miss (15% | 路徑 1.3125%) [pending] *
-        ├── 2151 · 曾有人登陸火星，期末未連續駐留五年: episodic-mars-fewer-lunar-miss (40% | 路徑 3.5%) [pending] *
-        └── 2151 · 尚無人登陸火星: no-mars-landing-fewer-lunar-miss (45% | 路徑 3.9375%) [pending] *
+    ├── 2051 · 兩個獨立主導的任務各自回傳行星科學資料: two-programmes-after-lunar-miss (75% | 路徑 18.75%) [pending]
+    │   ├── 2151 · 2147–2151 年火星地表持續有人: continuous-mars-two-lunar-miss (30% | 路徑 5.625%) [pending] *
+    │   ├── 2151 · 曾有人登陸火星，期末未連續駐留五年: episodic-mars-two-lunar-miss (45% | 路徑 8.4375%) [pending] *
+    │   └── 2151 · 尚無人登陸火星: no-mars-landing-two-lunar-miss (25% | 路徑 4.6875%) [pending] *
+    └── 2051 · 符合條件的行星任務少於兩項: fewer-programmes-after-lunar-miss (25% | 路徑 6.25%) [pending]
+        ├── 2151 · 2147–2151 年火星地表持續有人: continuous-mars-fewer-lunar-miss (15% | 路徑 0.9375%) [pending] *
+        ├── 2151 · 曾有人登陸火星，期末未連續駐留五年: episodic-mars-fewer-lunar-miss (40% | 路徑 2.5%) [pending] *
+        └── 2151 · 尚無人登陸火星: no-mars-landing-fewer-lunar-miss (45% | 路徑 2.8125%) [pending] *
 ```
 
 ## 分岔
@@ -96,8 +100,8 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `two-programmes-after-lunar-data` | 兩個獨立主導的任務各自回傳行星科學資料 | 85% | 63.75% | `low` | `pending` | `active` |
-| `fewer-programmes-after-lunar-data` | 符合條件的行星任務少於兩項 | 15% | 11.25% | `low` | `pending` | `active` |
+| `two-programmes-after-lunar-data` | 兩個獨立主導的任務各自回傳行星科學資料 | 80% | 60% | `low` | `pending` | `active` |
+| `fewer-programmes-after-lunar-data` | 符合條件的行星任務少於兩項 | 20% | 15% | `low` | `pending` | `active` |
 
 - **`two-programmes-after-lunar-data`**: 合作若有第二次任務，儀器團隊與追蹤時段較有機會續獲經費。兩種火箭家族在同一時期各自完成類似任務也有先例。
 - **`fewer-programmes-after-lunar-data`**: 發射服務集中、巡航時間長或預算斷續，可能讓其他方面都很成功的任務錯過同一個五年窗口。
@@ -111,8 +115,8 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `two-programmes-after-lunar-miss` | 兩個獨立主導的任務各自回傳行星科學資料 | 65% | 16.25% | `low` | `pending` | `active` |
-| `fewer-programmes-after-lunar-miss` | 符合條件的行星任務少於兩項 | 35% | 8.75% | `low` | `pending` | `active` |
+| `two-programmes-after-lunar-miss` | 兩個獨立主導的任務各自回傳行星科學資料 | 75% | 18.75% | `low` | `pending` | `active` |
+| `fewer-programmes-after-lunar-miss` | 符合條件的行星任務少於兩項 | 25% | 6.25% | `low` | `pending` | `active` |
 
 - **`two-programmes-after-lunar-miss`**: 月面任務失敗可能僅出在登陸器。其他計畫仍可能持續前往小行星、行星及其衛星。
 - **`fewer-programmes-after-lunar-miss`**: 長期停撥經費或發射中斷可能同時影響探月與行星任務。即使有一項成功，也可能是五年內唯一達標者。
@@ -126,9 +130,9 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `continuous-mars-two-lunar-data` | 2147–2151 年火星地表持續有人 | 30% | 19.125% | `very-low` | `pending` | `active` |
-| `episodic-mars-two-lunar-data` | 曾有人登陸火星，期末未連續駐留五年 | 45% | 28.6875% | `very-low` | `pending` | `active` |
-| `no-mars-landing-two-lunar-data` | 尚無人登陸火星 | 25% | 15.9375% | `very-low` | `pending` | `active` |
+| `continuous-mars-two-lunar-data` | 2147–2151 年火星地表持續有人 | 30% | 18% | `very-low` | `pending` | `active` |
+| `episodic-mars-two-lunar-data` | 曾有人登陸火星，期末未連續駐留五年 | 45% | 27% | `very-low` | `pending` | `active` |
+| `no-mars-landing-two-lunar-data` | 尚無人登陸火星 | 25% | 15% | `very-low` | `pending` | `active` |
 
 - **`continuous-mars-two-lunar-data`**: 若有多個出資方與火箭家族，輪班和貨運較可能有替代方案。仍須同時維持經費、維修與人員健康。
 - **`episodic-mars-two-lunar-data`**: 出資方可能資助遠征後調整支出，或在乘組離開後讓無人站繼續運作。
@@ -143,9 +147,9 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `continuous-mars-fewer-lunar-data` | 2147–2151 年火星地表持續有人 | 15% | 1.6875% | `very-low` | `pending` | `active` |
-| `episodic-mars-fewer-lunar-data` | 曾有人登陸火星，期末未連續駐留五年 | 40% | 4.5% | `very-low` | `pending` | `active` |
-| `no-mars-landing-fewer-lunar-data` | 尚無人登陸火星 | 45% | 5.0625% | `very-low` | `pending` | `active` |
+| `continuous-mars-fewer-lunar-data` | 2147–2151 年火星地表持續有人 | 15% | 2.25% | `very-low` | `pending` | `active` |
+| `episodic-mars-fewer-lunar-data` | 曾有人登陸火星，期末未連續駐留五年 | 40% | 6% | `very-low` | `pending` | `active` |
+| `no-mars-landing-fewer-lunar-data` | 尚無人登陸火星 | 45% | 6.75% | `very-low` | `pending` | `active` |
 
 - **`continuous-mars-fewer-lunar-data`**: 即使先前行星任務稀少，後來的出資方若能在火星維持備用物資，也可能建立長期輪班。
 - **`episodic-mars-fewer-lunar-data`**: 單一聯盟可以集中資源完成一趟遠征。後續乘組及其物資仍可能缺少取得經費的航班。
@@ -160,9 +164,9 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `continuous-mars-two-lunar-miss` | 2147–2151 年火星地表持續有人 | 30% | 4.875% | `very-low` | `pending` | `active` |
-| `episodic-mars-two-lunar-miss` | 曾有人登陸火星，期末未連續駐留五年 | 45% | 7.3125% | `very-low` | `pending` | `active` |
-| `no-mars-landing-two-lunar-miss` | 尚無人登陸火星 | 25% | 4.0625% | `very-low` | `pending` | `active` |
+| `continuous-mars-two-lunar-miss` | 2147–2151 年火星地表持續有人 | 30% | 5.625% | `very-low` | `pending` | `active` |
+| `episodic-mars-two-lunar-miss` | 曾有人登陸火星，期末未連續駐留五年 | 45% | 8.4375% | `very-low` | `pending` | `active` |
+| `no-mars-landing-two-lunar-miss` | 尚無人登陸火星 | 25% | 4.6875% | `very-low` | `pending` | `active` |
 
 - **`continuous-mars-two-lunar-miss`**: 若有多個出資方與火箭家族，輪班和貨運較可能有替代方案。仍須同時維持經費、維修與人員健康。
 - **`episodic-mars-two-lunar-miss`**: 出資方可能資助遠征後調整支出，或在乘組離開後讓無人站繼續運作。
@@ -177,9 +181,9 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `continuous-mars-fewer-lunar-miss` | 2147–2151 年火星地表持續有人 | 15% | 1.3125% | `very-low` | `pending` | `active` |
-| `episodic-mars-fewer-lunar-miss` | 曾有人登陸火星，期末未連續駐留五年 | 40% | 3.5% | `very-low` | `pending` | `active` |
-| `no-mars-landing-fewer-lunar-miss` | 尚無人登陸火星 | 45% | 3.9375% | `very-low` | `pending` | `active` |
+| `continuous-mars-fewer-lunar-miss` | 2147–2151 年火星地表持續有人 | 15% | 0.9375% | `very-low` | `pending` | `active` |
+| `episodic-mars-fewer-lunar-miss` | 曾有人登陸火星，期末未連續駐留五年 | 40% | 2.5% | `very-low` | `pending` | `active` |
+| `no-mars-landing-fewer-lunar-miss` | 尚無人登陸火星 | 45% | 2.8125% | `very-low` | `pending` | `active` |
 
 - **`continuous-mars-fewer-lunar-miss`**: 即使先前行星任務稀少，後來的出資方若能在火星維持備用物資，也可能建立長期輪班。
 - **`episodic-mars-fewer-lunar-miss`**: 單一聯盟可以集中資源完成一趟遠征。後續乘組及其物資仍可能缺少取得經費的航班。
@@ -188,8 +192,9 @@ lifecycle: "active"
 
 ## 依賴條件與待解問題
 
-2031 年與 2051 年結果有正相關，是我們對技術累積、經費延續與發射管道的判斷。月面任務成功與否只能部分反映這些條件。兩個歷史窗口讓我們給 2051 年較高的起始估計，至於不同條件下相差二十個百分點，則是主觀選擇。一種登陸器失利時，其他行星任務仍可能蓬勃發展。推到世紀尺度，既未假定今日的聯盟延續，也無須假定月球推進劑出口有利可圖。[月球工業預測](./lunar-industrial-mid-term.md)另行衡量多個客戶採購共用服務的進展。後續可查第二趟任務是否獲資助、延期後夥伴有無改用其他發射服務、誰實際分得地面追蹤時段，以及補給中斷時能否就地修復設備。[待解問題](../open-questions-tw.md) · [物理限制](../canon/laws-tw.md)
+2031 年與 2051 年結果有正相關，是我們對技術累積、經費延續與發射管道的判斷。月面任務成功與否只能部分反映這些條件。前述兩段歷史支持相對較高的 2051 年估計，但無法校準兩條路徑的差距。我們因共用經費與地面支援可能同受衝擊，主觀保留五個百分點的差距。一種登陸器失利時，其他行星任務仍可能蓬勃發展。推到世紀尺度，既未假定今日的聯盟延續，也無須假定月球推進劑出口有利可圖。[月球工業預測](./lunar-industrial-mid-term.md)另行衡量多個客戶採購共用服務的進展。後續可查第二趟任務是否獲資助、延期後夥伴有無改用其他發射服務、誰實際分得地面追蹤時段，以及補給中斷時能否就地修復設備。[待解問題](../open-questions-tw.md) · [物理限制](../canon/laws-tw.md)
 
 ## 修訂紀錄
 
 - **2026-11-28** 首次涵蓋三個時間跨度。選定明確日期與結果定義，供日後核對。[討論紀錄](../sessions/2026-11-28-international-space-exploration.md)
+- **2026-11-28** 原估月面量測如期與延遲後，行星任務的條件機率分別為 85% 與 65%。平行任務、地面支援共用及備援紀錄顯示，單次登月的診斷力有限，現改為 80% 與 75%。重算後續路徑，原里程碑沿用。 [複核紀錄](../sessions/2026-11-28-space-exploration-reassessment.md)

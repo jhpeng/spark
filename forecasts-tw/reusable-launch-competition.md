@@ -21,6 +21,8 @@ lifecycle: "active"
 
 2026 年 11 月 14 日，SpaceX 也成功以發射塔接回星艦上面級。同次飛行的第一節改在海上濺落。這次回收證實的是另一個節體的進展，營運者與獵鷹火箭相同。[SpaceX 第十五次飛行實況](https://www.spacex.com/launches/starship-flight-15) · [上面級回收](https://x.com/SpaceX/status/2121715216597827756) · [第一節改降海面](https://x.com/SpaceX/status/2121376372576915909)
 
+2026 年 5 月 28 日 New Glenn 地面點火測試出事，Blue Origin 公布發射台重建計畫。11 月 10 日公司回報改良的閥門通過驗證。修復進度支持恢復飛行的可能性，但同一座發射台的停用會一起延後多班酬載交付。中國兩家計畫已回收第一節，仍須跨過用舊節級成功入軌並在同一曆年重複六次的門檻。這些共同瓶頸使我們把 2031 年有兩家達標的機率下調十個百分點。[Blue Origin 發射台重建](https://www.blueorigin.com/news/new-glenn-return-to-flight) · [11 月測試紀錄](https://www.blueorigin.com/news/gs1-3-hotfire-updates)
+
 ## 可觀察的里程碑
 
 一次發射須將酬載送入預定軌道或約定的轉移軌跡，且火箭使用曾參加入軌發射任務並回收的主體第一節。更換引擎後仍可算作同一節體。僅重用單具引擎、側掛助推器、整流罩或太空艙，以及地面試車與次軌道跳躍，皆不足以證明主體第一節複飛。每次發射計一趟，無論搭載多少酬載。全球有公開紀錄的公部門、商業客戶及業者自有酬載皆可計入。
@@ -31,24 +33,26 @@ lifecycle: "active"
 
 ## 樹狀總覽
 
-2031 年至少兩家達標估計為 **80%**。對早期達標及延遲的兩條路徑加權，2036 年至少三家達標為 80% × 70% ＋ 20% × 30% ＝ **62%**。對 2036 年結果相同的路徑，我們給予相同的 2051 年條件機率。較嚴格的兩年門檻合計為 62% × 80% ＋ 38% × 55% ＝ **70.5%**，約七成。
+2031 年至少兩家達標的主觀估計為 **70%**。對早期達標與延遲加權，2036 年至少三家達標為 70% × 70% ＋ 30% × 30% ＝ **58%**。若 2036 年結果相同，2051 年採用相同條件機率。兩年連續達標的機率為 58% × 80% ＋ 42% × 55% ＝ **69.5%**。
+
+若其他條件機率固定，將 2031 年的估計放寬至 50–90%，則 2036 年為 50–66%，2051 年為 67.5–71.5%。遠期估計尤其取決於 2036 年未達標之後，仍有十五年追趕期間的 55% 判斷。
 
 ```text
 2026 年基準（index）
-├── 2031 · 至少兩家業者各完成六趟複飛交付: two-operators (80% | 路徑 80%) [pending]
-│   ├── 2036 · 至少三家業者各完成六趟複飛交付: three-early (70% | 路徑 56%) [pending]
-│   │   ├── 2051 · 至少三家業者連續兩年每年各完成十二趟複飛交付: sustained-three-early (80% | 路徑 44.8%) [pending] *
-│   │   └── 2051 · 達到兩年班次門檻者少於三家: below-cadence-three-early (20% | 路徑 11.2%) [pending] *
-│   └── 2036 · 各完成六趟者少於三家: fewer-early (30% | 路徑 24%) [pending]
-│       ├── 2051 · 至少三家業者連續兩年每年各完成十二趟複飛交付: sustained-fewer-early (55% | 路徑 13.2%) [pending] *
-│       └── 2051 · 達到兩年班次門檻者少於三家: below-cadence-fewer-early (45% | 路徑 10.8%) [pending] *
-└── 2031 · 各完成六趟者少於兩家: fewer-than-two (20% | 路徑 20%) [pending]
-    ├── 2036 · 至少三家業者各完成六趟複飛交付: three-late (30% | 路徑 6%) [pending]
-    │   ├── 2051 · 至少三家業者連續兩年每年各完成十二趟複飛交付: sustained-three-late (80% | 路徑 4.8%) [pending] *
-    │   └── 2051 · 達到兩年班次門檻者少於三家: below-cadence-three-late (20% | 路徑 1.2%) [pending] *
-    └── 2036 · 各完成六趟者少於三家: fewer-late (70% | 路徑 14%) [pending]
-        ├── 2051 · 至少三家業者連續兩年每年各完成十二趟複飛交付: sustained-fewer-late (55% | 路徑 7.7%) [pending] *
-        └── 2051 · 達到兩年班次門檻者少於三家: below-cadence-fewer-late (45% | 路徑 6.3%) [pending] *
+├── 2031 · 至少兩家業者各完成六趟複飛交付: two-operators (70% | 路徑 70%) [pending]
+│   ├── 2036 · 至少三家業者各完成六趟複飛交付: three-early (70% | 路徑 49%) [pending]
+│   │   ├── 2051 · 至少三家業者連續兩年每年各完成十二趟複飛交付: sustained-three-early (80% | 路徑 39.2%) [pending] *
+│   │   └── 2051 · 達到兩年班次門檻者少於三家: below-cadence-three-early (20% | 路徑 9.8%) [pending] *
+│   └── 2036 · 各完成六趟者少於三家: fewer-early (30% | 路徑 21%) [pending]
+│       ├── 2051 · 至少三家業者連續兩年每年各完成十二趟複飛交付: sustained-fewer-early (55% | 路徑 11.55%) [pending] *
+│       └── 2051 · 達到兩年班次門檻者少於三家: below-cadence-fewer-early (45% | 路徑 9.45%) [pending] *
+└── 2031 · 各完成六趟者少於兩家: fewer-than-two (30% | 路徑 30%) [pending]
+    ├── 2036 · 至少三家業者各完成六趟複飛交付: three-late (30% | 路徑 9%) [pending]
+    │   ├── 2051 · 至少三家業者連續兩年每年各完成十二趟複飛交付: sustained-three-late (80% | 路徑 7.2%) [pending] *
+    │   └── 2051 · 達到兩年班次門檻者少於三家: below-cadence-three-late (20% | 路徑 1.8%) [pending] *
+    └── 2036 · 各完成六趟者少於三家: fewer-late (70% | 路徑 21%) [pending]
+        ├── 2051 · 至少三家業者連續兩年每年各完成十二趟複飛交付: sustained-fewer-late (55% | 路徑 11.55%) [pending] *
+        └── 2051 · 達到兩年班次門檻者少於三家: below-cadence-fewer-late (45% | 路徑 9.45%) [pending] *
 ```
 
 ## 分岔
@@ -61,8 +65,8 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `two-operators` | 至少兩家業者各完成六趟複飛交付 | 80% | 80% | `low` | `pending` | `active` |
-| `fewer-than-two` | 各完成六趟者少於兩家 | 20% | 20% | `low` | `pending` | `active` |
+| `two-operators` | 至少兩家業者各完成六趟複飛交付 | 70% | 70% | `low` | `pending` | `active` |
+| `fewer-than-two` | 各完成六趟者少於兩家 | 30% | 30% | `low` | `pending` | `active` |
 
 - **`two-operators`**: 獵鷹火箭已證明有能力達到該頻率，新格倫已有節體複飛，中國有兩個計畫回收過第一節。國家星座有可能支撐第二支機隊。
 - **`fewer-than-two`**: 發射設施維修、檢修成本或缺少酬載，都可能讓第二支機隊當年無法成功交付六趟。
@@ -76,8 +80,8 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `three-early` | 至少三家業者各完成六趟複飛交付 | 70% | 56% | `low` | `pending` | `active` |
-| `fewer-early` | 各完成六趟者少於三家 | 30% | 24% | `low` | `pending` | `active` |
+| `three-early` | 至少三家業者各完成六趟複飛交付 | 70% | 49% | `low` | `pending` | `active` |
+| `fewer-early` | 各完成六趟者少於三家 | 30% | 21% | `low` | `pending` | `active` |
 
 - **`three-early`**: 多個星座買家及國家採購可支持數條生產線並行。
 - **`fewer-early`**: 原有兩家可能吸收大部分酬載，第三家或仍以全新火箭節體少量發射。
@@ -91,8 +95,8 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `three-late` | 至少三家業者各完成六趟複飛交付 | 30% | 6% | `low` | `pending` | `active` |
-| `fewer-late` | 各完成六趟者少於三家 | 70% | 14% | `low` | `pending` | `active` |
+| `three-late` | 至少三家業者各完成六趟複飛交付 | 30% | 9% | `low` | `pending` | `active` |
+| `fewer-late` | 各完成六趟者少於三家 | 70% | 21% | `low` | `pending` | `active` |
 
 - **`three-late`**: 若各國買家開始接貨，數個延遲的計畫也可能同期成熟。
 - **`fewer-late`**: 早期連兩家都未達標，其後五年內同時有三家提供足量服務的難度較高。
@@ -106,8 +110,8 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `sustained-three-early` | 至少三家業者連續兩年每年各完成十二趟複飛交付 | 80% | 44.8% | `very-low` | `pending` | `active` |
-| `below-cadence-three-early` | 達到兩年班次門檻者少於三家 | 20% | 11.2% | `very-low` | `pending` | `active` |
+| `sustained-three-early` | 至少三家業者連續兩年每年各完成十二趟複飛交付 | 80% | 39.2% | `very-low` | `pending` | `active` |
+| `below-cadence-three-early` | 達到兩年班次門檻者少於三家 | 20% | 9.8% | `very-low` | `pending` | `active` |
 
 - **`sustained-three-early`**: 既有產能及合約中的汰換發射，可支持更密集的長期班次。
 - **`below-cadence-three-early`**: 企業整併、大客戶退出或長時間停飛仍會減少達標家數。
@@ -121,8 +125,8 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `sustained-fewer-early` | 至少三家業者連續兩年每年各完成十二趟複飛交付 | 55% | 13.2% | `very-low` | `pending` | `active` |
-| `below-cadence-fewer-early` | 達到兩年班次門檻者少於三家 | 45% | 10.8% | `very-low` | `pending` | `active` |
+| `sustained-fewer-early` | 至少三家業者連續兩年每年各完成十二趟複飛交付 | 55% | 11.55% | `very-low` | `pending` | `active` |
+| `below-cadence-fewer-early` | 達到兩年班次門檻者少於三家 | 45% | 9.45% | `very-low` | `pending` | `active` |
 
 - **`sustained-fewer-early`**: 距兩年檢驗期間開始仍有十多年，可容納後進業者及新的國內需求。
 - **`below-cadence-fewer-early`**: 少數機隊可能做大，競爭者則缺少整修資金和回頭客。
@@ -136,8 +140,8 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `sustained-three-late` | 至少三家業者連續兩年每年各完成十二趟複飛交付 | 80% | 4.8% | `very-low` | `pending` | `active` |
-| `below-cadence-three-late` | 達到兩年班次門檻者少於三家 | 20% | 1.2% | `very-low` | `pending` | `active` |
+| `sustained-three-late` | 至少三家業者連續兩年每年各完成十二趟複飛交付 | 80% | 7.2% | `very-low` | `pending` | `active` |
+| `below-cadence-three-late` | 達到兩年班次門檻者少於三家 | 20% | 1.8% | `very-low` | `pending` | `active` |
 
 - **`sustained-three-late`**: 既有產能及合約中的汰換發射，可支持更密集的長期班次。
 - **`below-cadence-three-late`**: 企業整併、大客戶退出或長時間停飛仍會減少達標家數。
@@ -151,8 +155,8 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `sustained-fewer-late` | 至少三家業者連續兩年每年各完成十二趟複飛交付 | 55% | 7.7% | `very-low` | `pending` | `active` |
-| `below-cadence-fewer-late` | 達到兩年班次門檻者少於三家 | 45% | 6.3% | `very-low` | `pending` | `active` |
+| `sustained-fewer-late` | 至少三家業者連續兩年每年各完成十二趟複飛交付 | 55% | 11.55% | `very-low` | `pending` | `active` |
+| `below-cadence-fewer-late` | 達到兩年班次門檻者少於三家 | 45% | 9.45% | `very-low` | `pending` | `active` |
 
 - **`sustained-fewer-late`**: 距兩年檢驗期間開始仍有十多年，可容納後進業者及新的國內需求。
 - **`below-cadence-fewer-late`**: 少數機隊可能做大，競爭者則缺少整修資金和回頭客。
@@ -164,6 +168,9 @@ lifecycle: "active"
 
 以年度固定成本 100 個假設單位為例，一年六趟，每趟分攤 16.7 個單位，十二趟則是 8.3 個。再加上上面級製造或整修、回收、檢驗、整合及保險，總成本要除以**真正交付到指定軌道的質量**。以火箭滿載時的標稱運力估算，容易高估客戶可節省的金額。NASA 在 2018 年的貨運查核中記載，一次使用複飛助推器的任務透過額外服務回饋 NASA，後來的合約也容許小幅折扣。實際價格取決於客戶談到的條件。2041、2046 年應比對條件相近的訂單、實際交付質量與替代班次。[NASA 監察長報告，第 29–30 頁](https://oig.nasa.gov/wp-content/uploads/2024/02/ig-18-016.pdf?emrc=67c3d2b2710c5) · [成本與買家的待解問題](../open-questions-tw.md)
 
+美國太空系統司令部在 2025 年 4 月說明採購分配，預估分別交給 SpaceX、ULA 與 Blue Origin 28、19、7 項任務。總數 54 涵蓋整個採購期，包含使用新硬體的可能，也沒有要求三家每年各飛六趟。在國家重視供應備援的路徑，政府可用少量訂單保留第二、第三家供應商，而民用科學團隊仍買不到合適班次。2041 年查一家無關聯的民用客戶能否就同一酬載獲得兩家合格報價；2046 年查兩家是否都曾如約交付。若只觀察到國安任務或自家星系，需另行驗證民用班次與價格。[美國太空系統司令部 2025 年採購](https://www.ssc.spaceforce.mil/DesktopModules/ArticleCS/Print.aspx?Article=4146459&ModuleId=705&PortalId=3)
+
 ## 修訂紀錄
 
 - **2026-11-28** 初次推估不同控制權業者以第一節火箭持續複飛的情形。 [工作階段紀錄](../sessions/2026-11-28-space-events-to-2051.md)
+- **2026-11-28** 因發射台重建與單次回收到多趟成功交付的落差，2031 年估計從 80% 改為 70%。2036、2051 年的條件權重沿用，合計機率分別從 62% 與 70.5% 改為 58% 與 69.5%。 [複核紀錄](../sessions/2026-11-28-space-exploration-reassessment.md)
