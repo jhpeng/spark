@@ -59,11 +59,23 @@ depends_on:
 
 Google 的 2025 年研究以一款壽命五年的太空器試算，發射價每公斤 200 或 3,600 美元，每 kW 裝設容量分攤的年發射費分別約為 810 或 14,700 美元。研究亦列出地面每 kW 每年 570–3,000 美元的電費範圍。折算成服務付費工作的成本，還須除以裝設容量實際供應付費工作的比例。若假設付費使用率為 50%，平均 1 MW 的付費負載就要裝設 2 MW，每年每 kW 平均付費負載分攤的發射費便為 1,620 或 29,400 美元。每份驗收成果的成本還須計入硬體、地面鏈路、營運、融資、失敗工作與汰換。[Google 系統研究第 4.4 節與表 1](https://services.google.com/fh/files/misc/suncatcher_paper.pdf)
 
+### 各星獨立運算與跨星共同訓練
+
+**飛行實績。** 國星宇航於 2026 年 11 月 25 日公布由中國信息通信研究院進行的第三方測試。星算計畫 02 組的一顆衛星完成通義千問 Qwen3-32B 的訓練與推論驗證。公告另記載在一圈軌道內連續進行 45 分 33 秒的全參數訓練，以及可支援 10 kW 級酬載的液冷迴路與展開式散熱翼。要評估訓練能力，還須查驗實際工作、參與的處理器、訓練結果的品質與跨多圈的可用率。[國星宇航港交所公告，第 1、2 頁](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112501472_c.pdf)
+
+**星系規模試算。** 假設每顆衛星裝設 10 kW 資訊設備容量，平均 50% 用於付費工作，達到平均 1 MW 的付費負載須有 1,000 kW ÷（10 kW × 0.5）＝ **200 顆衛星**。如果每件工作能在一顆衛星上完成，買方也能等候資料上傳及結果下傳，便可以逐顆增加批次運算容量。一顆衛星故障會影響分配到該星的工作，有備用算力時可重新排程。共用地面閘道或星系的軟體故障仍可能同時影響多件工作。
+
+**共同運算的鏈路預算。** Amazon 於 2023 年 12 月公布，兩顆 Kuiper 原型衛星在相距近 1,000 公里時，於一小時以上的測試時段維持 100 Gbit/s 光鏈路。Google 的 2025 年 Suncatcher 研究在實驗室的短距離自由空間路徑上，達到每個方向 800 Gbit/s。假設一項工作每個步驟運算 10 秒，且須單向傳完 100 GB 才能繼續。800 Gbit 的資料以 100 Gbit/s 傳輸至少需 **8 秒**，以 800 Gbit/s 傳輸至少需 **1 秒**，處理器用於實際運算的時間最多分別約 **56%** 和 **91%**。試算假設鏈路全速都為這項工作所用，未計入光傳播時間、協定開銷與中斷。實際測試可量測每步驟須等候完成的傳輸量、持續有效傳輸率，以及故障復原所失去的時間。[Kuiper 飛行測試](https://www.aboutamazon.com/news/innovation-at-amazon/amazon-project-kuiper-oisl-space-laser-december-2023-update) · [Google 系統研究第 2.1 節](https://services.google.com/fh/files/misc/suncatcher_paper.pdf)
+
+**故障復原。** Meta 的 Llama 3 405B 在地面預訓練的 54 天內，記錄到 419 次非預期中斷。團隊報告有效訓練時間仍超過 90%，並列出縮短檢查點儲存時間、自動復原等做法。對使用多顆衛星的工作，可以測試一顆衛星失去連線後，損失了多少進度，以及需要多久才能恢復。[Meta 訓練紀錄第 3.3.4 節](https://arxiv.org/html/2407.21783v3#S3.SS3.SSS4)
+
 ### 工程先例與限制
 
 Google 的 Project Suncatcher 研究在太陽能衛星上搭載張量處理器（TPU），並以光通訊連接各衛星。Google 公布，首顆原型衛星已於 2026 年 10 月 1 日發射，當月底也收到星上 TPU 產生的模型回覆。後續將測試熱應力與輻射影響，目標為 2027 年進行雙星互連試驗。Starcloud 也報告曾於 2025 年使用在軌的 NVIDIA H100 示範 AI 運算。要擴大規模，還得量測晶片故障前能完成多少有效工作、晶片互連的耗電量，以及替換設備何時有航班可搭。[Google 系統設計](https://research.google/blog/exploring-a-space-based-scalable-ai-infrastructure-system-design/) · [Google 在軌測試紀錄](https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response/) · [Starcloud-1](https://www.starcloud.com/starcloud-1)
 
 Google 與 Planet 合作製造首顆原型衛星，搭乘 SpaceX 火箭發射。Google 於 2026 年 11 月 19 日宣布，已向 Blue Origin 預訂航班，預計 2029 年初發射更多衛星，每顆算力約相當於一座機櫃。另一份 2025 年 10 月的協議中，Crusoe 與 Starcloud 規劃向雲端客戶供應 GPU 時數。發射訂位與雲端服務合作各自列出供應商，兩者都未揭露由獨立客戶付費且已交付的運算工作。[Google 與 Planet 飛行紀錄](https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-prototype/) · [Google 與 Blue Origin 發射公告](https://blog.google/innovation-and-ai/models-and-research/google-research/blue-origin-project-suncatcher-partnership/) · [Crusoe 合作協議](https://www.crusoe.ai/resources/newsroom/crusoe-to-become-first-cloud-operator-in-space-through-partnership-with-starcloud)
+
+國星宇航 2026 年 11 月的招股章程列出商湯科技下單委託研製兩顆運算衛星。這筆採購的標的是設備研製。要評估處理需求，還須追蹤設備投入服務後，完成哪些工作、款項是否來自終端買方。[國星宇航招股章程摘要](https://www.hkexnews.hk/listedco/listconews/sehk/2026/1105/2026110500056_c.pdf)
 
 無人通訊衛星也能搭載運算設備。Axiom Space 於 2026 年 10 月公布，由德州太空委員會補助、搭載於 Kepler 衛星上的兩個運算節點已完成相互通訊及對地通訊。能否獲利，取決於補助結束後誰願意支付資料處理、設備更換與通訊時段的費用。[Axiom 與 Kepler 飛行紀錄](https://www.axiomspace.com/release/axiom-space-kepler-ready-orbital-computing-for-quantum-era)
 
@@ -83,6 +95,7 @@ Google 與 Planet 合作製造首顆原型衛星，搭乘 SpaceX 火箭發射。
 
 ## 影響
 
+- 若客戶續購可獨立執行的批次工作，供應商可用續單籌資增購能獨立運算的衛星，並把替換設備標準化。共同使用同一叢集的客戶，則須支付足以支應高速互連、編隊控制及工作復原的價格。
 - 如果完整成本有競爭力，持續需求可能支持運輸、組裝、維修與部分材料生產。
 - 如果公共服務同時仰賴一家業者的算力與對地通訊，這家業者就可能取得議價權。無人衛星網就能從軌道服務這些客戶。要治理居民，還須有長期定居的動機、維持聚落的物資，以及決定當地公共事務的權力。[企業治理聚落](../society/company-government.md)
 - 早期業者可能累積客戶關係與操作經驗；競爭者、標準化或投資閒置也都可能發生。政策推動的競爭詳見[地球開發上限](../concepts/earth-development-limits.md)。
