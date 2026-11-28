@@ -192,9 +192,11 @@
 
 - 影響條目：[wiki-tw/tech/lunar-south-pole-industrial-power](./wiki-tw/tech/lunar-south-pole-industrial-power.md)、[wiki-tw/concepts/lunar-base-development](./wiki-tw/concepts/lunar-base-development.md)、[wiki-tw/tech/lunar-resource-utilization](./wiki-tw/tech/lunar-resource-utilization.md)、[wiki-tw/concepts/geopolitical-drivers-of-space-expansion](./wiki-tw/concepts/geopolitical-drivers-of-space-expansion.md)
 - 範圍：`lunar-local-supply`、`state-funded-expansion` 與商業分支的南極前進基地工業延伸，並與遠期高鈦月海重工業園區比較。
-- 已有證據支持的部分 — NASA 核能飛航安全審查程序已生效。2026-11-23 的 LR-1 徵案規格為 20 kWe，目標在 2030 年達可發射狀態。一兆瓦相當於其額定輸出的 50 倍。在 NASA 的極區場址案例中，若連續 150 小時無日照期間要維持 10 kW，就需要 1.5 MWh 可用電能。[南極工業供電](./wiki-tw/tech/lunar-south-pole-industrial-power.md)
-- 待查 — 查核得標、個別任務核准、無日照時的實際供電、維護及退役保管責任，以及足以支持擴建的已出資用電需求。對同一條陰影區輸電路線，比較電纜與遠距供電的備援、部署、散熱和營運成本。月海增設據點則須比較新增年固定成本與扣除跨站貨運後的每噸製程節省額。
+- 已有證據支持的部分 — NASA 核能飛航安全審查程序已生效。2026-11-23 的 LR-1 徵案規格為 20 kWe，目標在 2030 年達可發射狀態。一兆瓦相當於其額定輸出的 50 倍。以 NASA 移動設備規劃案例採用的 150 小時做壓力測試，維持 500 kW 負載須送達 75 MWh，假設待機負載為 50 kW 則須 7.5 MWh。[南極供電採購與冬季用電試算](./wiki-tw/tech/lunar-south-pole-industrial-power.md)
+- 待查 — 查核整合供電系統授標及適用的個別任務核准。在相同冬季時段內，比對客戶端供電、儲能回充與產線重啟。確認機組或共用饋線故障時仍可供應哪些用戶、誰付費保留備援，以及誰負責維修與退役保管。找出取得資金且規模足以支持擴建的用電需求。[試驗工廠與工業園查核](./forecasts-tw/lunar-expansion.md#月球工業的里程碑)
+- 在相同服務水準下比較方案。對同一條陰影區輸電路線，比較電纜與遠距供電的備援、部署、散熱和營運成本。月海增設據點則須比較新增年固定成本與扣除跨站貨運後的每噸製程節省額。
 - 提出於：進行中的月球工廠討論（2026-11-24；見 [wiki-tw/tech/lunar-south-pole-industrial-power](./wiki-tw/tech/lunar-south-pole-industrial-power.md)）
+- 在[月面冬季供電會議](./sessions/2026-11-28-lunar-winter-power.md)縮小查核範圍。
 
 ## 有獨立預算的客戶能否支持共用月球服務持續營運？
 

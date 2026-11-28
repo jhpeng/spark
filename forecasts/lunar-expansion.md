@@ -536,7 +536,7 @@ ESA’s November 2025 Argonaut industrial agreements identify a separately spons
 - **Rationale & scenarios**:
   - **`pilot-factory-2041` (60%)**: If the industrial sponsor finances additional generation and repeated deliveries, five years could suffice to commission pilot-scale power, stabilize the landing site and verify tonne-scale production ([wiki/tech/lunar-resource-utilization](../wiki/tech/lunar-resource-utilization.md)).
   - **`pilot-delayed-2041` (40%)**: Nuclear launch-safety bottlenecks, abrasive dust jamming excavation, or high-temperature crucible/electrode failures delay pilot output past 2041.
-- **Validation & revision signals**: NASA solicited a 20 kWe LR-1 on 2026-11-23, with a goal of launch readiness in 2030. Track delivered power, uptime, supplementary generation, and whether pads and the pilot plant remain serviceable after heavy landings. [Polar power procurement](../wiki/tech/lunar-south-pole-industrial-power.md) · [NASA solicitation](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/)
+- **Validation & revision signals**: Track the integrated surface-power and LR-1 awards, followed by deployment and measurements at the pilot node. In an illustrative 150-hour shadow, a 40 kW load needs 6 MWh, or 3 MWh from storage if 20 kW reaches it continuously from another source. Check recharge between shadows, seasonal uptime and whether pads and the pilot plant remain serviceable after heavy landings. [Polar power procurement and winter load cases](../wiki/tech/lunar-south-pole-industrial-power.md)
 
 ### 2046 (Demand-pivot fork) — Late industrial investment at an outpost without a funded pilot
 
@@ -583,8 +583,8 @@ ESA’s November 2025 Argonaut industrial agreements identify a separately spons
 
 - **Rationale & scenarios**:
   - **`mw-industrial-park-2046` (35%)**: Moving from one threshold to the next means 500/40 = 12.5 times as much electrical power and moving from one tonne of verified output to ten tonnes accepted per year. The 500 kWe target corresponds to 25 times the 20 kWe in NASA’s November 2026 LR-1 solicitation. Larger designs or hybrid generation could supply the load. A second plant needs its own financing and cargo capacity. These joint requirements lead to a 35% judgment over five years. [Reactor and hybrid power sizing](../wiki/tech/lunar-south-pole-industrial-power.md) · [NASA solicitation](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/)
-  - **`sub-mw-plateau-2046` (65%)**: This includes an operating 500 kWe plant whose customers take less than ten tonnes in the year, a smaller pilot, a pause or closure. Check metered power, purchase receipts and replacement appropriations.
-- **Validation & revision signals**: Track MW-class space fission development, HALEU launch clearances, and multi-tonne annual ISRU output records.
+  - **`sub-mw-plateau-2046` (65%)**: This includes an operating 500 kWe plant whose customers take less than ten tonnes in the year, a smaller pilot, a pause or closure. A producer could also sell ten tonnes with batch operations even if power available in darkness falls below 500 kWe. Production receipts and winter power records would then support different parts of the joint milestone. [Winter load cases](../wiki/tech/lunar-south-pole-industrial-power.md)
+- **Validation & revision signals**: Track fission launch clearances, generation and distribution capacity in service, power available at the worksite during a representative shadow, and multi-tonne annual output records. A backup-power test and the contract paying for reserve capacity would strengthen the case for sustained service. [Power delivered through polar darkness](../wiki/tech/lunar-south-pole-industrial-power.md)
 
 ### 2051 — Multi-MW manufacturing, cislunar supply, or High-Ti Mare annex
 
@@ -826,6 +826,8 @@ For the 2126 and 2151 habitation paths, Chang'e-4 data yielded a dose-equivalent
 - `2026-11-24`: Created realistic 5-year annual South Pole outpost buildup tree (`2027–2031`) grounded in 2026 NASA/CNSA schedules and state-funded exploration motives, explicitly deferring industrial factories to 2036–2051+ conditional on paying demand (such as AI/orbital compute).
 
 ### Lunar industry revisions
+
+- `2026-11-28` Added winter power balances and metering evidence for the 2041 pilot and 2046 industrial park, with a scenario for accepted output from interruptible production. [Session record](../sessions/2026-11-28-lunar-winter-power.md)
 
 - `2026-11-28` Specified the previous ambiguous power ranges “≥40–100 kWe” and “≥0.5–1 MWe” as lower-end floors, and defined operating and external-delivery records. Revisiting power and product scale-up lowered the 2046 and 2051 conditional estimates from 55% each to 35% and 40%. The exact fast path fell from 1.815% to 0.84%. Added a 2051 recovery test under the former 39% leaf. [Reassessment](../sessions/2026-11-28-space-exploration-reassessment.md)
 
