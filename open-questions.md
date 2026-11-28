@@ -24,10 +24,10 @@ The lunar-led [forecast tree](./forecasts/lunar-expansion.md) (baseline: [foreca
 
 ## Who keeps a resident housed if the employer withdraws or fails?
 
-- The Maritime Labour Convention gives covered seafarers a direct claim on financial security for essentials and repatriation. NASA also arranged an alternate vehicle for two ISS astronauts in 2025. A private resident would need both an enforceable claim covering their household and a seat that arrives before independent supplies run out. [Guarantee and flight precedents](./wiki/society/migration-contracts-and-resident-rights.md)
+- The Maritime Labour Convention gives covered seafarers a direct claim on financial security for essentials and repatriation. In the Sativa water case, a funded interim administrator restored service before the final transfer of ownership. At the ISS, a replacement Soyuz docked about 73 days after a coolant leak was detected. [Guarantee, handover and flight precedents](./wiki/society/migration-contracts-and-resident-rights.md)
 - Scope — `chartered-settlement`, `resident-government` and `independent-settlement`. [Company government](./wiki/society/company-government.md) · [Settlement governance forecast](./forecasts/settlement-government.md)
-- Evidence needed — Identify a resident's enforceable right to shelter, minimum life support and a funded exit after a job ends. Check who can release funds, issue instructions and replace a failed operator. Compare a second transport provider's actual arrival time with the site's stocks of critical parts and medicines. Then look for a nonemployee's case showing who can set, reverse or enforce the governing rule.
-- Raised in the [company government session](./sessions/2026-11-28-company-government.md).
+- Evidence needed — Read the enforceable terms covering shelter, minimum life support and a funded exit for residents and dependents. Identify who can release independent funds, grant control of equipment and put a qualified team on site. Use an exercise or actual incident to time the first delivery of minimum services by the new operator or the time until the last person can board a usable exit vehicle. Compare both paths with the first safety limit in equipment and stocks under the same failure. Look for a nonemployee's case showing who can set, reverse or enforce a rule about residence.
+- Raised in the [company government session](./sessions/2026-11-28-company-government.md) and narrowed in the [resident service continuity session](./sessions/2026-11-28-resident-service-continuity.md).
 
 ## Does national-security procurement give a planetary mission a second usable launch offer?
 
