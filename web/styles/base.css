@@ -408,6 +408,10 @@ details.sp-nav-group[open] > .sp-nav-heading .sp-nav-chevron {
   color: var(--text-secondary);
 }
 
+.sp-prose .sp-last-modified {
+  font-size: var(--text-sm);
+}
+
 .sp-prose ul,
 .sp-prose ol {
   margin: 0 0 var(--space-5);
