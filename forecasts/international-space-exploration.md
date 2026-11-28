@@ -43,7 +43,7 @@ Each line gives the conditional and cumulative probability. The twelve terminal 
 
 ### Returning science through another programme’s Mars orbiter
 
-This tree starts separately at the 2026 baseline. The final histories sum to 100%. Across early relay histories, our estimate for a partner delivering new Mars surface science during a real outage in 2047–2051 is **30%** (26.25% + 3.75%). It includes the chance that an outage occurs while an eligible surface mission is operating. The 78.75% planetary arrival estimate in the other tree measures a different event.
+This tree starts separately at the 2026 baseline. The final histories sum to 100%. Across early relay histories, our estimate for a partner delivering new Mars surface science during a real outage in 2047–2051 is **30%** (26.25% + 3.75%). It includes the chance that an outage occurs while an eligible surface mission is operating. A network with fewer outages could meet this milestone less often even as its backup service improves.
 
 ```text
 2026 baseline (index)
@@ -125,7 +125,7 @@ Through 2151, replacement spacecraft and antennas purchased by successive genera
 | `mars-partner-relay` | A partner orbiter relays Mars surface science | 75% | 75% | `low` | `pending` | `active` |
 | `no-mars-partner-relay` | No qualifying partner relay in the five-year window | 25% | 25% | `low` | `pending` | `active` |
 
-Mars Express returned two Curiosity instrument images in 2012. Operating agencies can exchange relay time or buy it under contract. Earlier cooperation secures no future passes. We assign 75% given the working precedents and the five-year window, allowing 25% for an aging relay fleet, incompatible replacements or too few surface missions. In 2031, check Mars orbiter service lives, manifested replacements and signed surface-mission allocations. [Flight records and radio limitations](../wiki/concepts/independent-planetary-mission-records.md) · [NASA’s Mars relay network](https://science.nasa.gov/mars/mars-relay-network/)
+Mars Express returned two Curiosity instrument images in 2012. In February–May 2026, ESA's Trace Gas Orbiter carried roughly 70% of reported rover data. Agencies can exchange relay time or buy it under contract. We assign 75% given the operational precedents and the five-year window, allowing 25% for an aging relay fleet, incompatible replacements or too few surface missions. In 2031, check Mars orbiter service lives, manifested replacements and signed surface-mission allocations. [Flight records and radio limitations](../wiki/concepts/independent-planetary-mission-records.md)
 
 ### 2051 — Planetary missions after a lunar measurement
 
@@ -168,7 +168,9 @@ Mars Express returned two Curiosity instrument images in 2012. Operating agencie
 | `outage-science-after-partner` | A partner orbiter returns new surface science during a relay outage | 35% | 26.25% | `very-low` | `pending` | `active` |
 | `no-outage-science-after-partner` | No qualifying science return during an outage | 65% | 48.75% | `very-low` | `pending` | `active` |
 
-Established procedures can make switching quicker. A partner still needs a working transmitter on the surface and priority on its own antenna schedule. We give 35% to an actual interruption and timely substitution together. The other 65% includes uninterrupted service, missions without an eligible landing or an outage in a component shared by both paths. In 2046 look for a booked backup pass and an end-to-end science transfer test. [Flight records and radio limitations](../wiki/concepts/independent-planetary-mission-records.md)
+After MAVEN went silent, other orbiters took over its relay work. The subsequent concentration of traffic on TGO shows how recovery from one loss can increase dependence on another spacecraft. We assign 35% to an actual interruption and timely partner substitution together. The other 65% includes uninterrupted service, lack of an eligible surface mission and outages in components shared by both paths. The MAVEN reports establish recovery in aggregate. Scoring a specific substitution also takes a missed pass, a new observation and its dated Earth receipt. [Orbiter loss and delivered data volumes](../wiki/concepts/independent-planetary-mission-records.md)
+
+A programme with recurring surface missions can pay to reserve backup slots or exchange them with a partner. In 2046, check who can call on those slots, which ground route is available and whether an end-to-end test delivers science on time with the busiest relay out of service. Prioritizing one observation could meet the milestone even while routine data accumulate onboard. [Scheduling and radio constraints](../wiki/concepts/independent-planetary-mission-records.md)
 
 ### 2051 — A backup relay after earlier cross-programme service was missed
 
@@ -263,3 +265,4 @@ The positive association between the 2031 and 2051 milestones is a judgment abou
 - **2026-11-28** Revised the conditional planetary estimates from 85% and 65% to 80% and 75%. Parallel missions and recorded cross-support give a single lunar result less diagnostic weight. Recomputed descendant paths under the original milestones. [Reassessment](../sessions/2026-11-28-space-exploration-reassessment.md)
 
 - **2026-11-28** Checked the lunar and planetary milestones and the four conditional Mars-crew forks. Their estimates are retained. Added a separate Mars relay tree that scores service through another programme and a later real outage. [Session](../sessions/2026-11-28-space-exploration-stress-test.md)
+- **2026-11-28** Added measured relay traffic after MAVEN's loss to the 2036 and 2051 rationales. The data support substitution at network scale. The 30% outage result remains a judgment about a future fleet, active surface missions and timed delivery. [MAVEN relay continuity session](../sessions/2026-11-28-mars-relay-continuity.md)

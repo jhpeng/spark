@@ -29,3 +29,19 @@ depends_on:
 貝皮可倫坡號說明抵達日期亦須連同實際軌道解讀。JAXA 公布，歐洲與日本共同飛行的兩艘軌道器於日本時間 2026 年 11 月 22 日進入水星軌道。引擎提早停止點火，致使入軌高度高於預期，兩艘軌道器之後才各自展開科學任務。Europa Clipper 抵達木星與多次近飛木衛二也分屬不同階段。[JAXA 水星入軌紀錄](https://www.isas.jaxa.jp/en/topics/004702.html) · [木衛二近飛觀測](../tech/europa-flyby-and-lander-science.md)
 
 **夥伴能代傳實驗資料嗎？** 2012 年 10 月，ESA 火星快車號替 NASA 好奇號中繼 ChemCam 拍攝的兩張 Rocknest3 岩石影像，ESA 與儀器團隊隨後公布影像。這能證明該方向的資料路徑曾經暢通。2020 年 3 月起，唯一能傳送指令給航海家二號的天線停機，直到 10 月才再度測試發送指令，其間其他天線仍收到科學資料。2026 年 11 月，毅力號兩部中繼用無線電設備發生異常，雖然仍可與地球直接聯繫，科學作業一度暫停。另一艘軌道器要補上中斷的中繼時段，仍得有可用的地表發射器、相容的接收器、地面通訊路徑與天線時段。[好奇號科學影像與回傳路徑](https://blogs.esa.int/mex/2012/11/26/fostering-curiosity-mars-express-relays-first-science-data/) · [航海家二號指令傳送中斷](https://www.nasa.gov/centers-and-facilities/jpl/nasa-contacts-voyager-2-using-upgraded-deep-space-network-dish/) · [2026 年 11 月 19 日毅力號無線電設備狀態](https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/)
+
+### 軌道器故障後的火星車資料回傳
+
+NASA 於 2025 年 12 月 6 日與 MAVEN 失聯，隨後安排火星奧德賽號、火星勘測軌道器，以及 ESA 的 ExoMars 微量氣體軌道探測器（TGO）增加中繼時段。兩輛火星車的團隊也調整每日作業。NASA 後來確認其他軌道器接手 MAVEN 的中繼工作，在 2026 年 6 月 3 日宣布 MAVEN 任務結束。中繼網路公布的平均值顯示，失聯期間仍有資料持續抵達地球。[12 月作業更新](https://science.nasa.gov/blogs/maven/2025/12/15/nasa-continues-maven-spacecraft-recontact-efforts/) · [6 月任務公告](https://www.nasa.gov/news-release/nasa-says-farewell-to-maven-mars-mission-hosts-media-call-today/) · [NASA 中繼資料量](https://science.nasa.gov/mars/mars-relay-network/)
+
+| 軌道器 | 截至 2025 年的平均（Mb/day） | 2026 年 2–5 月平均（Mb/day） |
+|---|---:|---:|
+| 火星奧德賽號 | 170.4 | 107.3 |
+| 火星勘測軌道器 | 447.5 | 850.6 |
+| MAVEN | 897.5 | 0 |
+| ExoMars 微量氣體軌道探測器 | 1,562.7 | 2,228.1 |
+| 已公布平均值的合計 | 3,078.1 | 3,186.0 |
+
+兩段公布的平均值合計增加 3.5%，TGO 的占比由 51% 升至七成（2,228.1 ÷ 3,186.0 ≈ 69.9%）。NASA 把火星快車號列為備用軌道器，沒有提供其平均資料量。表中數字是不同期間的彙總，含火星車的科學與工程資料。若要查證一次代傳，須核對錯過的原定中繼時段、新觀測的取得時間、代傳軌道器，以及地面收件時間。NASA 的火星中繼作業服務協調各次通訊，並在任務團隊間交換交付紀錄。[NASA 中繼表與回傳鏈路定義](https://science.nasa.gov/mars/mars-relay-network/) · [火星中繼作業服務](https://ammos.nasa.gov/maros/)
+
+**條件推論。** 若 TGO 停止服務，其他軌道器維持 2–5 月的實際回傳量，NASA 兩條有資料的路徑仍可回傳約 958 Mb/day，約為全網實測總量的 30%。實際恢復程度取決於可用的飛越時段、無線電相容性、地面接收和改排所需時間。2005 年 4 月 2–7 日奧德賽號中斷服務時，精神號和機會號採用較慢的地球直連，因為改用火星全球探勘者號需要重排指令序列，且會發生週期性的資料遺失。事前測試完整的備援路徑並預留時段，可以縮短改排延誤。[全網平均值](https://science.nasa.gov/mars/mars-relay-network/) · [JPL 2005 年火星車通訊報告，第 7.5.1 節](https://descanso.jpl.nasa.gov/DPSummary/MER_article_cmp20051028.pdf)

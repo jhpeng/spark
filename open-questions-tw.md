@@ -55,15 +55,15 @@
 
 ## 共同支援服務中斷時，由不同團隊主導的探索計畫能否繼續運作？
 
-- 夥伴中繼已能傳回地表科學成果。2012 年 ESA 的火星快車號曾替 NASA 回傳好奇號影像。要驗證故障時的連續性，仍需原中繼的中斷起訖，以及另一個計畫在同一段中斷期間傳回新取得科學資料的紀錄。[跨計畫通訊實績](./wiki-tw/concepts/independent-planetary-mission-records.md)
+- MAVEN 於 2025 年 12 月 6 日失聯後，由其他軌道器接手中繼工作。2026 年 2–5 月已公布的回傳量中，約七成經由 ESA 的 TGO 傳回。這驗證全網持續回傳，也指出測試備援時應模擬失去哪個最繁忙的中繼器。要判定一次代傳，須取得原排定的時段、中斷原因、新觀測的取得時間、代傳的夥伴軌道器，以及地球在觀測後 30 天內收到資料的紀錄。再查誰掌握備援時段，以及所用的地面接收路徑。[中繼中斷與回傳量紀錄](./wiki-tw/concepts/independent-planetary-mission-records.md)
 - 影響條目：[國際太空探索](./forecasts-tw/international-space-exploration.md)。
-- 範圍：2047–2051 年的機器人探測任務，以及到 2151 年底的各種載人火星結果。兩者所需的支援條件各異。
+- 範圍涵蓋 2047–2051 年的機器人探測任務及火星中繼中斷里程碑，以及到 2151 年底的各種載人火星結果。各項里程碑所需的支援條件不同。
 - 已有證據支持的部分 — ESA 於 2026-11-19 公布，位在西澳的 DSA 4 天線已同時向「火星快車」與 ExoMars 微量氣體軌道探測器傳送指令。兩艘太空船位於同一天線波束範圍內時，可以共用一面天線。[ESA 在新諾西亞的實測](https://www.esa.int/articles/about-us/directorates/operations/esa-ground-stations/two-birds-with-one-antenna-esa-s-deep-space-antenna-4-uplinks-to-two-deep-space-missions) · [地面服務與任務夥伴](./wiki-tw/concepts/geopolitical-drivers-of-space-expansion.md)
 - 已知一個火星中繼服務的潛在付款者。NASA 於 2026 年 9 月 1 日選定藍色起源，合約金額上限約 7 億美元。要判斷任務獨立性，還要查中繼器是否已飛行、誰預約時數，以及中繼器失效時還有哪些鏈路。國際太空站維修紀錄也指出一年內更換了六次濃鹵水濾芯。仰賴地球製備件的乘員，仍須驗證庫存能否撐過錯失的補給窗口。[NASA 中繼器採購](https://www.nasa.gov/news-release/nasa-selects-blue-origin-as-mars-telecommunications-network-provider/) · [太空站維修紀錄](https://ntrs.nasa.gov/citations/20240005472) · [載人飛行預測](./forecasts-tw/crewed-exploration-to-mars.md) · [火星中繼服務採購](./wiki-tw/tech/mars-expedition-logistics.md) · [太空站維修紀錄](./wiki-tw/tech/spaceflight-life-support.md)
 - 若四名火星地表乘員多等一個約 26 個月的發射窗口，僅代謝消耗的氧就約 2.8 公噸（4 人 × 790 天 × 每天 0.895 公斤）。要估額外儲備，仍須量到氧再生率、漏失量、停機時間並清點備件。[NASA 假設與計算](./forecasts-tw/crewed-exploration-to-mars.md)
 - 待查 — 機器人任務應分別查明誰出資、誰主導、使用哪一種發射載具家族、預約多少追蹤時數，以及時段衝突時有何備援。載人火星任務則要查實際故障與修復頻率，以及備件與耗材庫存能否撐過錯失一次補給機會。2051 年的預測允許兩項任務共用地面站。
 - 一次實際中斷說明備援的限制。2026 年 11 月毅力號的中繼無線電無法使用時，仍可直聯地球，但科學作業暫停。2023 年的網路稽核則指出尖峰需求曾高於可用時數達 40%。未來任務仍須證明備援能在必要時段提供足夠的科學資料率。[火星作業報告](https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/) · [網路稽核](https://oig.nasa.gov/audits/ig-23-016/) · [備援鏈路的限制](./wiki-tw/concepts/geopolitical-drivers-of-space-expansion.md)
-- 提出於：[2026-11-28 國際太空探索](./sessions/2026-11-28-international-space-exploration.md)
+- 在[國際太空探索討論](./sessions/2026-11-28-international-space-exploration.md)提出，並在[MAVEN 中繼備援討論](./sessions/2026-11-28-mars-relay-continuity.md)縮小待查範圍。
 
 ## ISS 退役後，誰會支付長期研究的時段？
 
