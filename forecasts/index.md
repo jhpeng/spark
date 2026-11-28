@@ -24,6 +24,7 @@ This directory holds evidence-based prediction trees built from the repository's
 | [Competition among reusable launch operators](./reusable-launch-competition.md) | 2031, 2036, 2051 | 2026-11-28 | `active` | Count separate launch operators delivering payloads with reflown first stages at a sustained cadence. |
 | [European public satellite connectivity](./sovereign-orbital-connectivity.md) | 2031, 2041, 2051 | 2026-11-28 | `active` | Civil use of new IRIS² satellites, funded follow-on service repeated cross-border use and access to reserved capacity in an emergency. |
 | [Who buys orbital computing?](./orbital-computing-market.md) | 2031, 2041, 2051 | 2026-11-28 | `active` | Repeat purchases of processed Earth observations, private orders for ground-origin jobs and actual power serving them. |
+| [Who governs a privately operated settlement?](./settlement-government.md) | 2051, 2076 | 2026-11-28 | `active` | A year of primary residence in a private habitat and a company exercising public authority over someone outside its workforce. |
 | [Who buys orbital cleanup?](./orbital-debris-removal.md) | 2036, 2051 | 2026-11-28 | `active` | Verified reentry of a legacy object, repeat purchases, the end payer and a removal bill shared by two countries. |
 | [Crewed exploration from the Moon to Mars](./crewed-exploration-to-mars.md) | 2031, 2041, 2046, 2051 | 2026-11-28 | `active` | Actual lunar touchdown, delivery of ten tonnes of Mars cargo in one flight the date of the first human Mars landing and an Earth return on one early path. |
 | [US security launch and civil planetary exploration](./security-launch-and-planetary-science.md) | 2031, 2041, 2051 | 2026-11-28 | `active` | Count operators that deliver a US national-security launch and later fly a civil planetary spacecraft. |
@@ -106,6 +107,8 @@ The November 2026 US election changes the next Congress. The immediate funding d
 - **Scope and authority**: Forecast revisions neither promote content to canon nor alter approved claims in `canon/`.
 
 ## Revision history
+
+- `2026-11-28` Added observable tests for off-Earth residence and delegated civil authority. The orbital computing baseline already includes the Starmind order. [Session record](../sessions/2026-11-28-company-government.md)
 
 - `2026-11-28` Reassessed all eleven existing trees, added the security procurement and planetary launch tree, updated the event comparison and bounded joint outcomes across science and crewed flight. [Session and revision register](../sessions/2026-11-28-space-exploration-reassessment.md)
 

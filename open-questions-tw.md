@@ -12,6 +12,12 @@
 
 以月球為主線的[預測樹](./forecasts-tw/lunar-expansion.md)（基準：[forecasts-tw/index](./forecasts-tw/index.md)）沿用下列公共承諾、共用月球服務、在地資源生產，以及永久居住或獨立存續的檢查。給予分支機率並不代表這些問題已解決。
 
+## 如果雇主退出或倒閉，誰能保障居民繼續生活？
+
+- 範圍 — `chartered-settlement`、`resident-government`、`independent-settlement`。[公司治理](./wiki-tw/society/company-government.md) · [聚落治理預測](./forecasts-tw/settlement-government.md)
+- 待查 — 工作結束後，居民能否依法取得住處、最低維生服務與有經費保障的返程？查誰能動用資金、下達指令並替換失去履約能力的業者。比對第二家運輸業者實際抵達所需時間，與據點的關鍵備件、藥品存量可以支撐多久。再找非員工居民的個案，確認誰能制定、推翻或執行相關規則。
+- 提出於[公司治理討論](./sessions/2026-11-28-company-government.md)。
+
 ## 國安採購能否讓同一項行星任務取得第二份可用的發射報價？
 
 - 範圍 — `state-funded-expansion` 下的美國採購案例，民用買家可以來自其他國家。[國安發射與行星科學預測](./forecasts-tw/security-launch-and-planetary-science.md)衡量同時服務過兩類客戶的業者。

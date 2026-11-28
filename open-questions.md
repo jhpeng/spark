@@ -12,6 +12,12 @@ Unresolved evidence, feasibility checks, and decisions within branches. Each que
 
 The lunar-led [forecast tree](./forecasts/lunar-expansion.md) (baseline: [forecasts/index](./forecasts/index.md)) reuses the checks below for public commitments, shared lunar services, local resource production, and permanent residence or independent survival. Assigning a branch probability does not resolve those checks.
 
+## Who keeps a resident housed if the employer withdraws or fails?
+
+- Scope — `chartered-settlement`, `resident-government` and `independent-settlement`. [Company government](./wiki/society/company-government.md) · [Settlement governance forecast](./forecasts/settlement-government.md)
+- Evidence needed — Identify a resident's enforceable right to shelter, minimum life support and a funded exit after a job ends. Check who can release funds, issue instructions and replace a failed operator. Compare a second transport provider's actual arrival time with the site's stocks of critical parts and medicines. Then look for a nonemployee's case showing who can set, reverse or enforce the governing rule.
+- Raised in the [company government session](./sessions/2026-11-28-company-government.md).
+
 ## Does national-security procurement give a planetary mission a second usable launch offer?
 
 - Scope — The US procurement case within `state-funded-expansion`, including civil buyers from other countries. The [launch and science tree](./forecasts/security-launch-and-planetary-science.md) measures deliveries by operators serving both customer groups.

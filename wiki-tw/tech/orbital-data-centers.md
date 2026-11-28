@@ -59,7 +59,11 @@ Google 的 Project Suncatcher 研究在太陽能衛星上搭載張量處理器�
 
 先在衛星上處理儀器自己取得的資料，可以量出效益。ESA 於 2020 年公布，Φ-sat-1 已在軌道上辨別出受雲遮蔽與晴空的影像。至 2025 年 7 月，後繼的 Φsat-2 已完成試運轉，開始交付科學資料。任務團隊可以衡量省下的下傳容量、使用者等候有用警報的時間，以及分類錯誤而漏傳影像的代價。無人通訊衛星也能搭載運算設備。Axiom Space 於 2026 年 10 月公布，由德州太空委員會補助、搭載於 Kepler 衛星上的兩個運算節點已完成相互通訊及對地通訊。能否獲利，取決於補助結束後誰願意支付資料處理、設備更換與通訊時段的費用。[Φ-sat-1 飛行結果](https://indico.esa.int/event/338/contributions/5692/) · [ESA Φsat-2 科學運作](https://www.esa.int/articles/phsat-2-begins-science-phase-for-ai-earth-images) · [Axiom 與 Kepler 飛行紀錄](https://www.axiomspace.com/release/axiom-space-kepler-ready-orbital-computing-for-quantum-era)
 
-2026 年 11 月 25 日，美國聯邦通訊委員會（FCC）附條件核准 SpaceX 的 Starmind 部分申請，規模上限為一百萬個軌道運算模組。要判斷商業服務能否成立，可查獨立客戶的續約、實際交付的可用運算時數，以及每份有效結果的完整成本。若要進一步把這套系統算作月球工業的客戶，還須看到業者採購具體的月產貨物、指定交付軌道，並證明到貨成本可與地球發射競爭。[FCC 命令 DA 26-1273](https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltf4cdf2af47159e12/6b071c5f5506bb38bca5b0ec/FCC_report_and_order_on_SpaceX_Starmind_AI_constellation_11-25-2026.pdf)
+2026 年 11 月 25 日，美國聯邦通訊委員會（FCC）附條件核准 SpaceX 的部分申請。Starmind 計畫的規模上限為一百萬顆軌道資料中心衛星，許可涵蓋遙測、追蹤與指令所需的備援及緊急無線電鏈路。SpaceX 計畫以光鏈路傳輸日常資料，也會與 Starlink 衛星互連。部署任何預定在高度超過 600 公里處運作的衛星之前，SpaceX 必須申請變更許可，並提交最終軌道碎片減緩計畫。[FCC 命令 DA 26-1273，授權條件與第 11 段](https://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf)
+
+許可要求衛星在各里程碑年份的 11 月 25 日前進入指定軌道並投入運作。2033 年須有 1 顆、2035 年 10 萬顆、2038 年 50 萬顆，2040 年須達全部 100 萬顆。若從核准當天的零顆起算，光是達到最終門檻，14 年間就得平均每天淨增約 196 顆運作中的衛星。實際進度可由業者每半年提交的部署報告追蹤。[FCC 命令第 6、10 項條件](https://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf)
+
+要判斷商業服務能否成立，可查獨立客戶的續約、實際交付的可用運算時數，以及每份有效結果的完整成本。若要進一步把這套系統算作月球工業的客戶，還須看到業者採購具體的月產貨物、指定交付軌道，並證明到貨成本可與地球發射競爭。
 
 日本 2023 會計年度的評估記載了一項具體產品的工程實績。兩顆 QPS-SAR 衛星在軌將雷達資料製成影像並壓縮，回傳資料量降至原來的約千分之一。需要原始觀測資料的買家無法獲得同樣的效益。[軌道運算市場預測](../../forecasts-tw/orbital-computing-market.md)先看處理後的觀測產品有無續購，再追蹤源自地面的付費工作及其實際用電量。[JAXA 績效評估，第 105 頁](https://www.jaxa.jp/about/finance/pdf/2023dokuhouhyoukakekka.pdf#page=106)
 
@@ -72,7 +76,7 @@ Google 的 Project Suncatcher 研究在太陽能衛星上搭載張量處理器�
 ## 影響
 
 - 如果完整成本有競爭力，持續需求可能支持運輸、組裝、維修與部分材料生產。
-- 大型無人設施可以與極少量人類人口並存。永久定居需要另外的動機與支持系統。
+- 如果公共服務同時仰賴一家業者的算力與對地通訊，這家業者就可能取得議價權。無人衛星網就能從軌道服務這些客戶。要治理居民，還須有長期定居的動機、維持聚落的物資，以及決定當地公共事務的權力。[企業治理聚落](../society/company-government.md)
 - 早期業者可能累積客戶關係與操作經驗；競爭者、標準化或投資閒置也都可能發生。政策推動的競爭詳見[地球開發上限](../concepts/earth-development-limits.md)。
 - 地面效率、本地端推論、供電改善或需求減弱，都可能使運算主要留在地球。
 
