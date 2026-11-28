@@ -28,6 +28,13 @@
 - 待查 — 機器人任務應分別查明誰出資、誰主導、使用哪一種發射載具家族、預約多少追蹤時數，以及時段衝突時有何備援。載人火星任務則要查實際故障與修復頻率，以及備件與耗材庫存能否撐過錯失一次補給機會。2051 年的預測允許兩項任務共用地面站。
 - 提出於：[2026-11-28 國際太空探索](./sessions/2026-11-28-international-space-exploration.md)
 
+## ISS 退役後，誰會支付長期研究的時段？
+
+- 影響條目：[商業太空服務預測](./forecasts-tw/commercial-space-services.md)、[政府採購與太空站](./wiki-tw/society/state-funded-space-industry.md)。
+- 已知 — Ax-4 已安排多國乘組到 ISS 研究，法國也已為前往 ISS 與規劃中的 Haven-1 安排任務。誰願意搭乘短程任務，已有具體例子。
+- 待查 — 追蹤第二個獨立出資者是否回購、外國研究團隊能否取得長期實驗時段、實際乘員工時與樣品返地。將公款轉購與民間終端需求分列，核對營收時也要看實際付款與驗收。
+- 提出於：[商業太空服務討論紀錄](./sessions/2026-11-28-commercial-space-services.md)
+
 ## 哪種磁作用方式能讓獨立加速模組實際可行？
 
 - 影響條目：[模組化軌道加速器](./wiki-tw/tech/modular-orbital-accelerator.md)、[軌道運輸網路](./wiki-tw/tech/orbital-transportation-network.md)
@@ -69,6 +76,7 @@
 - 影響條目：[wiki-tw/concepts/ai-driven-industrial-demand](./wiki-tw/concepts/ai-driven-industrial-demand.md)、[wiki-tw/concepts/space-expansion-motives](./wiki-tw/concepts/space-expansion-motives.md)、[wiki-tw/concepts/earth-development-limits](./wiki-tw/concepts/earth-development-limits.md)
 - 範圍：`ai-industrial-expansion`、`climate-adaptation-pressure`、`earth-development-limits`；與 `earth-centered-development` 比較。
 - 選項：分別量化家務協助、照護、住宅、互動體驗與實體計畫；指出私人或公共付款者、負擔能力、價格反應、飽和、共享與效率改善。檢查採用後是否增加總運算量或材料存量，不假設需求無限，也不把基礎設施採購當成終端需求。
+- 已可辨認的買家 — Starlink 訂戶購買地球連網，Amazon Leo 為部署衛星增購發射服務。探月與在軌 AI 要分別找出為月面交付或實際運算付款的客戶。[商業服務與探索](./wiki-tw/concepts/commercial-space-exploration.md)
 - 提出於：[sessions/2026-11-19-drivers-of-space-expansion](./sessions/2026-11-19-drivers-of-space-expansion.md)
 
 ## 哪些實體自動化與製造能力能支持擴張？
@@ -84,6 +92,7 @@
 - 範圍：`ai-industrial-expansion`、`earth-development-limits`、`climate-adaptation-pressure` 或 `state-funded-expansion` 的軌道運算實作；各分支不自動繼承其他分支的前提。
 - 已有證據支持的部分 — ESA 的 Φ-sat-1 已在軌辨識受雲遮蔽的影像。FCC 於 2026-11-25 附條件核准 SpaceX 的部分 Starmind 申請。前者驗證一種工作負載，後者確認一項監管進展。[軌道資料中心](./wiki-tw/tech/orbital-data-centers.md)
 - 待查 — 對影像篩選，估算省下的下傳成本與誤棄可用影像的損失。對較大規模的服務，確認買方，比較每份有效結果的成本、延遲、可用性、通訊、供電、散熱、發射、更換及退役支出與地面處理方案。要計入月球工業需求，還須看到已出資且列明產品與交付軌道的訂單。
+- 新實測 — Φsat-2 已提供經處理的地球觀測資料，Google 的單顆原型衛星已在軌回覆 AI 提問。可接著查地面與在軌每件有效結果的成本、付費使用量與續約。[在軌實測與供電散熱](./wiki-tw/tech/orbital-data-centers.md)
 - 提出於：[sessions/2026-11-19-drivers-of-space-expansion](./sessions/2026-11-19-drivers-of-space-expansion.md)
 
 ## 哪些地外供應商能以可競爭的成本交貨？
@@ -170,6 +179,7 @@
 - 範圍：`state-funded-expansion`；另行檢查 `lunar-military-industrialization`。
 - 已有證據支持的部分 — NASA 於 2026 年 6 月公告四項月面科學運輸採購，公告金額合計 5.904 億美元。尚未行使的選擇權與 CLPS 2 上限均不能列為已採購金額。民主黨取得兩院多數的新一屆美國國會於 2027-01-03 就任，12 月的撥款期限仍由本屆國會處理。[公共承諾與預算程序](./wiki-tw/society/state-funded-space-industry.md)
 - 待查 — 跨預算週期追蹤實際通過的科目、已下單任務、續約、取消條款與維護責任。針對和解條件有利俄方、有利烏方，以及衝突持續未定三種情境，追蹤 ESA 成員國是否出資支持特定酬載、發射安排是否改變，以及俄方承擔的具名中國主導科研站設備是否進入驗收測試。這些紀錄可區分實際合作、重複建設與單次象徵性任務。獨立的軍事假說仍須說明公共理由、條約條件、政治後果與完整公共成本。[地緣政治分支分析](./wiki-tw/concepts/geopolitical-drivers-of-space-expansion.md)
+- 已查到的續購 — Firefly 於 2025 年完成首次藍色幽靈號登月，NASA 在 2026 年 6 月再向它採購月面貨運。這確認同一公部門買家願意續購。其他經費獨立的客戶能否支撐共同維運仍待追蹤。[交付與訂單](./wiki-tw/concepts/commercial-space-exploration.md)
 - 提出於：[sessions/2026-11-19-drivers-of-space-expansion](./sessions/2026-11-19-drivers-of-space-expansion.md)
 
 ## 早期太空產能何時能帶來持久的商業優勢？

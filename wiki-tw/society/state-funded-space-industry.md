@@ -50,6 +50,20 @@ depends_on:
 
 NASA 將科學、啟發與國家地位列為載人探索動機。其商業近地軌道計畫希望以多個客戶之一的身分購買服務。這支持公共採購作為動機與政策機制，不能證明所有受支持設施都能取得足夠的獨立需求。[NASA：探索策略](https://www.nasa.gov/humans-in-space/nasa-details-strategy-behind-blueprint-for-moon-to-mars-exploration/)、[NASA：商業太空常見問題](https://www.nasa.gov/humans-in-space/leo-economy-frequently-asked-questions/)
 
+### 國際太空站退役後，誰會購買研究與載人服務？
+
+**截至 2026-11-28 的觀測。** 美國現行法律支持至少到 2030-09-30 充分使用國際太空站（ISS）。美國政府問責署（GAO）於 2026 年 6 月列出的受控重返規劃為 2030 年底或 2031 年初。何時結束載人運作、何時執行離軌，仍有待夥伴決定。美國參議院委員會於 2026-11-09 提報法案，擬將支持期限延至 2032-09-30。11 月 24 日該案仍待參議院審議。NASA 表示美國、加拿大、日本與參與 ESA 計畫的各國已承諾營運到 2030 年，俄方也在規劃將營運延長到 2030 年。五個機構共負安全處置責任，SpaceX 負責開發美方離軌載具，交付後由 NASA 持有並操作。[美國現行法律](https://uscode.house.gov/us/usc/119-142/t42/s18351/) · [延役草案](https://www.govinfo.gov/content/pkg/BILLS-119s933rs/xhtml/BILLS-119s933rs.html) · [參議院議程](https://www.govinfo.gov/content/pkg/CCAL-119scal-2026-11-24/html/CCAL-119scal-2026-11-24-pt6.htm) · [各夥伴計畫](https://www.nasa.gov/international-space-station-frequently-asked-questions/) · [NASA 離軌載具合約](https://www.nasa.gov/news-release/nasa-selects-international-space-station-us-deorbit-vehicle/) · [GAO 所載規劃時程](https://www.gao.gov/assets/gao-26-107805.pdf)
+
+NASA 於 2026 年 10 月正式徵求商業太空站與運輸服務的提案，預計先向至少兩家業者採購初期開發，再透過競標選出一家以上進入認證與服務階段。收件至 12 月 8 日，預計 2027 年春季決標。美國政府問責署（GAO）於 6 月報告，NASA 預期 2027 年就得評估 ISS 是否需要延役，才能及時採購額外運輸。新站啟用也需要時間。若兩站之間出現空窗，可能中斷歷時數月的實驗，並延誤前往更深太空所需的訓練和技術試驗。[NASA 招標公告](https://www.nasa.gov/news-release/nasa-seeks-us-industry-plans-for-commercial-space-stations/) · [GAO 交接評估](https://www.gao.gov/products/gao-26-107805)
+
+三項合作各有不同進展。Axiom 的 Ax-4 已於 2025 年搭載印度、波蘭及匈牙利太空人前往 ISS，並完成研究。法國後來與 Vast 達成協議，安排兩次法國太空人的任務，一次前往 ISS，另一次參加 Haven-1 的首次載人飛行。Haven-1 在 2026 年仍在組裝，目標是 2027 年發射。ESA 與 Starlab 則於 2026 年 9 月簽署意向書，列出歐洲未來可能使用站上資源的初步條件。第一項已有飛行成果，第二項已有政府客戶預約未來航班，第三項記錄了洽談進度。[NASA Ax-4 任務成果](https://www.nasa.gov/humans-in-space/fourth-nasa-enabled-private-flight-to-space-station-completes-safely/) · [法國太空總署與 Vast 的任務安排](https://cnes.fr/en/news/french-astronauts-thomas-pesquet-arnaud-prost-fly-space-missions-2027) · [ESA 與 Starlab 意向書](https://www.esa.int/media-advisories/news-media/n-48-2026-esa-and-starlab-sign-a-letter-of-intent-related-to-the-post-iss-era)
+
+**對 `state-funded-expansion` 的推演。** ISS 夥伴依協議分配乘組工時與設施使用權。到了民營站，太空機構可以購買一個航班並預訂實驗時段，付得起短期任務的國家也有機會參與，無須出資建造整間實驗室。如果只有一家業者取得認證，它的班期與價格可能限制夥伴能做哪些研究。即使有短期訪問成功，前後仍可能出現長期空窗。判斷哪些合作真的延續，要看誰付費、誰取得乘組工時、實驗室實際可用天數、樣品返回班次，以及有多少客戶能以政府以外的預算續購。[ESA 說明 ISS 資源使用權](https://www.esa.int/articles/international-space-station-legal-framework)
+
+民營站同樣涉及政府責任。《外太空條約》第六條要求相關締約國授權並持續監督民間太空活動。即使太空機構減少直接採購整座太空站的硬體，其政府對本國的太空活動仍負有國際責任。[聯合國對條約第六條的說明](https://legal.un.org/avl/ha/tos/tos.html)
+
+ISS 退役會讓美俄團隊少掉一個每天都得共同維持關鍵機能的場所。即使後來有 ESA 科學家租到美國民營站的實驗時段，跨國科學得以繼續，兩方在營運上的分工與研究者原有的使用權仍可能改變。在 ISS 夥伴體系以外，中國的天宮也在 2026 年 11 月首次接待外籍太空人。[NASA 說明 ISS 的相互依賴](https://www.nasa.gov/international-space-station-frequently-asked-questions/) · [天宮乘組抵達紀錄](https://www.cmse.gov.cn/xwzx/202611/t20261125_57903.html)
+
 ### 誰已承諾購買月球服務？
 
 **截至 2026-11-28 的觀測。** NASA 於 2026-06-30 公布由三家業者承接四次月面科學酬載投送，合約總額 5.904 億美元，目標為 2028 年末。11 月 7 日公布的 CLPS 2 則讓八家業者取得未來十年的競標資格，整份框架合約上限為 100 億美元。前四次投送已有具名買方與合約金額。下一次何時訂購、金額多少，仍要看個別訂單。NASA 監察長辦公室在 2024 年查核早期 CLPS 任務時發現，每張任務訂單平均至少延期 14 個月。[6 月投送合約](https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/) · [11 月採購公告](https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/) · [監察長查核結果](https://oig.nasa.gov/news/examining-the-commercial-lander-services-powering-nasas-return-to-the-moon/)

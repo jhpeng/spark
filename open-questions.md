@@ -28,6 +28,13 @@ The lunar-led [forecast tree](./forecasts/lunar-expansion.md) (baseline: [foreca
 - Still needed — For each robotic mission, identify who funds and leads it, its launch vehicle family, its reserved tracking hours and any backup during a scheduling conflict. For crewed Mars flights, look for measured failure and repair rates, stocked spares and consumables sufficient to cover a missed supply opportunity. The 2051 forecast can count two missions that use the same ground station.
 - Raised: [2026-11-28 international space exploration](./sessions/2026-11-28-international-space-exploration.md)
 
+## Who will pay for long-duration research access after ISS retirement?
+
+- Blocks: [Commercial space services](./forecasts/commercial-space-services.md), [public buyers and stations](./wiki/society/state-funded-space-industry.md).
+- Established — Ax-4 took a multinational research crew to the ISS. France has arranged flights to the ISS and proposed Haven-1. These identify customers for short visits.
+- Still needed — Track a second independently funded buyer returning, long-duration access for foreign research teams, delivered crew-hours and sample return. Separate state-funded bookings via intermediaries from private end demand and check payment against acceptance.
+- Raised: [Commercial space services session](./sessions/2026-11-28-commercial-space-services.md)
+
 ## What magnetic interaction makes independent accelerator modules practical?
 
 - Blocks: [wiki/tech/modular-orbital-accelerator](./wiki/tech/modular-orbital-accelerator.md), [wiki/tech/orbital-transportation-network](./wiki/tech/orbital-transportation-network.md)
@@ -69,6 +76,7 @@ The lunar-led [forecast tree](./forecasts/lunar-expansion.md) (baseline: [foreca
 - Blocks: [wiki/concepts/ai-driven-industrial-demand](./wiki/concepts/ai-driven-industrial-demand.md), [wiki/concepts/space-expansion-motives](./wiki/concepts/space-expansion-motives.md), [wiki/concepts/earth-development-limits](./wiki/concepts/earth-development-limits.md)
 - Scope: `ai-industrial-expansion`, `climate-adaptation-pressure`, `earth-development-limits`; comparison with `earth-centered-development`.
 - Options: quantify household assistance, care, housing, interactive experiences, and physical projects separately; identify private or public payers, affordability, price response, saturation, sharing, and efficiency gains. Test whether adoption increases total computation or material stocks rather than assuming unlimited demand or that infrastructure purchases are final demand.
+- Identified payers — Starlink subscribers buy connectivity on Earth and Amazon Leo ordered additional launches to deploy satellites. Lunar deliveries and orbital AI each need their own paying end customer. [Commercial services and exploration](./wiki/concepts/commercial-space-exploration.md)
 - Raised: [sessions/2026-11-19-drivers-of-space-expansion](./sessions/2026-11-19-drivers-of-space-expansion.md)
 
 ## What physical automation and manufacturing capabilities can support expansion?
@@ -84,6 +92,7 @@ The lunar-led [forecast tree](./forecasts/lunar-expansion.md) (baseline: [foreca
 - Scope: orbital-computing implementations of `ai-industrial-expansion`, `earth-development-limits`, `climate-adaptation-pressure`, or `state-funded-expansion`; none automatically inherits another's premises.
 - Established so far — ESA's Φ-sat-1 demonstrated onboard cloud filtering. On 2026-11-25 the FCC conditionally granted parts of SpaceX's Starmind application. These establish one flown workload and one regulatory step. [Orbital data centers](./wiki/tech/orbital-data-centers.md)
 - Still needed — For filtering, price the downlink capacity saved and useful images lost. For a larger service, identify the buyer and compare cost per useful result, latency, availability, communication, power, heat rejection, launch, replacement and retirement against terrestrial processing. Count lunar demand only after a customer funds an order naming the product and delivery orbit.
+- New flight evidence — Φsat-2 is delivering processed Earth observations and Google’s single prototype answered an AI query in orbit. Compare the cost per useful ground and orbital result, paid utilisation and renewals. [Orbital tests and thermal budget](./wiki/tech/orbital-data-centers.md)
 - Raised: [sessions/2026-11-19-drivers-of-space-expansion](./sessions/2026-11-19-drivers-of-space-expansion.md)
 
 ## Which off-Earth supplier can deliver at a competitive cost?
@@ -170,6 +179,7 @@ The lunar-led [forecast tree](./forecasts/lunar-expansion.md) (baseline: [foreca
 - Scope: `state-funded-expansion`; separately, `lunar-military-industrialization`.
 - Established so far — NASA's four June 2026 lunar science delivery awards have a combined announced value of $590.4 million. The value of unexercised options and the CLPS 2 ceiling cannot be booked as purchases. The incoming Democratic U.S. Congress takes office on 2027-01-03, after the outgoing Congress's December funding deadline. [Public commitments and budget process](./wiki/society/state-funded-space-industry.md)
 - Still needed — Track enacted line items, task orders actually placed, renewals, cancellation rights and maintenance responsibility across budget cycles. Under the Russia-favorable, Ukraine-favorable and unsettled-conflict scenarios, track whether ESA member states fund specific payloads, whether launch assignments change, and whether a named Russian contribution to the Chinese-led station reaches acceptance testing. Those records can distinguish practical cooperation from duplicate infrastructure or a single prestige mission. For the separate military hypothesis, the open questions concern public justification, treaty conditions, political consequences and full public cost. [Geopolitical branch analysis](./wiki/concepts/geopolitical-drivers-of-space-expansion.md)
+- Observed renewal — Firefly completed its first Blue Ghost landing in 2025 and NASA bought another lunar delivery from it in June 2026. This identifies a returning public buyer. Demand from a second independent budget for shared operations is still open. [Completed delivery and order](./wiki/concepts/commercial-space-exploration.md)
 - Raised: [sessions/2026-11-19-drivers-of-space-expansion](./sessions/2026-11-19-drivers-of-space-expansion.md)
 
 ## When does early space capacity confer durable commercial advantage?

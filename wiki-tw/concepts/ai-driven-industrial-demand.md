@@ -66,6 +66,12 @@ AI 可能同時增加需求、降低部分自主施工與維修的成本，但�
 
 ### 證據與限制
 
+**哪些 AI 支出會用到太空任務？** Alphabet 於 2026 年 10 月 28 日公布，第三季資本支出為 514 億美元，大多投向支援 AI 的技術基礎設施。客戶已可購買雲端算力，也可以為自己的資料中心購買伺服器。這些支出說明晶片與資金在地面已有買家，財報則未揭露其中多少用於軌道運算。可觀察營運商集團以外的客戶，是否在比較軌道與地面服務的實付價格和可用性之後，仍為同一類軌道工作續約。[Alphabet 第三季法說會](https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx)
+
+SpaceX 於 2026 年 6 月申報，Google 已簽約購買約 11 萬顆 NVIDIA GPU 的運算能力。依原約，完整容量的費用為每月 9.2 億美元，另有交付與解約條款。文件未指定從軌道交付算力。若要把這筆費用計入軌道營收，還得查客戶的運算實際在哪裡執行。[SpaceX 向美國證管會申報的合約摘要](https://www.sec.gov/Archives/edgar/data/1181412/000162828026041150/spacexagreementfwp.htm)
+
+即使軌道運算業者仍在爭取續約，深空任務已能用到 AI。NASA 噴射推進實驗室於 2026 年 1 月公布，團隊曾在地球上用 Anthropic 的 Claude 模型替毅力號選擇路點。工程師先用虛擬火星車檢查指令，毅力號才於 2025 年 12 月在火星執行兩次行駛，分別走了 210 與 246 公尺。後續若要衡量經濟效益，可以計入審查與修正時間，比較同一個操作團隊每班能準備多少經驗證的路程。公共科學計畫可以採用民間開發的 AI，同時保有選擇目的地、核准送出指令的權力。[NASA 任務紀錄](https://www.jpl.nasa.gov/news/nasas-perseverance-rover-completes-first-ai-planned-drive-on-mars/)
+
 IEA 2026 年更新預測，資料中心總用電將由 2025 年約 485 TWh 增至 2030 年約 950 TWh，約占當時全球用電的 3%。這包含非 AI 資料中心用途，屬於預測，不是全球必然能源稀缺的證據。同一報告也指出供應瓶頸、融資敏感性與效率改善機會。[IEA：能源與 AI 的關鍵問題](https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary)
 
 OECD 描述半導體專業化製程，以及晶圓廠之間有限的互換能力，因此一般礦物供應增加不能等同先進晶片產能增加。USGS 區分矽在半導體中的用途，以及稀土在磁體、觸媒等方面的用途。[OECD：半導體供應鏈](https://www.oecd.org/en/topics/semiconductors.html)、[OECD：晶圓廠產能](https://www.oecd.org/en/publications/the-chip-landscape_02dbd028-en/full-report/component-3.html)、[USGS：關鍵礦物用途](https://www.usgs.gov/programs/mineral-resources-program/science/about-2025-list-critical-minerals)

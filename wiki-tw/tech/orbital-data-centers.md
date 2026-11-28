@@ -55,9 +55,11 @@ depends_on:
 
 ### 工程先例與限制
 
-Google 在 2025 年 11 月公布的 Project Suncatcher，研究以光通訊連結太陽能 TPU 衛星，並把接近持續日照的晨昏太陽同步軌道列為候選。這是研究架構，不能證明工業部署具有經濟效益。Starcloud 公布 Starcloud-1 的 H100 軌道運算與 AI 示範；單次示範不能驗證大型運算衛星群的經濟效益或可靠性。這些是提案方的報告，不是獨立的商業表現稽核。[Google：Project Suncatcher](https://research.google/blog/exploring-a-space-based-scalable-ai-infrastructure-system-design/)、[Starcloud-1](https://www.starcloud.com/starcloud-1)
+Google 的 Project Suncatcher 研究在太陽能衛星上搭載張量處理器（TPU），並以光通訊連接各衛星。Google 公布，首顆原型衛星已於 2026 年 10 月 1 日發射，當月底也收到星上 TPU 產生的模型回覆。後續將測試熱應力與輻射影響，目標為 2027 年進行雙星互連試驗。Starcloud 也報告曾於 2025 年使用在軌的 NVIDIA H100 示範 AI 運算。要擴大規模，還得量測晶片故障前能完成多少有效工作、晶片互連的耗電量，以及替換設備何時有航班可搭。[Google 系統設計](https://research.google/blog/exploring-a-space-based-scalable-ai-infrastructure-system-design/) · [Google 在軌測試紀錄](https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response/) · [Starcloud-1](https://www.starcloud.com/starcloud-1)
 
-ESA 的 Φ-sat-1 團隊於 2020 年 10 月報告，衛星已在軌道上辨別出受雲遮蔽與晴空的觀測影像。這項應用可以用省下的下傳容量估價，同時計入誤刪有效影像的損失與處理器成本。2026-11-25，美國聯邦通訊委員會（FCC）附條件核准 SpaceX 的 Starmind 部分申請，規模上限為一百萬個軌道運算模組。這跨過了一道監管門檻。要把這種系統算作月球工業客戶，仍要看到它出資採購具體的月產貨物、指定交付軌道，並比較與從地球發射的到貨成本。[Φ-sat-1 飛行結果](https://indico.esa.int/event/338/contributions/5692/) · [FCC 命令 DA 26-1273](https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltf4cdf2af47159e12/6b071c5f5506bb38bca5b0ec/FCC_report_and_order_on_SpaceX_Starmind_AI_constellation_11-25-2026.pdf)
+先在衛星上處理儀器自己取得的資料，可以量出效益。ESA 於 2020 年公布，Φ-sat-1 已在軌道上辨別出受雲遮蔽與晴空的影像。至 2025 年 7 月，後繼的 Φsat-2 已完成試運轉，開始交付科學資料。任務團隊可以衡量省下的下傳容量、使用者等候有用警報的時間，以及分類錯誤而漏傳影像的代價。無人通訊衛星也能搭載運算設備。Axiom Space 於 2026 年 10 月公布，由德州太空委員會補助、搭載於 Kepler 衛星上的兩個運算節點已完成相互通訊及對地通訊。能否獲利，取決於補助結束後誰願意支付資料處理、設備更換與通訊時段的費用。[Φ-sat-1 飛行結果](https://indico.esa.int/event/338/contributions/5692/) · [ESA Φsat-2 科學運作](https://www.esa.int/articles/phsat-2-begins-science-phase-for-ai-earth-images) · [Axiom 與 Kepler 飛行紀錄](https://www.axiomspace.com/release/axiom-space-kepler-ready-orbital-computing-for-quantum-era)
+
+2026 年 11 月 25 日，美國聯邦通訊委員會（FCC）附條件核准 SpaceX 的 Starmind 部分申請，規模上限為一百萬個軌道運算模組。要判斷商業服務能否成立，可查獨立客戶的續約、實際交付的可用運算時數，以及每份有效結果的完整成本。若要進一步把這套系統算作月球工業的客戶，還須看到業者採購具體的月產貨物、指定交付軌道，並證明到貨成本可與地球發射競爭。[FCC 命令 DA 26-1273](https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltf4cdf2af47159e12/6b071c5f5506bb38bca5b0ec/FCC_report_and_order_on_SpaceX_Starmind_AI_constellation_11-25-2026.pdf)
 
 ### 一致性與環境核算
 

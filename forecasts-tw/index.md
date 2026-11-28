@@ -19,6 +19,7 @@ lifecycle: "active"
 | [月球工業化與工廠擴張（未來 25 年）](./lunar-industrial-mid-term.md) | 2031–2051（每 5 年） | 2026-11-28 | `active` | 中程每 5 年里程碑：初期設施（2031）、共用服務＋外部工業需求（2036）、第零號工廠與試驗 ISRU（2041）、兆瓦級核能／混合園區（2046），以及規模化軌道供應／月海分區（2051）。 |
 | [以月球為起點的擴張（未來 125 年）](./lunar-expansion.md) | 2051–2151（每 25 年） | 2026-11-28 | `active` | 共用服務（2051）、在地水氧（2076）、多據點工業（2101）、家戶居住（2126）與具多年韌性的月球社會（2151）。共用服務延後建成的分支另追蹤太空船液氧交付量（2101）與最大買家的採購占比（2126）。另追蹤各自營運的民用據點（2101）。 |
 | [國際太空探索](./international-space-exploration.md) | 2031、2051、2151 | 2026-11-28 | `active` | 到 2031 年，新的無人登月任務能否回傳外國夥伴儀器取得的月面量測。2047–2051 年間，主導計畫與發射載具家族各異的兩項機器人任務，能否各自抵達地月系統以外的主要目標天體並傳回科學資料。到 2151 年底，人類從未登陸火星、曾登陸但期末未連續駐留五年，或已連續駐留五年至期末。 |
+| [商業太空服務與政府買家](./commercial-space-services.md) | 2031、2051、2151 | 2026-11-28 | `active` | 追蹤獨立飛行的民營太空站交付付費服務、站務收入的終端出資者，以及地月系統以外能否兩度由民間客戶負擔主要探索成本。 |
 
 ## 有日期的基準與證據
 
@@ -34,6 +35,8 @@ lifecycle: "active"
 | 中國載人航天工程辦公室於 2026-08-23 證實嫦娥七號錯過原訂 2026 年窗口。NASA 於 2026-11-04 說明 Artemis III 以 2027 年地球軌道測試為目標，Artemis IV 則以 2028 年載人登月為目標。[中方公告](https://www.cmse.gov.cn/xwzx/202608/t20260823_57750.html) · [NASA 任務更新](https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/) | 探索計畫可以持續，個別交付仍可能延後。判定時要核對每趟實際的地點與酬載。 |
 | NASA 於 2026-11-21 完成第 35 次 SpaceX 國際太空站商業補給任務，又於 2026-11-23 為 20 kWe 月面反應爐徵案，目標為 2030 年達可發射狀態。[已完成的軌道補給](https://www.nasa.gov/blogs/spacestation/2026/11/21/dragon-returns-to-earth-packed-with-science-and-cargo/) · [月面反應爐徵案](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/) | 地球軌道已有重複採購的物流客戶。月球能否形成同樣需求、能否在使用地點連續供電，仍要分別查證。 |
 | 民主黨取得下屆國會多數前後，白宮對 NASA 的 2027 財年總經費請求為 188.3 億美元，現屆參院撥款委員會 11 月草案為 249 億美元。民主黨議員有支持 Artemis 的紀錄，也有人質疑削減太空科學經費。[白宮預算案](https://www.nasa.gov/wp-content/uploads/2026/04/fiscal-year-2027-full-budget-request.pdf) · [參院草案](https://www.appropriations.senate.gov/imo/media/doc/fy27_cjs_bill_summary.pdf) · [坎特威爾談 Artemis](https://www.commerce.senate.gov/press/dem/release/cantwell-statement-on-successful-artemis-ii-launch/) · [洛夫格倫談科學經費](https://democrats-science.house.gov/news/press-releases/ranking-member-zoe-lofgren-opening-statement-at-space-weather-hearing) | 預測航班頻率，要看經費分給哪些任務、撥款條件，以及下一趟是否拿到可支用的錢。 |
+
+NASA 正徵求 ISS 之後的商業站服務。法國已安排飛往 ISS 與規劃中的 Haven-1 的任務。Amazon Leo 也已增購六趟歐洲火箭發射。三者分別是政府招標、未來席位安排與商業運輸訂單，須用不同資料判定是否完成交付及誰續購。[ISS 交接與政府角色](../wiki-tw/society/state-funded-space-industry.md) · [商業訂單與探索](../wiki-tw/concepts/commercial-space-exploration.md)
 
 ## 近地軌道、月面與行星探測
 
@@ -64,6 +67,7 @@ lifecycle: "active"
 
 ## 修訂紀錄
 
+- `2026-11-28` 新增商業太空服務預測，分別衡量業者交付、終端客戶與深空任務成本。[討論紀錄](../sessions/2026-11-28-commercial-space-services.md)
 - `2026-11-28` 新增跨期預測樹，追蹤新的跨國月面科學成果、月球以外的機器人探測與載人火星駐留。[討論紀錄](../sessions/2026-11-28-international-space-exploration.md)
 - `2026-11-28` 更新國會交接、民用採購、航班與能源基準，重估近、中程機率並加入月面據點各自營運的長程分支。 [討論紀錄](../sessions/2026-11-28-lunar-development-outlook.md)
 
