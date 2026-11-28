@@ -20,8 +20,9 @@ The lunar-led [forecast tree](./forecasts/lunar-expansion.md) (baseline: [foreca
 
 ## Which institutions may physically examine the first returned Mars surface samples?
 
-- Scope covers early and late robotic return. Identify the states party to the custody agreement, which institutions can work in the receiving facility and the first foreign examination tied to a sample identifier. Record the promise to share data and the date of physical examination separately. [Return and access](./forecasts/mars-sample-return.md) · [Receiving facilities and lunar precedent](./wiki/tech/mars-surface-sample-return.md)
-- Raised in the [twenty-five-year reassessment](./sessions/2026-11-28-space-exploration-stress-test.md).
+- Tianwen-3's 2026 selection names flight instrument partners. Its chief scientist described future international sample access subject to safety, and the laboratory proposal provides for early in-house measurements and later allocations outside the facility. Chang'e-5 has a documented loan handover and a separate examination in France tied to a sample identifier. [Mission plans and lunar records](./wiki/tech/mars-surface-sample-return.md)
+- Scope covers early and late robotic return. For Tianwen-3, check when the planned Hefei facility can accept samples. Identify the states with final authority, the first call for funded ground investigations and the institutions granted instrument time or an authorized transfer. For the first foreign examination, record the sample identifier, date and location. Record any data-sharing arrangement and sample handover as separate events. [Return and access](./forecasts/mars-sample-return.md)
+- Raised in the [twenty-five-year reassessment](./sessions/2026-11-28-space-exploration-stress-test.md) and narrowed in the [Mars sample access session](./sessions/2026-11-29-mars-sample-access.md).
 
 ## Who keeps a resident housed if the employer withdraws or fails?
 
