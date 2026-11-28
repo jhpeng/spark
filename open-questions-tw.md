@@ -68,11 +68,12 @@
 ## ISS 退役後，誰會支付長期研究的時段？
 
 - 在 `state-funded-expansion` 分支下，出資做研究的機構可以利用其他機構已安排的輪值。加拿大曾資助 ISS 上的 MARROW 研究，團隊從 12 趟任務的既有乘組招募到受試者。Ax-4 載送多國研究乘組前往 ISS，法國也已為前往 ISS 與規劃中的 Haven-1 安排任務。這些紀錄讓我們知道誰願意支持短期訪站。[受試者與樣本返地紀錄](./wiki-tw/tech/microgravity-research-platforms.md) · [太空站使用權與加拿大的研究經費](./wiki-tw/society/space-station-occupancy.md) · [政府採購與太空站](./wiki-tw/society/state-funded-space-industry.md)
-- 對後繼站，NASA 的 2026 年招標要求標準服務能支援四人停留六個月。加拿大仍在評估 ISS 退役後的安排，也曾與 Axiom 商議研究使用權。哪一筆任務訂單會支付長期輪值？哪一份協議讓外部團隊得以招募志願者、安排量測並取回樣本？[任務條款與加拿大的規劃](./wiki-tw/society/space-station-occupancy.md)
+- NASA 修訂後的招標指出一個主要買家。取得後續開發與認證訂單的廠商，才有條件地獲得至少四趟任務，其中至少兩趟是標準任務。截至 2026 年 11 月 28 日仍在招標。接下來要查決標、每次輪值實際訂購的時長，以及系統何時取得認證。[NASA 任務與認證條款](./wiki-tw/society/space-station-occupancy.md#nasa-如何採購後繼站的任務)
+- 超過最低採購數量後，誰出資購買長期輪值？如果業者仰賴 NASA 提供前四趟的運輸，之後由誰落實載人運輸與樣本返地？加拿大仍在評估 ISS 退役後的安排，也曾與 Axiom 商議研究使用權。查具約束力的後續訂單，以及讓外部團隊能招募志願者、安排量測並取回樣本的協議。[運輸與加拿大的規劃](./wiki-tw/society/space-station-occupancy.md) · [六人研究情境](./forecasts-tw/commercial-space-services.md#首批任務後的長期輪值由誰出資)
 - 對要接續研究的團隊，比對它在 ISS 最後一次可用的輪值與在後繼站第一次可用的輪值。分別記錄每人連續在軌天數、全體乘員的總人日、研究所用的乘組工時，以及儀器自動運作的天數。從研究報告查有多少名志願者完成所有必要的量測，再依計畫需求查樣本是否已交付。團隊從取得第一人的完整資料到收齊整組資料，可能相隔數年。[研究接續與招募時間估算](./forecasts-tw/commercial-space-services.md)
 - 如果站方用原定的下一艘飛船接原乘組返地，哪一個買家能及時加訂飛行？哪些新乘員享有優先權？比對原定和實際飛行的乘組名單，查替代飛行的出資方與前置期，再查有多少名志願者依修訂後的時程完成研究。[ISS 座位調整與後繼站救援規範](./wiki-tw/society/space-station-occupancy.md) · [2036 年研究接續檢查](./forecasts-tw/commercial-space-services.md)
 - 太空站設施的採購也要持續追蹤。ESA 與 Starlab 在 2026 年 9 月列出 30、60、90、180 天的時段，ESA 也已委託研究歐洲主導的替代方案。查會員國是否核准、誰是最終出資者、付款或實物交換對應到哪些已交付服務，再查有沒有第二個買家在驗收後動用自己的預算續購。[ESA 條件與替代方案](./wiki-tw/concepts/commercial-space-exploration.md) · [商業太空服務預測](./forecasts-tw/commercial-space-services.md)
-- 提出於[商業太空服務討論](./sessions/2026-11-28-commercial-space-services.md)，並在[太空站乘員研究討論](./sessions/2026-11-28-research-on-station-crews.md)和[返航運輸討論](./sessions/2026-11-28-station-rescue-and-research.md)中縮小了待查範圍。
+- 提出於[商業太空服務討論](./sessions/2026-11-28-commercial-space-services.md)，並在[太空站乘員研究](./sessions/2026-11-28-research-on-station-crews.md)、[返航運輸](./sessions/2026-11-28-station-rescue-and-research.md)與[輪值採購](./sessions/2026-11-28-station-rotation-purchases.md)討論中縮小了待查範圍。
 
 ## 哪種磁作用方式能讓獨立加速模組實際可行？
 

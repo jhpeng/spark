@@ -42,9 +42,19 @@ SpaceX 也研究過用星艦本身當作低地球軌道的目的地。NASA 於 2
 
 CSA 的 2024 年徵案允許加拿大研究團隊邀請俄方以外的 ISS 乘員自願參與。研究團隊以自身預算支應研究費用，實驗整合、發射和站上作業則由計畫另行提供。CSA 建議一項研究可規劃招募 6 至 8 人，每年通常有 1 至 3 人可參與。就工時這一項而言，每名受試者所需乘組工時少於 5 小時的研究，可行性評分較高。2026 年另一項徵案只接受以細胞等實驗模型為對象的研究，乘員可協助安裝與回收儀器。[2024 年徵案表 4、第 6.2 節與問答 7–9、17](https://www.asc-csa.gc.ca/eng/funding-programs/funding-opportunities/ao/2024-health-life-sciences-research-on-the-iss.asp) · [2026 年徵案問答 4–6、26](https://www.asc-csa.gc.ca/eng/funding-programs/funding-opportunities/ao/2026-health-life-sciences-research-on-the-iss.asp)
 
-NASA 在 2026 年 10 月的商業太空站招標中，要求標準服務至少能支援四人停留六個月，其中至少兩人為美國政府乘員。另有可選的短期任務，至少支援三人停留一個月，其中兩人為政府乘員。NASA 可在訂購個別任務時協議實際天數。11 月 9 日修訂後的規格將兩班政府乘組交接時最多 14 天的空窗納入連續進駐的定義。前兩次服務任務免受此交接條件限制。[修訂後的工作說明書第 1.7.2、3.3 節](https://sam.gov/api/prod/opps/v3/opportunities/resources/files/85c99b9fbacf48c5995ced460d2d023c/download) · [NASA 採購紀錄](https://www.nasa.gov/johnson/jsc-procurement/cldc/)
+2022 年 9 月，CSA 與 Axiom 同意探討讓加拿大研究團隊使用規劃中的公理太空站。加拿大 2026–27 年度計畫仍將 ISS 退役後的研究安排列為評估事項。個別團隊要在已有經費的輪值任務上開展研究，還須取得招募乘員與安排量測的使用權。[Axiom 與 CSA 的備忘錄公告](https://www.axiomspace.com/release/csa-mou) · [CSA 2026–27 年度計畫](https://www.asc-csa.gc.ca/eng/publications/dp-2026-2027.asp)
 
-2022 年 9 月，CSA 與 Axiom 同意探討讓加拿大研究團隊使用規劃中的公理太空站。加拿大 2026–27 年度計畫仍將 ISS 退役後的研究安排列為評估事項。這些文件指出了可能的研究出資者與營運商。個別團隊要在已有經費的輪值任務上開展研究，還須取得招募乘員與安排量測的使用權。[Axiom 與 CSA 的備忘錄公告](https://www.axiomspace.com/release/csa-mou) · [CSA 2026–27 年度計畫](https://www.asc-csa.gc.ca/eng/publications/dp-2026-2027.asp)
+## NASA 如何採購後繼站的任務
+
+NASA 在 2026 年 10 月的商業太空站招標中，要求標準服務至少能支援四人停留六個月，其中至少兩人為美國政府乘員。招標另列兩種可選的任務。A 型至少支援三人停留一個月，B 型至少支援四人連續停留六個月，無須與下一批乘組交接。兩型皆含至少兩名美國政府乘員。NASA 可在訂購個別任務時協議起訖時間，首張服務訂單包含啟用太空站與在軌檢查。11 月 9 日修訂後的規格將兩班政府乘組交接時最多 14 天的空窗納入連續進駐的定義。前兩次服務任務免受此交接條件限制。[修訂後的招標文件 H.2 條及工作說明書第 1.7.2、3.3 節](https://sam.gov/api/prod/opps/v3/opportunities/resources/files/85c99b9fbacf48c5995ced460d2d023c/download) · [NASA 採購紀錄](https://www.nasa.gov/johnson/jsc-procurement/cldc/)
+
+修訂後的招標文件將初期合約的最低訂購額訂為 1 億美元，每家初期得標廠商都會收到開發訂單。取得後續開發與認證訂單的廠商，才有條件地獲得至少四趟服務任務，其中至少兩趟為標準任務。NASA 的問答補充，第三趟須為標準任務，屆時太空站須具備讓乘組連續進駐的能力。若認證延誤超過兩年寬限期，NASA 可按每延誤一年減少一趟任務或相當於一趟的金額。若八年的基本訂購期內都無法下單購買標準服務，條款也允許 NASA 取消這項保證。截至 11 月 28 日仍在招標，NASA 預計於 2027 年春季辦理初期決標。[修訂後的招標文件 B.8、H.2、H.32 條](https://sam.gov/api/prod/opps/v3/opportunities/resources/files/85c99b9fbacf48c5995ced460d2d023c/download) · [NASA 第 130–132 題答覆](https://sam.gov/api/prod/opps/v3/opportunities/resources/files/d9941b3aeac445188c00a484d9bea4fb/download) · [NASA 採購時程](https://www.nasa.gov/johnson/jsc-procurement/cldc/)
+
+NASA 在 2026 年 4 月提出的預算案中，規劃於 2031 會計年度從乘組與貨運計畫移轉約 10 億美元至商業低軌開發計畫，用於購買後繼站的服務。預算案指出，之後各年度的經費需求仍取決於服務成本。[NASA 的 2027 會計年度預算案，第 SO-5 頁](https://www.nasa.gov/wp-content/uploads/2026/04/fiscal-year-2027-full-budget-request.pdf)
+
+業者可提出由 NASA 提供前四趟服務任務的運輸，每趟可有一次載人飛行及最多兩次貨運飛行，每年以兩次載人飛行及四次貨運飛行為上限。NASA 會另外安排這些飛行。從第五趟起，業者須自行規劃運輸與報價，或與 NASA 議定繼續提供運輸。後續服務訂單仍可由 NASA 一併向業者採購站上服務與運輸。[修訂後的招標文件工作說明書第 2.17.3 節與附件 J-15、L-08](https://sam.gov/api/prod/opps/v3/opportunities/resources/files/85c99b9fbacf48c5995ced460d2d023c/download) · [NASA 第 39、44 題答覆](https://sam.gov/api/prod/opps/v3/opportunities/resources/files/d9941b3aeac445188c00a484d9bea4fb/download)
+
+NASA 規劃視需要與國際夥伴另訂雙邊或其他協議。依招標條款，美國政府乘員操作商業酬載的工時須逐筆在任務訂單中協商。業者若希望將最低採購任務中 NASA 未使用的容量提供給民間客戶，須經 NASA 核准並修改該筆任務訂單。[NASA 第 160 題答覆](https://sam.gov/api/prod/opps/v3/opportunities/resources/files/d9941b3aeac445188c00a484d9bea4fb/download) · [修訂後的招標文件 H.34 條及工作說明書第 2.19.4 節](https://sam.gov/api/prod/opps/v3/opportunities/resources/files/85c99b9fbacf48c5995ced460d2d023c/download)
 
 ## 更換返航飛船如何影響研究機會
 
