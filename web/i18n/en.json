@@ -14,7 +14,7 @@
     "canon": "Canon",
     "laws": "Laws of Physics",
     "timeline": "Master Timeline",
-    "forecasts": "Forecast Books",
+    "forecasts": "Forecast Trees",
     "wiki": "Wiki",
     "concepts": "Concepts",
     "tech": "Technology",
@@ -98,6 +98,7 @@
     "view_all_open_questions": "View all open questions"
   },
   "forecast": {
+    "topics": "Forecast tree topics",
     "conditional_prob": "Conditional",
     "path_prob": "Cumulative Path",
     "confidence": "Confidence",

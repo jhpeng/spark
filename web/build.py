@@ -232,7 +232,7 @@ def _parse_fork_details(md: str) -> dict[str, dict[str, str]]:
 def parse_forecast_tree_block(
     lines: list[str], fork_details: dict[str, dict[str, str]], title: str, i18n: dict[str, Any],
 ) -> dict[str, Any] | None:
-    """Parse one tree overview using the outcome records from its book."""
+    """Parse one tree overview using the outcome records from its topic page."""
     lines = [line.rstrip() for line in lines if line.strip()]
     nodes: list[dict[str, Any]] = []
     path_percent = {"index": 100.0}
@@ -1368,9 +1368,9 @@ def build() -> None:
             f'<a class="sp-btn" href="{html.escape(laws_href)}">{html.escape(i18n["nav"]["laws"])}</a>',
         ])
 
-        forecast_book_count = sum(not is_forecast_directory(d) for d in forecast_docs)
+        forecast_topic_count = sum(not is_forecast_directory(d) for d in forecast_docs)
         stats_metrics_html = "\n".join([
-            f'<div class="sp-metric"><div class="sp-metric-value">{forecast_book_count}</div><div class="sp-metric-label">{html.escape(i18n["nav"]["forecasts"])}</div></div>',
+            f'<div class="sp-metric"><div class="sp-metric-value">{forecast_topic_count}</div><div class="sp-metric-label">{html.escape(i18n["forecast"]["topics"])}</div></div>',
             f'<div class="sp-metric"><div class="sp-metric-value">{len(wiki_docs)}</div><div class="sp-metric-label">{html.escape(i18n["nav"]["wiki"])}</div></div>',
             f'<div class="sp-metric"><div class="sp-metric-value">{len(canon_docs)}</div><div class="sp-metric-label">{html.escape(i18n["nav"]["canon"])}</div></div>',
             f'<div class="sp-metric"><div class="sp-metric-value">EN / 繁中</div><div class="sp-metric-label">{html.escape(i18n["site"]["language_label"])}</div></div>',

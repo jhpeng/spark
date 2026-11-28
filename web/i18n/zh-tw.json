@@ -14,7 +14,7 @@
     "canon": "正史與定律",
     "laws": "物理定律",
     "timeline": "主時間軸",
-    "forecasts": "預測書",
+    "forecasts": "預測樹",
     "wiki": "百科",
     "concepts": "概念",
     "tech": "技術",
@@ -98,6 +98,7 @@
     "view_all_open_questions": "查看全部待解問題"
   },
   "forecast": {
+    "topics": "預測樹主題",
     "conditional_prob": "條件機率",
     "path_prob": "累計路徑機率",
     "confidence": "信心度",

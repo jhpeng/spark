@@ -1,5 +1,5 @@
 ---
-title: "Forecast directory and shared baseline"
+title: "Forecast tree directory and shared baseline"
 id: "index"
 period: "2026-11-19/2151-12-31"
 evidence_cutoff: "2026-11-28"
@@ -7,11 +7,11 @@ updated: "2026-11-28"
 lifecycle: "active"
 ---
 
-# Forecast directory and shared baseline
+# Forecast tree directory and shared baseline
 
-This directory holds evidence-based prediction trees built from the repository's worldbuilding scenarios. Each topic has one forecast book under `forecasts/` (with a synchronized counterpart in `forecasts-tw/`). Rules live in [forecasts/AGENTS.md](./AGENTS.md).
+This directory holds evidence-based prediction trees built from the repository's worldbuilding scenarios. Each topic has one file for its forecast trees under `forecasts/` (with a synchronized counterpart in `forecasts-tw/`). Rules live in [forecasts/AGENTS.md](./AGENTS.md).
 
-## Active forecast books
+## Active forecast trees
 
 | Topic | Forecast years | Evidence cutoff | Lifecycle | Scope |
 |---|---|---|---|---|
@@ -109,7 +109,7 @@ The November 2026 US election changes the next Congress. The immediate funding d
 
 ## Shared conventions
 
-- **Forecast years.** With 2026 as the common baseline, use year-end checkpoints annually in 2027–2031, every five years from 2031 to 2051, and every 25 years from 2051 to 2151. Each book lists its events in date order. A boundary event appears once, and empty years or tiers can be skipped. When the baseline advances, evaluate due events against their original deadlines, record the results and roll the surviving forecasts forward.
+- **Forecast years.** With 2026 as the common baseline, use year-end checkpoints annually in 2027–2031, every five years from 2031 to 2051, and every 25 years from 2051 to 2151. Each topic lists its events in date order. A boundary event appears once, and empty years or tiers can be skipped. When the baseline advances, evaluate due events against their original deadlines, record the results and roll the surviving forecasts forward.
 - **Conditional and path probabilities**: Each outcome gives its **conditional probability** given its full ancestral path and current evidence, and its **cumulative path probability** (the product of conditional probabilities along the path; this does not assume independence). Sibling outcomes for the same question and deadline are mutually exclusive and collectively exhaustive, summing to 100%. · [Joint probability bounds](../wiki/concepts/conditional-and-joint-probability.md)
 - **Subjective estimates and confidence**: Initial numbers are uncalibrated subjective estimates, not measured frequencies or calibrated model outputs. **Confidence** (`high`, `medium`, `low`, `very-low`) is recorded separately from probability: low confidence means an estimate is easy to revise, not that the outcome is unlikely.
 - **Unexpanded leaves**: An unexpanded leaf means **not yet modeled**, not zero probability of later development.
@@ -118,9 +118,9 @@ The November 2026 US election changes the next Congress. The immediate funding d
 
 ## Revision history
 
-- `2026-11-28` Audited all 98 inherited forks, revised lunar reconnaissance, cleanup and US launch estimates, and extended the books to 17 trees and 118 forks. [Audit and decision register](../sessions/2026-11-28-space-exploration-stress-test.md)
+- `2026-11-28` Audited all 98 inherited forks, revised lunar reconnaissance, cleanup and US launch estimates, and expanded the forecasts to 17 trees and 118 forks. [Audit and decision register](../sessions/2026-11-28-space-exploration-stress-test.md)
 
-- `2026-11-28` Grouped the 13 existing trees into 11 topic books and organized their forecasts by year. [Session record](../sessions/2026-11-28-forecast-organization.md)
+- `2026-11-28` Grouped the 13 existing forecast trees by topic in 11 files and organized their forecasts by year. [Session record](../sessions/2026-11-28-forecast-organization.md)
 
 - `2026-11-28` Added observable tests for off-Earth residence and delegated civil authority. The orbital computing baseline already includes the Starmind order. [Session record](../sessions/2026-11-28-company-government.md)
 
