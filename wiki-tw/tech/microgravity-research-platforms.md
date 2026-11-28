@@ -30,6 +30,12 @@ depends_on: []
 
 NASA 的冷原子實驗室由地面科學家操作。飛行團隊列出的平均配電功率為 565 W，若以此功率連續運作一天，約需 13.6 kWh 電能，並由水冷與強制送風帶走廢熱。團隊還要監測振動，太空人則在 2026 年 5 月安裝了新硬體。未來承接儀器的設施需要備妥電力、冷卻和維修服務。[2025 年儀器操作論文](https://publications.spaceops.org/2025/SpaceOps2025_0599.pdf) · [NASA 在軌升級紀錄](https://www.nasa.gov/missions/station/iss-research/cold-atom-laboratory/nasas-quantum-lab-aboard-space-station-gets-chilly-upgrade/)
 
+### 在同一趟長期任務中追蹤同一人
+
+加拿大的 MARROW 研究由渥太華大學團隊執行。團隊向 20 名已排定 ISS 任務的太空人說明研究內容，最後有 14 名參與者在 12 趟任務中提供樣本。加拿大太空總署的紀錄指出，歐洲太空總署太空人提姆・皮克（Tim Peake）也是參與者，他的任務為期 186 天。研究於 2015 年 10 月開始收集資料，2020 年 6 月完成最後一次檢測。[招募紀錄與任務數](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2023.1171103/full) · [加拿大研究紀錄](https://www.asc-csa.gc.ca/eng/sciences/marrow.asp) · [歐洲太空總署的飛行紀錄](https://www.esa.int/media/tim-peake-after-landing)
+
+團隊在 2022 年發表紅血球分解的研究結果。四次在軌採樣的平均時間約為升空後第 5、11、64、157 天，首次與末次平均相隔 152 天。兩週的飛行足以觀察早期變化，後期樣本則讓研究者確認，幾個月後紅血球分解的指標仍然偏高。截至 2018 年 3 月，已有四趟飛龍號貨運任務把樣本帶回給團隊。研究也持續追蹤參與者，最長到返地後一年。[採樣時間與研究結果，圖 1、2](https://pmc.ncbi.nlm.nih.gov/articles/PMC8799460/) · [大學收到樣本的紀錄](https://www.uottawa.ca/faculty-medicine/news/dr-guy-trudel-lead-investigator-canadian-study-bone-marrow-teams-austronauts-iss-uncover)
+
 ## ISS 之後的研究
 
 從升空到返回地面這段時間，載人太空船本身就能做短期實驗。2025 年，Fram2 任務搭乘 SpaceX 的飛龍號飛行約三天十四小時，兩名乘員在軌拍攝了醫用 X 光影像。[飛行研究論文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13421204/)

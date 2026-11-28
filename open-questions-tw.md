@@ -67,14 +67,11 @@
 
 ## ISS 退役後，誰會支付長期研究的時段？
 
-- 有些研究需要追蹤同一位太空人好幾個月，哪個機構願意支付連續停留、重複量測與樣本返地的費用？可比對團隊在 ISS 的最後一次合適輪值與在後繼站的第一次輪值，分別記錄每人連續在軌天數、儀器自動運作天數及乘組總人日。[實驗所需條件與樣本返地](./wiki-tw/tech/microgravity-research-platforms.md) · [候選站與輪值](./wiki-tw/society/space-station-occupancy.md)
-
-- 2026 年 9 月，ESA 與 Starlab 列出 30、60、90、180 天的實驗設施時段，ESA 也委託研究歐洲主導的替代方案。潛在買方、服務時長與公款的另一個用途已有紀錄；仍要查會員國核准、時段驗收與買方驗收後自主續購。[ESA 條件與替代方案](./wiki-tw/concepts/commercial-space-exploration.md)
-- 影響條目：[商業太空服務預測](./forecasts-tw/commercial-space-services.md)、[政府採購與太空站](./wiki-tw/society/state-funded-space-industry.md)。
-- 已知 — Ax-4 已安排多國乘組到 ISS 研究，法國也已為前往 ISS 與規劃中的 Haven-1 安排任務。誰願意搭乘短程任務，已有具體例子。
-- 待查 — 追蹤第二個獨立出資者是否回購、外國研究團隊能否取得長期實驗時段、實際乘員工時與樣品返地。將公款轉購與民間終端需求分列，核對營收時也要看實際付款與驗收。
-- 一個可能的公共買家已可量化。NASA 曾以四名成員至少執行 30 天建模，合計至少 120 人日。2026 年太空站徵案仍待後續授標。可依此比較實際購得的人員時數與樣本返回服務，並追查外國使用權與續購。[太空站需求與徵案](./forecasts-tw/commercial-space-services.md)
-- 提出於：[商業太空服務討論紀錄](./sessions/2026-11-28-commercial-space-services.md)
+- 在 `state-funded-expansion` 分支下，出資做研究的機構可以利用其他機構已安排的輪值。加拿大曾資助 ISS 上的 MARROW 研究，團隊從 12 趟任務的既有乘組招募到受試者。Ax-4 載送多國研究乘組前往 ISS，法國也已為前往 ISS 與規劃中的 Haven-1 安排任務。這些紀錄讓我們知道誰願意支持短期訪站。[受試者與樣本返地紀錄](./wiki-tw/tech/microgravity-research-platforms.md) · [太空站使用權與加拿大的研究經費](./wiki-tw/society/space-station-occupancy.md) · [政府採購與太空站](./wiki-tw/society/state-funded-space-industry.md)
+- 對後繼站，NASA 的 2026 年招標要求標準服務能支援四人停留六個月。加拿大仍在評估 ISS 退役後的安排，也曾與 Axiom 商議研究使用權。哪一筆任務訂單會支付長期輪值？哪一份協議讓外部團隊得以招募志願者、安排量測並取回樣本？[任務條款與加拿大的規劃](./wiki-tw/society/space-station-occupancy.md)
+- 對要接續研究的團隊，比對它在 ISS 最後一次可用的輪值與在後繼站第一次可用的輪值。分別記錄每人連續在軌天數、全體乘員的總人日、研究所用的乘組工時，以及儀器自動運作的天數。從研究報告查有多少名志願者完成所有必要的量測，再依計畫需求查樣本是否已交付。團隊從取得第一人的完整資料到收齊整組資料，可能相隔數年。[研究接續與招募時間估算](./forecasts-tw/commercial-space-services.md)
+- 太空站設施的採購也要持續追蹤。ESA 與 Starlab 在 2026 年 9 月列出 30、60、90、180 天的時段，ESA 也已委託研究歐洲主導的替代方案。查會員國是否核准、誰是最終出資者、付款或實物交換對應到哪些已交付服務，再查有沒有第二個買家在驗收後動用自己的預算續購。[ESA 條件與替代方案](./wiki-tw/concepts/commercial-space-exploration.md) · [商業太空服務預測](./forecasts-tw/commercial-space-services.md)
+- 提出於[商業太空服務討論](./sessions/2026-11-28-commercial-space-services.md)，並在[太空站乘員研究討論](./sessions/2026-11-28-research-on-station-crews.md)中縮小了待查範圍。
 
 ## 哪種磁作用方式能讓獨立加速模組實際可行？
 
