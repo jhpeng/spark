@@ -9,7 +9,9 @@ lifecycle: "active"
 
 # Crewed lunar return, Mars cargo and the first human landing on Mars
 
-We put the chance of a living person reaching the surface of Mars by the end of 2051 at **about 23%**, and the chance of a new crewed lunar landing by 2031 at **75%**. The 25-year horizon comes from the discussion. The probabilities are agent judgments at the [2026 baseline](./index.md), with no assumed lunar mine, Mars settlement or future sponsor. The [polar outpost forecast](./lunar-outpost-near-term.md) also counts a reconnaissance rover launch at its 2028 fork. Here an astronaut must actually reach the surface.
+We put the chance of a living person reaching the surface of Mars by the end of 2051 at **about 23%**, and the chance of a new crewed lunar landing by 2031 at **75%**. The 25-year horizon comes from the discussion. The probabilities are agent judgments at the [2026 baseline](./index.md), with no assumed lunar mine, Mars settlement or future sponsor. The [polar outpost forecast](./lunar-expansion.md#south-pole-outposts) also counts a reconnaissance rover launch at its 2028 fork. Here an astronaut must actually reach the surface.
+
+[Annual to year 5](#near-term) · [Every five years to year 25](#medium-term)
 
 ## Observable milestones
 
@@ -63,7 +65,7 @@ Each line gives the conditional probability and the cumulative probability from 
         └── 2051 · No human on Mars by 2051: no-mars-late-light (95% | path 19%) [pending] *
 ```
 
-## Forks
+## Near term
 
 ### 2031 — People return to the Moon
 
@@ -77,6 +79,8 @@ Each line gives the conditional probability and the cumulative probability from 
 | `lunar-return-late` | No new crewed lunar landing by 2031 | 25% | 25% | `low` | `pending` | `active` |
 
 Two programmes have flight hardware and several years beyond their stated targets to complete the sequence. We assign 25% to a miss because an uncrewed rehearsal, a crew launch system or a new procurement can delay all attempts within one programme. Watch for integrated uncrewed lunar descent and ascent and a funded crew flight.
+
+## Medium term
 
 ### 2041 — Mars cargo after a crewed lunar return
 
@@ -175,7 +179,7 @@ This history includes a ten-tonne cargo arrival by 2041 and a crew touchdown by 
 
 ## Subsequent lunar flights and unresolved checks
 
-In 2032–2036, watch whether a sponsor pays for a **second** crewed surface flight after the first and whether the crew actually lands. Repeat purchases can preserve launch cadence or consume funds earmarked for Mars. A competing government can also pursue its own landing for prestige without joining a shared base. A private operator could bring capital and vehicles to Mars first, but it would still need funding for launches after a failure. The tree conditions on observable flight results and assumes neither a commercial passenger market nor a mandatory route through the Moon. Compare [public space procurement](../wiki/society/state-funded-space-industry.md) and [lunar utility purchases](./lunar-industrial-mid-term.md).
+In 2032–2036, watch whether a sponsor pays for a **second** crewed surface flight after the first and whether the crew actually lands. Repeat purchases can preserve launch cadence or consume funds earmarked for Mars. A competing government can also pursue its own landing for prestige without joining a shared base. A private operator could bring capital and vehicles to Mars first, but it would still need funding for launches after a failure. The tree conditions on observable flight results and assumes neither a commercial passenger market nor a mandatory route through the Moon. Compare [public space procurement](../wiki/society/state-funded-space-industry.md) and [lunar utility purchases](./lunar-expansion.md#lunar-industry).
 
 At the next reviews, compare launch commitments, accepted cargo at the surface, uncrewed ascent results, stocks of spares and crew maintenance hours. A cargo landing removes one major uncertainty while leaving exposure in transit, autonomous repair and evacuation unresolved. The [open questions](../open-questions.md) track these checks. The 2151 tree separately asks whether people remain on the surface throughout its final five years. The two estimates share evidence and cannot be multiplied as independent events. [International exploration](./international-space-exploration.md)
 

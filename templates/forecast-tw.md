@@ -1,5 +1,5 @@
 ---
-title: "<主題預測樹名稱>"
+title: "<預測主題>"
 id: "<topic-slug>"
 period: "<YYYY-MM-DD/YYYY-MM-DD>"
 evidence_cutoff: "<YYYY-MM-DD>"
@@ -7,9 +7,9 @@ updated: "<YYYY-MM-DD>"
 lifecycle: "active"
 ---
 
-<!-- Authoring guidance: follow ../forecasts/AGENTS.md for tree structure, rolling 100-year tiered horizon cadence (Y0+1..+5 annual, Y0+10..+25 every 5 yr, Y0+25..+100 every 25 yr; capped at Y0+100 and rolled forward annually), probabilities, resolution, and revision rules. Keep one thematic tree per file; split a deep subtree into a child file only when this file becomes unwieldy or evolves into an independent theme. Define shared criteria once below rather than repeating boilerplate in every fork. Remove this comment from forecast files. -->
+<!-- Use the topic alone for the title and H1. Follow ../forecasts/AGENTS.md for the common year grid, boundary years, probability accounting and annual rollover. Keep only populated tiers and repeat the dated fork record below for each question, in deadline order. Remove authoring comments before publication. -->
 
-# <主題預測樹名稱>
+# <預測主題>
 
 基準：[forecasts-tw/index](./index.md)
 
@@ -33,13 +33,13 @@ lifecycle: "active"
 |---|---|
 | **<具體里程碑名稱>** | <具體、可觀察的判定標準與所需的運作時間窗。> |
 
-## 分岔
+## 短期預測
 
 ### <YYYY> — <具體事件或里程碑標題>
 
 - **前置路徑**：`index`（或 `<parent-outcome-id>`）
 - **問題**：<以具體語句描述單一互斥且窮盡的問題。>
-- **期限**：`<YYYY-MM-DD>` · **證據截點**：`<YYYY-MM-DD>`
+- **期限**：`<YYYY>-12-31` · **證據截點**：`<YYYY-MM-DD>`
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
@@ -50,6 +50,14 @@ lifecycle: "active"
   - **`<outcome-a-id>`**：<新增條件與後果。連到此處使用的 wiki 知識，並說明它如何影響估計。>
   - **`<outcome-b-id>`**：<補集涵蓋範圍與估計理由。>
 - **驗證與修訂訊號**：<可觀察的領先指標、相關 [wiki 條目](../wiki-tw/concepts/example.md) 與 [待解問題](../open-questions-tw.md)。>
+
+## 中期預測
+
+<!-- Insert the dated forks in this tier, if any. -->
+
+## 長期預測
+
+<!-- Insert the dated forks in this tier, if any. -->
 
 ## 檢查點與修訂訊號
 

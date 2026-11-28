@@ -11,6 +11,8 @@ lifecycle: "active"
 
 使用者希望從政治、商業及環境面向推演至 2051 年。低地球軌道的清除服務帶來公共利益。政府可為培養國內產業資助示範任務；下一具廢棄物能否獲得清理，仍取決於誰有預算且願意付費。以下是依[共同基準](./index.md)提出的主觀估計。
 
+[中期（25 年內，每 5 年）](#中期預測)
+
 ## 有日期的證據
 
 - 日本首趟 ADRAS-J 任務已觀測一具老舊火箭上面級。承包商於 2026 年 9 月為清除任務選定發射商，目標是 2027 年 4 月至 2028 年 3 月發射。ESA 於 2026 年 11 月 17 日簽訂 ClearSpace-1 製造階段合約，發射目標為 2030 年。英國宣布投入逾 6,000 萬英鎊，目標是 2032 年前清除兩顆退役衛星。英國和 ESA 的團隊均有 ClearSpace 參與，兩者的風險有所重疊。[民用清除訂單與交付條件](../wiki-tw/society/orbital-debris-removal-procurement.md) · [JAXA 任務紀錄](https://www.ard.jaxa.jp/eng/crd2/) · [ADRAS-J2 發射商選定](https://www.astroscale.com/en/news/astroscale-japan-selects-isar-aerospace-to-launch-adras-j2) · [ESA 製造合約](https://www.esa.int/articles/about-us/directorates/operations/space-safety/clean-space/clearspace-1-ready-to-be-built) · [英國經費公告](https://www.gov.uk/government/news/world-first-mission-puts-uk-expertise-to-work-to-help-clean-up-space)
@@ -47,6 +49,8 @@ lifecycle: "active"
 納入兩條早期路徑，最後五年達成續購的機率為 75% × 60% + 25% × 25% = **51.25%**。其中，至少一筆訂單由民間出資過半的路徑合計占全部情境的 **16.25%**；達成續購且所有訂單的民間出資均未過半占 **35%**；其餘 **48.75%** 未達續購門檻。單獨把早期清除成功率上、下調十個百分點，續購率就跟著上、下移動 3.5 個百分點。
 
 在「已達續購且沒有民間出資過半的訂單」這類路徑上，再分出兩國公部門各負擔同一單至少兩成的情景。符合所有條件的路徑占總體 30% × 25% ＋ 5% × 15% ＝ **8.25%**；其他付款結構也可能出現在含民間大單的路徑，這裡未做分類。
+
+## 中期預測
 
 ### 2036 — 首次確認清除成功
 

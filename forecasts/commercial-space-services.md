@@ -11,6 +11,8 @@ lifecycle: "active"
 
 This tree asks what customers actually buy as governments begin procuring destinations as well as transport. It separates a station operator, the end payer and the buyer of a deep-space result. The user asked whether ISS retirement, companies and demand for AI could change international exploration. We chose three tests and assigned subjective probabilities as of 28 November 2026. [Common baseline](./index.md) · [Commercial business models](../wiki/concepts/commercial-space-exploration.md) · [International exploration forecast](./international-space-exploration.md)
 
+[Annual to year 5](#near-term) · [Every five years to year 25](#medium-term) · [Every 25 years to year 125](#long-term)
+
 ## What would count as a commercial transition?
 
 | Horizon | Observable result | Estimate across all paths |
@@ -64,7 +66,7 @@ All weights are subjective. The middle estimate is 65% × 30% + 35% × 15% = 24.
         └── 2151 · Fewer than two qualifying deep-space deliveries: no-repeat-deep-space-other-station-delay (85% | path 25.2875%) [pending] *
 ```
 
-## Forks
+## Near term
 
 ### 2031 — First paid crew visit
 
@@ -80,6 +82,8 @@ All weights are subjective. The middle estimate is 65% × 30% + 35% × 15% = 24.
 - **`paid-station-visit`**: Vast and France have announced a named flight. More than one operator is developing hardware, and the five-year test requires only one paid visit. [Crewed visits and hardware milestones](../wiki/society/space-station-occupancy.md)
 - **`no-paid-station-visit`**: A station must fly, commission life support, receive a crew and deliver the contracted service. Losing one launch opportunity could delay the whole sequence.
 - **Validation & revision signals**: Check crew dates, independent operations, customer identity and fulfilment of a paid service. Record access gaps separately using crew-days and research availability.
+
+## Medium term
 
 ### 2051 — Station customers after a paid visit
 
@@ -110,6 +114,8 @@ All weights are subjective. The middle estimate is 65% × 30% + 35% × 15% = 24.
 - **`majority-private-station-delay`**: Later entrants still have twenty years to serve private researchers, manufacturers or passengers.
 - **`other-revenue-station-delay`**: A slow start also raises the cost of keeping teams together. Public anchor contracts could remain essential, or no commercial station may operate.
 - **Validation & revision signals**: Track repeat orders, grant-funded intermediaries, station-level accounts, and the source of seat and laboratory payments.
+
+## Long term
 
 ### 2151 — Deep-space sales after a station visit and private-majority sales
 

@@ -1,5 +1,5 @@
 ---
-title: "From the Apophis and Europa flybys to a Europa surface measurement by 2051"
+title: "From the Apophis and Europa flybys to a Europa surface measurement"
 id: "robotic-flyby-science"
 period: "2027-01-01/2051-12-31"
 evidence_cutoff: "2026-11-28"
@@ -7,9 +7,11 @@ updated: "2026-11-28"
 lifecycle: "active"
 ---
 
-# From the Apophis and Europa flybys to a Europa surface measurement by 2051
+# From the Apophis and Europa flybys to a Europa surface measurement
 
 Ramses has one chance to observe asteroid Apophis before and after it passes Earth. Europa Clipper has a series of planned flybys of Jupiter's moon Europa. Across all branches we estimate **65%** for Ramses to return a before-and-after image pair by the end of 2029, and **85%** for Clipper to return its first close Europa science by the end of 2031. For the full 25-year horizon, we estimate **about 19%** for a robotic lander to return a measurement from the surface of Europa by the end of 2051. The user supplied the horizon. The criteria and probabilities are agent judgments. [Common baseline](./index.md) · [International exploration](./international-space-exploration.md)
+
+[Annual to year 5](#near-term) · [Every five years to year 25](#medium-term)
 
 ## The encounter date and the three science milestones
 
@@ -55,7 +57,7 @@ The Europa observation has probability 65% × 85% + 35% × 85% = 85%. The path o
         └── 2051 · No qualifying Europa surface measurement: no-landed-science-after-missed-flybys (90% | path 4.725%) [pending] *
 ```
 
-## Forks
+## Near term
 
 ### 2029 — Images across the Earth encounter
 
@@ -95,6 +97,8 @@ Even after a successful Ramses observation, Clipper must complete its own captur
 | `no-europa-science-without-image-pair` | Clipper returns no qualifying Europa observation | 15% | 5.25% | `medium` | `pending` | `active` |
 
 A missed Ramses deadline leaves Clipper's independently launched spacecraft on its own trajectory. Reassess on evidence about its Jupiter arrival, instrument status or data return.
+
+## Medium term
 
 ### 2051 — Europa surface science after both early science returns
 

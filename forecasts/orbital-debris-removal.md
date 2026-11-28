@@ -11,6 +11,8 @@ lifecycle: "active"
 
 The user asked for political, commercial and environmental paths through 2051. This forecast follows a public good in low Earth orbit. An agency can buy a demonstration for industrial policy reasons. Returning for another object requires someone with money and a reason to spend it. The probabilities are the authors’ estimates at the [shared baseline](./index.md).
 
+[Every five years to year 25](#medium-term)
+
 ## Dated evidence
 
 - Japan’s first ADRAS-J flight inspected an old rocket stage. In September 2026 the contractor named a launcher for the removal flight and targeted April 2027–March 2028. ESA signed its construction-phase contract for ClearSpace-1 on 17 November 2026 and gave a 2030 launch target. The UK announced over £60 million in support for removing two defunct satellites by 2032. ESA and the UK both use ClearSpace in their industrial teams, so their risks overlap. [Civil removal orders and delivery conditions](../wiki/society/orbital-debris-removal-procurement.md) · [JAXA flight record](https://www.ard.jaxa.jp/eng/crd2/) · [ADRAS-J2 launch selection](https://www.astroscale.com/en/news/astroscale-japan-selects-isar-aerospace-to-launch-adras-j2) · [ESA construction contract](https://www.esa.int/articles/about-us/directorates/operations/space-safety/clean-space/clearspace-1-ready-to-be-built) · [UK funding](https://www.gov.uk/government/news/world-first-mission-puts-uk-expertise-to-work-to-help-clean-up-space)
@@ -47,6 +49,8 @@ The user asked for political, commercial and environmental paths through 2051. T
 Across both histories, the probability of repeat removal in the final five years is 75% × 60% + 25% × 25% = **51.25%**. A majority-private order contributes **16.25%** across all paths. **35%** reach repeat service with all orders at most half privately financed, and **48.75%** miss the repeat-service threshold. Raising or lowering only the early success estimate by ten percentage points changes the repeat-service estimate by 3.5 points.
 
 The new fork distinguishes two-country cost sharing within repeat service where no order is majority private. The joint event takes 30% × 25% + 5% × 15% = **8.25%** across all paths. Public cost sharing alongside a majority-private order is outside this classification.
+
+## Medium term
 
 ### 2036 — A first verified removal
 

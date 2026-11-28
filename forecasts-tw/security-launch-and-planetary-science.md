@@ -11,6 +11,8 @@ lifecycle: "active"
 
 美國國防機關付費維持入軌能力。行星科學團隊要用上這些運力，還得有經費製造探測器、找到相容的火箭，並在發射窗口取得班次。本樹追蹤實際服務過兩類客戶的業者。使用者提出了軍事、經濟與科技面向，作者選用可查得授標與任務分配紀錄的美國案例。以下機率為此案例的主觀估計。[共同基準](./index.md) · [全球發射競爭](./reusable-launch-competition.md)
 
+[短期（5 年內，逐年）](#短期預測) · [中期（25 年內，每 5 年）](#中期預測)
+
 ## 有日期的證據
 
 - 2025 年 4 月 4 日，美國太空軍為「國家安全太空發射」（NSSL）第三階段第二類別（Lane 2）選出三家供應商，估計任務分配到發射約需兩年，部分飛行將落在 2032 財年。合計 2025、2026 兩財年的分配，SpaceX 取得十二趟、聯合發射聯盟（ULA）四趟、藍色起源零趟。美國政府問責署 2026 年評估指出，審查當時新葛倫火箭仍在認證。第三家業者從取得資格、分到任務到實際升空，每一步都可能延遲。[授標、任務分配與認證](../wiki-tw/society/launch-service-procurement.md) · [三份合約](https://www.spaceforce.mil/News/Article-Display/Article/4146459/space-systems-command-awards-national-security-space-launch-phase-3-lane-2-cont/) · [2025 財年分配](https://www.ssc.spaceforce.mil/DesktopModules/ArticleCS/Print.aspx?Article=4148471&ModuleId=705&PortalId=3) · [2026 財年分配](https://www.ssc.spaceforce.mil/DesktopModules/ArticleCS/Print.aspx?Article=4348694&ModuleId=560&PortalId=3) · [問責署報告第 182 頁](https://www.gao.gov/assets/gao-26-108457.pdf)
@@ -50,7 +52,7 @@ lifecycle: "active"
         └── 2051 · 兩類任務都交付的業者為零家：none-final-fewer-science-after-fewer (15% | 路徑 3.3%) [pending] *
 ```
 
-## 分岔
+## 短期預測
 
 ### 2031 — 三家業者完成國安發射
 
@@ -66,6 +68,8 @@ lifecycle: "active"
 - **`three-security-operators`**：第三家業者已經取得合約，還有五個曆年可獲配並完成首趟任務，但前兩輪的任務分配很不平均。
 - **`fewer-security-operators`**：認證、酬載進度或改派訂單，都可能把第三家業者首趟合格發射推遲到 2032 年以後。
 - **驗證與修訂訊號**：核對第三家業者的任務分配日期、認證與買方確認的交付。
+
+## 中期預測
 
 ### 2041 — 三家國安業者之後的行星任務
 

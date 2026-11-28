@@ -11,6 +11,8 @@ lifecycle: "active"
 
 An operator might sell every seat to a station while an Earth agency decides who may live there. We track two observable changes worldwide. Does a privately operated habitat become someone's home? Does a company ever exercise delegated public authority over a resident outside its workforce? Both questions allow any operator, including firms still to be founded. [Common baseline](./index.md) · [Company government and its alternatives](../wiki/society/company-government.md)
 
+[Every five years to year 25](#medium-term) · [Every 25 years to year 125](#long-term)
+
 ## Evidence and resolution
 
 - **Residence.** At an orbital or surface habitat beyond Earth operated by a private company, at least one person completes 12 consecutive months using it as their primary home under an open-ended or renewable residential arrangement. An employee or dependent can qualify. Require a residence record or attestation as well as evidence of actual occupancy. A mission extension or a succession of crew rotations alone establishes duty time. NASA's completed Ax-4 mission and Vast's proposed two-week Haven-1 visits give examples of what mission records can show. [Station visits and residence records](../wiki/society/space-station-occupancy.md) · [NASA mission record](https://www.nasa.gov/humans-in-space/fourth-nasa-enabled-private-flight-to-space-station-completes-safely/) · [Vast habitat design](https://www.vastspace.com/haven-1)
@@ -29,7 +31,7 @@ An operator might sell every seat to a station while an Earth agency decides who
     └── 2076 · No company exercises the specified power: no-company-rule-after-delay (95% | path 76%) [pending] *
 ```
 
-## Forks
+## Medium term
 
 ### 2051 — A private habitat becomes a primary home
 
@@ -45,6 +47,8 @@ An operator might sell every seat to a station while an Earth agency decides who
 - **`resident-by-2051`**: One site and one resident suffice. A wealthy household or a sponsor seeking experienced on-site staff could cover a berth and a return trip well before a self-sufficient settlement exists.
 - **`no-resident-by-2051`**: Current buyers commission visits. Keeping successive crews healthy, supplied and insured already requires repeated spending. A rotation lets a sponsor buy the same work without promising an ongoing home. The 20% is a subjective allowance for a change in what buyers fund over 25 years. The [commercial services forecast](./commercial-space-services.md) measures a paid visit and revenue separately.
 - **Validation & revision signals**: Look for renewable residential terms, actual stays, medical cover, return seats and the right to remain after an assignment. [Migration contracts and exit rights](../wiki/society/migration-contracts-and-resident-rights.md)
+
+## Long term
 
 ### 2076 — Public authority after early residence
 

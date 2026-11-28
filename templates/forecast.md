@@ -1,5 +1,5 @@
 ---
-title: "<Topic forecast tree>"
+title: "<Forecast topic>"
 id: "<topic-slug>"
 period: "<YYYY-MM-DD/YYYY-MM-DD>"
 evidence_cutoff: "<YYYY-MM-DD>"
@@ -7,9 +7,9 @@ updated: "<YYYY-MM-DD>"
 lifecycle: "active"
 ---
 
-<!-- Authoring guidance: follow ../forecasts/AGENTS.md for tree structure, rolling 100-year tiered horizon cadence (Y0+1..+5 annual, Y0+10..+25 every 5 yr, Y0+25..+100 every 25 yr; capped at Y0+100 and rolled forward annually), probabilities, resolution, and revision rules. Keep one thematic tree per file; split a deep subtree into a child file only when this file becomes unwieldy or evolves into an independent theme. Define shared criteria once below rather than repeating boilerplate in every fork. Remove this comment from forecast files. -->
+<!-- Use the topic alone for the title and H1. Follow ../forecasts/AGENTS.md for the common year grid, boundary years, probability accounting and annual rollover. Keep only populated tiers and repeat the dated fork record below for each question, in deadline order. Remove authoring comments before publication. -->
 
-# <Topic forecast tree>
+# <Forecast topic>
 
 Baseline: [forecasts/index](./index.md)
 
@@ -33,13 +33,13 @@ Baseline: [forecasts/index](./index.md)
 |---|---|
 | **<Plain-language milestone name>** | <Concrete, observable criterion and required operating window.> |
 
-## Forks
+## Near term
 
 ### <YYYY> — <Plain-language event or milestone title>
 
 - **Inherited path**: `index` (or `<parent-outcome-id>`)
 - **Question**: <Single mutually exclusive, collectively exhaustive question in plain language.>
-- **Deadline**: `<YYYY-MM-DD>` · **Evidence cutoff**: `<YYYY-MM-DD>`
+- **Deadline**: `<YYYY>-12-31` · **Evidence cutoff**: `<YYYY-MM-DD>`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
@@ -50,6 +50,14 @@ Baseline: [forecasts/index](./index.md)
   - **`<outcome-a-id>`**: <Added conditions and consequences. Link the wiki knowledge used here and explain how it affects the estimate.>
   - **`<outcome-b-id>`**: <Complement scope and estimation rationale.>
 - **Validation & revision signals**: <Observable leading indicators, linked [wiki entries](../wiki/concepts/example.md), and relevant [open questions](../open-questions.md).>
+
+## Medium term
+
+<!-- Insert the dated forks in this tier, if any. -->
+
+## Long term
+
+<!-- Insert the dated forks in this tier, if any. -->
 
 ## Checkpoints and revision triggers
 

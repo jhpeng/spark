@@ -66,7 +66,7 @@ class DocPage:
     backlinks: list[str] = field(default_factory=list)
     citations: list[tuple[int, str, str, str]] = field(default_factory=list)
     counterpart_out: str = ""
-    forecast_tree_data: dict[str, Any] | None = None
+    forecast_node_count: int = 0
 
 
 # ---------------------------------------------------------------------------
@@ -229,17 +229,13 @@ def _parse_fork_details(md: str) -> dict[str, dict[str, str]]:
     return details
 
 
-def parse_forecast_tree_block(md: str, title: str, i18n: dict[str, Any]) -> dict[str, Any] | None:
-    """Parse the indented text tree and fork sections in forecasts/*.md into Mind-Map JSON."""
-    m = re.search(r"```text\s*\n(.*?)\n```", md, re.DOTALL)
-    if not m:
-        return None
-    lines = [ln.rstrip() for ln in m.group(1).splitlines() if ln.strip()]
-    if not lines:
-        return None
-
-    fork_details = _parse_fork_details(md)
+def parse_forecast_tree_block(
+    lines: list[str], fork_details: dict[str, dict[str, str]], title: str, i18n: dict[str, Any],
+) -> dict[str, Any] | None:
+    """Parse one tree overview using the outcome records from its book."""
+    lines = [line.rstrip() for line in lines if line.strip()]
     nodes: list[dict[str, Any]] = []
+    path_percent = {"index": 100.0}
     stack: list[tuple[int, str]] = []  # (depth, node_id)
 
     for idx, raw in enumerate(lines):
@@ -293,6 +289,11 @@ def parse_forecast_tree_block(md: str, title: str, i18n: dict[str, Any]) -> dict
             stack.pop()
         parent_id = stack[-1][1] if stack else "index"
 
+        # The table may round a displayed path. Sum leaves from their conditional products.
+        conditional = re.fullmatch(r"([0-9.]+)%", cond_str)
+        path_percent[node_id] = (
+            path_percent[parent_id] * float(conditional[1]) / 100 if conditional else cum_val
+        )
         fd = fork_details.get(node_id, {})
         nodes.append({
             "id": node_id,
@@ -317,7 +318,7 @@ def parse_forecast_tree_block(md: str, title: str, i18n: dict[str, Any]) -> dict
         return None
 
     parent_ids = {n["parent"] for n in nodes if n["parent"]}
-    leaf_sum = round(sum(n["cum"] for n in nodes if n["id"] not in parent_ids), 1)
+    leaf_sum = round(sum(value for node_id, value in path_percent.items() if node_id not in parent_ids), 1)
 
     return {
         "title": title,
@@ -414,7 +415,6 @@ def render_markdown(
     src_to_out: dict[str, str],
     i18n: dict[str, Any],
     strip_first_h1: bool = True,
-    hide_ascii_tree: bool = False,
 ) -> tuple[str, list[tuple[int, str, str]], list[str], list[tuple[int, str, str, str]]]:
     """Convert Markdown to semantic HTML, returning (html, toc, resolved_md_links, citations)."""
     lines = md.splitlines()
@@ -428,7 +428,9 @@ def render_markdown(
     i = 0
     n = len(lines)
     skipped_h1 = False
-    skipped_tree = False
+    section_title = doc.title
+    fork_details = _parse_fork_details(md) if doc.archetype == "forecast-tree" else {}
+    doc.forecast_node_count = 0
 
     def unique_id(text: str) -> str:
         base = slugify(text)
@@ -581,9 +583,17 @@ def render_markdown(
                 code_lines.append(lines[i])
                 i += 1
             i += 1  # consume closing ```
-            if hide_ascii_tree and lang == "text" and not skipped_tree:
-                skipped_tree = True
-                continue
+            if lang == "text" and doc.archetype == "forecast-tree":
+                tree = parse_forecast_tree_block(code_lines, fork_details, f"{doc.title} · {section_title}", i18n)
+                if tree:
+                    doc.forecast_node_count += len(tree["nodes"])
+                    payload = json.dumps(tree, ensure_ascii=False).replace("</", "<\\/")
+                    out.append(render_template("forecast-map.html", {
+                        "tree_overview_label": html.escape(section_title),
+                        "reset_selection_label": html.escape(i18n["forecast"]["reset_selection"]),
+                        "tree_json": payload,
+                    }))
+                    continue
             if lang == "spark-visual":
                 out.append(render_spark_visual_block("\n".join(code_lines), doc.src_rel, i18n))
                 continue
@@ -600,6 +610,8 @@ def render_markdown(
                 skipped_h1 = True
                 i += 1
                 continue
+            if level == 2:
+                section_title = strip_markdown_inline(raw_title)
             hid = unique_id(raw_title)
             if level in (2, 3):
                 toc.append((level, hid, strip_markdown_inline(raw_title)))
@@ -945,7 +957,7 @@ def page_modification_times() -> dict[str, str]:
     return timestamps
 
 
-def discover_docs(i18n_map: dict[str, dict[str, Any]]) -> list[DocPage]:
+def discover_docs() -> list[DocPage]:
     md_files: list[Path] = []
     for root_doc in ROOT_DOCS:
         p = REPO_ROOT / root_doc
@@ -995,9 +1007,6 @@ def discover_docs(i18n_map: dict[str, dict[str, Any]]) -> list[DocPage]:
                     if target:
                         doc.depends_on_rels.append(target)
 
-        if archetype == "forecast-tree":
-            doc.forecast_tree_data = parse_forecast_tree_block(body, title, i18n_map[lang])
-
         docs.append(doc)
     return docs
 
@@ -1026,7 +1035,7 @@ def build_top_nav_html(lang: str, current_out: str, active_section: str, i18n: d
     if lang == "zh-tw":
         items = [
             ("home", i18n["nav"]["home"], "zh-tw/index.html"),
-            ("forecasts", i18n["nav"]["forecasts"], "forecasts-tw/lunar-expansion.html"),
+            ("forecasts", i18n["nav"]["forecasts"], "forecasts-tw/index.html"),
             ("wiki", i18n["nav"]["wiki"], "wiki-tw/concepts/space-expansion-motives.html"),
             ("canon", i18n["nav"]["canon"], "canon/laws-tw.html"),
             ("graph", i18n["nav"]["knowledge_graph"], "zh-tw/graph.html"),
@@ -1035,7 +1044,7 @@ def build_top_nav_html(lang: str, current_out: str, active_section: str, i18n: d
     else:
         items = [
             ("home", i18n["nav"]["home"], "index.html"),
-            ("forecasts", i18n["nav"]["forecasts"], "forecasts/lunar-expansion.html"),
+            ("forecasts", i18n["nav"]["forecasts"], "forecasts/index.html"),
             ("wiki", i18n["nav"]["wiki"], "wiki/concepts/space-expansion-motives.html"),
             ("canon", i18n["nav"]["canon"], "canon/laws.html"),
             ("graph", i18n["nav"]["knowledge_graph"], "graph.html"),
@@ -1179,7 +1188,7 @@ def build() -> None:
     if (REPO_ROOT / "assets").is_dir():
         shutil.copytree(REPO_ROOT / "assets", DIST_DIR / "assets")
 
-    docs = discover_docs(i18n_map)
+    docs = discover_docs()
     modified_times = page_modification_times()
     src_map = {d.src_rel: d for d in docs}
     src_to_out = {d.src_rel: d.out_rel for d in docs}
@@ -1202,7 +1211,6 @@ def build() -> None:
             src_to_out,
             i18n,
             strip_first_h1=True,
-            hide_ascii_tree=(d.forecast_tree_data is not None),
         )
         if d.archetype == "wiki-entry":
             body_html = enhance_wiki_html(body_html, i18n)
@@ -1253,21 +1261,13 @@ def build() -> None:
                 "backlinks_html": backlinks_html,
             })
         elif d.archetype == "forecast-tree":
-            if d.forecast_tree_data:
-                json_blob = json.dumps(d.forecast_tree_data, ensure_ascii=False).replace("</", "<\\/")
-                tree_fallback = f'<script type="application/json" class="sp-forecast-data">{json_blob}</script>'
+            if d.forecast_node_count:
                 extra_scripts = f'<script type="module" src="{prefix}js/forecast-tree.js?v={asset_version}"></script>'
-            else:
-                tree_fallback = f'<p class="sp-mono">{html.escape(d.src_rel)}</p>'
             shell_html = render_template("forecast-tree.html", {
                 "nav_html": nav_html,
                 "forecast_eyebrow": html.escape(f'{i18n["nav"]["forecasts"]} · {d.src_rel}'),
                 **heading,
                 "meta_badges_html": meta_badges,
-                "tree_id": html.escape(str(d.meta.get("id") or slugify(d.title))),
-                "tree_overview_label": html.escape(i18n["nav"]["forecasts"]),
-                "reset_selection_label": html.escape(i18n["forecast"]["reset_selection"]),
-                "tree_fallback_html": tree_fallback,
                 "content_html": rendered_bodies[d.src_rel] + build_citations_html(d.citations, i18n),
                 "toc_label": html.escape(i18n["meta"]["toc"]),
                 "toc_html": toc_html,
@@ -1347,7 +1347,7 @@ def build() -> None:
         forecast_docs = [d for d in lang_docs if d.section == "forecasts"]
         canon_docs = [d for d in lang_docs if d.section == "canon"]
 
-        forecast_href = rel_href(out_rel, "forecasts-tw/lunar-expansion.html" if lang == "zh-tw" else "forecasts/lunar-expansion.html")
+        forecast_href = rel_href(out_rel, "forecasts-tw/index.html" if lang == "zh-tw" else "forecasts/index.html")
         laws_href = rel_href(out_rel, "canon/laws-tw.html" if lang == "zh-tw" else "canon/laws.html")
         motives_href = rel_href(out_rel, "wiki-tw/concepts/space-expansion-motives.html" if lang == "zh-tw" else "wiki/concepts/space-expansion-motives.html")
         graph_href = rel_href(out_rel, "zh-tw/graph.html" if lang == "zh-tw" else "graph.html")
@@ -1359,11 +1359,7 @@ def build() -> None:
             f'<a class="sp-btn" href="{html.escape(laws_href)}">{html.escape(i18n["nav"]["laws"])}</a>',
         ])
 
-        forecast_nodes_count = sum(
-            len(fd.forecast_tree_data["nodes"])
-            for fd in forecast_docs
-            if fd.forecast_tree_data
-        )
+        forecast_nodes_count = sum(doc.forecast_node_count for doc in forecast_docs)
         stats_metrics_html = "\n".join([
             f'<div class="sp-metric"><div class="sp-metric-value">{len(wiki_docs)}</div><div class="sp-metric-label">{html.escape(i18n["nav"]["wiki"])}</div></div>',
             f'<div class="sp-metric"><div class="sp-metric-value">{forecast_nodes_count}</div><div class="sp-metric-label">{html.escape(i18n["nav"]["forecasts"])}</div></div>',

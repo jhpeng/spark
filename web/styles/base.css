@@ -384,6 +384,10 @@ details.sp-nav-group[open] > .sp-nav-heading .sp-nav-chevron {
   color: var(--text-primary);
 }
 
+[data-archetype="forecast-tree"] .sp-prose :is(h2, h3)[id] {
+  scroll-margin-top: calc(var(--header-height) + var(--space-3));
+}
+
 .sp-prose h2 {
   font-family: var(--font-serif);
   font-size: var(--text-2xl);

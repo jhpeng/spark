@@ -11,6 +11,8 @@ lifecycle: "active"
 
 An operator that launches its own constellation can fly frequently while outsiders still struggle to book a slot. This worldwide forecast tracks who can repeatedly deliver to orbit with previously flown hardware, a possible input to commercial satellite, civil science and lunar schedules. The user supplied the 25-year horizon. We chose the flight thresholds and assigned subjective probabilities. [Common baseline](./index.md) · [European civil connectivity](./sovereign-orbital-connectivity.md) · [Commercial services and buyers](./commercial-space-services.md)
 
+[Annual to year 5](#near-term) · [Every five years to year 25](#medium-term)
+
 ## Flight evidence through November 2026
 
 The [stage identities and payload delivery records](../wiki/tech/orbital-launch-stage-reuse.md) distinguish a recovery, a reflight and delivery to the required orbit.
@@ -57,7 +59,7 @@ With the remaining weights held fixed, a 50–90% range for the first gate yield
         └── 2051 · Fewer than three operators reach the two-year cadence: below-cadence-fewer-late (45% | path 9.45%) [pending] *
 ```
 
-## Forks
+## Near term
 
 ### 2031 — Two operators deliver six reflights each
 
@@ -73,6 +75,8 @@ With the remaining weights held fixed, a 50–90% range for the first gate yield
 - **`two-operators`**: Falcon demonstrates the cadence. New Glenn has reflown hardware and two Chinese programmes have recovered stages. A national constellation can underwrite a second fleet.
 - **`fewer-than-two`**: Pad repairs, inspection costs or insufficient payloads can keep a second fleet below six successful flights that year.
 - **Validation & revision signals**: Check dated deliveries, stage identities and control over launch schedules.
+
+## Medium term
 
 ### 2036 — A third operator after two established fleets
 

@@ -1,5 +1,5 @@
 ---
-title: "Who buys orbital computing through 2051?"
+title: "Who buys orbital computing?"
 id: "orbital-computing-market"
 period: "2027-01-01/2051-12-31"
 evidence_cutoff: "2026-11-28"
@@ -7,9 +7,11 @@ updated: "2026-11-28"
 lifecycle: "active"
 ---
 
-# Who buys orbital computing through 2051?
+# Who buys orbital computing?
 
 A fire agency can pay to receive a hotspot alert sooner when the satellite processes its own image. A cloud customer uploading a job from Earth has a different reason to choose an orbital computer. We estimate an **80%** chance of a repeat purchase of a product processed near its sensor by 2031, **52%** for three months of paid processing of Earth-originating jobs by 2041, and **about 13%** for one provider to average a megawatt on such jobs in each of 2050 and 2051. These are our judgments in response to the user's 25-year question. [Common baseline](./index.md) · [Orbital data centers](../wiki/tech/orbital-data-centers.md)
+
+[Annual to year 5](#near-term) · [Every five years to year 25](#medium-term)
 
 ## Observable milestones
 
@@ -63,7 +65,7 @@ Across histories, the 2041 probability is 80% × 55% + 20% × 40% = **52%**. For
         └── 2051 · Paid Earth-origin jobs fall below the two-year threshold: below-megawatt-after-delays (95% | path 11.4%) [pending] *
 ```
 
-## Forks
+## Near term
 
 ### 2031 — Follow-on orders for processed observations
 
@@ -77,6 +79,8 @@ Across histories, the 2041 probability is 80% × 55% + 20% × 40% = **52%**. For
 | `no-observation-renewal` | No qualifying observation renewal | 20% | 20% | `medium` | `pending` | `active` |
 
 The public fire programme and the flown radar processor make a repeat order plausible within five years. False alerts, raw-data requirements or agencies bringing analysis in-house could instead keep follow-on money on the ground. Check the next order against the product actually accepted.
+
+## Medium term
 
 ### 2041 — Ground customers after an observation renewal
 

@@ -11,6 +11,8 @@ lifecycle: "active"
 
 US defence agencies pay for access to orbit. A planetary science agency needs a funded spacecraft, a compatible rocket and a launch slot in the right window. This tree follows the operators that actually serve both buyers. The user proposed examining military, economic and technological drivers. The authors chose the US procurement case because its award and assignment records are public. The estimates are subjective and apply only to this case. [Common baseline](./index.md) · [Global launch competition](./reusable-launch-competition.md)
 
+[Annual to year 5](#near-term) · [Every five years to year 25](#medium-term)
+
 ## Dated evidence
 
 - On 4 April 2025 the US Space Force selected three providers for Phase 3 Lane 2 of National Security Space Launch (NSSL). It projected roughly two years from assignment to launch, with flights extending into FY2032. In the FY2025 and FY2026 assignment rounds combined, SpaceX received 12 missions, ULA four and Blue Origin zero. In its 2026 assessment GAO reported that New Glenn certification was still in progress at the time of review. These are distinct stages at which the third supplier could fall behind. [Awards, assignments and certification](../wiki/society/launch-service-procurement.md) · [Three contracts](https://www.spaceforce.mil/News/Article-Display/Article/4146459/space-systems-command-awards-national-security-space-launch-phase-3-lane-2-cont/) · [FY2025 assignments](https://www.ssc.spaceforce.mil/DesktopModules/ArticleCS/Print.aspx?Article=4148471&ModuleId=705&PortalId=3) · [FY2026 assignments](https://www.ssc.spaceforce.mil/DesktopModules/ArticleCS/Print.aspx?Article=4348694&ModuleId=560&PortalId=3) · [GAO, p. 182](https://www.gao.gov/assets/gao-26-108457.pdf)
@@ -50,7 +52,7 @@ A qualifying civil flight delivers a robotic science spacecraft to its contracte
         └── 2051 · None delivers both types of mission: none-final-fewer-science-after-fewer (15% | path 3.3%) [pending] *
 ```
 
-## Forks
+## Near term
 
 ### 2031 — Three suppliers complete security launches
 
@@ -66,6 +68,8 @@ A qualifying civil flight delivers a robotic science spacecraft to its contracte
 - **`three-security-operators`**: A third supplier has a contract and five calendar years in which to receive and complete its first assignment. The initial rounds show how unevenly orders can arrive.
 - **`fewer-security-operators`**: Certification, payload readiness or reassignment can move the third provider’s first accepted flight into 2032 or later.
 - **Validation & revision signals**: Check the third supplier’s dated assignment, certification and buyer-confirmed delivery.
+
+## Medium term
 
 ### 2041 — Planetary launches after three security suppliers
 

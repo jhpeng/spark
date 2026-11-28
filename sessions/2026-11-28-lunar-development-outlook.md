@@ -20,7 +20,7 @@ topic: Political economy and competing paths for lunar development
 
 ## Entries created or changed
 
-- Updated the [baseline](../forecasts/index.md) and the [near](../forecasts/lunar-outpost-near-term.md), [medium](../forecasts/lunar-industrial-mid-term.md) and [long](../forecasts/lunar-expansion.md) trees in both languages. Prior estimates are retained in the trees' revision histories and in the preceding repository commit.
+- Updated the [baseline](../forecasts/index.md) and the [near](../forecasts/lunar-expansion.md#south-pole-outposts), [medium](../forecasts/lunar-expansion.md#lunar-industry) and [long](../forecasts/lunar-expansion.md) trees in both languages. Prior estimates are retained in the trees' revision histories and in the preceding repository commit.
 - Revised the paired drafts on [public procurement](../wiki/society/state-funded-space-industry.md), [geopolitics](../wiki/concepts/geopolitical-drivers-of-space-expansion.md), [lunar customers](../wiki/concepts/lunar-base-development.md), [exports](../wiki/concepts/lunar-earth-cargo.md), [resource utilization](../wiki/tech/lunar-resource-utilization.md), [polar power](../wiki/tech/lunar-south-pole-industrial-power.md) and [orbital computing](../wiki/tech/orbital-data-centers.md).
 
 ## Open questions raised

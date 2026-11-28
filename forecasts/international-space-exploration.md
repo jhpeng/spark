@@ -1,5 +1,5 @@
 ---
-title: "International space exploration through 2151"
+title: "International space exploration"
 id: "international-space-exploration"
 period: "2026-11-28/2151-12-31"
 evidence_cutoff: "2026-11-28"
@@ -7,9 +7,11 @@ updated: "2026-11-28"
 lifecycle: "active"
 ---
 
-# International space exploration through 2151
+# International space exploration
 
 The five polities in the discussion can influence which experiments fly, which launchers stay in production and who gets telescope or antenna time. This tree follows three observable results over the next five, twenty-five and 125 years. The user chose the actors and horizons. The milestones, time windows and probabilities are our judgments as of 28 November 2026. [Dated baseline](./index.md) · [National roles and sources](../wiki/concepts/geopolitical-drivers-of-space-expansion.md)
+
+[Annual to year 5](#near-term) · [Every five years to year 25](#medium-term) · [Every 25 years to year 125](#long-term)
 
 ## What could happen over five, twenty-five and 125 years?
 
@@ -75,7 +77,7 @@ Each line gives the conditional and cumulative probability. The twelve terminal 
         └── 2151 · No living person has landed on Mars: no-mars-landing-fewer-lunar-miss (45% | path 2.8125%) [pending] *
 ```
 
-## Forks
+## Near term
 
 ### 2031 — New international lunar measurement
 
@@ -91,6 +93,8 @@ Each line gives the conditional and cumulative probability. The twelve terminal 
 - **`partner-lunar-science`**: Several landing programmes have room for partner hardware. The Chang’e-6 result demonstrates the full chain from payload integration to receipt of science.
 - **`no-partner-lunar-science`**: One missed launch, soft landing or commissioning step can take every partner instrument out of the window together.
 - **Validation & revision signals**: Track launch manifests, integrated payload tests and the host and instrument teams’ announcements of surface data.
+
+## Medium term
 
 ### 2051 — Planetary missions after a lunar measurement
 
@@ -121,6 +125,8 @@ Each line gives the conditional and cumulative probability. The twelve terminal 
 - **`two-programmes-after-lunar-miss`**: A missed lunar landing can be local to the lander. Other programmes may keep launching to asteroids, planets and their moons.
 - **`fewer-programmes-after-lunar-miss`**: A prolonged funding or launch interruption could affect both lunar and planetary portfolios. Even a successful mission can be the only one in the window.
 - **Validation & revision signals**: By 2046 inspect funded flight schedules, the identity of the budget holders, distinct launcher families and booked ground-station time. Resolve on the actual encounter and data dates.
+
+## Long term
 
 ### 2151 — Mars crews following lunar science and two planetary missions
 
@@ -192,7 +198,7 @@ Each line gives the conditional and cumulative probability. The twelve terminal 
 
 ## Dependencies and unresolved questions
 
-The positive association between the 2031 and 2051 milestones is a judgment about learning, funding continuity and access to launchers. Lunar flight success is an imperfect indicator of those conditions. The two historical comparisons support a relatively high starting estimate for 2051. The five-point difference is a subjective allowance for shared funding and tracking risk. Two windows do not calibrate it. A limited lunar failure and a thriving planetary programme can coexist. The century projection assumes neither the survival of today’s alliances nor profitable lunar propellant exports. The [lunar industry tree](./lunar-industrial-mid-term.md) has separate thresholds for shared services sold to multiple customers. To update this tree, look for funded second flights, a partner changing launch providers after a delay, actual access to tracking time and local repair during a supply interruption. [Open questions](../open-questions.md) · [Physical constraints](../canon/laws.md)
+The positive association between the 2031 and 2051 milestones is a judgment about learning, funding continuity and access to launchers. Lunar flight success is an imperfect indicator of those conditions. The two historical comparisons support a relatively high starting estimate for 2051. The five-point difference is a subjective allowance for shared funding and tracking risk. Two windows do not calibrate it. A limited lunar failure and a thriving planetary programme can coexist. The century projection assumes neither the survival of today’s alliances nor profitable lunar propellant exports. The [lunar industry tree](./lunar-expansion.md#lunar-industry) has separate thresholds for shared services sold to multiple customers. To update this tree, look for funded second flights, a partner changing launch providers after a delay, actual access to tracking time and local repair during a supply interruption. [Open questions](../open-questions.md) · [Physical constraints](../canon/laws.md)
 
 ## Revision history
 

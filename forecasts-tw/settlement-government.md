@@ -11,6 +11,8 @@ lifecycle: "active"
 
 一家業者可以賣出太空站的每一個座位，居留資格仍由地球上的公家機關決定。這棵樹追蹤全球兩件可查證的事。第一，有沒有人把民營太空設施當作主要住所？第二，是否有公司行使受委託的公權力，把自己訂的規則用在非員工居民身上？任何業者都可能符合，包括今天還沒成立的公司。[共同基準](./index.md) · [公司治理與聚落的其他選擇](../wiki-tw/society/company-government.md)
 
+[中期（25 年內，每 5 年）](#中期預測) · [長期（125 年內，每 25 年）](#長期預測)
+
 ## 證據與判定
 
 - **居住。** 至少一人在地球以外，由民營公司營運的軌道或天體表面設施，以不定期或可續期的居住身分，連續滿 12 個月以此為主要住所。員工、眷屬都可計入。須同時有居住身分證明及實際入住紀錄。延長任務或接連輪值，只能確認值勤時間。NASA 完成的 Ax-4 任務與 Vast 為 Haven-1 規劃的兩週訪問，提供了任務紀錄的對照。[太空站任務訪問與居留紀錄](../wiki-tw/society/space-station-occupancy.md) · [NASA 任務紀錄](https://www.nasa.gov/humans-in-space/fourth-nasa-enabled-private-flight-to-space-station-completes-safely/) · [Vast 設施設計](https://www.vastspace.com/haven-1)
@@ -29,7 +31,7 @@ lifecycle: "active"
     └── 2076 · 未有公司行使此項公權力: no-company-rule-after-delay (95% | 路徑 76%) [pending] *
 ```
 
-## 分岔
+## 中期預測
 
 ### 2051 — 民營設施成為主要住所
 
@@ -45,6 +47,8 @@ lifecycle: "active"
 - **`resident-by-2051`**: 一處設施、一位居民即可成立。即使聚落距離自給自足還很遠，富裕家戶或想留住熟手的出資者也可能付得起床位與返航費用。
 - **`no-resident-by-2051`**: 目前買家採購的是有期限的訪問。維持輪班人員的健康、補給與保險已需要持續支出。出資者透過輪調就能取得相同的工作成果。20% 是對未來 25 年有人出資購買長居服務的主觀估計。[商業服務預測](./commercial-space-services.md)另行追蹤付費造訪與站務收入。
 - **驗證與修訂訊號**: 查可續期的居住條款、實際居住期間、醫療保障、返程座位，以及任務結束後能否留下。[移民契約與離開的權利](../wiki-tw/society/migration-contracts-and-resident-rights.md)
+
+## 長期預測
 
 ### 2076 — 較早出現居民之後的公權力
 

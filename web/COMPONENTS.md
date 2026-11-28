@@ -46,7 +46,7 @@ These engines consume build-time JSON emitted by `web/build.py`. Authors do not 
 
 | Engine | Script | Input Data | Behavior |
 |---|---|---|---|
-| Interactive Forecast Mind-Map | `web/js/forecast-tree.js` | Embedded per-tree JSON parsed from `forecasts/*.md` | Renders an interactive horizontal mind-map (never a raw ASCII text dump) with smooth curved Bézier connectors weighted by cumulative path probability; clicking any node illuminates its full ancestral path from baseline and updates an attached fork inspector showing conditional & cumulative probabilities, milestone criteria, rationale, and revision signals. |
+| Interactive Forecast Mind-Map | `web/js/forecast-tree.js` | One embedded JSON payload per Markdown tree overview. A book with several baseline questions renders a separate map and leaf total for each. | Renders an interactive horizontal mind-map (never a raw ASCII text dump) with smooth curved Bézier connectors weighted by cumulative path probability; clicking any node illuminates its full ancestral path from baseline and updates an attached fork inspector showing conditional & cumulative probabilities, milestone criteria, rationale, and revision signals. |
 | Knowledge Dependency Graph | `web/js/knowledge-graph.js` | `dist/graph.json` | Interactive graph of all entries and `depends_on` / `uses` edges, filterable by `kind`, `status`, and `grounding`, with node preview and click-to-navigate. |
 | Structured Timeline | `web/js/timeline.js` | Parsed `canon/timeline*.md` | Filterable view separating shared premises from named-branch timelines. |
 

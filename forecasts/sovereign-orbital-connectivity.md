@@ -1,5 +1,5 @@
 ---
-title: "European public satellite connectivity through 2051"
+title: "European public satellite connectivity"
 id: "sovereign-orbital-connectivity"
 period: "2026-11-28/2051-12-31"
 evidence_cutoff: "2026-11-28"
@@ -7,9 +7,11 @@ updated: "2026-11-28"
 lifecycle: "active"
 ---
 
-# European public satellite connectivity through 2051
+# European public satellite connectivity
 
 A public agency responding to a flood can reserve satellite bandwidth without owning a spacecraft. Will Europe buy and keep that capacity collectively, and will it share it with partners outside the EU? The user requested a 25-year political and economic forecast. We chose European civil users as a case with an observable starting point, and assigned the thresholds and probabilities here. [Common baseline](./index.md) · [State-funded space industry](../wiki/society/state-funded-space-industry.md)
+
+[Annual to year 5](#near-term) · [Every five years to year 25](#medium-term)
 
 ## Observations at the evidence cutoff
 
@@ -63,7 +65,7 @@ The estimates are subjective. Across all paths, the chance of a follow-on delive
 
 Among recurring cross-border histories, those with a 2041 follow-on order carry 47.6% of all paths and those without carry 11.2%. We assign conditional crisis draws of 40% and 25% respectively. A later restart can leave less time to train staff, reserve capacity and equip terminals. These estimates combine readiness with the chance of a qualifying emergency. There is no observed frequency with which to calibrate them. Recurring cross-border service with a crisis draw therefore totals 47.6% × 40% + 11.2% × 25% = **21.84%**.
 
-## Forks
+## Near term
 
 ### 2031 — First civil delivery from IRIS²
 
@@ -79,6 +81,8 @@ Among recurring cross-border histories, those with a 2041 follow-on order carry 
 - **`civil-use`**: The 2030 initial-service target leaves roughly one extra year, and a public-service hub and national customers already exist.
 - **`civil-delay`**: Separate launch, ground and approval schedules can slip. The existing pool lets public users keep working during delays.
 - **Validation & revision signals**: Check commissioning, operational accreditation and the end user's record of an actual link.
+
+## Medium term
 
 ### 2041 — Renewal after early civil use
 
