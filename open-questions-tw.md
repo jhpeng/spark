@@ -14,8 +14,9 @@
 
 ## 誰支付保護共用發射場的追加費用？
 
-- 範圍為 `climate-adaptation-pressure` 與瓦勒普斯的民用、國防使用者。下一次岸防工程由哪個機關、州政府或租戶出資？查驗收金額、租約中的成本分攤，以及民用客戶是否續訂班次。可藉此判斷場地繼續運作時，誰取得了可用的發射時段。[岸防與發射](./forecasts-tw/coastal-spaceports.md) · [工程實績](./wiki-tw/concepts/climate-adaptation-pressure.md)
-- 提出於[二十五年推演複核](./sessions/2026-11-28-space-exploration-stress-test.md)。
+- 範圍為 `climate-adaptation-pressure` 與瓦勒普斯的民用、國防使用者。以往工程有聯邦出資，維州的岸防專款編到 2016 會計年度，2025 年的租約也讓 NASA 可用租金支應符合規定的設施改善。[出資紀錄](./wiki-tw/concepts/climate-adaptation-pressure.md)
+- 下一標離岸堤工程應比對契約承諾金額、驗收紀錄，以及支應施工及後續維護的經費科目。查各公部門預算或租約分攤多少、誰決定續編經費，以及哪一個民用客戶具備相容運載火箭並訂到瓦勒普斯的可用發射時段。NASA 已有在更換火箭期間從佛州繼續太空站補給的先例。[岸防與發射](./forecasts-tw/coastal-spaceports.md) · [民用補給先例](./wiki-tw/concepts/climate-adaptation-pressure.md)
+- 提出於[二十五年推演複核](./sessions/2026-11-28-space-exploration-stress-test.md)，並在[瓦勒普斯岸防出資討論](./sessions/2026-11-28-wallops-shoreline-funding.md)縮小待查範圍。
 
 ## 哪些機構有權親自檢驗第一批火星地表樣本？
 

@@ -47,7 +47,7 @@ If the records cannot distinguish the outcomes, score the fork `unresolved`.
 | `early-shoreline-work` | A new protection campaign finishes | 80% | 80% | `low` | `pending` | `active` |
 | `no-early-shoreline-work` | No new protection campaign finishes by 2031 | 20% | 20% | `low` | `pending` | `active` |
 
-Past construction, several public beneficiaries and the Army Corps’ November 2026 presolicitation for new breakwaters make another job likely. NASA assessed a seven-year implementation window, longer than the five-year scoring window. Delayed funding or an acceptable monitored beach profile can put completion after 2031. [NASA’s project sequence](../wiki/concepts/climate-adaptation-pressure.md)
+Earlier federally funded campaigns and the Army Corps’ November 2026 breakwater presolicitation make another job likely. That package is estimated to take about 325 days once the notice to proceed is issued, so one completed package can qualify within 2027–2031 even if the rest of NASA’s seven-year plan continues later. Limited funding, later authorization or a decision to defer work based on beach surveys could put completion after 2031. [Project scale, schedule and funding](../wiki/concepts/climate-adaptation-pressure.md)
 
 ## Medium term
 
@@ -63,7 +63,7 @@ Past construction, several public beneficiaries and the Army Corps’ November 2
 | `early-work-flight-only` | A civil flight without late protection work | 25% | 20% | `very-low` | `pending` | `active` |
 | `early-work-no-civil-flight` | No qualifying civil flight | 20% | 16% | `very-low` | `pending` | `active` |
 
-Timely work suggests the tenants can share a capital decision. Allocate 80% to a late civil mission under that history. Repeated work as the coast changes is the largest single outcome. A durable barrier could also last through the final decade, or a new station could purchase its cargo launches elsewhere even as navy or suborbital users maintain the site. [Protection and who benefits](../wiki/concepts/climate-adaptation-pressure.md)
+Timely completion signals a willingness to protect the site. Earlier campaigns used public funding, and a tenant lease offers another source of capital. Repeated work remains the largest single outcome because erosion can outpace protection away from the breakwaters. Allocate 80% to a late civil mission under this history. For a civil mission to return, a buyer also needs a working vehicle and a usable booking. NASA's Northrop Grumman cargo service continued from Florida after the older Wallops launcher retired. A future customer could likewise keep flying elsewhere while federal users continue funding Wallops. [Funding history, erosion and cargo precedent](../wiki/concepts/climate-adaptation-pressure.md)
 
 ### 2051 — Late operations after an early gap
 
@@ -81,8 +81,9 @@ A missed early deadline can mean quieter erosion or postponed works, so a later 
 
 ## Dependencies and revision signals
 
-Check shoreline surveys against funded works, the completion date, civil payload commitments, and the flight record. If another cargo launcher or site wins the customer, update the flight estimate even with good coastal protection. The 80% versus 65% comparison conditions on an early spending decision, which also reveals continued demand. It cannot identify the causal effect of construction or the fraction of storms attributable to climate change. The user requested the climate dimension. The site, criteria and probabilities are our extrapolation. [Evidence and limitations](../wiki/concepts/climate-adaptation-pressure.md) · [Unresolved payer question](../open-questions.md)
+For 2031, check the specific funding account and contract obligation, the notice to proceed and the acceptance date. For later protection, compare surveys with the scope of funded follow-on work and check for recurrent funding through appropriations or lease receipts. A civil payload order that names Wallops, has a compatible launcher and has a usable slot strengthens the 2051 flight estimate. Rebooking at another range lowers it even if protection improves. The 80% versus 65% comparison treats early completion as a signal of continued investment in the site. These subjective estimates describe a conditional association and supply no attribution of storms to climate change. The user requested the climate dimension. The site, criteria and probabilities are our extrapolation. [Evidence and limitations](../wiki/concepts/climate-adaptation-pressure.md) · [Unresolved payer question](../open-questions.md)
 
 ## Revision history
 
 - `2026-11-28` Created in the twenty-five-year reassessment. [Session record](../sessions/2026-11-28-space-exploration-stress-test.md)
+- `2026-11-28` Added the construction schedule, documented payment channels and a civil cargo rebooking precedent. The evidence sharpens the conditions for revising each estimate, with the funding split and civil bookings still open. The existing subjective estimates carry forward. [Wallops funding session](../sessions/2026-11-28-wallops-shoreline-funding.md)

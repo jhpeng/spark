@@ -14,8 +14,9 @@ The lunar-led [forecast tree](./forecasts/lunar-expansion.md) (baseline: [foreca
 
 ## Who pays the additional cost of protecting a shared launch site?
 
-- Scope covers `climate-adaptation-pressure` and the civil and defence users of Wallops. Which agency, state or tenant pays for the next shoreline works? Match the accepted price to the cost-sharing terms in the leases and a civil customer’s next launch booking. Site operation and available civil launch slots can diverge. [Coastal protection and flights](./forecasts/coastal-spaceports.md) · [Construction record](./wiki/concepts/climate-adaptation-pressure.md)
-- Raised in the [twenty-five-year reassessment](./sessions/2026-11-28-space-exploration-stress-test.md).
+- Scope covers `climate-adaptation-pressure` and the civil and defence users of Wallops. Federal funds paid for past construction, Virginia set aside state funds for shoreline protection through FY2016, and a 2025 lease gives NASA a source of rent that can support eligible improvements. [Funding records](./wiki/concepts/climate-adaptation-pressure.md)
+- For the next breakwater package, match the contract obligation and acceptance to the accounts funding construction and subsequent maintenance. Check how much each public budget or lease contributes, who decides on repeat spending, and whether a named civil customer with a compatible vehicle books a usable Wallops launch slot. NASA's station cargo service has already continued from Florida during a launcher transition. [Coastal protection and flights](./forecasts/coastal-spaceports.md) · [Civil cargo precedent](./wiki/concepts/climate-adaptation-pressure.md)
+- Raised in the [twenty-five-year reassessment](./sessions/2026-11-28-space-exploration-stress-test.md) and narrowed in the [Wallops funding session](./sessions/2026-11-28-wallops-shoreline-funding.md).
 
 ## Which institutions may physically examine the first returned Mars surface samples?
 
