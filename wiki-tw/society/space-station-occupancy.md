@@ -42,9 +42,21 @@ SpaceX 也研究過用星艦本身當作低地球軌道的目的地。NASA 於 2
 
 CSA 的 2024 年徵案允許加拿大研究團隊邀請俄方以外的 ISS 乘員自願參與。研究團隊以自身預算支應研究費用，實驗整合、發射和站上作業則由計畫另行提供。CSA 建議一項研究可規劃招募 6 至 8 人，每年通常有 1 至 3 人可參與。就工時這一項而言，每名受試者所需乘組工時少於 5 小時的研究，可行性評分較高。2026 年另一項徵案只接受以細胞等實驗模型為對象的研究，乘員可協助安裝與回收儀器。[2024 年徵案表 4、第 6.2 節與問答 7–9、17](https://www.asc-csa.gc.ca/eng/funding-programs/funding-opportunities/ao/2024-health-life-sciences-research-on-the-iss.asp) · [2026 年徵案問答 4–6、26](https://www.asc-csa.gc.ca/eng/funding-programs/funding-opportunities/ao/2026-health-life-sciences-research-on-the-iss.asp)
 
-NASA 在 2026 年 10 月的商業太空站招標中，要求標準服務至少能支援四人停留六個月，其中至少兩人為美國政府乘員。另有可選的短期任務，至少支援三人停留一個月，其中兩人為政府乘員。NASA 可在訂購個別任務時協議實際天數。[NASA 工作說明書第 3.3 節與表 3.3.1–3.3.3](https://sam.gov/api/prod/opps/v3/opportunities/resources/files/7f88c3291bde46fc8c60bbdc0dd286de/download) · [NASA 採購紀錄](https://www.nasa.gov/johnson/jsc-procurement/cldc/)
+NASA 在 2026 年 10 月的商業太空站招標中，要求標準服務至少能支援四人停留六個月，其中至少兩人為美國政府乘員。另有可選的短期任務，至少支援三人停留一個月，其中兩人為政府乘員。NASA 可在訂購個別任務時協議實際天數。11 月 9 日修訂後的規格將兩班政府乘組交接時最多 14 天的空窗納入連續進駐的定義。前兩次服務任務免受此交接條件限制。[修訂後的工作說明書第 1.7.2、3.3 節](https://sam.gov/api/prod/opps/v3/opportunities/resources/files/85c99b9fbacf48c5995ced460d2d023c/download) · [NASA 採購紀錄](https://www.nasa.gov/johnson/jsc-procurement/cldc/)
 
 2022 年 9 月，CSA 與 Axiom 同意探討讓加拿大研究團隊使用規劃中的公理太空站。加拿大 2026–27 年度計畫仍將 ISS 退役後的研究安排列為評估事項。這些文件指出了可能的研究出資者與營運商。個別團隊要在已有經費的輪值任務上開展研究，還須取得招募乘員與安排量測的使用權。[Axiom 與 CSA 的備忘錄公告](https://www.axiomspace.com/release/csa-mou) · [CSA 2026–27 年度計畫](https://www.asc-csa.gc.ca/eng/publications/dp-2026-2027.asp)
+
+## 更換返航飛船如何影響研究機會
+
+NASA 原先為 SpaceX 的 Crew-9 安排四名乘員。2024 年 8 月，NASA 決定讓波音星際客機無人返航，將 Crew-9 龍飛船的四個座位中兩個留給布奇・威爾莫爾（Butch Wilmore）及蘇妮・威廉斯（Suni Williams）返地。尼克・海格（Nick Hague）及亞歷山大・戈爾布諾夫（Aleksandr Gorbunov）仍列在發射名單上，因為 NASA 需要有太空飛行經驗的指揮官，以及能操作俄方關鍵系統的太空人。齊娜・卡德曼（Zena Cardman）與史蒂芬妮・威爾森（Stephanie Wilson）因此退出發射名單。9 月 29 日，Crew-9 送抵兩名新乘員，是原定人數的一半。這段期間 ISS 始終有人駐站。[原定乘組](https://www.nasa.gov/news-release/nasa-shares-assignments-for-its-spacex-crew-9-space-station-mission/) · [修訂後的乘組名單](https://www.nasa.gov/news-release/correction-nasas-spacex-crew-9-changes-ahead-of-september-launch/) · [發射與抵達紀錄](https://www.nasa.gov/news-release/welcome-home-nasas-spacex-crew-9-back-on-earth-after-science-mission/)
+
+在 Crew-9 抵達前，已停靠的 Crew-8 龍飛船備有兩個臨時座位，供星際客機試飛員緊急撤離。兩人完成太空衣與座椅的配適檢查後，改由 Crew-9 龍飛船負責返航。2025 年 3 月 18 日，四人搭乘這艘飛船返地。威廉斯與威爾莫爾在太空共度過 286 天，海格與戈爾布諾夫則是 171 天。卡德曼在 2025 年 8 月 1 日首次搭 Crew-11 升空。以佛羅里達州當地的日期計，兩次發射相隔 307 天。若要衡量對個別研究的影響，仍需查各次輪值有多少符合條件的志願者、多少人完成量測。[緊急座位與更換飛船](https://www.nasa.gov/blogs/commercialcrew/2024/10/01/nasa-astronauts-wilmore-williams-complete-move-to-crew-9-spacecraft/) · [Crew-9 飛行日期與天數](https://www.nasa.gov/news-release/welcome-home-nasas-spacex-crew-9-back-on-earth-after-science-mission/) · [卡德曼的飛行紀錄](https://www.nasa.gov/people/zena-cardman/)
+
+無人發射也能在下一批乘員抵達前恢復返航能力。2022 年 12 月聯盟號 MS-22 發生冷卻液外洩後，俄羅斯國家太空集團在 2023 年 2 月發射無人搭乘的聯盟號 MS-23，供原乘組返地。下一批聯盟號乘員在 9 月 15 日搭 MS-24 抵達。12 天後，原先搭 MS-22 升空的三人搭 MS-23 降落，共在太空度過 371 天。[替代飛船發射](https://www.nasa.gov/blogs/spacestation/2023/02/23/uncrewed-replacement-soyuz-launches-to-the-space-station/) · [下一批乘員抵達](https://www.nasa.gov/news-release/nasa-astronaut-crewmates-reach-space-station-for-science-expedition/) · [MS-23 返航](https://www.nasa.gov/news-release/record-setting-nasa-astronaut-crewmates-return-from-space-mission/)
+
+NASA 也可以加價維持原定的換班時程。NASA 監察長辦公室在 2026 年 6 月報告，波音的載人認證延誤後，NASA 共多付 SpaceX 1,700 萬美元，加快兩趟載人飛行的準備，縮短原合約要求的 24 個月發射前置期。至於商業後繼站，2026 年 11 月修訂後的招標要求站方至少能接待一家獲 NASA 認證的商業載人運輸業者和一家貨運業者，並建議能相容不同款載具，以因應整個機隊停飛。替代飛行能否及時出發，仍取決於任務訂單和業者排程。[NASA 監察長辦公室稽核報告第 20 頁](https://oig.nasa.gov/wp-content/uploads/2026/06/final-report-ig-26-011-nasas-management-of-its-commercial-crew-program.pdf#page=26) · [修訂後的工作說明書第 2.17.7、3.3 節](https://sam.gov/api/prod/opps/v3/opportunities/resources/files/85c99b9fbacf48c5995ced460d2d023c/download)
+
+NASA 的 2026 年 9 月規範要求，返航飛船失去作用時，太空站須能庇護受影響的乘組，直到飛船恢復返航能力或有救援飛船抵達。救援方案可以利用下一次原定發射，也可以另行發射。如果太空站採用新舊乘組直接交接，兩艘載人飛船同時停靠時有一艘失去作用，站方須證實能同時支援兩批乘組至少 30 天，之後也要能繼續支援尚未有飛船可搭的乘組，直到能安全返地。若每批四人，前 30 天的維生及物資需求就是 8 × 30 = 240 人日。NASA 修訂後的招標也要求任務結束後提交報告，比對原定與實際升空的乘組名單，並記下臨時換人。[NASA 技術文件庫，CLDP-REQ-1130 D 版，R.CLDS.822 與 V.CLDS.822](https://sam.gov/workspace/contract/opp/6c348d84905c459bbf69adaa8c90fc1b/view) · [修訂 1 附件 J-02，CLDC-205 第 6a 項](https://sam.gov/api/prod/opps/v3/opportunities/resources/files/85c99b9fbacf48c5995ced460d2d023c/download)
 
 ## 如何判讀
 
