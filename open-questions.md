@@ -67,6 +67,8 @@ The lunar-led [forecast tree](./forecasts/lunar-expansion.md) (baseline: [foreca
 
 ## Who will pay for long-duration research access after ISS retirement?
 
+- For a study of the same astronaut over many months, which agency will buy the uninterrupted stay, repeat measurements and return of samples? Compare the team's last eligible ISS rotation and its first on a successor. Count days per participant separately from automatic instrument days and total crew-days. [Research protocols and returned samples](./wiki/tech/microgravity-research-platforms.md) · [Proposed stations and crew rotations](./wiki/society/space-station-occupancy.md)
+
 - ESA and Starlab named 30-, 60-, 90- and 180-day facility blocks in September 2026. ESA also commissioned studies of a European-led alternative. This identifies a prospective buyer, the service duration and a competing use of public funds. Member-state approval, an accepted block, and a subsequent purchase at the buyer’s discretion remain observable tests. [ESA terms and alternative](./wiki/concepts/commercial-space-exploration.md)
 - Blocks: [Commercial space services](./forecasts/commercial-space-services.md), [public buyers and stations](./wiki/society/state-funded-space-industry.md).
 - Established — Ax-4 took a multinational research crew to the ISS. France has arranged flights to the ISS and proposed Haven-1. These identify customers for short visits.

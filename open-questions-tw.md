@@ -67,6 +67,8 @@
 
 ## ISS 退役後，誰會支付長期研究的時段？
 
+- 有些研究需要追蹤同一位太空人好幾個月，哪個機構願意支付連續停留、重複量測與樣本返地的費用？可比對團隊在 ISS 的最後一次合適輪值與在後繼站的第一次輪值，分別記錄每人連續在軌天數、儀器自動運作天數及乘組總人日。[實驗所需條件與樣本返地](./wiki-tw/tech/microgravity-research-platforms.md) · [候選站與輪值](./wiki-tw/society/space-station-occupancy.md)
+
 - 2026 年 9 月，ESA 與 Starlab 列出 30、60、90、180 天的實驗設施時段，ESA 也委託研究歐洲主導的替代方案。潛在買方、服務時長與公款的另一個用途已有紀錄；仍要查會員國核准、時段驗收與買方驗收後自主續購。[ESA 條件與替代方案](./wiki-tw/concepts/commercial-space-exploration.md)
 - 影響條目：[商業太空服務預測](./forecasts-tw/commercial-space-services.md)、[政府採購與太空站](./wiki-tw/society/state-funded-space-industry.md)。
 - 已知 — Ax-4 已安排多國乘組到 ISS 研究，法國也已為前往 ISS 與規劃中的 Haven-1 安排任務。誰願意搭乘短程任務，已有具體例子。
