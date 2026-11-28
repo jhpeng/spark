@@ -36,6 +36,10 @@ depends_on:
 
 此構想來自[sessions/2026-11-19-drivers-of-space-expansion](../../sessions/2026-11-19-drivers-of-space-expansion.md)，月球居住與退出的影響則在[sessions/2026-11-19-lunar-bases-and-cargo](../../sessions/2026-11-19-lunar-bases-and-cargo.md)延伸討論。它不改變任何已批准的權利、定居日期或時間軸事件。
 
+**雇主倒閉時誰出錢？** 2017 年 1 月生效的《海事勞工公約》修正案提供地球上的先例。依標準 A2.5.2，被遺棄的海員可直接向財務擔保機構求償，涵蓋必要食宿、飲水、醫療與遣返。地外設施的特許契約可以另訂類似擔保，載明居民可向誰請求給付；非員工眷屬的保障、繼續居住的權利及實際可搭乘的返程座位，均須另行約定。[國際勞工組織公布生效日期](https://www.ilo.org/resource/news/seafarers-and-their-families-ensured-protection-cases-abandonment-death-and) · [國際勞工組織檢查指引，標準 A2.5.2](https://www.ilo.org/sites/default/files/2024-06/Guidelines%20for%20port%20State%20control%20officers%20carrying%20out%20inspections%20under%20the%20Maritime%20Labour%20Convention%2C%202006%2C%20as%20amended.pdf)
+
+**誰能實際接人返家？** NASA 安排兩名搭乘星際客機抵達國際太空站的試飛員，在太空停留 286 天後，於 2025 年 3 月 18 日改搭 SpaceX 龍飛船返抵地球。這次飛行驗證了有公共預算與補給的太空站可以換用另一款載具。評估破產的居住設施時，應確認替代載具最早可依約接人的時間，以及居民可獨立取得的維生服務與庫存能否撐到當天。[Crew-9 飛行紀錄](https://www.nasa.gov/news-release/welcome-home-nasas-spacex-crew-9-back-on-earth-after-science-mission/)
+
 ## 影響
 
 - 在義務可接受且支援可靠的條件下，融資可能讓無法獨力負擔旅費的家庭移居。

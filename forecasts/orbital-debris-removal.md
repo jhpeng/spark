@@ -17,23 +17,23 @@ The user asked for political, commercial and environmental paths through 2051. T
 
 ```text
 2026 baseline (index)
-├── 2036 · A legacy object reenters after an authorized removal: legacy-reentry (75% | path 75%) [pending]
-│   ├── 2051 · Repeat removals include a privately financed order: private-order-after-reentry (20% | path 15%) [pending] *
-│   ├── 2051 · Repeat removals with no majority-private order: other-orders-after-reentry (40% | path 30%) [pending]
-│   │   ├── 2051 · Two countries share a removal bill: shared-public-order-after-reentry (25% | path 7.5%) [pending] *
-│   │   └── 2051 · No order meets the two-country funding threshold: no-shared-public-order-after-reentry (75% | path 22.5%) [pending] *
-│   └── 2051 · Too few repeat removals or orders in the final five years: few-orders-after-reentry (40% | path 30%) [pending] *
-└── 2036 · No qualifying reentry by 2036: no-legacy-reentry (25% | path 25%) [pending]
-    ├── 2051 · Repeat removals include a privately financed order after delay: private-order-after-delay (5% | path 1.25%) [pending] *
-    ├── 2051 · Repeat removals with no majority-private order after delay: other-orders-after-delay (20% | path 5%) [pending]
-    │   ├── 2051 · Two countries share a removal bill: shared-public-order-after-delay (15% | path 0.75%) [pending] *
-    │   └── 2051 · No order meets the two-country funding threshold: no-shared-public-order-after-delay (85% | path 4.25%) [pending] *
-    └── 2051 · Too few repeat removals or orders after delay: few-orders-after-delay (75% | path 18.75%) [pending] *
+├── 2036 · A legacy object reenters after an authorized removal: legacy-reentry (65% | path 65%) [pending]
+│   ├── 2051 · Repeat removals include a privately financed order: private-order-after-reentry (20% | path 13%) [pending] *
+│   ├── 2051 · Repeat removals with no majority-private order: other-orders-after-reentry (40% | path 26%) [pending]
+│   │   ├── 2051 · Two countries share a removal bill: shared-public-order-after-reentry (25% | path 6.5%) [pending] *
+│   │   └── 2051 · No order meets the two-country funding threshold: no-shared-public-order-after-reentry (75% | path 19.5%) [pending] *
+│   └── 2051 · Too few repeat removals or orders in the final five years: few-orders-after-reentry (40% | path 26%) [pending] *
+└── 2036 · No qualifying reentry by 2036: no-legacy-reentry (35% | path 35%) [pending]
+    ├── 2051 · Repeat removals include a privately financed order after delay: private-order-after-delay (5% | path 1.75%) [pending] *
+    ├── 2051 · Repeat removals with no majority-private order after delay: other-orders-after-delay (20% | path 7%) [pending]
+    │   ├── 2051 · Two countries share a removal bill: shared-public-order-after-delay (15% | path 1.05%) [pending] *
+    │   └── 2051 · No order meets the two-country funding threshold: no-shared-public-order-after-delay (85% | path 5.95%) [pending] *
+    └── 2051 · Too few repeat removals or orders after delay: few-orders-after-delay (75% | path 26.25%) [pending] *
 ```
 
-Across both histories, the probability of repeat removal in the final five years is 75% × 60% + 25% × 25% = **51.25%**. A majority-private order contributes **16.25%** across all paths. **35%** reach repeat service with all orders at most half privately financed, and **48.75%** miss the repeat-service threshold. Raising or lowering only the early success estimate by ten percentage points changes the repeat-service estimate by 3.5 points.
+Across both histories, the probability of repeat removal in the final five years is 65% × 60% + 35% × 25% = **47.75%**. A majority-private order contributes **14.75%** across all paths. **33%** reach repeat service with all orders at most half privately financed, and **52.25%** miss the repeat-service threshold. Raising or lowering only the early success estimate by ten percentage points changes the repeat-service estimate by 3.5 points.
 
-The new fork distinguishes two-country cost sharing within repeat service where no order is majority private. The joint event takes 30% × 25% + 5% × 15% = **8.25%** across all paths. Public cost sharing alongside a majority-private order is outside this classification.
+The new fork distinguishes two-country cost sharing within repeat service where no order is majority private. The joint event takes 26% × 25% + 7% × 15% = **7.55%** across all paths. Public cost sharing alongside a majority-private order is outside this classification.
 
 ## Dated evidence
 
@@ -60,10 +60,10 @@ The new fork distinguishes two-country cost sharing within repeat service where 
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `legacy-reentry` | A legacy object reenters after an authorized removal | 75% | 75% | `medium` | `pending` | `active` |
-| `no-legacy-reentry` | No qualifying reentry by 2036 | 25% | 25% | `medium` | `pending` | `active` |
+| `legacy-reentry` | A legacy object reenters after an authorized removal | 65% | 65% | `low` | `pending` | `active` |
+| `no-legacy-reentry` | No qualifying reentry by 2036 | 35% | 35% | `low` | `pending` | `active` |
 
-- **`legacy-reentry`**: Three funded programmes give different owners a route to a flight. The deadline allows several years beyond their targets.
+- **`legacy-reentry`**: Japan, the UK and ESA have funded work on different targets. ESA has little schedule margin on one plausible path. A 2030 launch, one year of operations and the full five-year decay allowance in its 2024 design reach 2036. Earlier disposal is possible. The UK also plans to release targets into lower orbits. Allowing for these delays across the portfolio gives our 65% judgment. [Time between orbit lowering and reentry](../wiki/society/orbital-debris-removal-procurement.md)
 - **`no-legacy-reentry`**: A launch delay, safety abort or slow orbital decay can leave a successful inspection as the strongest result.
 - **Validation & revision signals**: Review launch and mission results in 2031 and check the target’s eventual reentry separately.
 
@@ -75,9 +75,9 @@ The new fork distinguishes two-country cost sharing within repeat service where 
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `private-order-after-reentry` | Repeat removals include a privately financed order | 20% | 15% | `very-low` | `pending` | `active` |
-| `other-orders-after-reentry` | Repeat removals with no majority-private order | 40% | 30% | `low` | `pending` | `active` |
-| `few-orders-after-reentry` | Too few repeat removals or orders in the final five years | 40% | 30% | `low` | `pending` | `active` |
+| `private-order-after-reentry` | Repeat removals include a privately financed order | 20% | 13% | `very-low` | `pending` | `active` |
+| `other-orders-after-reentry` | Repeat removals with no majority-private order | 40% | 26% | `low` | `pending` | `active` |
+| `few-orders-after-reentry` | Too few repeat removals or orders in the final five years | 40% | 26% | `low` | `pending` | `active` |
 
 - **`private-order-after-reentry`**: Flight experience could let a fleet owner or insurer buy removal for an identifiable avoided loss. Most of the benefit may still accrue to other operators.
 - **`other-orders-after-reentry`**: National agencies can repeatedly clear their own objects and share results even when firms prefer to spend on preventive design.
@@ -92,9 +92,9 @@ The new fork distinguishes two-country cost sharing within repeat service where 
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `private-order-after-delay` | Repeat removals include a privately financed order after delay | 5% | 1.25% | `very-low` | `pending` | `active` |
-| `other-orders-after-delay` | Repeat removals with no majority-private order after delay | 20% | 5% | `very-low` | `pending` | `active` |
-| `few-orders-after-delay` | Too few repeat removals or orders after delay | 75% | 18.75% | `low` | `pending` | `active` |
+| `private-order-after-delay` | Repeat removals include a privately financed order after delay | 5% | 1.75% | `very-low` | `pending` | `active` |
+| `other-orders-after-delay` | Repeat removals with no majority-private order after delay | 20% | 7% | `very-low` | `pending` | `active` |
+| `few-orders-after-delay` | Too few repeat removals or orders after delay | 75% | 26.25% | `low` | `pending` | `active` |
 
 - **`private-order-after-delay`**: A late success plus a large fleet with directly exposed assets can still bring an independently financed order within the window.
 - **`other-orders-after-delay`**: Agencies could finance a redesign and later a follow-on order. A fifteen-year interval leaves time for recovery.
@@ -109,8 +109,8 @@ The new fork distinguishes two-country cost sharing within repeat service where 
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `shared-public-order-after-reentry` | Two countries share a removal bill | 25% | 7.5% | `very-low` | `pending` | `active` |
-| `no-shared-public-order-after-reentry` | No order meets the two-country funding threshold | 75% | 22.5% | `very-low` | `pending` | `active` |
+| `shared-public-order-after-reentry` | Two countries share a removal bill | 25% | 6.5% | `very-low` | `pending` | `active` |
+| `no-shared-public-order-after-reentry` | No order meets the two-country funding threshold | 75% | 19.5% | `very-low` | `pending` | `active` |
 
 - **`shared-public-order-after-reentry`**: Flight heritage leaves time to negotiate authority and a division of the bill.
 - **`no-shared-public-order-after-reentry`**: A domestic purchaser can more readily justify clearing its own object. The benefit is spread among many potential contributors.
@@ -124,8 +124,8 @@ The new fork distinguishes two-country cost sharing within repeat service where 
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `shared-public-order-after-delay` | Two countries share a removal bill | 15% | 0.75% | `very-low` | `pending` | `active` |
-| `no-shared-public-order-after-delay` | No order meets the two-country funding threshold | 85% | 4.25% | `very-low` | `pending` | `active` |
+| `shared-public-order-after-delay` | Two countries share a removal bill | 15% | 1.05% | `very-low` | `pending` | `active` |
+| `no-shared-public-order-after-delay` | No order meets the two-country funding threshold | 85% | 5.95% | `very-low` | `pending` | `active` |
 
 - **`shared-public-order-after-delay`**: Agencies with assets exposed in the same orbital region could combine a later purchase after a delayed first success.
 - **`no-shared-public-order-after-delay`**: A delayed first success leaves less time to reconcile national budget calendars. A single purchaser can still renew.
@@ -139,3 +139,4 @@ NASA and lunar procurement are not dependencies. Orbit owners, service providers
 
 - `2026-11-28` Created this forecast of verified removal and repeat purchasing. [Session record](../sessions/2026-11-28-space-events-to-2051.md)
 - **2026-11-28** Verified a Japanese demonstration contract price. Retained the weights on the three existing forks and split both repeat-service histories with no majority-private order by documented international cost sharing. [Reassessment](../sessions/2026-11-28-space-exploration-reassessment.md)
+- **2026-11-28** Allowed for the disposal-orbit decay interval in the mission design. Revised 2036 reentry from 75% to 65%. Retained the conditional buyer estimates, taking repeat removal from 51.25% to 47.75% in 2051. [Cross-check](../sessions/2026-11-28-space-exploration-stress-test.md)

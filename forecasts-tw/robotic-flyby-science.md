@@ -51,6 +51,8 @@ Clipper 已經升空，並於 2025 年 3 月完成火星重力助推。JPL 在 2
 
 近地時間與距離由已知軌道力學推算。兩項任務皆有公共預算，太空器、目標天體與任務操作各自獨立。我們假設單憑 Ramses 的成像結果，很難推斷 Clipper 的成敗，因此兩條歷史路徑均使用 85%。若有跨計畫中斷的新證據，應重估此假設。缺乏可作判定的飛行或科學紀錄時，該組分岔標記為 `unresolved`。[物理定律](../canon/laws-tw.md) · [共同時間軸](../canon/timeline-tw.md) · [有關探測支援的待解問題](../open-questions-tw.md)
 
+Hera 在 2026 年 11 月抵達目標時取得影像，為 Ramses 沿用的設計提供飛行實績。Ramses 仍得搭乘不同的火箭，且近地日期固定，我們保留 65% 的估計。若時程延後，把前後影像的機率下修至 45%，而 Clipper 維持 85%，兩項科學資料都收到的機率會從 55.25% 降至 38.25%。木衛二地表量測仍為 18.5%，因為該分岔的經費與地形資訊假設取決於 Clipper 的結果。[Hera 與 Ramses 的設計沿革](../wiki-tw/tech/apophis-encounter-observations.md)
+
 ## 為什麼近飛之後還需要另一筆預算？
 
 NASA 在 2017 年公布木衛二著陸器構想。JPL 於 2022 年的一項設計研究估計，從發射到木星需五年以上，入軌後再用兩年抵達木衛二地表。若走這條航線且要在 2051 年內取得地表資料，約在 2044 年或更早就須發射，且之前要完成研發。即使近飛發現有科學價值的地點，國家預算也可能轉向其他目標。美國國家科學院等機構的十年調查將天王星列為優先，並建議資源許可時啟動土衛二任務。[著陸器飛行時間與科學優先順序](../wiki-tw/tech/europa-flyby-and-lander-science.md) · [NASA 2017 年研究](https://science.nasa.gov/missions/europa-clipper/europa-clipper-resources/europa-lander-study-2016-report/) · [JPL 2022 年任務時程，第 3 頁](https://www.nasa.gov/wp-content/uploads/2024/01/development-and-evaluation-of-licf-x-primary-batteries-fordeep-space-missions.pdf) · [十年調查建議](https://www.nationalacademies.org/read/27209/chapter/7)
@@ -157,3 +159,5 @@ NASA 在 2017 年公布木衛二著陸器構想。JPL 於 2022 年的一項設�
 - **2026-11-28** 獨立複核硬體進度、不可延後的小行星窗口與 Clipper 已完成的飛行，保留兩項早期估計。將四條歷史路徑分別延長至 2051 年，評估能否完成木衛二地表量測。[複核紀錄](../sessions/2026-11-28-space-exploration-reassessment.md)
 
 - **2026-11-28** 首次估計 Apophis 近地前後成像與近飛木衛二的科學資料回傳。[討論紀錄](../sessions/2026-11-28-space-events-to-2051.md)
+
+- **2026-11-28** 核對 Hera 的設計實績、Clipper 飛行時程和木衛二登陸器的開發窗口，保留三項里程碑的估計。[工作紀錄](../sessions/2026-11-28-space-exploration-stress-test.md)

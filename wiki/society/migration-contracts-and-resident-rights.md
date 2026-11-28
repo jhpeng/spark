@@ -36,6 +36,10 @@ The arrangement remains `speculative` because its off-world residential applicat
 
 The proposal comes from [sessions/2026-11-19-drivers-of-space-expansion](../../sessions/2026-11-19-drivers-of-space-expansion.md), with lunar residence and exit implications explored in [sessions/2026-11-19-lunar-bases-and-cargo](../../sessions/2026-11-19-lunar-bases-and-cargo.md). It changes no approved rights, settlement date, or timeline event.
 
+**Who could pay if the employer fails?** Maritime Labour Convention amendments that took effect in January 2017 provide a terrestrial precedent. Standard A2.5.2 gives abandoned seafarers direct access to financial security covering essential accommodation, food, water, medical needs and repatriation. An off-Earth concession could contract for a similar guarantee and name the provider from which a resident could claim. Coverage for nonemployee family members, continuing occupancy rights and physical access to a return seat would each require explicit terms. [ILO entry into force](https://www.ilo.org/resource/news/seafarers-and-their-families-ensured-protection-cases-abandonment-death-and) · [ILO inspection guidance, Standard A2.5.2](https://www.ilo.org/sites/default/files/2024-06/Guidelines%20for%20port%20State%20control%20officers%20carrying%20out%20inspections%20under%20the%20Maritime%20Labour%20Convention%2C%202006%2C%20as%20amended.pdf)
+
+**Who could actually bring the resident home?** NASA arranged for the two Starliner test astronauts to return from the ISS in a SpaceX Dragon on 18 March 2025 after 286 days in space. The flight demonstrates an alternative vehicle at a supplied station under public sponsorship. To apply that precedent to an insolvent habitat, compare the earliest contracted pickup with independently accessible life support and the supplies needed until then. [Crew-9 flight record](https://www.nasa.gov/news-release/welcome-home-nasas-spacex-crew-9-back-on-earth-after-science-mission/)
+
 ## Consequences
 
 - Financing could allow a household that cannot independently afford transport to migrate, conditional on acceptable obligations and reliable support.

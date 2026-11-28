@@ -19,6 +19,8 @@ The subjective estimate for at least two operators in 2031 is **70%**. Weighting
 
 With the remaining weights held fixed, a 50–90% range for the first gate yields 50–66% for 2036 and 67.5–71.5% for 2051. The distant estimate owes much to the assumed 55% chance of catching up in fifteen years following a 2036 miss.
 
+If constellation work sustains only one operator or a rival loses a launch site, assign 60% to the 2031 gate and 65%/25% to the two 2036 paths. Their sum gives 49% for three operators in 2036. At 75%/45% for sustained cadence conditional on meeting/missing 2036, the 2051 estimate falls to 59.7%. This stress case allows mergers, exit and grounding in a scoring year despite earlier flight experience. The central 69.5% still has support from multiple US and Chinese teams recovering hardware, with potential orders from both national and constellation buyers. Track the second and third operators’ actual payload deliveries. [Reflight and payload records](../wiki/tech/orbital-launch-stage-reuse.md)
+
 ```text
 2026 baseline (index)
 ├── 2031 · Two or more operators deliver six reflights each: two-operators (70% | path 70%) [pending]
@@ -180,3 +182,4 @@ In April 2025 US Space Systems Command projected 28, 19 and seven missions for S
 
 - **2026-11-28** Initial forecast of repeated first-stage use across separately controlled operators. [Session record](../sessions/2026-11-28-space-events-to-2051.md)
 - **2026-11-28** Reduced the 2031 estimate from 80% to 70% for correlated pad downtime and the transition from recovery to repeated delivery. The subsequent conditional weights are retained. The 2036 and 2051 marginals move from 62% and 70.5% to 58% and 69.5%. [Reassessment](../sessions/2026-11-28-space-exploration-reassessment.md)
+- **2026-11-28** Stress-tested all seven forks against concentrated orders and pad interruptions. The 2051 result under those assumptions is 59.7%. [Cross-check](../sessions/2026-11-28-space-exploration-stress-test.md)

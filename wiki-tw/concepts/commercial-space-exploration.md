@@ -34,6 +34,10 @@ GAO 在 2026 年 6 月記載，一名 NASA 官員認為預算可能只夠支持�
 
 有些研究可以在無人太空器上執行。Varda 的 W-1 在軌完成藥物結晶實驗，並於 2024 年 2 月將樣品送返地球。後續研究比較了返地材料與地面對照組。這項實驗已有替代載人站的作法。要確認市場能否成立，還須查證買方續購，以及含回收的完整成本。[Varda W-1 飛行紀錄](https://www.varda.com/mission/w-1) · [返回樣品研究](https://doi.org/10.1038/s41526-026-00594-0)
 
+歐洲太空總署（ESA）與 Starlab 在 2026 年 9 月 11 日公布意向書。雙方商議可預留 30、60、90 或 180 天的實驗設施使用權，包括冷藏、培養及手套箱，後續須由會員國決定。若實驗自動執行，30 天的設施使用期也可能只需要幾小時乘組工時。9 月 29 日，ESA 又公布已委託兩組團隊研究歐洲主導的軌道前哨。歐洲研究經費有機會流向民間太空站或自建設施。要認定長期買家，須比對已執行的訂單或以服務換取使用權的協議、實驗紀錄及後續採購。[ESA 與 Starlab 意向書](https://www.esa.int/media-advisories/news-media/n-48-2026-esa-and-starlab-sign-a-letter-of-intent-related-to-the-post-iss-era) · [ESA 的歐洲前哨可行性研究](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/low-earth-orbit/esa-investigates-potential-future-european-led-orbital-outpost)
+
+國家之間也能直接提供研究機會。2025 年 2 月，中國與巴基斯坦簽署太空人訓練及天宮訪問協議。2026 年 11 月 25 日，神舟二十四號與天和核心艙對接，巴基斯坦太空機構公布了酬載專家 Muhammad Zeeshan Ali 入站的紀錄。這證實外國研究人員可以透過雙邊協議登上公營站。判斷商業需求還需查終端買家的支出與研究服務訂單。[巴基斯坦太空機構的協議](https://www.suparco.gov.pk/major-programmes/astronaut-program.html) · [神舟二十四號對接紀錄](https://en.cmse.gov.cn/missions/shenzhou24/) · [乘組抵站紀錄](https://astronaut.suparco.gov.pk/gallery)
+
 ## 後續影響
 
 - **共用發射能力（`shared-launch-capacity`，合理可行）。** 如果商業訂單能維持火箭生產線與地勤團隊，科學任務可利用現成運能。若發射場已經滿載，同一批訂單也可能讓探測器延到下一個窗口。可比較科學客戶實際取得的報價與時段。亞馬遜增訂六次亞利安六號，相當於原訂量增加三分之一。這能量出廠商增加多少預訂，科學任務每趟發射的成本變化仍須另查。

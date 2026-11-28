@@ -24,20 +24,34 @@ Each line gives the conditional probability and the cumulative probability from 
 │   │   ├── 2051 · First human on Mars by 2046: early-mars-moon-cargo (20% | path 6%) [pending]
 │   │   │   ├── 2051 · A first-landing crew member returns alive to Earth: early-mars-crew-returned-2051 (75% | path 4.5%) [pending] *
 │   │   │   └── 2051 · No first-landing crew member back on Earth alive by 2051: early-mars-crew-away-2051 (25% | path 1.5%) [pending] *
-│   │   ├── 2051 · First human on Mars in 2047–2051: later-mars-moon-cargo (30% | path 9%) [pending] *
+│   │   ├── 2051 · First human on Mars in 2047–2051: later-mars-moon-cargo (30% | path 9%) [pending]
+│   │   │   ├── 2051 · A member of the first landing crew returns alive to Earth: later-mars-moon-cargo-returned (40% | path 3.6%) [pending] *
+│   │   │   └── 2051 · No member of the first landing crew back alive on Earth by the deadline: later-mars-moon-cargo-away (60% | path 5.4%) [pending] *
 │   │   └── 2051 · No human on Mars by 2051: no-mars-moon-cargo (50% | path 15%) [pending] *
 │   └── 2041 · Single-flight Mars cargo below ten tonnes: cargo-late-after-moon (60% | path 45%) [pending]
-│       ├── 2051 · First human on Mars by 2046: early-mars-moon-light (2% | path 0.9%) [pending] *
-│       ├── 2051 · First human on Mars in 2047–2051: later-mars-moon-light (8% | path 3.6%) [pending] *
+│       ├── 2051 · First human on Mars by 2046: early-mars-moon-light (2% | path 0.9%) [pending]
+│       │   ├── 2051 · A member of the first landing crew returns alive to Earth: early-mars-moon-light-returned (60% | path 0.54%) [pending] *
+│       │   └── 2051 · No member of the first landing crew back alive on Earth by the deadline: early-mars-moon-light-away (40% | path 0.36%) [pending] *
+│       ├── 2051 · First human on Mars in 2047–2051: later-mars-moon-light (8% | path 3.6%) [pending]
+│       │   ├── 2051 · A member of the first landing crew returns alive to Earth: later-mars-moon-light-returned (30% | path 1.08%) [pending] *
+│       │   └── 2051 · No member of the first landing crew back alive on Earth by the deadline: later-mars-moon-light-away (70% | path 2.52%) [pending] *
 │       └── 2051 · No human on Mars by 2051: no-mars-moon-light (90% | path 40.5%) [pending] *
 └── 2031 · No new crewed lunar landing by 2031: lunar-return-late (25% | path 25%) [pending]
     ├── 2041 · Ten tonnes of cargo landed on Mars in one flight: heavy-cargo-after-delay (20% | path 5%) [pending]
-    │   ├── 2051 · First human on Mars by 2046: early-mars-late-cargo (10% | path 0.5%) [pending] *
-    │   ├── 2051 · First human on Mars in 2047–2051: later-mars-late-cargo (30% | path 1.5%) [pending] *
+    │   ├── 2051 · First human on Mars by 2046: early-mars-late-cargo (10% | path 0.5%) [pending]
+    │   │   ├── 2051 · A member of the first landing crew returns alive to Earth: early-mars-late-cargo-returned (75% | path 0.375%) [pending] *
+    │   │   └── 2051 · No member of the first landing crew back alive on Earth by the deadline: early-mars-late-cargo-away (25% | path 0.125%) [pending] *
+    │   ├── 2051 · First human on Mars in 2047–2051: later-mars-late-cargo (30% | path 1.5%) [pending]
+    │   │   ├── 2051 · A member of the first landing crew returns alive to Earth: later-mars-late-cargo-returned (40% | path 0.6%) [pending] *
+    │   │   └── 2051 · No member of the first landing crew back alive on Earth by the deadline: later-mars-late-cargo-away (60% | path 0.9%) [pending] *
     │   └── 2051 · No human on Mars by 2051: no-mars-late-cargo (60% | path 3%) [pending] *
     └── 2041 · Single-flight Mars cargo below ten tonnes: cargo-late-after-delay (80% | path 20%) [pending]
-        ├── 2051 · First human on Mars by 2046: early-mars-late-light (1% | path 0.2%) [pending] *
-        ├── 2051 · First human on Mars in 2047–2051: later-mars-late-light (4% | path 0.8%) [pending] *
+        ├── 2051 · First human on Mars by 2046: early-mars-late-light (1% | path 0.2%) [pending]
+        │   ├── 2051 · A member of the first landing crew returns alive to Earth: early-mars-late-light-returned (60% | path 0.12%) [pending] *
+        │   └── 2051 · No member of the first landing crew back alive on Earth by the deadline: early-mars-late-light-away (40% | path 0.08%) [pending] *
+        ├── 2051 · First human on Mars in 2047–2051: later-mars-late-light (4% | path 0.8%) [pending]
+        │   ├── 2051 · A member of the first landing crew returns alive to Earth: later-mars-late-light-returned (30% | path 0.24%) [pending] *
+        │   └── 2051 · No member of the first landing crew back alive on Earth by the deadline: later-mars-late-light-away (70% | path 0.56%) [pending] *
         └── 2051 · No human on Mars by 2051: no-mars-late-light (95% | path 19%) [pending] *
 ```
 
@@ -50,6 +64,10 @@ Each line gives the conditional probability and the cumulative probability from 
 | 2046-12-31 and 2051-12-31 | Use the date when the first living person reaches the Martian surface in a landed vehicle. Record the first touchdown through 2046, in 2047–2051, or none through 2051. The crew can stay aboard. Ascent, Earth return and duration of stay have their own implications. This is the same landing definition used in the [2151 human-presence forecast](./international-space-exploration.md). |
 
 A country, partnership or private operator can qualify at each fork, even if another actor achieved the preceding event. Inadequate evidence leaves the fork `unresolved`. A successful launch with unknown cargo mass cannot decide the cargo fork alone.
+
+### Assessing Earth return
+
+All Earth-return forks use the same test. Match the identity of at least one living member of the first Mars landing crew to a documented live Earth landing by 31 December 2051. Missing records leave the pair unresolved. After touchdown by 2046 there are at least five more years. We assign a 75% chance of timely return with prior ten-tonne cargo and 60% if cargo missed its 2041 deadline, which leaves weaker evidence for pre-positioning ascent and return supplies. A 2047–2051 touchdown can leave much less time. A NASA low-energy reference profile takes about 480–800 days after landing. We assign 40% with timely cargo and 30% with delayed cargo in this later window. These judgments need revisiting when the actual landing date, propellant inventory, intended stay and return trajectory are known. At fixed Mars cargo history and landing window we give earlier lunar experience no additional weight for this step. [Mars transfer times and ascent requirements](../wiki/tech/mars-expedition-logistics.md)
 
 ## Evidence and physical checks
 
@@ -64,6 +82,8 @@ A country, partnership or private operator can qualify at each fork, even if ano
 By 2041 the chance of a qualifying uncrewed cargo landing is **35%** (75% × 40% + 25% × 20%). The four resulting histories carry 30%, 45%, 5% and 20% of the probability. We give them respectively 50%, 10%, 40% and 5% chances of landing a human by 2051. The sum of those weighted estimates is **22.5%**. It comprises **7.6%** for a first landing by 2046 and **14.9%** for a first landing in 2047–2051. The remaining **77.5%** allows for anything from robotic exploration alone to a crew already in Mars orbit. Exact products make the arithmetic reproducible. Confidence in the timing of the first crew is very low. [Combining conditional probabilities](../wiki/concepts/conditional-and-joint-probability.md)
 
 A sensitivity check shifts only the conditional chance of ten-tonne cargo in *both* lunar histories by ten percentage points. The 2051 crewed-landing estimate then ranges from **18.625% to 26.375%**. This tests one assumption. Future decisions about risk and funding could produce a wider range.
+
+Across the eight histories with a human landing, the chance that at least one member of the first crew returns alive to Earth by 2051 is **about 11.1% from the baseline**. Early touchdowns contribute 5.535 percentage points and later touchdowns 5.52. Conditional on any human touchdown, the estimate is 11.055 ÷ 22.5 ≈ **49%**. Moving all four late-touchdown return estimates up or down 20 percentage points changes the baseline result to roughly **8–14%** with other assumptions fixed. A crew member still on Mars or in transit can be healthy. [Return timing and propellant](../wiki/tech/mars-expedition-logistics.md)
 
 ## Near term
 
@@ -177,6 +197,83 @@ Independent bottlenecks could clear late, or a sponsor could accept a lighter mo
 
 This history includes a ten-tonne cargo arrival by 2041 and a crew touchdown by 2046. A sponsor that has reached both milestones has reason to finance ascent and return before authorizing departure. Five further years allow a delayed trip home. The 25% residual includes planned longer stays, missed transport windows and loss of a vehicle. A crew staying on Mars can be alive throughout the period. NASA’s 2024 ascent study gives roughly 26 months between Mars mission opportunities and examines both imported propellant and production before the crew arrives. In 2023 NASA reported that MOXIE produced 122 g of oxygen on Mars across 16 runs. A conditional one-tonne inventory is about 8,200 such cumulative outputs before storage losses. Revise on an accepted propellant inventory, ascent test and committed Earth-return transport. The 4.5% is the contribution from this history alone. [Mars ascent and oxygen production](../wiki/tech/mars-expedition-logistics.md) · [NASA ascent study](https://www.nasa.gov/wp-content/uploads/2024/12/acr24-mars-ascent-propellant-considerations.pdf) · [MOXIE flight result](https://www.nasa.gov/solar-system/nasas-oxygen-generating-experiment-moxie-completes-mars-mission/)
 
+### 2051 — First crew’s Earth return after late touchdown, timely lunar return and timely heavy cargo
+
+- **Inherited path**: `later-mars-moon-cargo`
+- **Question**: Has at least one member of the first crew to land on Mars returned alive to Earth by the deadline?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `later-mars-moon-cargo-returned` | A member of the first landing crew returns alive to Earth | 40% | 3.6% | `very-low` | `pending` | `active` |
+| `later-mars-moon-cargo-away` | No member of the first landing crew back alive on Earth by the deadline | 60% | 5.4% | `very-low` | `pending` | `active` |
+
+### 2051 — First crew’s Earth return after early touchdown, timely lunar return and delayed heavy cargo
+
+- **Inherited path**: `early-mars-moon-light`
+- **Question**: Has at least one member of the first crew to land on Mars returned alive to Earth by the deadline?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `early-mars-moon-light-returned` | A member of the first landing crew returns alive to Earth | 60% | 0.54% | `very-low` | `pending` | `active` |
+| `early-mars-moon-light-away` | No member of the first landing crew back alive on Earth by the deadline | 40% | 0.36% | `very-low` | `pending` | `active` |
+
+### 2051 — First crew’s Earth return after late touchdown, timely lunar return and delayed heavy cargo
+
+- **Inherited path**: `later-mars-moon-light`
+- **Question**: Has at least one member of the first crew to land on Mars returned alive to Earth by the deadline?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `later-mars-moon-light-returned` | A member of the first landing crew returns alive to Earth | 30% | 1.08% | `very-low` | `pending` | `active` |
+| `later-mars-moon-light-away` | No member of the first landing crew back alive on Earth by the deadline | 70% | 2.52% | `very-low` | `pending` | `active` |
+
+### 2051 — First crew’s Earth return after early touchdown, delayed lunar return and timely heavy cargo
+
+- **Inherited path**: `early-mars-late-cargo`
+- **Question**: Has at least one member of the first crew to land on Mars returned alive to Earth by the deadline?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `early-mars-late-cargo-returned` | A member of the first landing crew returns alive to Earth | 75% | 0.375% | `very-low` | `pending` | `active` |
+| `early-mars-late-cargo-away` | No member of the first landing crew back alive on Earth by the deadline | 25% | 0.125% | `very-low` | `pending` | `active` |
+
+### 2051 — First crew’s Earth return after late touchdown, delayed lunar return and timely heavy cargo
+
+- **Inherited path**: `later-mars-late-cargo`
+- **Question**: Has at least one member of the first crew to land on Mars returned alive to Earth by the deadline?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `later-mars-late-cargo-returned` | A member of the first landing crew returns alive to Earth | 40% | 0.6% | `very-low` | `pending` | `active` |
+| `later-mars-late-cargo-away` | No member of the first landing crew back alive on Earth by the deadline | 60% | 0.9% | `very-low` | `pending` | `active` |
+
+### 2051 — First crew’s Earth return after early touchdown, delayed lunar return and delayed heavy cargo
+
+- **Inherited path**: `early-mars-late-light`
+- **Question**: Has at least one member of the first crew to land on Mars returned alive to Earth by the deadline?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `early-mars-late-light-returned` | A member of the first landing crew returns alive to Earth | 60% | 0.12% | `very-low` | `pending` | `active` |
+| `early-mars-late-light-away` | No member of the first landing crew back alive on Earth by the deadline | 40% | 0.08% | `very-low` | `pending` | `active` |
+
+### 2051 — First crew’s Earth return after late touchdown, delayed lunar return and delayed heavy cargo
+
+- **Inherited path**: `later-mars-late-light`
+- **Question**: Has at least one member of the first crew to land on Mars returned alive to Earth by the deadline?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `later-mars-late-light-returned` | A member of the first landing crew returns alive to Earth | 30% | 0.24% | `very-low` | `pending` | `active` |
+| `later-mars-late-light-away` | No member of the first landing crew back alive on Earth by the deadline | 70% | 0.56% | `very-low` | `pending` | `active` |
+
 ## Subsequent lunar flights and unresolved checks
 
 In 2032–2036, watch whether a sponsor pays for a **second** crewed surface flight after the first and whether the crew actually lands. Repeat purchases can preserve launch cadence or consume funds earmarked for Mars. A competing government can also pursue its own landing for prestige without joining a shared base. A private operator could bring capital and vehicles to Mars first, but it would still need funding for launches after a failure. The tree conditions on observable flight results and assumes neither a commercial passenger market nor a mandatory route through the Moon. Compare [public space procurement](../wiki/society/state-funded-space-industry.md) and [lunar utility purchases](./lunar-expansion.md#lunar-industry).
@@ -184,6 +281,8 @@ In 2032–2036, watch whether a sponsor pays for a **second** crewed surface fli
 At the next reviews, compare launch commitments, accepted cargo at the surface, uncrewed ascent results, stocks of spares and crew maintenance hours. A cargo landing removes one major uncertainty while leaving exposure in transit, autonomous repair and evacuation unresolved. The [open questions](../open-questions.md) track these checks. The 2151 tree separately asks whether people remain on the surface throughout its final five years. The two estimates share evidence and cannot be multiplied as independent events. [International exploration](./international-space-exploration.md)
 
 ## Revision history
+
+- `2026-11-28` Extended Earth return to the seven previously unscored landing histories, using arrival dates, transit time and prior cargo delivery. The baseline estimate for a completed round trip is about 11.1%. [Stress test](../sessions/2026-11-28-space-exploration-stress-test.md)
 
 - `2026-11-28` Recomputed the seven original conditional forks. Retained 22.5% for human touchdown after checking lunar programme progress, the cargo reference case and maintenance constraints. Extended the largest early-landing path to a separately verifiable return to Earth. [Reassessment](../sessions/2026-11-28-space-exploration-reassessment.md)
 

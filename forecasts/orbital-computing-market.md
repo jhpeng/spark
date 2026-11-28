@@ -17,6 +17,8 @@ A fire agency can pay to receive a hotspot alert sooner when the satellite proce
 
 Across histories, the 2041 probability is 80% × 55% + 20% × 40% = **52%**. For 2051 the sum is 52% × 20% + 48% × 5% = **12.8%**. We treat observation renewals as an early source of operating experience. By 2041 we use private computing sales as the predictor for the last stage. Decimals below preserve the weighting arithmetic.
 
+If ground computing gets cheaper and launch stays expensive, use 70% for a renewed observation, then 45%/30% for small private cloud sales with/without that renewal. The chance of small sales is still 40.5%. At 15%/3% for the final megawatt gate with/without those sales, its marginal falls to about 7.9%. One customer can pay for three months while the provider cannot afford to launch and replace enough hardware for sustained load. The central 12.8% already discounts that jump in scale. Paid utilisation and the first hardware replacement bill would discriminate between these cases. [Power and launch cost assumptions](../wiki/tech/orbital-data-centers.md)
+
 ```text
 2026 baseline (index)
 ├── 2031 · An observation buyer renews: observation-renewal (80% | path 80%) [pending]
@@ -169,3 +171,4 @@ At the 2036 checkpoint, look for buyers accepting invoices after a trial ends, c
 - **2026-11-28** Reassessed all forks. Retained 80% for 2031 and 55%/40% for 2041. Added the dedicated launch plan and tested launch cost per unit of paid utilisation. Reduced the 2051 conditionals with/without early cloud sales from 35%/10% to 20%/5%, lowering the marginal from 23% to 12.8%. [Reassessment](../sessions/2026-11-28-space-exploration-reassessment.md)
 
 - **2026-11-28** Introduced the three milestones and retained late entry after either earlier milestone is missed. [Session record](../sessions/2026-11-28-space-events-to-2051.md)
+- **2026-11-28** Reweighted all seven forks under terrestrial price competition and expensive launch. The 2051 megawatt result under those assumptions is 7.9%. [Cross-check](../sessions/2026-11-28-space-exploration-stress-test.md)

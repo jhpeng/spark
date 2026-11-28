@@ -12,20 +12,33 @@
 
 以月球為主線的[預測樹](./forecasts-tw/lunar-expansion.md)（基準：[forecasts-tw/index](./forecasts-tw/index.md)）沿用下列公共承諾、共用月球服務、在地資源生產，以及永久居住或獨立存續的檢查。給予分支機率並不代表這些問題已解決。
 
+## 誰支付保護共用發射場的追加費用？
+
+- 範圍為 `climate-adaptation-pressure` 與瓦勒普斯的民用、國防使用者。下一次岸防工程由哪個機關、州政府或租戶出資？查驗收金額、租約中的成本分攤，以及民用客戶是否續訂班次。可藉此判斷場地繼續運作時，誰取得了可用的發射時段。[岸防與發射](./forecasts-tw/coastal-spaceports.md) · [工程實績](./wiki-tw/concepts/climate-adaptation-pressure.md)
+- 提出於[二十五年推演複核](./sessions/2026-11-28-space-exploration-stress-test.md)。
+
+## 哪些機構有權親自檢驗第一批火星地表樣本？
+
+- 範圍包括提前與延遲取回兩條路徑。查保管協議由哪些國家簽署、哪些機構可進入接收設施，以及第一筆能連到樣本編號的外國機構量測。資料共享承諾與實際檢驗日期要分別記錄。[取樣與研究權](./forecasts-tw/mars-sample-return.md) · [地球接收設施與月球樣本先例](./wiki-tw/tech/mars-surface-sample-return.md)
+- 提出於[二十五年推演複核](./sessions/2026-11-28-space-exploration-stress-test.md)。
+
 ## 如果雇主退出或倒閉，誰能保障居民繼續生活？
 
+- 《海事勞工公約》讓適用的海員可直接向財務擔保方要求基本生活與遣返支援。NASA 也曾在 2025 年為兩名 ISS 太空人安排替代返程。民營據點仍須同時證明居民及眷屬有可執行的請求權，並有能在獨立物資耗盡前抵達的座位。[擔保與實際接運先例](./wiki-tw/society/migration-contracts-and-resident-rights.md)
 - 範圍 — `chartered-settlement`、`resident-government`、`independent-settlement`。[公司治理](./wiki-tw/society/company-government.md) · [聚落治理預測](./forecasts-tw/settlement-government.md)
 - 待查 — 工作結束後，居民能否依法取得住處、最低維生服務與有經費保障的返程？查誰能動用資金、下達指令並替換失去履約能力的業者。比對第二家運輸業者實際抵達所需時間，與據點的關鍵備件、藥品存量可以支撐多久。再找非員工居民的個案，確認誰能制定、推翻或執行相關規則。
 - 提出於[公司治理討論](./sessions/2026-11-28-company-government.md)。
 
 ## 國安採購能否讓同一項行星任務取得第二份可用的發射報價？
 
+- Lucy 任務已找出兩款技術條件相符的火箭，即 Atlas V 與 Falcon Heavy。NASA 以約 1.483 億美元含相關工作授標 ULA。另一家含整合的報價、同一窗口的可用班次及國安採購所起的作用，仍需採購紀錄釐清。[GAO 評估、決標與異議紀錄](./wiki-tw/society/launch-service-procurement.md)
 - 範圍 — `state-funded-expansion` 下的美國採購案例，民用買家可以來自其他國家。[國安發射與行星科學預測](./forecasts-tw/security-launch-and-planetary-science.md)衡量同時服務過兩類客戶的業者。
 - 待查 — 對**同一艘**民用探測器、獲准前往的目的地與出發窗口，找到兩家獨立業者提出的有效報價或正式評選紀錄。比較含整合的總價、可發射日期與優先使用條款，再查撤回、改訂或決標結果。兩家業者分別發射不同探測器，仍無法據此判斷個別買方的議價空間。
 - 提出於：[至 2051 年的複核](./sessions/2026-11-28-space-exploration-reassessment.md)
 
 ## 誰會續購既有軌道廢棄物的清除服務？
 
+- ClearSpace-1 的設計容許太空船作業一年，處置後還可等最多五年才再入。判斷是否續購時，須把訂單日期與目標物實際再入日比對，並核對最終飛行設計沿用的時程。[設計時程與建造合約](./wiki-tw/society/orbital-debris-removal-procurement.md)
 - 範圍與既有證據 — `public-cleanup-orders`、`commercial-cleanup-orders`、`cleanup-demonstrations-only`。日本、ESA 與英國皆有具名的公共示範計畫，英國首輪採購一筆涵蓋兩顆老衛星。
 - 待查 — 確認目標物實際再入、下一筆具約束力的訂單日期、最終出資者與驗收價格。首份訂單涵蓋第二件目標，仍無法據此判定已有續購。[採購方式](./wiki-tw/society/orbital-debris-removal-procurement.md) · [清除服務預測](./forecasts-tw/orbital-debris-removal.md)
 - 日本 2024 年第二階段清除示範合約含稅約 132 億日圓。授標在勘查之後、目標再入之前，可確認公共買方與合約金額。真正檢驗續購的，仍是確認處置完成後簽下的下一筆訂單。[合約與判定標準](./forecasts-tw/orbital-debris-removal.md)
@@ -42,6 +55,7 @@
 
 ## 共同支援服務中斷時，由不同團隊主導的探索計畫能否繼續運作？
 
+- 夥伴中繼已能傳回地表科學成果。2012 年 ESA 的火星快車號曾替 NASA 回傳好奇號影像。要驗證故障時的連續性，仍需原中繼的中斷起訖，以及另一個計畫在同一段中斷期間傳回新取得科學資料的紀錄。[跨計畫通訊實績](./wiki-tw/concepts/independent-planetary-mission-records.md)
 - 影響條目：[國際太空探索](./forecasts-tw/international-space-exploration.md)。
 - 範圍：2047–2051 年的機器人探測任務，以及到 2151 年底的各種載人火星結果。兩者所需的支援條件各異。
 - 已有證據支持的部分 — ESA 於 2026-11-19 公布，位在西澳的 DSA 4 天線已同時向「火星快車」與 ExoMars 微量氣體軌道探測器傳送指令。兩艘太空船位於同一天線波束範圍內時，可以共用一面天線。[ESA 在新諾西亞的實測](https://www.esa.int/articles/about-us/directorates/operations/esa-ground-stations/two-birds-with-one-antenna-esa-s-deep-space-antenna-4-uplinks-to-two-deep-space-missions) · [地面服務與任務夥伴](./wiki-tw/concepts/geopolitical-drivers-of-space-expansion.md)
@@ -53,6 +67,7 @@
 
 ## ISS 退役後，誰會支付長期研究的時段？
 
+- 2026 年 9 月，ESA 與 Starlab 列出 30、60、90、180 天的實驗設施時段，ESA 也委託研究歐洲主導的替代方案。潛在買方、服務時長與公款的另一個用途已有紀錄；仍要查會員國核准、時段驗收與買方驗收後自主續購。[ESA 條件與替代方案](./wiki-tw/concepts/commercial-space-exploration.md)
 - 影響條目：[商業太空服務預測](./forecasts-tw/commercial-space-services.md)、[政府採購與太空站](./wiki-tw/society/state-funded-space-industry.md)。
 - 已知 — Ax-4 已安排多國乘組到 ISS 研究，法國也已為前往 ISS 與規劃中的 Haven-1 安排任務。誰願意搭乘短程任務，已有具體例子。
 - 待查 — 追蹤第二個獨立出資者是否回購、外國研究團隊能否取得長期實驗時段、實際乘員工時與樣品返地。將公款轉購與民間終端需求分列，核對營收時也要看實際付款與驗收。
@@ -97,6 +112,7 @@
 
 ## 哪些終端服務能持續支持新增工業產能的付費需求？
 
+- 例行天氣預報已找到公共終端買家。NOAA 已實際使用商業衛星剖面資料，並在 2026 年 9 月以 6,705 萬美元採購後續大氣與電離層量測。驗收實績及汰換成本仍決定供應商能否獲利。[氣象資料採購](./wiki-tw/concepts/climate-adaptation-pressure.md)
 - 影響條目：[wiki-tw/concepts/ai-driven-industrial-demand](./wiki-tw/concepts/ai-driven-industrial-demand.md)、[wiki-tw/concepts/space-expansion-motives](./wiki-tw/concepts/space-expansion-motives.md)、[wiki-tw/concepts/earth-development-limits](./wiki-tw/concepts/earth-development-limits.md)
 - 範圍：`ai-industrial-expansion`、`climate-adaptation-pressure`、`earth-development-limits`；與 `earth-centered-development` 比較。
 - 選項：分別量化家務協助、照護、住宅、互動體驗與實體計畫；指出私人或公共付款者、負擔能力、價格反應、飽和、共享與效率改善。檢查採用後是否增加總運算量或材料存量，不假設需求無限，也不把基礎設施採購當成終端需求。
@@ -146,6 +162,7 @@
 
 ## 調適何時會增加總環境壓力，並支持地外生產？
 
+- 可量出一種在地成本：甘迺迪太空中心的岸防工程因運料損壞道路，修路也計入專案。瓦勒普斯下輪工程可把材料、能源、額外修路費與所服務的酬載納入，再與僅修繕或遷址相比。這確立了一項核算邊界，淨排放與轉往地外生產的效益仍待量化。[岸防工程與核算限制](./wiki-tw/concepts/climate-adaptation-pressure.md)
 - 影響條目：[wiki-tw/concepts/climate-adaptation-pressure](./wiki-tw/concepts/climate-adaptation-pressure.md)、[wiki-tw/concepts/ai-driven-industrial-demand](./wiki-tw/concepts/ai-driven-industrial-demand.md)
 - 範圍：`climate-adaptation-pressure`；與 `earth-centered-development` 比較，不要求其中一種未來取代另一種。
 - 選項：選定區域氣候、作物、水、冷房、電力供應與排放假設。以相同條件比較調適、減緩、作物調整、環控生產、地球內遷移與所提議的地外服務。確定成本與付款者，並考慮危機是否削弱投資能力；不能由局部壓力推出整個地球不宜居，或室內主糧生產必然可行。

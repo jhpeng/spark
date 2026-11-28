@@ -22,6 +22,8 @@ Astroscale 在 2024 年 8 月公布，JAXA 第二階段合約含稅約 132 億�
 
 ESA 的 ClearSpace-1 以 2030 年發射為目標，英國兩件目標物的任務則預定 2032 年前完成。ClearSpace 參與兩邊的產業團隊，同一供應商的延誤可能同時影響兩案。英國政府向國會表示，若作業可能損壞目標物，便會中止任務。若把安全完成的觀測算作已清除，就會高估交付量。[ESA 製造合約](https://www.esa.int/articles/about-us/directorates/operations/space-safety/clean-space/clearspace-1-ready-to-be-built) · [英國採購公告](https://www.gov.uk/government/news/world-first-mission-puts-uk-expertise-to-work-to-help-clean-up-space) · [2026 年 10 月 26 日英國國會答覆](https://questions-statements.parliament.uk/written-questions/detail/2026-10-19/36100)
 
+ESA、OHB 與 ClearSpace 在 2024 年 10 月的設計說明中，為 Proba-1 清除任務編列一年在軌作業時間，預計降低近地點，讓清除器與目標在五年內一起重返大氣層。英國於 2026 年 10 月也說明，清除器會在較低軌道釋放目標，之後靠大氣阻力自然衰減。採購機構可能先驗收降軌作業，幾年後追蹤單位才能確認再入。比較價格或交付日期時，應查合約是以哪個事件為準。[ESA 任務設計，第 3、5 頁](https://indico.esa.int/event/516/contributions/9983/attachments/6342/10932/ClearSpace-1%20IOD%20Mission_Clean%20Space%20Days.pdf) · [英國任務說明](https://www.gov.uk/government/news/world-first-mission-puts-uk-expertise-to-work-to-help-clean-up-space)
+
 ## 驗證
 
 日本的目標質量約 3,000 公斤，ESA 的目標約 95 公斤。若速度變化相同，單算目標物所需的衝量，日本案例約為 ESA 案例的 3,000 / 95 ≈ 32 倍。實際軌道與載具各異，比較成本時應一併列出目標物、軌道與最終處置結果。英國公布的經費除以兩件預定目標，平均每件逾 3,000 萬英鎊，其中含首趟任務的開發費。常態服務的單價仍需後續任務的帳目。[日本任務說明](https://www.astroscale.com/en/news/astroscale-japan-selects-isar-aerospace-to-launch-adras-j2) · [ESA 目標](https://www.esa.int/missions/about-us/directorates/operations/space-safety/clearspace-1) · [英國預算](https://www.gov.uk/government/news/world-first-mission-puts-uk-expertise-to-work-to-help-clean-up-space)

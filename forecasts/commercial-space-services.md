@@ -9,11 +9,13 @@ lifecycle: "active"
 
 # Commercial space services and the governments that buy them
 
-This tree asks what customers actually buy as governments begin procuring destinations as well as transport. It separates a station operator, the end payer and the buyer of a deep-space result. The user asked whether ISS retirement, companies and demand for AI could change international exploration. We chose three tests and assigned subjective probabilities as of 28 November 2026. [Common baseline](./index.md) · [Commercial business models](../wiki/concepts/commercial-space-exploration.md) · [International exploration forecast](./international-space-exploration.md)
+Who buys services as the ISS approaches retirement? The first tree follows crewed-station customers and the buyers of deep-space results. The second follows long-duration laboratory access and renewal by the European Space Agency (ESA) at privately controlled stations. The user raised the distinction between public and private demand. The milestones and probabilities are our judgments as of 28 November 2026. [Common baseline](./index.md) · [Commercial business models](../wiki/concepts/commercial-space-exploration.md) · [International exploration forecast](./international-space-exploration.md)
 
 [Annual to year 5](#near-term) · [Every five years to year 25](#medium-term) · [Every 25 years to year 125](#long-term)
 
 ## Tree overview
+
+### Station revenue and deep-space purchases
 
 All weights are subjective. The middle estimate is 65% × 30% + 35% × 15% = 24.75%. For the final gate we use the same weights for histories with the same 2051 result. Combining them gives 24.75% × 40% + 75.25% × 15% ≈ 21%. The difference between these conditional weights is a judgment about the chances of selling services to independent customers over many years. We assume neither the survival of specific firms nor a causal requirement for private stations before private interplanetary missions. Exact values below are for checking the arithmetic.
 
@@ -33,6 +35,20 @@ All weights are subjective. The middle estimate is 65% × 30% + 35% × 15% = 24.
     └── 2051 · No station meets the private-revenue test: other-revenue-station-delay (85% | path 29.75%) [pending]
         ├── 2151 · Nongovernment buyers fund two deep-space exploration deliveries: repeat-deep-space-other-station-delay (15% | path 4.4625%) [pending] *
         └── 2151 · Fewer than two qualifying deep-space deliveries: no-repeat-deep-space-other-station-delay (85% | path 25.2875%) [pending] *
+```
+
+### ESA use of commercial station laboratories
+
+Both trees start from the common baseline and are scored separately. A station earning most of its revenue from governments could still sustain European research. Across both ESA histories, the chance of repeat access in the final five years is 45% × 65% + 55% × 30% = **45.75%**.
+
+```text
+2026 baseline (index)
+├── 2036 · ESA completes a laboratory block of at least 30 days: esa-lab-block (45% | path 45%) [pending]
+│   ├── 2051 · ESA uses and renews laboratory time in two different years: esa-repeat-after-block (65% | path 29.25%) [pending] *
+│   └── 2051 · ESA falls short of the repeat-access threshold: no-esa-repeat-after-block (35% | path 15.75%) [pending] *
+└── 2036 · ESA has yet to complete a qualifying laboratory block: no-esa-lab-block (55% | path 55%) [pending]
+    ├── 2051 · ESA uses and renews laboratory time after delay: esa-repeat-after-delay (30% | path 16.5%) [pending] *
+    └── 2051 · ESA falls short of the repeat-access threshold after delay: no-esa-repeat-after-delay (70% | path 38.5%) [pending] *
 ```
 
 ## What would count as a commercial transition?
@@ -59,12 +75,16 @@ In June 2019 NASA estimated demand for exploration analog studies involving four
 
 In June 2026 GAO reported that one NASA official expected the budget might support just one station. Interviewed businesses expected even a one- to two-year access gap to cost them revenue or capability. A single free-flying station visit can satisfy the 2031 gate, so we retain 65%. The 2051 gate needs private buyers spending their own funds across three successive years. After an early visit, a specialist passenger station has almost two decades to build such a clientele, giving 30%. A delayed transition exposes suppliers to attrition and greater reliance on public orders, giving 15%. In 2036 check whether agencies buy repeat research time. In 2046 check whether passengers and labs renew from private budgets. These records distinguish continued public research, a shift toward tourism and closure. [GAO on budgets, customers and gaps, pp. 8–10](https://www.gao.gov/assets/gao-26-107805.pdf)
 
+China and Pakistan demonstrated another route in November 2026 when a Pakistani payload specialist flew to Tiangong under a bilateral agreement. An agency may obtain a seat from a partner government or keep a commercial station operating by buying laboratory time. Trace the obligation in either case. There is also a century of uncertainty after the 2051 revenue test. If that customer mix loses all predictive value, assigning 20% to the final deep-space test on every history yields 20% overall. This is close to the central 21%, yet halves the 40% conditional estimate on private-majority histories. The similar total offers little evidence for the assumed century-long association. [Bilateral access and research customers](../wiki/concepts/commercial-space-exploration.md)
+
 ## Resolution rules
 
 1. **Crewed commercial station by 2031.** After the cutoff and by 31 December 2031, an independently flying, privately controlled low-Earth-orbit habitat receives a crew that enters it and an unrelated, paying customer receives a contracted habitation or research service during that visit. A state buying a service qualifies. A detachable ISS module can qualify once free-flying. An empty launch, a visit to the ISS, hours inside a transport capsule alone or a sales agreement alone cannot settle this gate. This event can occur while the ISS is still in use.
 2. **Private station demand by 2051.** The same privately controlled crew-capable LEO station earns more than 50% of realised station-service sales from independent, nongovernment end buyers in **each** of the last three calendar years. Qualifying sales include berths and lab time. Trace public grants and sovereign seats resold through an intermediary back to the public buyer. Exclude owner contributions, equity, loans and undelivered bookings from sales. A positive result speaks to customer mix and can coexist with subsidised capital expenditure and operating losses.
 3. **Private deep-space demand by 2151.** During 2142–2151 inclusive, two distinct civil missions each deliver new observations, survey results or physical samples acquired at a primary natural target beyond the Earth–Moon system. An independent private end buyer or buyers must pay for the result, with realised payments covering more than half of each mission’s direct costs from hardware and launch through delivery. Count the identifiable value of contributed agency hardware, launch or operations in costs. The same repeat customer may qualify. Exclude donations, equity, public contracts passed through a prime contractor and a company’s internal transfer. The deliveries and customer acceptance must fall inside the window.
 4. Resolve using flight logs, acceptance records and contracts or accounts sufficient to attribute the ultimate payer. Inadequate financial disclosure leaves a gate `unresolved`. Operators worldwide can qualify. A commercial flight on a government-owned ISS and a national station with no private operator are outside the station gates.
+
+**ESA laboratory access.** After the cutoff, ESA funds or exchanges contractually specified goods or services for a named payload to use a laboratory facility for at least 30 consecutive days on a privately controlled, free-flying, crew-capable LEO station. Require payload operations records and ESA acceptance, with the entire service block inside the scoring window. A payload may run automatically. Record crew hours separately. Exclude national seat purchases by individual member states, unused reservations, letters of intent and work on the ISS. For 2036, count one completed block. For 2051, require blocks ending in two different calendar years during 2047–2051, with a second discretionary order or exercised option placed after ESA accepts the preceding block. The station or provider can change. Missing evidence about the payer, service dates or decision to renew leaves the fork `unresolved`. [Terms ESA discussed and alternatives available](../wiki/concepts/commercial-space-exploration.md)
 
 ## Near term
 
@@ -84,6 +104,19 @@ In June 2026 GAO reported that one NASA official expected the budget might suppo
 - **Validation & revision signals**: Check crew dates, independent operations, customer identity and fulfilment of a paid service. Record access gaps separately using crew-days and research availability.
 
 ## Medium term
+
+### 2036 — Does ESA complete a month of research at a commercial station?
+
+- **Inherited path**: `index`
+- **Question**: Has ESA accepted at least one 30-day commercial station laboratory block?
+- **Deadline**: `2036-12-31` · **Evidence cutoff**: `2026-11-28`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `esa-lab-block` | ESA completes a laboratory block of at least 30 days | 45% | 45% | `low` | `pending` | `active` |
+| `no-esa-lab-block` | ESA has yet to complete a qualifying block | 55% | 55% | `low` | `pending` | `active` |
+
+ESA has negotiated specific durations and facility types. A decade gives a second provider time to step in, but member states must fund the work and could choose a European-led outpost. That puts passage slightly below even odds. Check an exercised order for the facility, consideration and performance dates. [ESA negotiations and outpost studies](../wiki/concepts/commercial-space-exploration.md)
 
 ### 2051 — Station customers after a paid visit
 
@@ -114,6 +147,32 @@ In June 2026 GAO reported that one NASA official expected the budget might suppo
 - **`majority-private-station-delay`**: Later entrants still have twenty years to serve private researchers, manufacturers or passengers.
 - **`other-revenue-station-delay`**: A slow start also raises the cost of keeping teams together. Public anchor contracts could remain essential, or no commercial station may operate.
 - **Validation & revision signals**: Track repeat orders, grant-funded intermediaries, station-level accounts, and the source of seat and laboratory payments.
+
+### 2051 — Does ESA renew after early laboratory access?
+
+- **Inherited path**: `esa-lab-block`
+- **Question**: Does ESA use blocks in two different years of 2047–2051 with a fresh order after acceptance?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `esa-repeat-after-block` | ESA uses and renews laboratory blocks in different years | 65% | 29.25% | `very-low` | `pending` | `active` |
+| `no-esa-repeat-after-block` | ESA falls short of the repeat-access threshold | 35% | 15.75% | `very-low` | `pending` | `active` |
+
+Early deliveries could retain a payload integration team and give budget reviewers a science result to justify another order, supporting 65%. Member states could still move their research to a European-owned facility. Compare the budget authority dates for both orders against the completion dates.
+
+### 2051 — Can ESA recover after missing early laboratory access?
+
+- **Inherited path**: `no-esa-lab-block`
+- **Question**: After a delayed start, does ESA use blocks in two different years of 2047–2051 with a fresh order after acceptance?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `esa-repeat-after-delay` | ESA uses and renews laboratory blocks after delay | 30% | 16.5% | `very-low` | `pending` | `active` |
+| `no-esa-repeat-after-delay` | ESA falls short of the repeat-access threshold after delay | 70% | 38.5% | `very-low` | `pending` | `active` |
+
+If a first station fails, another operator has fifteen years to win ESA on price or equipment. If researchers move to another platform, restoring the budget and leaving time for a further purchase is harder. Check replacement tenders and commitments to alternative facilities in 2041.
 
 ## Long term
 
@@ -186,3 +245,4 @@ Revisit the near estimate at the station procurement awards, hardware integratio
 - **2026-11-28** Reassessed every fork. Kept the 2031 estimate at 65%. Requiring three successive years of private-majority sales at one station gives 30%/15% after early/delayed visits, down from 40%/20%. The marginal falls from 33% to 24.75%. Keeping the weakly supported 2151 conditionals at 40%/15% changes that marginal from 23.25% to about 21%. The link between customers a century apart has no calibrated analogue. [Reassessment](../sessions/2026-11-28-space-exploration-reassessment.md)
 
 - **2026-11-28** Initial forecast of station service, end-payer mix and repeated deep-space deliveries. [Session record](../sessions/2026-11-28-commercial-space-services.md)
+- **2026-11-28** Rechecked the payment criteria and weights on all seven existing forks. Added a separately scored ESA laboratory tree for delivery in 2036 and renewal through 2051. [Cross-check](../sessions/2026-11-28-space-exploration-stress-test.md)

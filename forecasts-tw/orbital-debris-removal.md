@@ -17,23 +17,23 @@ lifecycle: "active"
 
 ```text
 2026 基準 (index)
-├── 2036 · 一件既有廢棄物經授權移除後重返大氣層: legacy-reentry (75% | 路徑 75%) [pending]
-│   ├── 2051 · 清除服務持續，且有民間出資為主的訂單: private-order-after-reentry (20% | 路徑 15%) [pending] *
-│   ├── 2051 · 清除服務持續，各筆訂單的民間出資都未過半: other-orders-after-reentry (40% | 路徑 30%) [pending]
-│   │   ├── 2051 · 兩國公部門分攤同一筆清除費: shared-public-order-after-reentry (25% | 路徑 7.5%) [pending] *
-│   │   └── 2051 · 所有清除訂單均未達兩國分攤門檻: no-shared-public-order-after-reentry (75% | 路徑 22.5%) [pending] *
-│   └── 2051 · 最後五年的清除件數或續購不足: few-orders-after-reentry (40% | 路徑 30%) [pending] *
-└── 2036 · 截至 2036 年仍未達成再入: no-legacy-reentry (25% | 路徑 25%) [pending]
-    ├── 2051 · 延遲後清除服務持續，且有民間出資為主的訂單: private-order-after-delay (5% | 路徑 1.25%) [pending] *
-    ├── 2051 · 延遲後清除服務持續，各筆訂單的民間出資都未過半: other-orders-after-delay (20% | 路徑 5%) [pending]
-    │   ├── 2051 · 兩國公部門分攤同一筆清除費: shared-public-order-after-delay (15% | 路徑 0.75%) [pending] *
-    │   └── 2051 · 所有清除訂單均未達兩國分攤門檻: no-shared-public-order-after-delay (85% | 路徑 4.25%) [pending] *
-    └── 2051 · 延遲後清除件數或續購仍不足: few-orders-after-delay (75% | 路徑 18.75%) [pending] *
+├── 2036 · 一件既有廢棄物經授權移除後重返大氣層: legacy-reentry (65% | 路徑 65%) [pending]
+│   ├── 2051 · 清除服務持續，且有民間出資為主的訂單: private-order-after-reentry (20% | 路徑 13%) [pending] *
+│   ├── 2051 · 清除服務持續，各筆訂單的民間出資都未過半: other-orders-after-reentry (40% | 路徑 26%) [pending]
+│   │   ├── 2051 · 兩國公部門分攤同一筆清除費: shared-public-order-after-reentry (25% | 路徑 6.5%) [pending] *
+│   │   └── 2051 · 所有清除訂單均未達兩國分攤門檻: no-shared-public-order-after-reentry (75% | 路徑 19.5%) [pending] *
+│   └── 2051 · 最後五年的清除件數或續購不足: few-orders-after-reentry (40% | 路徑 26%) [pending] *
+└── 2036 · 截至 2036 年仍未達成再入: no-legacy-reentry (35% | 路徑 35%) [pending]
+    ├── 2051 · 延遲後清除服務持續，且有民間出資為主的訂單: private-order-after-delay (5% | 路徑 1.75%) [pending] *
+    ├── 2051 · 延遲後清除服務持續，各筆訂單的民間出資都未過半: other-orders-after-delay (20% | 路徑 7%) [pending]
+    │   ├── 2051 · 兩國公部門分攤同一筆清除費: shared-public-order-after-delay (15% | 路徑 1.05%) [pending] *
+    │   └── 2051 · 所有清除訂單均未達兩國分攤門檻: no-shared-public-order-after-delay (85% | 路徑 5.95%) [pending] *
+    └── 2051 · 延遲後清除件數或續購仍不足: few-orders-after-delay (75% | 路徑 26.25%) [pending] *
 ```
 
-納入兩條早期路徑，最後五年達成續購的機率為 75% × 60% + 25% × 25% = **51.25%**。其中，至少一筆訂單由民間出資過半的路徑合計占全部情境的 **16.25%**；達成續購且所有訂單的民間出資均未過半占 **35%**；其餘 **48.75%** 未達續購門檻。單獨把早期清除成功率上、下調十個百分點，續購率就跟著上、下移動 3.5 個百分點。
+納入兩條早期路徑，最後五年達成續購的機率為 65% × 60% + 35% × 25% = **47.75%**。其中，至少一筆訂單由民間出資過半的路徑合計占全部情境的 **14.75%**；達成續購且所有訂單的民間出資均未過半占 **33%**；其餘 **52.25%** 未達續購門檻。單獨把早期清除成功率上、下調十個百分點，續購率就跟著上、下移動 3.5 個百分點。
 
-在「已達續購且沒有民間出資過半的訂單」這類路徑上，再分出兩國公部門各負擔同一單至少兩成的情景。符合所有條件的路徑占總體 30% × 25% ＋ 5% × 15% ＝ **8.25%**；其他付款結構也可能出現在含民間大單的路徑，這裡未做分類。
+在「已達續購且沒有民間出資過半的訂單」這類路徑上，再分出兩國公部門各負擔同一單至少兩成的情景。符合所有條件的路徑占總體 26% × 25% ＋ 7% × 15% ＝ **7.55%**；其他付款結構也可能出現在含民間大單的路徑，這裡未做分類。
 
 ## 有日期的證據
 
@@ -60,10 +60,10 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `legacy-reentry` | 一件既有廢棄物經授權移除後重返大氣層 | 75% | 75% | `medium` | `pending` | `active` |
-| `no-legacy-reentry` | 截至 2036 年仍未達成再入 | 25% | 25% | `medium` | `pending` | `active` |
+| `legacy-reentry` | 一件既有廢棄物經授權移除後重返大氣層 | 65% | 65% | `low` | `pending` | `active` |
+| `no-legacy-reentry` | 截至 2036 年仍未達成再入 | 35% | 35% | `low` | `pending` | `active` |
 
-- **`legacy-reentry`**: 三項已獲資助的計畫讓不同所有者都有執行機會；期限也比目前各自的目標多出數年。
+- **`legacy-reentry`**: 日本、英國及 ESA 皆有經費，服務不同物件。ESA 的時程餘裕卻有限。依其 2024 年設計，若在目標年 2030 發射、作業一年、再用滿五年自然衰減，再入剛好落在 2036 年。更早降軌仍有機會提早達標。英國也計畫把物體放到較低軌道後等待再入。將三個計畫的時程風險一併考慮，估計為 65%。 [降軌與再入的時間差](../wiki-tw/society/orbital-debris-removal-procurement.md)
 - **`no-legacy-reentry`**: 發射延誤、安全中止或降軌後遲遲未再入，都可能讓觀測成為期限內完成度最高的工作。
 - **驗證與修訂訊號**: 於 2031 年檢查發射與任務結果，另查目標實際再入的日期。
 
@@ -75,9 +75,9 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `private-order-after-reentry` | 清除服務持續，且有民間出資為主的訂單 | 20% | 15% | `very-low` | `pending` | `active` |
-| `other-orders-after-reentry` | 清除服務持續，各筆訂單的民間出資都未過半 | 40% | 30% | `low` | `pending` | `active` |
-| `few-orders-after-reentry` | 最後五年的清除件數或續購不足 | 40% | 30% | `low` | `pending` | `active` |
+| `private-order-after-reentry` | 清除服務持續，且有民間出資為主的訂單 | 20% | 13% | `very-low` | `pending` | `active` |
+| `other-orders-after-reentry` | 清除服務持續，各筆訂單的民間出資都未過半 | 40% | 26% | `low` | `pending` | `active` |
+| `few-orders-after-reentry` | 最後五年的清除件數或續購不足 | 40% | 26% | `low` | `pending` | `active` |
 
 - **`private-order-after-reentry`**: 飛行實績可讓星系營運商或保險公司為可辨認的損失風險付費，但避免碰撞的效益仍可能以其他業者獲得的部分居多。
 - **`other-orders-after-reentry`**: 即使業者偏好花錢在預防設計上，各國機構仍可多次清除自家廢棄物並共享成果。
@@ -92,9 +92,9 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `private-order-after-delay` | 延遲後清除服務持續，且有民間出資為主的訂單 | 5% | 1.25% | `very-low` | `pending` | `active` |
-| `other-orders-after-delay` | 延遲後清除服務持續，各筆訂單的民間出資都未過半 | 20% | 5% | `very-low` | `pending` | `active` |
-| `few-orders-after-delay` | 延遲後清除件數或續購仍不足 | 75% | 18.75% | `low` | `pending` | `active` |
+| `private-order-after-delay` | 延遲後清除服務持續，且有民間出資為主的訂單 | 5% | 1.75% | `very-low` | `pending` | `active` |
+| `other-orders-after-delay` | 延遲後清除服務持續，各筆訂單的民間出資都未過半 | 20% | 7% | `very-low` | `pending` | `active` |
+| `few-orders-after-delay` | 延遲後清除件數或續購仍不足 | 75% | 26.25% | `low` | `pending` | `active` |
 
 - **`private-order-after-delay`**: 即使示範較晚成功，若大型星系有足夠資產直接面臨損失，期限內仍可能出現自付的訂單。
 - **`other-orders-after-delay`**: 政府仍可能出資讓任務重新設計，再加購後續服務；十五年也給了業者追趕的時間。
@@ -109,8 +109,8 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `shared-public-order-after-reentry` | 兩國公部門分攤同一筆清除費 | 25% | 7.5% | `very-low` | `pending` | `active` |
-| `no-shared-public-order-after-reentry` | 所有清除訂單均未達兩國分攤門檻 | 75% | 22.5% | `very-low` | `pending` | `active` |
+| `shared-public-order-after-reentry` | 兩國公部門分攤同一筆清除費 | 25% | 6.5% | `very-low` | `pending` | `active` |
+| `no-shared-public-order-after-reentry` | 所有清除訂單均未達兩國分攤門檻 | 75% | 19.5% | `very-low` | `pending` | `active` |
 
 - **`shared-public-order-after-reentry`**: 已有飛行實績，兩國有時間談妥授權與經費。
 - **`no-shared-public-order-after-reentry`**: 各國更容易說明為何替自家物體付費；受益國分散，個別出資誘因較低。
@@ -124,8 +124,8 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `shared-public-order-after-delay` | 兩國公部門分攤同一筆清除費 | 15% | 0.75% | `very-low` | `pending` | `active` |
-| `no-shared-public-order-after-delay` | 所有清除訂單均未達兩國分攤門檻 | 85% | 4.25% | `very-low` | `pending` | `active` |
+| `shared-public-order-after-delay` | 兩國公部門分攤同一筆清除費 | 15% | 1.05% | `very-low` | `pending` | `active` |
+| `no-shared-public-order-after-delay` | 所有清除訂單均未達兩國分攤門檻 | 85% | 5.95% | `very-low` | `pending` | `active` |
 
 - **`shared-public-order-after-delay`**: 兩國若面臨同一片軌道的風險，可在首次成功後以共同出資加快第二次採購。
 - **`no-shared-public-order-after-delay`**: 首次成功延後使共同編列預算與簽訂採購協議的時間更短，單一買家仍可續購。
@@ -139,3 +139,4 @@ lifecycle: "active"
 
 - `2026-11-28` 建立既有廢棄物再入與後續清除訂單預測。[討論紀錄](../sessions/2026-11-28-space-events-to-2051.md)
 - **2026-11-28** 查明日本示範合約金額，並在兩條公部門主導續購路徑下，以同一筆訂單的兩國出資比例建立分岔。三個原有分岔的條件機率予以保留。 [複核紀錄](../sessions/2026-11-28-space-exploration-reassessment.md)
+- **2026-11-28** 依任務設計重新估算降軌後等待再入的時間，2036 年再入機率由 75% 調至 65%。各組客戶的條件權重維持原估，2051 年續購機率由 51.25% 調至 47.75%。[交叉複核](../sessions/2026-11-28-space-exploration-stress-test.md)

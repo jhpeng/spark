@@ -12,20 +12,33 @@ Unresolved evidence, feasibility checks, and decisions within branches. Each que
 
 The lunar-led [forecast tree](./forecasts/lunar-expansion.md) (baseline: [forecasts/index](./forecasts/index.md)) reuses the checks below for public commitments, shared lunar services, local resource production, and permanent residence or independent survival. Assigning a branch probability does not resolve those checks.
 
+## Who pays the additional cost of protecting a shared launch site?
+
+- Scope covers `climate-adaptation-pressure` and the civil and defence users of Wallops. Which agency, state or tenant pays for the next shoreline works? Match the accepted price to the cost-sharing terms in the leases and a civil customer’s next launch booking. Site operation and available civil launch slots can diverge. [Coastal protection and flights](./forecasts/coastal-spaceports.md) · [Construction record](./wiki/concepts/climate-adaptation-pressure.md)
+- Raised in the [twenty-five-year reassessment](./sessions/2026-11-28-space-exploration-stress-test.md).
+
+## Which institutions may physically examine the first returned Mars surface samples?
+
+- Scope covers early and late robotic return. Identify the states party to the custody agreement, which institutions can work in the receiving facility and the first foreign examination tied to a sample identifier. Record the promise to share data and the date of physical examination separately. [Return and access](./forecasts/mars-sample-return.md) · [Receiving facilities and lunar precedent](./wiki/tech/mars-surface-sample-return.md)
+- Raised in the [twenty-five-year reassessment](./sessions/2026-11-28-space-exploration-stress-test.md).
+
 ## Who keeps a resident housed if the employer withdraws or fails?
 
+- The Maritime Labour Convention gives covered seafarers a direct claim on financial security for essentials and repatriation. NASA also arranged an alternate vehicle for two ISS astronauts in 2025. A private resident would need both an enforceable claim covering their household and a seat that arrives before independent supplies run out. [Guarantee and flight precedents](./wiki/society/migration-contracts-and-resident-rights.md)
 - Scope — `chartered-settlement`, `resident-government` and `independent-settlement`. [Company government](./wiki/society/company-government.md) · [Settlement governance forecast](./forecasts/settlement-government.md)
 - Evidence needed — Identify a resident's enforceable right to shelter, minimum life support and a funded exit after a job ends. Check who can release funds, issue instructions and replace a failed operator. Compare a second transport provider's actual arrival time with the site's stocks of critical parts and medicines. Then look for a nonemployee's case showing who can set, reverse or enforce the governing rule.
 - Raised in the [company government session](./sessions/2026-11-28-company-government.md).
 
 ## Does national-security procurement give a planetary mission a second usable launch offer?
 
+- Lucy had two technically eligible candidates, Atlas V and Falcon Heavy. NASA awarded ULA the launch at about $148.3 million including related work. The published records leave the competing all-in price, availability in the same departure window and the effect of security procurement open. [GAO review, award and protest records](./wiki/society/launch-service-procurement.md)
 - Scope — The US procurement case within `state-funded-expansion`, including civil buyers from other countries. The [launch and science tree](./forecasts/security-launch-and-planetary-science.md) measures deliveries by operators serving both customer groups.
 - Still needed — Find two independently controlled suppliers with binding or evaluated offers for the **same** civil spacecraft, permitted destination and departure window. Compare all-in integration prices, readiness dates and any priority clause. Document a withdrawal, rebooking or award. Two suppliers launching different probes cannot answer the buyer’s pricing question.
 - Raised: [Reassessment through 2051](./sessions/2026-11-28-space-exploration-reassessment.md)
 
 ## Who commissions the next removal of a legacy orbital object?
 
+- The ClearSpace-1 design allowed up to five years from disposal to reentry, after a year of spacecraft operations. Date the buyer’s next order against the actual target reentry. Confirm which disposal timeline survives into the as-flown design. [Design window and construction award](./wiki/society/orbital-debris-removal-procurement.md)
 - Scope and evidence — `public-cleanup-orders`, `commercial-cleanup-orders` and `cleanup-demonstrations-only`. Japan, ESA and the UK have named public demonstration projects. The UK's first programme targets two old satellites under one purchase.
 - Still needed — Identify a verified target reentry, the date of a binding subsequent order, the ultimate payer and the accepted price. A second target on the first order cannot establish renewal. [Purchasing arrangements](./wiki/society/orbital-debris-removal-procurement.md) · [Removal forecast](./forecasts/orbital-debris-removal.md)
 - Japan’s 2024 Phase II contract priced a removal demonstration at approximately ¥13.2 billion including tax. The award followed inspection and preceded target reentry. The order identifies a public payer and contract value. The next purchase after a verified disposal is still the decisive test. [Contract and resolution criteria](./forecasts/orbital-debris-removal.md)
@@ -42,6 +55,7 @@ The lunar-led [forecast tree](./forecasts/lunar-expansion.md) (baseline: [foreca
 
 ## Can separately led exploration programs keep operating when shared support is unavailable?
 
+- A partner can return actual surface science. In 2012 ESA’s Mars Express delivered Curiosity imagery to NASA. To establish continuity during an outage, obtain the normal relay’s outage dates and proof that a different programme delivered newly acquired science during that same interruption. [Cross-programme communications records](./wiki/concepts/independent-planetary-mission-records.md)
 - Blocks: [International space exploration](./forecasts/international-space-exploration.md).
 - Scope: the 2047–2051 robotic missions and the crewed Mars outcomes through 2151. Each has a different support requirement.
 - Established so far — ESA reported on 2026-11-19 that its DSA 4 antenna in Western Australia sent commands to Mars Express and the ExoMars Trace Gas Orbiter simultaneously. Where two spacecraft fall within the same beam, one dish can serve both. [ESA demonstration at New Norcia](https://www.esa.int/articles/about-us/directorates/operations/esa-ground-stations/two-birds-with-one-antenna-esa-s-deep-space-antenna-4-uplinks-to-two-deep-space-missions) · [Ground services and mission partners](./wiki/concepts/geopolitical-drivers-of-space-expansion.md)
@@ -53,6 +67,7 @@ The lunar-led [forecast tree](./forecasts/lunar-expansion.md) (baseline: [foreca
 
 ## Who will pay for long-duration research access after ISS retirement?
 
+- ESA and Starlab named 30-, 60-, 90- and 180-day facility blocks in September 2026. ESA also commissioned studies of a European-led alternative. This identifies a prospective buyer, the service duration and a competing use of public funds. Member-state approval, an accepted block, and a subsequent purchase at the buyer’s discretion remain observable tests. [ESA terms and alternative](./wiki/concepts/commercial-space-exploration.md)
 - Blocks: [Commercial space services](./forecasts/commercial-space-services.md), [public buyers and stations](./wiki/society/state-funded-space-industry.md).
 - Established — Ax-4 took a multinational research crew to the ISS. France has arranged flights to the ISS and proposed Haven-1. These identify customers for short visits.
 - Still needed — Track a second independently funded buyer returning, long-duration access for foreign research teams, delivered crew-hours and sample return. Separate state-funded bookings via intermediaries from private end demand and check payment against acceptance.
@@ -97,6 +112,7 @@ The lunar-led [forecast tree](./forecasts/lunar-expansion.md) (baseline: [foreca
 
 ## Which end-user services sustain paying demand for greater industrial capacity?
 
+- Operational weather forecasts have a documented public buyer. NOAA already used commercial satellite profiles and ordered new atmospheric and ionospheric measurements for $67.05 million in September 2026. Follow acceptance and replacement cost to test the supplier economics. [Weather purchases](./wiki/concepts/climate-adaptation-pressure.md)
 - Blocks: [wiki/concepts/ai-driven-industrial-demand](./wiki/concepts/ai-driven-industrial-demand.md), [wiki/concepts/space-expansion-motives](./wiki/concepts/space-expansion-motives.md), [wiki/concepts/earth-development-limits](./wiki/concepts/earth-development-limits.md)
 - Scope: `ai-industrial-expansion`, `climate-adaptation-pressure`, `earth-development-limits`; comparison with `earth-centered-development`.
 - Options: quantify household assistance, care, housing, interactive experiences, and physical projects separately; identify private or public payers, affordability, price response, saturation, sharing, and efficiency gains. Test whether adoption increases total computation or material stocks rather than assuming unlimited demand or that infrastructure purchases are final demand.
@@ -146,6 +162,7 @@ The lunar-led [forecast tree](./forecasts/lunar-expansion.md) (baseline: [foreca
 
 ## When does adaptation increase total environmental pressure and justify off-Earth production?
 
+- There is a measurable local cost. At Kennedy, shoreline construction traffic damaged roads and repairs were charged to the project. At Wallops, compare the next works’ total material, energy, road repair expense and payloads served against repair-only or relocation options. The evidence supports an accounting boundary, while net emissions and any advantage of producing in space remain open. [Coastal works and accounting limits](./wiki/concepts/climate-adaptation-pressure.md)
 - Blocks: [wiki/concepts/climate-adaptation-pressure](./wiki/concepts/climate-adaptation-pressure.md), [wiki/concepts/ai-driven-industrial-demand](./wiki/concepts/ai-driven-industrial-demand.md)
 - Scope: `climate-adaptation-pressure`; compare with `earth-centered-development` without requiring either future to replace the other.
 - Options: choose regional climate, crop, water, cooling, power-supply, and emissions assumptions. Compare adaptation, mitigation, crop changes, controlled-environment production, terrestrial relocation, and any proposed off-Earth service on equal terms. Determine costs and payers, including whether crisis erodes investment capacity; do not infer planetary uninhabitability or indoor staple-crop viability from local stress.

@@ -36,6 +36,14 @@ AI 可能降低浪費與操作成本，讓承受壓力的系統繼續運作。�
 
 ## 驗證
 
+### 氣象資料採購與沿海發射場的實例
+
+NOAA 自 2021 年起便把商業衛星的無線電掩星觀測用於例行天氣預報。2026 年 9 月又簽訂三份為期兩年的基本訂單，合計 6,705 萬美元，採購大氣與電離層量測；這批新資料預定在 11 月證據截點後開始交付。這些紀錄確認了軌道資料的公共買方，也確認地面有持續用途。需求中有多少由長期氣候變遷造成、供應商利潤多少，以及能挹注多少行星科學經費，都要另行查證。[NOAA 例行使用紀錄](https://www.nesdis.noaa.gov/news/noaa-awards-first-delivery-order-under-radio-occultation-data-buy-ii) · [2026 年 9 月訂單與交付日期](https://www.nesdis.noaa.gov/news/noaa-announces-new-awards-totaling-67m-purchase-operational-commercial-data-enhance-weather-forecasts-and-space-weather-monitoring)
+
+維吉尼亞州瓦勒普斯島的設施由 NASA、美國海軍與州太空港機構使用。NASA 把風暴與海平面上升列為保護設施的理由。先前一項工程已鋪設約 110 萬立方碼的沙並興建五座離岸堤。2026 年 9 月環境審查通過，涵蓋未來七年可能進行的工程，包括沿 15,000 英尺（約 4.57 公里）海灘補沙、增建離岸堤與修整海堤。NASA 與陸軍工兵團於 6 月申請 252.7 萬立方碼海沙，工兵團於 11 月 9 日發布離岸堤工程的招標預告。實際填砂量與工程驗收須另查憑證。2013 年 NASA 的月球軌道探測器 LADEE 也從此地發射。[NASA 岸線工程歷史與最終環評](https://www.nasa.gov/goddard/memd/nepa/shoreline/) · [NASA 9 月 15 日的決定](https://www.nasa.gov/goddard/memd/) · [BOEM 申請紀錄](https://www.boem.gov/marine-minerals/current-statistics/current-statistics-negotiated-agreements) · [陸軍工兵團招標預告](https://sam.gov/workspace/contract/opp/48eaf2da337a4a7e86a1755f3980d23a/view) · [LADEE 任務紀錄](https://science.nasa.gov/mission/ladee/)
+
+岸防工程保護共用資產，民用與國防使用者都可能受益，施工本身也會耗損所要保護的設施。NASA 督察長在 2026 年 6 月指出，甘迺迪太空中心先前的岸線工程因卡車運料造成道路損壞，必須把修路納入工程。2022 年熱帶風暴伊恩逼近時，NASA 也曾放棄 9 月 27 日從該中心發射阿提米絲一號的機會。單一風暴的影響、長期風險與政府是否出資防護，各需不同證據。[NASA 發射基礎設施稽核](https://oig.nasa.gov/wp-content/uploads/2026/06/final-report-ig-26-010-nasas-launch-infrastructure.pdf) · [阿提米絲發射決定](https://www.nasa.gov/blogs/missions/2022/09/24/artemis-i-managers-wave-off-sept-27-launch-preparing-for-rollback/)
+
 ### 氣候、農業與能源收支
 
 IPCC 評估支持氣候風險增加，以及部分調適方法存在限制；它不代表所有地區均勻惡化，也不代表地球變得比月球更不適合居住。若能源供應增加排放，高耗能調適可能帶來不利副作用。[IPCC：調適限制與不當調適](https://www.ipcc.ch/report/ar6/wg2/downloads/outreach/IPCC_AR6_WGII_SummaryForAll_Adaptation.pdf)

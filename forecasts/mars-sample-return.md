@@ -1,0 +1,84 @@
+---
+title: "Mars surface samples and international laboratory access"
+id: "mars-sample-return"
+period: "2027-01-01/2051-12-31"
+evidence_cutoff: "2026-11-28"
+updated: "2026-11-28"
+lifecycle: "active"
+---
+
+# Mars surface samples and international laboratory access
+
+Which space programme might bring material back from the surface of Mars, and who would get to examine it? The user set the horizon. The dates, thresholds and weights below are our judgments. [Common baseline](./index.md)
+
+## Tree overview
+
+```text
+2026 baseline (index)
+├── 2036 · Earth receives a Mars surface sample: sample-in-custody (60% | path 60%) [pending]
+│   ├── 2051 · A foreign institution examines a sample: foreign-examination-after-early-return (65% | path 39%) [pending] *
+│   └── 2051 · No qualifying foreign examination: domestic-only-after-early-return (35% | path 21%) [pending] *
+└── 2036 · No qualifying sample reaches custody: sample-still-outstanding (40% | path 40%) [pending]
+    ├── 2051 · A sample returns and a foreign institution examines it: late-return-foreign-examination (20% | path 8%) [pending] *
+    ├── 2051 · A sample returns without a qualifying foreign examination: late-return-no-foreign-examination (30% | path 12%) [pending] *
+    └── 2051 · No qualifying sample reaches Earth: no-return-through-2051 (50% | path 20%) [pending] *
+```
+
+By 2051 the branches give **80%** for a robotic surface sample in custody on Earth and **47%** for both a return and an examination by a foreign institution (39 + 8). A return with no such examination accounts for **33%**, and no return for **20%**.
+
+## Observable milestones
+
+- **Return.** One or more robotic missions collect material on Mars itself and deliver it into documented custody on Earth after the cutoff. Material cached before the cutoff qualifies. Require a mission recovery record and a curator’s confirmation of nonzero Martian material. A cached tube on Mars, a meteorite found on Earth, a returned empty capsule and a sample collected on Phobos each fail a different part of this test.
+- **Foreign examination.** A laboratory or investigator affiliated with an institution outside the state or states with final authority over the sample makes an instrument measurement on a physical portion of a qualifying sample on Earth. For a joint custodian, use the founding instrument or custody agreement to identify the states with decision rights. Access inside an authorized host facility qualifies. Require the sample identifier, institution and measurement record. Coauthorship based only on shared data and a provisional loan agreement are insufficient. Across several returns, any qualifying case counts. [Collection, custody and access precedents](../wiki/tech/mars-surface-sample-return.md)
+
+If the records cannot distinguish the outcomes, score the fork `unresolved`.
+
+## Medium term
+
+### 2036 — A robotic sample reaches Earth
+
+- **Inherited path**: `index`
+- **Question**: By the deadline has a curator received a qualifying sample?
+- **Deadline**: `2036-12-31` · **Evidence cutoff**: `2026-11-28`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `sample-in-custody` | Earth receives a Mars surface sample | 60% | 60% | `low` | `pending` | `active` |
+| `sample-still-outstanding` | No qualifying sample reaches custody | 40% | 40% | `low` | `pending` | `active` |
+
+CNSA’s 2026 target of about 2031 leaves roughly five years before scoring, enough for a delay or revised launch opportunity. Its selected instruments and architecture make return credible. The first Mars ascent and orbital handoff still have to work, and NASA’s July FY2026 spending plan listed $35 million while GAO reported its programme entering closeout. Those facts put success modestly above even. [Mission and funding evidence](../wiki/tech/mars-surface-sample-return.md)
+
+### 2051 — Laboratory access after an early return
+
+- **Inherited path**: `sample-in-custody`
+- **Question**: Has a foreign institution examined any qualifying sample by 2051?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `foreign-examination-after-early-return` | A foreign institution examines a sample | 65% | 39% | `low` | `pending` | `active` |
+| `domestic-only-after-early-return` | No qualifying foreign examination | 35% | 21% | `low` | `pending` | `active` |
+
+At least fifteen years separate receipt and the deadline. Prior lunar sample loans and international instrument partnerships favour eventual access. A custodian may still restrict the facility to domestic staff, prioritize limited material or share only measurements. [Loan precedent and receiving-facility study](../wiki/tech/mars-surface-sample-return.md)
+
+### 2051 — A delayed return or another missed opportunity
+
+- **Inherited path**: `sample-still-outstanding`
+- **Question**: After the 2036 miss, how far have recovery and access progressed by 2051?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `late-return-foreign-examination` | A sample returns and a foreign institution examines it | 20% | 8% | `very-low` | `pending` | `active` |
+| `late-return-no-foreign-examination` | A sample returns without a qualifying foreign examination | 30% | 12% | `very-low` | `pending` | `active` |
+| `no-return-through-2051` | No qualifying sample reaches Earth | 50% | 20% | `very-low` | `pending` | `active` |
+
+A redesign or a new national programme could use the next fifteen years. Assign half the weight to eventual receipt after a miss, allowing prolonged cancellation as well as technical failure. Of those late returns, allocate two fifths to foreign examination in time. A mission arriving in 2050 has little time for custody checks and allocations. [Curation timescale and funding](../wiki/tech/mars-surface-sample-return.md)
+
+## Dependencies and revision signals
+
+Revisit after a funded flight award, launcher departure, surface collection, orbital handoff, custody confirmation and the first allocation register. Holding later conditionals fixed, lowering the 2036 return estimate from 60% to 40% reduces 2051 receipt from 80% to 70% and foreign examination from 47% to 38%. The tree assumes neither a crew landing nor a private buyer. [Sample-return evidence](../wiki/tech/mars-surface-sample-return.md) · [Open questions](../open-questions.md)
+
+## Revision history
+
+- `2026-11-28` Created in the twenty-five-year reassessment. [Session record](../sessions/2026-11-28-space-exploration-stress-test.md)

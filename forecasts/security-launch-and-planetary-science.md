@@ -17,30 +17,32 @@ US defence agencies pay for access to orbit. A planetary science agency needs a 
 
 ```text
 2026 baseline (index)
-├── 2031 · At least three serve the security buyer: three-security-operators (60% | path 60%) [pending]
-│   ├── 2041 · Two or more also fly planetary science: two-science-after-three (65% | path 39%) [pending]
-│   │   ├── 2051 · At least two also deliver science missions: multiple-final-two-science-after-three (75% | path 29.25%) [pending] *
-│   │   ├── 2051 · Exactly one also delivers science missions: one-final-two-science-after-three (20% | path 7.8%) [pending] *
-│   │   └── 2051 · None delivers both types of mission: none-final-two-science-after-three (5% | path 1.95%) [pending] *
-│   └── 2041 · Fewer than two also fly planetary science: fewer-science-after-three (35% | path 21%) [pending]
-│       ├── 2051 · At least two also deliver science missions: multiple-final-fewer-science-after-three (45% | path 9.45%) [pending] *
-│       ├── 2051 · Exactly one also delivers science missions: one-final-fewer-science-after-three (40% | path 8.4%) [pending] *
-│       └── 2051 · None delivers both types of mission: none-final-fewer-science-after-three (15% | path 3.15%) [pending] *
-└── 2031 · Fewer than three serve the security buyer: fewer-security-operators (40% | path 40%) [pending]
-    ├── 2041 · Two or more also fly planetary science: two-science-after-fewer (45% | path 18%) [pending]
-    │   ├── 2051 · At least two also deliver science missions: multiple-final-two-science-after-fewer (75% | path 13.5%) [pending] *
-    │   ├── 2051 · Exactly one also delivers science missions: one-final-two-science-after-fewer (20% | path 3.6%) [pending] *
-    │   └── 2051 · None delivers both types of mission: none-final-two-science-after-fewer (5% | path 0.9%) [pending] *
-    └── 2041 · Fewer than two also fly planetary science: fewer-science-after-fewer (55% | path 22%) [pending]
-        ├── 2051 · At least two also deliver science missions: multiple-final-fewer-science-after-fewer (45% | path 9.9%) [pending] *
-        ├── 2051 · Exactly one also delivers science missions: one-final-fewer-science-after-fewer (40% | path 8.8%) [pending] *
-        └── 2051 · None delivers both types of mission: none-final-fewer-science-after-fewer (15% | path 3.3%) [pending] *
+├── 2031 · At least three serve the security buyer: three-security-operators (50% | path 50%) [pending]
+│   ├── 2041 · Two or more also fly planetary science: two-science-after-three (65% | path 32.5%) [pending]
+│   │   ├── 2051 · At least two also deliver science missions: multiple-final-two-science-after-three (75% | path 24.375%) [pending] *
+│   │   ├── 2051 · Exactly one also delivers science missions: one-final-two-science-after-three (20% | path 6.5%) [pending] *
+│   │   └── 2051 · None delivers both types of mission: none-final-two-science-after-three (5% | path 1.625%) [pending] *
+│   └── 2041 · Fewer than two also fly planetary science: fewer-science-after-three (35% | path 17.5%) [pending]
+│       ├── 2051 · At least two also deliver science missions: multiple-final-fewer-science-after-three (45% | path 7.875%) [pending] *
+│       ├── 2051 · Exactly one also delivers science missions: one-final-fewer-science-after-three (40% | path 7%) [pending] *
+│       └── 2051 · None delivers both types of mission: none-final-fewer-science-after-three (15% | path 2.625%) [pending] *
+└── 2031 · Fewer than three serve the security buyer: fewer-security-operators (50% | path 50%) [pending]
+    ├── 2041 · Two or more also fly planetary science: two-science-after-fewer (45% | path 22.5%) [pending]
+    │   ├── 2051 · At least two also deliver science missions: multiple-final-two-science-after-fewer (75% | path 16.875%) [pending] *
+    │   ├── 2051 · Exactly one also delivers science missions: one-final-two-science-after-fewer (20% | path 4.5%) [pending] *
+    │   └── 2051 · None delivers both types of mission: none-final-two-science-after-fewer (5% | path 1.125%) [pending] *
+    └── 2041 · Fewer than two also fly planetary science: fewer-science-after-fewer (55% | path 27.5%) [pending]
+        ├── 2051 · At least two also deliver science missions: multiple-final-fewer-science-after-fewer (45% | path 12.375%) [pending] *
+        ├── 2051 · Exactly one also delivers science missions: one-final-fewer-science-after-fewer (40% | path 11%) [pending] *
+        └── 2051 · None delivers both types of mission: none-final-fewer-science-after-fewer (15% | path 4.125%) [pending] *
 ```
 
 ## Dated evidence
 
 - On 4 April 2025 the US Space Force selected three providers for Phase 3 Lane 2 of National Security Space Launch (NSSL). It projected roughly two years from assignment to launch, with flights extending into FY2032. In the FY2025 and FY2026 assignment rounds combined, SpaceX received 12 missions, ULA four and Blue Origin zero. In its 2026 assessment GAO reported that New Glenn certification was still in progress at the time of review. These are distinct stages at which the third supplier could fall behind. [Awards, assignments and certification](../wiki/society/launch-service-procurement.md) · [Three contracts](https://www.spaceforce.mil/News/Article-Display/Article/4146459/space-systems-command-awards-national-security-space-launch-phase-3-lane-2-cont/) · [FY2025 assignments](https://www.ssc.spaceforce.mil/DesktopModules/ArticleCS/Print.aspx?Article=4148471&ModuleId=705&PortalId=3) · [FY2026 assignments](https://www.ssc.spaceforce.mil/DesktopModules/ArticleCS/Print.aspx?Article=4348694&ModuleId=560&PortalId=3) · [GAO, p. 182](https://www.gao.gov/assets/gao-26-108457.pdf)
 - NASA flew Lucy on an Atlas V in 2021, Europa Clipper on a Falcon Heavy in 2024, and both ESCAPADE spacecraft on one New Glenn in 2025. For ESCAPADE, NASA's Heliophysics Division funded the mission and a civil procurement paid for the launch. A science agency can be an early customer while a launch company still pursues defence certification. These three flights establish that different suppliers can serve science. They span different dates and missions from the future scoring windows. [Civil customers and their completed launches](../wiki/society/launch-service-procurement.md) · [NASA launch archive](https://www.nasa.gov/reference/lsp-primary-launches-archive/) · [ESCAPADE deployment and procurement](https://science.nasa.gov/blogs/escapade/2025/11/13/nasas-twin-escapade-spacecraft-have-deployed/)
+
+The May 2026 ground-test damage adds a schedule dependency for the third operator. Its Lane 1 order and November valve qualification support recovery, but the remaining Lane 2 steps consume the same time. With roughly two years from a typical assignment to launch, a 2029 assignment leaves little margin by December 2031. We give the third completed flight an even chance, with an upward revision on a timely Lane 2 assignment and demonstrated post-repair launch. For civil science, Lucy records establish two technically compatible rockets and one actual award. Only the competing terms and availability at the required date would show a buyer's usable fallback. [Repair, award and price records](../wiki/society/launch-service-procurement.md)
 
 ## Observable milestones
 
@@ -62,8 +64,8 @@ A qualifying civil flight delivers a robotic science spacecraft to its contracte
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `three-security-operators` | At least three serve the security buyer | 60% | 60% | `low` | `pending` | `active` |
-| `fewer-security-operators` | Fewer than three serve the security buyer | 40% | 40% | `low` | `pending` | `active` |
+| `three-security-operators` | At least three serve the security buyer | 50% | 50% | `low` | `pending` | `active` |
+| `fewer-security-operators` | Fewer than three serve the security buyer | 50% | 50% | `low` | `pending` | `active` |
 
 - **`three-security-operators`**: A third supplier has a contract and five calendar years in which to receive and complete its first assignment. The initial rounds show how unevenly orders can arrive.
 - **`fewer-security-operators`**: Certification, payload readiness or reassignment can move the third provider’s first accepted flight into 2032 or later.
@@ -79,8 +81,8 @@ A qualifying civil flight delivers a robotic science spacecraft to its contracte
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `two-science-after-three` | Two or more also fly planetary science | 65% | 39% | `very-low` | `pending` | `active` |
-| `fewer-science-after-three` | Fewer than two also fly planetary science | 35% | 21% | `very-low` | `pending` | `active` |
+| `two-science-after-three` | Two or more also fly planetary science | 65% | 32.5% | `very-low` | `pending` | `active` |
+| `fewer-science-after-three` | Fewer than two also fly planetary science | 35% | 17.5% | `very-low` | `pending` | `active` |
 
 - **`two-science-after-three`**: A wider pool improves the chance of two civil bookings. Science agencies already use different providers.
 - **`fewer-science-after-three`**: Security priorities may fill the available slots, or few science payloads may be ready together.
@@ -94,8 +96,8 @@ A qualifying civil flight delivers a robotic science spacecraft to its contracte
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `two-science-after-fewer` | Two or more also fly planetary science | 45% | 18% | `very-low` | `pending` | `active` |
-| `fewer-science-after-fewer` | Fewer than two also fly planetary science | 55% | 22% | `very-low` | `pending` | `active` |
+| `two-science-after-fewer` | Two or more also fly planetary science | 45% | 22.5% | `very-low` | `pending` | `active` |
+| `fewer-science-after-fewer` | Fewer than two also fly planetary science | 55% | 27.5% | `very-low` | `pending` | `active` |
 
 - **`two-science-after-fewer`**: Two established firms suffice. Early certification delays can clear over the following decade.
 - **`fewer-science-after-fewer`**: A narrow supplier pool and infrequent science missions can concentrate all civil purchases in one fleet.
@@ -109,9 +111,9 @@ A qualifying civil flight delivers a robotic science spacecraft to its contracte
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `multiple-final-two-science-after-three` | At least two also deliver science missions | 75% | 29.25% | `very-low` | `pending` | `active` |
-| `one-final-two-science-after-three` | Exactly one also delivers science missions | 20% | 7.8% | `very-low` | `pending` | `active` |
-| `none-final-two-science-after-three` | None delivers both types of mission | 5% | 1.95% | `very-low` | `pending` | `active` |
+| `multiple-final-two-science-after-three` | At least two also deliver science missions | 75% | 24.375% | `very-low` | `pending` | `active` |
+| `one-final-two-science-after-three` | Exactly one also delivers science missions | 20% | 6.5% | `very-low` | `pending` | `active` |
+| `none-final-two-science-after-three` | None delivers both types of mission | 5% | 1.625% | `very-low` | `pending` | `active` |
 
 - **`multiple-final-two-science-after-three`**: Repeat integration experience and appropriations for distinct missions can keep multiple firms in the market.
 - **`one-final-two-science-after-three`**: One operator can win the available planetary work while others remain busy with security or private satellites.
@@ -126,9 +128,9 @@ A qualifying civil flight delivers a robotic science spacecraft to its contracte
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `multiple-final-fewer-science-after-three` | At least two also deliver science missions | 45% | 9.45% | `very-low` | `pending` | `active` |
-| `one-final-fewer-science-after-three` | Exactly one also delivers science missions | 40% | 8.4% | `very-low` | `pending` | `active` |
-| `none-final-fewer-science-after-three` | None delivers both types of mission | 15% | 3.15% | `very-low` | `pending` | `active` |
+| `multiple-final-fewer-science-after-three` | At least two also deliver science missions | 45% | 7.875% | `very-low` | `pending` | `active` |
+| `one-final-fewer-science-after-three` | Exactly one also delivers science missions | 40% | 7% | `very-low` | `pending` | `active` |
+| `none-final-fewer-science-after-three` | None delivers both types of mission | 15% | 2.625% | `very-low` | `pending` | `active` |
 
 - **`multiple-final-fewer-science-after-three`**: A later science funding round or new entrant can reopen a second route within ten years.
 - **`one-final-fewer-science-after-three`**: One operator can win the available planetary work while others remain busy with security or private satellites.
@@ -143,9 +145,9 @@ A qualifying civil flight delivers a robotic science spacecraft to its contracte
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `multiple-final-two-science-after-fewer` | At least two also deliver science missions | 75% | 13.5% | `very-low` | `pending` | `active` |
-| `one-final-two-science-after-fewer` | Exactly one also delivers science missions | 20% | 3.6% | `very-low` | `pending` | `active` |
-| `none-final-two-science-after-fewer` | None delivers both types of mission | 5% | 0.9% | `very-low` | `pending` | `active` |
+| `multiple-final-two-science-after-fewer` | At least two also deliver science missions | 75% | 16.875% | `very-low` | `pending` | `active` |
+| `one-final-two-science-after-fewer` | Exactly one also delivers science missions | 20% | 4.5% | `very-low` | `pending` | `active` |
+| `none-final-two-science-after-fewer` | None delivers both types of mission | 5% | 1.125% | `very-low` | `pending` | `active` |
 
 - **`multiple-final-two-science-after-fewer`**: Repeat integration experience and appropriations for distinct missions can keep multiple firms in the market.
 - **`one-final-two-science-after-fewer`**: One operator can win the available planetary work while others remain busy with security or private satellites.
@@ -160,9 +162,9 @@ A qualifying civil flight delivers a robotic science spacecraft to its contracte
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `multiple-final-fewer-science-after-fewer` | At least two also deliver science missions | 45% | 9.9% | `very-low` | `pending` | `active` |
-| `one-final-fewer-science-after-fewer` | Exactly one also delivers science missions | 40% | 8.8% | `very-low` | `pending` | `active` |
-| `none-final-fewer-science-after-fewer` | None delivers both types of mission | 15% | 3.3% | `very-low` | `pending` | `active` |
+| `multiple-final-fewer-science-after-fewer` | At least two also deliver science missions | 45% | 12.375% | `very-low` | `pending` | `active` |
+| `one-final-fewer-science-after-fewer` | Exactly one also delivers science missions | 40% | 11% | `very-low` | `pending` | `active` |
+| `none-final-fewer-science-after-fewer` | None delivers both types of mission | 15% | 4.125% | `very-low` | `pending` | `active` |
 
 - **`multiple-final-fewer-science-after-fewer`**: A later science funding round or new entrant can reopen a second route within ten years.
 - **`one-final-fewer-science-after-fewer`**: One operator can win the available planetary work while others remain busy with security or private satellites.
@@ -171,10 +173,12 @@ A qualifying civil flight delivers a robotic science spacecraft to its contracte
 
 ## What the paths imply
 
-The 2041 estimate for at least two suppliers also serving science is 60% × 65% + 40% × 45% = **57%**. For 2051 the most recent civil delivery record carries more weight than the supplier count twenty years earlier. Weighting the two 2041 outcomes gives **62.1% for two or more, 28.6% for exactly one and 9.3% for zero**. These decimals report arithmetic. There is little empirical basis for the exact conditional weights. If weaker civil budgets reduce both final chances of multiple suppliers by 20 percentage points, that event falls to **42.1%**.
+The 2041 estimate for at least two suppliers also serving science is 50% × 65% + 50% × 45% = **55%**. For 2051 the most recent civil delivery record carries more weight than the supplier count twenty years earlier. Weighting the two 2041 outcomes gives **61.5% for two or more, 29% for exactly one and 9.5% for zero**. These decimals report arithmetic. There is little empirical basis for the exact conditional weights. If weaker civil budgets reduce both final chances of multiple suppliers by 20 percentage points, that event falls to **41.5%**.
 
 At the 2036 and 2046 reviews, count funded planetary spacecraft awaiting launch, compatible offers and evidence that a second operator could meet the same window. Two operators can fly entirely different missions with different requirements. Even a positive result needs a comparable second offer to establish that one buyer gained bargaining power. A shortfall can coexist with new science from independently financed spacecraft in Europe, China, Japan, India or elsewhere. [Public procurement](../wiki/society/state-funded-space-industry.md) · [Open questions](../open-questions.md) · [Physical laws](../canon/laws.md)
 
 ## Revision history
 
 - **2026-11-28** Initial tree. The published defence procurement and the history of civil science launches motivated separate tests for the two customers. [Reassessment session](../sessions/2026-11-28-space-exploration-reassessment.md)
+
+- **2026-11-28** Reweighted the three-supplier Lane 2 outcome from 60% to 50% on the pad repair and distinct Lane 1 assignment. Holding later conditional estimates fixed changes the 2041 and 2051 multiple-operator totals from 57% and 62.1% to 55% and 61.5%. [Session](../sessions/2026-11-28-space-exploration-stress-test.md)

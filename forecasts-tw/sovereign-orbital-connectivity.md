@@ -49,6 +49,8 @@ lifecycle: "active"
 
 在兩側均連續使用的路徑下，2041 年已有續購者占總體 47.6%，其餘占 11.2%。對已續購的境外夥伴，估計期末兩年間啟用危機配額的機率為 40%；續購未達標則估 25%，因為較短的準備時間影響訓練、配額與可用終端設備。這些是對服務準備情況與緊急事件出現機會的主觀判斷，尚無實際使用頻率可供校準。跨境連續服務且啟用危機容量的合計機率為 47.6% × 40% ＋ 11.2% × 25% ＝ **21.84%**。
 
+即使民用首次使用延後，後續預算仍可能補回服務。若 2031 年的首次民用機率從 60% 降到 40%，其餘條件機率維持不變，則 2037–2041 年新訂單交付服務的機率為 62%，2050、2051 連續兩年皆有歐盟與境外用戶的機率為 56.7%。若改將兩種持續使用情境下的危機備援實際動用機率各減半，持續跨境使用且確實動用備援的合計機率會由 21.84% 降至 10.92%。對境外民用機關，更有辨識力的紀錄是確實發生的緊急事件、適用的容量分配，以及實際接通。政府可能基於安全需求編列汰換衛星的經費，同時仍在洪災期間限制各方可用的頻寬。[參與資格、危機備援與汰換需求](../wiki-tw/society/pooled-satellite-connectivity.md)
+
 ## 證據截點時的觀察
 
 - 歐盟太空計畫署（EUSPA）於 2026 年 3 月 10 日證實，賽普勒斯已透過 GOVSATCOM 中心使用希臘的衛星通訊容量。該中心彙整五國既有容量。同月稍後，歐盟與挪威、冰島簽訂協議，讓兩國得以加入 GOVSATCOM 與 IRIS²。前者有跨國交付紀錄，後者則確認歐盟以外的夥伴已有參與管道。[共用頻寬與夥伴使用資格](../wiki-tw/society/pooled-satellite-connectivity.md) · [EUSPA 服務紀錄](https://www.euspa.europa.eu/pressroom/press-releases/cyprus-completes-first-operational-use-eu-govsatcom-hub-services-marking) · [三月參與協議](https://www.eeas.europa.eu/delegations/iceland/eu-boosts-space-cooperation-norway-and-iceland-secure-connectivity-agreement_en)
@@ -252,3 +254,5 @@ lifecycle: "active"
 
 - **2026-11-28** 初次推估民用服務、後續公款採購與境外夥伴持續使用。 [工作階段紀錄](../sessions/2026-11-28-space-events-to-2051.md)
 - **2026-11-28** 保留民用首發、續購、境外持續使用的權重。在四條跨境民用路徑加入緊急事件中實際動用危機預留容量的條件。 [複核紀錄](../sessions/2026-11-28-space-exploration-reassessment.md)
+
+- **2026-11-28** 依特許經營合約及夥伴存取規則複核兩種續約歷史、各種持續使用結果與危機備援動用情境。保留權重，補入部署時程及應急分配的敏感度試算。[工作紀錄](../sessions/2026-11-28-space-exploration-stress-test.md)
