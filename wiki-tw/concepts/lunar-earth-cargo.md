@@ -49,6 +49,10 @@ depends_on:
 
 低溫設備商 Bluefors 在 2025 年 9 月公告與 Interlune 達成協議，2028–2037 年每年採購上限為一萬公升氦-3。即使核融合發電需求沒有出現，稀釋冷凍機也有具體用途。公告給的是上限。最低保證採購量、價格、月球來源的驗收與重複交貨仍要看合約與收貨紀錄。2026 年 7 月，同一供應商也報告從地球氦氣中分離出氦-3。兩條供應鏈應按買家要求的純度與交貨地點比較。若買家收到地球製氦-3，需求得到滿足，月球出口是否划算仍待驗證。[Bluefors 採購公告](https://bluefors.com/press-releases/bluefors-to-source-helium-3-from-the-moon-with-interlune-to-power-next-phase-of-quantum-industry-growth/) · [Interlune 地球氣源示範](https://www.interlune.space/press-release/interlune-produces-pure-helium-3-from-domestic-helium-using-novel-cryogenic-technology)
 
+Interlune 於 2025 年 5 月公布另一家稀釋冷凍設備買方 Maybell Quantum，稱 2029 至 2035 年將每年交付數千公升，未公布價格，也未指明驗收品一定得來自月球。供應商另稱，已和美國能源部約定在 2029 年 4 月前於地球交付三公升月球來源氣體。後者若有收貨紀錄，就可檢驗小批量月球供應鏈；長期合約還須有可查的數量、驗收純度、產地與價格。[Maybell 採購公告](https://www.interlune.space/press-release/interlune-announces-maybell-quantum-as-first-commercial-customer-to-buy-helium-3) · [Interlune 公布的能源部採購協議](https://www.interlune.space/press-release/u-s-department-of-energy-buys-helium-3-from-u-s-space-resources-company-interlune-in-historic-agreement)
+
+**原料處理量。** 2024 年一項嫦娥五號樣品分析，量得月壤中的氦-4 平均為每公克 0.1985 立方公分（標準溫壓），氦-3 與氦-4 的平均比值為 4.20 × 10⁻⁴。兩者相乘相當於每公噸原料約有 0.083 公升標準溫壓下的氦-3。若礦區也有此品位，且買家用同一氣體基準計算公升，年交貨一萬公升在**完全回收時約需 12 萬公噸原料**。若從原料到驗收的總收率為 50%，則需**約 24 萬公噸**。在後一情境中，每公噸原料可交付約 0.042 公升，取得買方價格及運費後即可推算每公噸原料可負擔的處理成本。樣本只來自單一採集點。礦區、可用的品位及開採成本仍須用現場取樣和營運紀錄確認。[Zhang 等人，第 3 節](https://doi.org/10.1016/j.epsl.2024.118725)
+
 ### 一致性與經濟檢查
 
 於[sessions/2026-11-19-lunar-bases-and-cargo](../../sessions/2026-11-19-lunar-bases-and-cargo.md)檢查[canon/laws-tw](../../canon/laws-tw.md)、[canon/timeline-tw](../../canon/timeline-tw.md)、動機條目、[軌道運輸網路](../tech/orbital-transportation-network.md)及其加速器，沒有衝突的已批准航線、出口商品或部署日期。此分支不更改原軌道加速器草案的位置，也不假設其已可用，且不採用獨立的軍事分支。

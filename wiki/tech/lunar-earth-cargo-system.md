@@ -56,6 +56,14 @@ Artemis I's lunar-return entry was approximately **11 km/s**. At that illustrati
 
 This is kinetic energy per kilogram of the entering vehicle, not per kilogram of saleable product, and not heat all deposited into its shield or cargo. Much is transferred to the atmosphere during deceleration. Earth's gravity increases arrival speed; the different departure and arrival energy scales do not violate conservation. Atmospheric braking can save propellant, but thermal protection, guidance, deceleration loads, and recovery remain necessary. This is not a shield design or proof of economical bulk entry. [NASA: Artemis I mission results](https://ntrs.nasa.gov/api/citations/20230012789/downloads/IAC%202023Artemis%20I%20paper-FINALSTRIVES.pdf)
 
+### Throughput needed to recover fixed cost
+
+Compare both services at the same receiving point, acceptable product quality and required delivery schedule. Let Q be accepted kilograms per year. Annual service cost is F + cQ, where F is the equivalent annual cost of construction, replacements, fixed operations and retirement, and c is the incremental cost per accepted kilogram. The latter includes power or propellant, carrier and packaging, wear, guidance, Earth entry, retrieval and delivery losses. Use the same study period and discount convention for both services. [NIST life-cycle costing manual, 2025](https://nvlpubs.nist.gov/nistpubs/hb/2025/NIST.HB.135e2025.pdf)
+
+When the fixed launcher has higher annual fixed costs but lower incremental costs, the two break even at Q = (F_fixed − F_rocket) / (c_rocket − c_fixed). For each additional $1 million per year in fixed cost, a $1,000/kg saving requires 1,000 accepted kg per year. If the saving is $100/kg, it requires 10,000 kg. These are scenario inputs. If the incremental cost advantage disappears after accounting for failed or rejected shipments, more volume cannot pay off the extra fixed cost in this model.
+
+A buyer's minimum accepted order and the system's measured capacity must both reach the threshold. A prototype would need repeated measurements of maintenance and wear, shutdown frequency and the mass mix that survives the full trip. Rare high-value cargo can pay a high unit price yet provide too little tonnage to carry a dedicated launcher. A shared launcher gains an advantage only if other qualified shipments fill the gap and can be served at the same receiving standard.
+
 ## Consequences
 
 Departure, transfer, and arrival must be assessed as one service. A surface launcher's potential reduction in transported equipment does not replace navigation, cargo protection, or ground recovery; product form, tolerable loads, and traffic also affect architecture. Payers and investment scale are examined in [wiki/concepts/lunar-earth-cargo](../concepts/lunar-earth-cargo.md).

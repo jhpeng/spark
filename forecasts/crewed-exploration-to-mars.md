@@ -3,7 +3,7 @@ title: "Crewed lunar return, Mars cargo and the first human landing on Mars"
 id: "crewed-exploration-to-mars"
 period: "2026-11-28/2051-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-28"
+updated: "2026-11-29"
 lifecycle: "active"
 ---
 
@@ -76,6 +76,8 @@ All Earth-return forks use the same test. Match the identity of at least one liv
 - **Payload mass changes the number of deliveries.** NASA’s December 2024 architecture document contrasted about one tonne landed in a single robotic mission with at least 75 tonnes of total landed payload in its modest human reference case. A NASA study evaluated vehicles carrying 20 tonnes each. If each flight carries at most ten useful tonnes, the reference case needs at least eight successful deliveries. At 20 tonnes it needs at least four. These are mass-only lower bounds. A single indivisible habitat or ascent stage could set a larger minimum for one flight. [Landed mass and flight counts](../wiki/tech/mars-expedition-logistics.md) · [NASA architecture, §3.4.5.2.1](https://www.nasa.gov/wp-content/uploads/2024/12/esdmd-001-add-rev-b.pdf) · [NASA landing study](https://ntrs.nasa.gov/citations/20200002905)
 - **Flight records answer part of the resupply question.** In 2023 the ISS demonstrated 98% water recovery with its brine processor. The engineering team reported six brine-filter replacements in February 2023–February 2024 and an experimental purge-pump/separator that degraded after about 500 operating hours. This gives planners actual maintenance items to provision. The reliability of a Mars crew's supply of spares through a missed launch window remains open. [ISS water-system maintenance](../wiki/tech/spaceflight-life-support.md) · [NASA recovery demonstration](https://www.nasa.gov/missions/station/nasa-achieves-water-recovery-milestone-on-international-space-station/) · [ISS engineering report](https://ntrs.nasa.gov/citations/20240005472)
 - **What burden would one missed supply opportunity add?** NASA’s 2025 architecture update assumes at least four people on the Martian surface. If four people stay an extra launch interval of roughly 26 months (790 days), NASA’s nominal in-cabin oxygen uptake gives 4 × 790 × 0.895 kg ≈ **2.8 tonnes** of gross metabolic oxygen consumption. Required makeup stock depends on oxygen regeneration, downtime, leaks and suit losses. Repairs also require spares. This gives a scale against which a proposed reserve can be tested. [Crew oxygen budget](../wiki/tech/spaceflight-life-support.md) · [Mars supply intervals](../wiki/tech/mars-expedition-logistics.md) · [NASA crew assumption](https://www.nasa.gov/wp-content/uploads/2025/12/2025-architecture-update-for-publication.pdf) · [Life support baseline, Table 3-31](https://ntrs.nasa.gov/api/citations/20210024855/downloads/BVAD_2.15.22-final.pdf) · [Mars flight opportunities](https://www.nasa.gov/wp-content/uploads/2024/12/acr24-mars-ascent-propellant-considerations.pdf)
+
+- **Oxygen recovery sensitivity.** A 47% effective recovery rate, using NASA's ISS Sabatier estimate as a comparison, would cut the four-person, 790-day metabolic makeup contribution to 1.50 tonnes of oxygen equivalent before other losses. At 75% effective recovery the same contribution is 0.71 tonnes. If the equipment fails for the entire interval it is 2.83 tonnes. Verify the system's working gas supply and carbon dioxide removal during downtime alongside recirculation, stored consumables and parts. [Oxygen recovery and reserves](../wiki/tech/spaceflight-life-support.md)
 
 ## Estimates across all histories
 
@@ -281,6 +283,8 @@ In 2032–2036, watch whether a sponsor pays for a **second** crewed surface fli
 At the next reviews, compare launch commitments, accepted cargo at the surface, uncrewed ascent results, stocks of spares and crew maintenance hours. A cargo landing removes one major uncertainty while leaving exposure in transit, autonomous repair and evacuation unresolved. The [open questions](../open-questions.md) track these checks. The 2151 tree separately asks whether people remain on the surface throughout its final five years. The two estimates share evidence and cannot be multiplied as independent events. [International exploration](./international-space-exploration.md)
 
 ## Revision history
+
+- **2026-11-29** Compared metabolic makeup requirements over a missed resupply opportunity using three effective oxygen recovery fractions. [Open questions research](../sessions/2026-11-29-open-questions-research.md)
 
 - `2026-11-28` Extended Earth return to the seven previously unscored landing histories, using arrival dates, transit time and prior cargo delivery. The baseline estimate for a completed round trip is about 11.1%. [Stress test](../sessions/2026-11-28-space-exploration-stress-test.md)
 

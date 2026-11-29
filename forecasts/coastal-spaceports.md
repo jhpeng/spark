@@ -3,7 +3,7 @@ title: "Coastal protection and civil spaceflight at Wallops"
 id: "coastal-spaceports"
 period: "2027-01-01/2051-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-28"
+updated: "2026-11-29"
 lifecycle: "active"
 ---
 
@@ -81,9 +81,13 @@ A missed early deadline can mean quieter erosion or postponed works, so a later 
 
 ## Dependencies and revision signals
 
+Rocket Lab has named companies booking its Wallops-based Neutron, including civil observation customers ICEYE and Muon Space. Its November filing put debut in 2027 after a manufacturing issue. The bookings give a way to track civil demand for the site. Check which customer gets a confirmed Wallops slot, what service the payload provides, and whether it reaches its intended trajectory. Later flights still need their own records within the scoring window. [Neutron bookings and readiness](../wiki/concepts/climate-adaptation-pressure.md)
+
 For 2031, check the specific funding account and contract obligation, the notice to proceed and the acceptance date. For later protection, compare surveys with the scope of funded follow-on work and check for recurrent funding through appropriations or lease receipts. A civil payload order that names Wallops, has a compatible launcher and has a usable slot strengthens the 2051 flight estimate. Rebooking at another range lowers it even if protection improves. The 80% versus 65% comparison treats early completion as a signal of continued investment in the site. These subjective estimates describe a conditional association and supply no attribution of storms to climate change. The user requested the climate dimension. The site, criteria and probabilities are our extrapolation. [Evidence and limitations](../wiki/concepts/climate-adaptation-pressure.md) · [Unresolved payer question](../open-questions.md)
 
 ## Revision history
+
+- `2026-11-29` Added named Neutron bookings and the vehicle readiness signal for civil flights. [Open questions research](../sessions/2026-11-29-open-questions-research.md)
 
 - `2026-11-28` Created in the twenty-five-year reassessment. [Session record](../sessions/2026-11-28-space-exploration-stress-test.md)
 - `2026-11-28` Added the construction schedule, documented payment channels and a civil cargo rebooking precedent. The evidence sharpens the conditions for revising each estimate, with the funding split and civil bookings still open. The existing subjective estimates carry forward. [Wallops funding session](../sessions/2026-11-28-wallops-shoreline-funding.md)

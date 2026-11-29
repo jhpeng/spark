@@ -44,6 +44,8 @@ CSA 的 2024 年徵案允許加拿大研究團隊邀請俄方以外的 ISS 乘�
 
 2022 年 9 月，CSA 與 Axiom 同意探討讓加拿大研究團隊使用規劃中的公理太空站。加拿大 2026–27 年度計畫仍將 ISS 退役後的研究安排列為評估事項。個別團隊要在已有經費的輪值任務上開展研究，還須取得招募乘員與安排量測的使用權。[Axiom 與 CSA 的備忘錄公告](https://www.axiomspace.com/release/csa-mou) · [CSA 2026–27 年度計畫](https://www.asc-csa.gc.ca/eng/publications/dp-2026-2027.asp)
 
+加拿大公開的 **25ISS24** 協議顯示，研究經費可能延續到太空站預定退役之後。加拿大太空總署（CSA）於 2025 年 8 月與 SANSORI-2、STARS、Home-Base 及 SPA2 四個計畫簽訂補助協議，合計 **4,752,525 加元**，期限至 2031 年 2 月或 3 月。STARS 要取得長期任務的每日紀錄，SPA2 則研究長期太空飛行的影響。上述經費支應研究團隊的工作。尚待查明剩餘量測會在哪裡執行，證據是實際飛行分配或後繼站的服務協議。CSA 於 2026 年另啟一項徵案，要求團隊提出第三方酬載服務協議。若廠商未提供發射及回收，加拿大可用自身的 ISS 配額支應。該徵案問答建議實驗規畫以約三週為上限。這說明研究團隊可以採購實驗整合，乘組輪值與運輸經費則另有來源。[SANSORI-2](https://search.open.canada.ca/grants/record/csa-asc,003-2025-2026-Q2-00002,current) · [STARS](https://search.open.canada.ca/grants/record/csa-asc,003-2025-2026-Q2-00004,current) · [Home-Base](https://search.open.canada.ca/grants/record/csa-asc,003-2025-2026-Q2-00003,current) · [SPA2](https://search.open.canada.ca/grants/record/csa-asc,003-2025-2026-Q2-00001,current) · [CSA 徵案第 37–38 題](https://www.asc-csa.gc.ca/eng/funding-programs/funding-opportunities/ao/2026-health-life-sciences-research-on-the-iss.asp)
+
 ## NASA 如何採購後繼站的任務
 
 NASA 在 2026 年 10 月的商業太空站招標中，要求標準服務至少能支援四人停留六個月，其中至少兩人為美國政府乘員。招標另列兩種可選的任務。A 型至少支援三人停留一個月，B 型至少支援四人連續停留六個月，無須與下一批乘組交接。兩型皆含至少兩名美國政府乘員。NASA 可在訂購個別任務時協議起訖時間，首張服務訂單包含啟用太空站與在軌檢查。11 月 9 日修訂後的規格將兩班政府乘組交接時最多 14 天的空窗納入連續進駐的定義。前兩次服務任務免受此交接條件限制。[修訂後的招標文件 H.2 條及工作說明書第 1.7.2、3.3 節](https://sam.gov/api/prod/opps/v3/opportunities/resources/files/85c99b9fbacf48c5995ced460d2d023c/download) · [NASA 採購紀錄](https://www.nasa.gov/johnson/jsc-procurement/cldc/)

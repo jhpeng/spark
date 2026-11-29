@@ -3,7 +3,7 @@ title: "月球前哨、工業與聚落"
 id: "lunar-expansion"
 period: "2026-11-19/2151-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-28"
+updated: "2026-11-29"
 lifecycle: "active"
 ---
 
@@ -162,6 +162,8 @@ lifecycle: "active"
 
 ### 2027–2031 里程碑的證據，查核至 2026-11-28
 
+三批早期 CLPS 訂單共八筆，原訂年度內交付能運作的原酬載者為零。企業主導的 HAKUTO-R 前兩次登月也都錯過原定年度。這些案例可用來評估早期系統公告時程的可信度。成熟登陸器的續單，以及極區緯度、酬載和中繼門檻，仍須各有相應證據。[訂單樣本與可比條件](../wiki-tw/society/state-funded-space-industry.md)
+
 | 計畫 | 已觀察到的承諾或試驗 | 對分岔的意義 |
 |---|---|---|
 | NASA、SpaceX 與 Blue Origin | NASA 11 月 4 日的更新將 Artemis III 訂為 2027 年近地軌道交會與對接試驗，Artemis IV 的載人登月目標為 2028 年。[載人試飛時序](../wiki-tw/tech/lunar-landing-and-relay-missions.md) · [NASA 任務架構](https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/) | 承包商試驗可降低載人任務風險。地球軌道試飛對 2027 月面交貨門檻的貢獻為零。 |
@@ -244,6 +246,8 @@ lifecycle: "active"
 判定 2041 年及其延後達標的路徑時，在截止日前十二個月內須有一公噸經驗證的產品，且同一段期間至少有 180 天的供電達標。2046 年採截止日前十二個月實際驗收十公噸，且年底具備運作中的連續供電。2051 年須有紀錄證實年底在役的連續電力容量，並向地月或軌道客戶至少完成兩次分別列入裝載清單且通過驗收的交貨，或已有第二處高鈦月海工地實際開工。僅取得訂單或公布選址，該項條件仍待查驗。
 
 ### 為什麼科研前哨可能維持多年，工廠卻遲遲沒有動工
+
+Firefly 藍色幽靈三號的 Elytra 運載太空船，除了執行 NASA 的任務，也規劃為義大利出資的導航實驗提供六個月的託管服務。這提供有獨立經費的用戶向同一載具購買服務的案例。2031 年門檻須有月面設施和多年承諾，2036 年門檻須有實際營運紀錄。查軌道用戶是否續購與實際使用，再另查對應的月面服務。[月球共用載具](../wiki-tw/concepts/commercial-space-exploration.md) · [中繼使用與經費](../wiki-tw/society/state-funded-space-industry.md)
 
 對 2031 年「設施運轉，且有兩個獨立計畫取得使用經費」，這次將主觀估計由 60% 調為 40%。NASA 在六月公告的四項月面投送案，讓幾家廠商排入航班，但背後是同一個採購者。ESA 規劃的中繼站則有另一種出資方式：NASA 用運輸換取使用權。這兩件事使共用服務更可信。設備仍要落地運作，兩個使用計畫也要各自拿到預算。前哨樹逐年達標的路徑，只是這個 40% 綜合判斷可能涵蓋的一條路。[月球貨運買方](../wiki-tw/concepts/lunar-base-development.md) · [中繼使用權與公部門預算](../wiki-tw/society/state-funded-space-industry.md) · [NASA 投送採購](https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/) · [ESA 中繼合作](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/lunar-science-tech-demos/lunar-pathfinder)
 
@@ -813,6 +817,8 @@ NASA 於 2020 年以「225 天內生產 10 公噸氧及供推進用的氫」為�
 - **物理與待解檢查**：輻射、1/6 g 跨世代健康、完整生態閉環與工業「維生素」替代，仍追蹤於 [open-questions-tw](../open-questions-tw.md)。[canon/laws-tw](../canon/laws-tw.md) 與 [canon/timeline-tw](../canon/timeline-tw.md) 維持不變。
 
 ## 修訂紀錄
+
+- `2026-11-29` 納入 2021 年 CLPS 訂單的時程比較，以及有獨立經費的短期託管案例。[待解問題研究](../sessions/2026-11-29-open-questions-research.md)
 
 - `2026-11-28` 修正 2028 年探勘發射與前一年極區著陸重複涵蓋同一架探測器的影響，條件機率由 70% 調至 80%，如期簽約路徑由 6.2% 調至 7.1%。將連續錯過共用門檻的 21.45% 路徑延伸至分立據點的實際營運情形。統一三年共用服務的判準與圖說，須有逐年使用紀錄，容許例行維修。[壓力測試紀錄](../sessions/2026-11-28-space-exploration-stress-test.md)
 

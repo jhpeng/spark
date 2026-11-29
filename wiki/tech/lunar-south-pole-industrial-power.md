@@ -110,6 +110,8 @@ Because the Moon has no atmosphere, optical and millimeter-wave transmission suf
 
 The 20 kW case assumes that the generator and its feeder stay in service and that the pilot gets the entire output. Losing that supply for the full interval restores the 6 MWh requirement. The 50 kW case is an assumed standby load. A supplier would need to measure actual loads for habitation, heating, inventory storage and restart.
 
+**Power to restore the reserve.** If 72 usable hours separate two such shadows and storage delivers 80% of the electricity supplied to it, recovering the 75 MWh full-load reserve takes 75 / 0.80 / 72 ≈ **1.30 MW** of average recharge input. Serving a 500 kW load while recharging raises the required average supply to **1.80 MW** at the storage and load connections. The 7.5 MWh standby reserve requires **0.13 MW** of recharge input under the same assumed conditions. The sunlight window and efficiency are scenario assumptions. A continuous-service buyer would need to observe the actual recharge and standby or restart sequence across consecutive shadows at the chosen site. [NASA integrated lunar power strategy, Figure 4](https://ntrs.nasa.gov/citations/20250010948)
+
 Batch processing could resume after sunrise and still reach an annual output target. The dry-regolith oxygen model above puts ten tonnes of liquid oxygen at 243 MWh. At an assumed 100 kW allocated to the process while running, that takes 2,430 operating hours per year at the model's energy intensity. Compare this energy-only estimate with site-specific production windows, throughput at the actual plant and any extra losses from stopping, storing product and restarting.
 
 ### Consistency and sources

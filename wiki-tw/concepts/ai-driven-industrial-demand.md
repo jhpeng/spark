@@ -66,11 +66,15 @@ AI 可能同時增加需求、降低部分自主施工與維修的成本，但�
 
 ### 證據與限制
 
+**終端使用者為整套學習服務付費。** Duolingo 於 2026 年 11 月申報，截至 9 月底有 1,310 萬個付費訂閱帳號，各方案第三季訂閱營收合計 2.7 億美元。管理層表示 AI 單位成本下降，已開始把不限次數的 AI 對話練習納入新用戶的 Super 方案，並宣布將停用價位較高的 Max 方案。付費紀錄反映整套學習服務的需求。可歸因於對話練習的溢價、續訂率與運算量仍未揭露。就家務協助而言，美國 2025 年時間使用調查顯示，15 歲以上受訪者平均每天花 1.99 小時從事家務活動，平均值涵蓋所有受訪者。這代表可能交由他人處理的活動規模。家務服務業者仍須量測客戶肯為哪些工作付費、又會續購多久。[Duolingo 季報第 2 項](https://www.sec.gov/Archives/edgar/data/1562088/000162828026069692/duol-20260930.htm) · [股東信第 4–5 頁](https://investors.duolingo.com/static-files/e1ee336e-b024-486f-875c-afd722653067) · [美國時間使用調查表 1](https://www.bls.gov/news.release/archives/atus_06252026.htm)
+
 **哪些 AI 支出會用到太空任務？** Alphabet 於 2026 年 10 月 28 日公布，第三季資本支出為 514 億美元，大多投向支援 AI 的技術基礎設施。客戶已可購買雲端算力，也可以為自己的資料中心購買伺服器。這些支出說明晶片與資金在地面已有買家，財報則未揭露其中多少用於軌道運算。可觀察營運商集團以外的客戶，是否在比較軌道與地面服務的實付價格和可用性之後，仍為同一類軌道工作續約。[Alphabet 第三季法說會](https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx)
 
 SpaceX 於 2026 年 6 月申報，Google 已簽約購買約 11 萬顆 NVIDIA GPU 的運算能力。依原約，完整容量的費用為每月 9.2 億美元，另有交付與解約條款。文件未指定從軌道交付算力。若要把這筆費用計入軌道營收，還得查客戶的運算實際在哪裡執行。[SpaceX 向美國證管會申報的合約摘要](https://www.sec.gov/Archives/edgar/data/1181412/000162828026041150/spacexagreementfwp.htm)
 
 即使軌道運算業者仍在爭取續約，深空任務已能用到 AI。NASA 噴射推進實驗室於 2026 年 1 月公布，團隊曾在地球上用 Anthropic 的 Claude 模型替毅力號選擇路點。工程師先用虛擬火星車檢查指令，毅力號才於 2025 年 12 月在火星執行兩次行駛，分別走了 210 與 246 公尺。後續若要衡量經濟效益，可以計入審查與修正時間，比較同一個操作團隊每班能準備多少經驗證的路程。公共科學計畫可以採用民間開發的 AI，同時保有選擇目的地、核准送出指令的權力。[NASA 任務紀錄](https://www.jpl.nasa.gov/news/nasas-perseverance-rover-completes-first-ai-planned-drive-on-mars/)
+
+**開挖與軌道製造。** NASA 約 30 公斤重的 IPEx 月面挖掘機器人，設定未來示範開挖 10 公噸月壤的設計目標。2025 年的論文記載三組致動器通過加速壽命測試。僅滾筒挖斗的致動器在不中途重啟的情況下完成整套作業流程測試。若材料與進料處理相當，示意月球水產量所需的年進料量 625 公噸，相當於至少達成 63 次該設計目標。這個比較呈現質量規模，設備可用時間、維修、進料預處理及裝載仍須量測。ESA 的國際太空站印表機在 2024 年做出兩件完整金屬樣品。首件樣品返地後安排與地面樣品比較。通過測試的金屬零件可能方便維修，電子元件、原料或品檢設備仍可能需要其他供應管道。[NASA IPEx 概述](https://www.nasa.gov/infrastructure-pilot-excavator/) · [NASA 2025 年致動器測試](https://ntrs.nasa.gov/citations/20250000003) · [月球取水進料示例](../tech/lunar-resource-utilization.md) · [ESA 軌道列印紀錄](https://www.esa.int/media/metal-made-in-space-lands-on-earth)
 
 IEA 2026 年更新預測，資料中心總用電將由 2025 年約 485 TWh 增至 2030 年約 950 TWh，約占當時全球用電的 3%。這包含非 AI 資料中心用途，屬於預測，不是全球必然能源稀缺的證據。同一報告也指出供應瓶頸、融資敏感性與效率改善機會。[IEA：能源與 AI 的關鍵問題](https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary)
 

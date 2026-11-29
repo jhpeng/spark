@@ -52,6 +52,8 @@ At Mons Mouton on 6 March 2025, PRIME-1's drill deployed horizontally after the 
 
 IM-2 landed near Mons Mouton in March 2025. Its final attitude left the PRIME-1 drill unable to reach the soil. In a March 2026 conference report the instrument team reported 40 complete surface spectra and provisionally attributed most measured water to spacecraft outgassing. This is a flight test of instruments and contamination, with the local subsurface concentration still unknown. It adds no measured tonnes to a polar mining plan. [NASA PDS lander record](https://pds.nasa.gov/ds-view/pds/viewContext.jsp?identifier=urn:nasa:pds:context:instrument_host:spacecraft.clps_to_prime1_athena&version=1.0) · [PRIME-1 team report](https://www.hou.usra.edu/meetings/lpsc2026/pdf/1956.pdf)
 
+**From detections to an accessible resource.** NASA's 2025 architecture gap `DN-007 L` calls for direct bulk-ice measurements at multiple South Pole locations, with depth intervals under 20 cm to 1 m, a horizontal resolution of 50 m and a detection limit of 1% by mass. In September 2026 NASA selected DISCO to study ice in micro-cold traps on the surface. Different measurements map frost, depth and lateral continuity. To claim a reserve, the USGS method also requires evidence of technical recovery and conversion to a commodity within mission constraints. [NASA architecture, Appendix E, p. 271](https://ntrs.nasa.gov/citations/20250010956) · [DISCO selection](https://www.nasa.gov/news-release/nasa-adds-new-science-investigations-for-moon-base/) · [USGS lunar resource assessment method](https://doi.org/10.3133/cir1507)
+
 ### Illustrative water throughput
 
 Assume, solely for comparison, **5% feedstock water by mass** and **80% recovery**. Producing one tonne of water requires:
@@ -61,6 +63,8 @@ Assume, solely for comparison, **5% feedstock water by mass** and **80% recovery
 At an assumed **1%** water concentration with the same recovery, the requirement becomes **125 tonnes**. Neither concentration is asserted to be a lunar average or a selected deposit. These mass balances exclude excavation losses, overburden, impurities, transport, heating, and heat rejection; they cannot establish plant size or profitability.
 
 For **10 tonnes of recovered water per year**, taking the candidate-region planning value of 2% and the assumed 80% recovery gives **625 tonnes of feed per year**. At 1% it takes **1,250 tonnes**. Even if some survey points reach 2%, the operator must find enough material at accessible depths to keep supplying its plant. If drilling finds only isolated pockets, a base operator could fund prospecting and keep importing water while testing dry-regolith oxygen production. The latter also requires a local mineral assay and a power budget. [Oxygen production power estimate](./lunar-south-pole-industrial-power.md)
+
+If 90% of the recovered water reaches the customer's acceptance point, ten accepted tonnes require **694 tonnes of feed per year** at the 2% planning grade or **1,389 tonnes** at the assumed 1%. Three years require about **2,080 or 4,170 tonnes** of accessible feed respectively, before overburden and operating reserves. Sampling both icy and dry sections along a traversable route and estimating the mass mined in each would test the assumed annual average grade. The example is for delivered water. Oxygen from polar ice has further conversion and storage steps.
 
 ### From polar water to oxygen in a customer's tank
 

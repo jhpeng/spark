@@ -3,7 +3,7 @@ title: "誰會付費清除老舊衛星與火箭上面級？"
 id: "orbital-debris-removal"
 period: "2026-11-28/2051-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-28"
+updated: "2026-11-29"
 lifecycle: "active"
 ---
 
@@ -43,6 +43,8 @@ lifecycle: "active"
 - Astroscale 於 2024 年 8 月公布，日本宇宙航空研究開發機構（JAXA）的第二階段示範合約含稅約 132 億日圓，目標仍是首階段觀測的同一具火箭上面級。這給出了單次示範的買家與合約金額，簽約時尚未完成再入。NASA 於 2025 年評估各種降低碎片風險措施的組合，指出預防新碎片、追蹤與清除既有碎片的經濟效益會相互影響。公部門有理由同時評估多種用錢方式。[示範合約價格與資金的其他用途](../wiki-tw/society/orbital-debris-removal-procurement.md) · [日本第二階段訂單](https://www.astroscale.com/en/news/astroscale-japan-secures-contract-for-phase-ii-of-jaxas-commercial-removal) · [NASA 經濟分析](https://ntrs.nasa.gov/citations/20250005977)
 
 ## 可觀察的里程碑
+
+英國採購紀錄證實，兩件目標是同一筆 2026 年 10 月 26 日簽訂、約 6,134 萬英鎊未稅的合約。過去由保險業者出資的回收案，取回的是可出售的衛星。若由民間出資處置，須找到能從降低風險或其他效益獲益、足以向業者付費的買方。[英國簽約紀錄與回收比較](../wiki-tw/society/orbital-debris-removal-procurement.md)
 
 **2036 年底前完成清除。** 自 2026 年 11 月 29 日起，獲授權的民用任務使低地球軌道上一件完整、已失去功能的酬載或火箭上面級實際重返大氣層。目標原先因其他任務入軌，且未設專用清除介面。以買方或主管機構的任務紀錄，配合追蹤或官方再入報告判定。只有推估的衰減日期、清除器自身再入，或專為測試打造的目標，均未達門檻。
 
@@ -136,6 +138,8 @@ lifecycle: "active"
 本樹可獨立於 NASA 與月球採購發展。物主、清除業者與受益者可能各不相同。較低的發射成本能幫助清除業者，也會降低星系業者替換衛星的成本。應分別查核實際再入、追加採購及款項來源。[軌道廢棄物清除服務的採購](../wiki-tw/society/orbital-debris-removal-procurement.md) · [待解問題](../open-questions-tw.md)
 
 ## 修訂紀錄
+
+- `2026-11-29` 確認英國合約簽署日期與金額，補上民間出資回收的支付依據。[待解問題研究](../sessions/2026-11-29-open-questions-research.md)
 
 - `2026-11-28` 建立既有廢棄物再入與後續清除訂單預測。[討論紀錄](../sessions/2026-11-28-space-events-to-2051.md)
 - **2026-11-28** 查明日本示範合約金額，並在兩條公部門主導續購路徑下，以同一筆訂單的兩國出資比例建立分岔。三個原有分岔的條件機率予以保留。 [複核紀錄](../sessions/2026-11-28-space-exploration-reassessment.md)

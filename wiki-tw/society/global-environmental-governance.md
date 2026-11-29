@@ -37,6 +37,8 @@ depends_on:
 
 新加坡暫停資料中心擴張後，於 2022 年以試行配額程序恢復；2023 年選出的四個提案合計獲配約 80 MW 新增容量。這證明容量可以受管理與分配，不代表全球禁令或要求移往太空。[IMDA：獲選資料中心提案](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/press-releases/2023/four-data-centre-proposals-selected-as-part-of-pilot-data-centre-call-for-application)
 
+《蒙特婁議定書》結合受管制物質的國家通報、與非締約方交易的特定限制，以及支援開發中國家履約的基金。締約方於 2026 年 11 月議定 2027–2029 年共 6.95 億美元的基金，其中 3.6 億為新增出資、3.35 億為結轉資金。會議也檢視 HFC-23 通報排放量與大氣觀測推估的差距。這項制度提供了分期籌措資金，以及藉實體觀測交叉查核義務履行的案例。歐盟的碳邊境調整機制則在 2026 年 1 月進入正式階段，涵蓋鋼、水泥與電力等具名品項。若要建立適用於進口運算服務的類似規則，還需明定核算與適用範圍。[臭氧秘書處 MOP38 紀錄](https://ozone.unep.org/mop38-summary) · [蒙特婁議定書貿易限制](https://ozone.unep.org/treaties/montreal-protocol/articles/article-4-control-trade-non-parties) · [第七條通報指引](https://ozone.unep.org/sites/default/files/data-reporting-tools/Data-Reporting-Instructions-English-2024.pdf) · [歐盟執委會 CBAM 規則](https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-definitive-regime_en)
+
 《巴黎協定》採用國家自主貢獻；本條目想像的更強協調限制，是新增的制度假設。[UNFCCC：國家自主貢獻](https://unfccc.int/process-and-meetings/the-paris-agreement/nationally-determined-contributions-ndcs) 《外太空條約》第六條要求非政府太空活動取得適當國家的許可並接受持續監督。因此離開地球本身不會解除監管。第二條禁止國家透過使用或占領取得天體；它本身並未解決已開採資源的所有權問題。[聯合國：條約原文](https://www.unoosa.org/pdf/publications/ST_SPACE_51E.pdf)
 
 本分支的環境計算與限制仍記錄於[地球開發限制](../concepts/earth-development-limits.md)。這些計算與先例都不能證明全球配額及執行制度可以運作。本條目整理[太空擴張動機討論](../../sessions/2026-11-19-drivers-of-space-expansion.md)中的制度假設，未新增已批准的協議或時間軸事件。

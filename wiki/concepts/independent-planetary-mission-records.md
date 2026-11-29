@@ -32,6 +32,8 @@ BepiColombo shows why the arrival date also needs context. JAXA reported that th
 
 ### Rover data after an orbiter fails
 
+**Ground dependencies.** The April 2026 Mars Relay Network handbook shows that a NASA rover can use an ESA orbiter and an ESA tracking antenna. In the documented return path for a NASA surface user, Earth reception is followed by handoff to NASA's Deep Space Network processing and distribution before the data reach the user team's ground system. A separate orbiter can cover an orbital outage. To test a ground outage, identify the affected function, the station and processing route that remain available, and a delivered data product. [JPL Mars Relay Network handbook, §2.1 and Figure 3-31](https://assets.science.nasa.gov/content/dam/science/psd/mars/files/mars-relay-network/MRN%20Handbook_v4_final_URS_cleared.pdf)
+
 NASA lost contact with MAVEN on 6 December 2025 and reported arranging additional relay sessions with Mars Odyssey, Mars Reconnaissance Orbiter and ESA's ExoMars Trace Gas Orbiter (TGO). The two rover teams adjusted their daily plans. NASA subsequently confirmed that the other orbiters took over MAVEN's relay work and declared the MAVEN mission over on 3 June 2026. The network's published averages show sustained deliveries during the loss. [December operations update](https://science.nasa.gov/blogs/maven/2025/12/15/nasa-continues-maven-spacecraft-recontact-efforts/) · [June mission announcement](https://www.nasa.gov/news-release/nasa-says-farewell-to-maven-mars-mission-hosts-media-call-today/) · [NASA relay data volumes](https://science.nasa.gov/mars/mars-relay-network/)
 
 | Orbiter | Average through 2025 (Mb/day) | Average February–May 2026 (Mb/day) |

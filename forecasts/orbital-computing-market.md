@@ -3,7 +3,7 @@ title: "Who buys orbital computing?"
 id: "orbital-computing-market"
 period: "2027-01-01/2051-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-28"
+updated: "2026-11-29"
 lifecycle: "active"
 ---
 
@@ -48,6 +48,8 @@ If ground computing gets cheaper and launch stays expensive, use 70% for a renew
 For both private-buyer tests, trace the payment to a nongovernment end user outside the provider's corporate group spending its own funds. Resolve from customer acceptance, flight and billing records, and for the last test metering or equivalent audited evidence. Insufficient evidence leaves the fork `unresolved`. The last test measures sustained scale and customer use. Sales at a subsidized price can qualify even if the operator loses money.
 
 ## What has flown, and what customers bought
+
+- New South Wales Forestry extended a wildfire service in 2023. In a separate April 4 case, OroraTech reported that FOREST-09 detected the fire 15 minutes before Aqua did. This records the difference between detections. To score a future renewal, require the onboard processing record for the product a buyer accepted and renewed. A comparison with optical downlink and ground processing at equivalent quality can test the savings. [Fire-monitoring order and reported detection](../wiki/tech/onboard-earth-observation-processing.md)
 
 - Japan's August 2024 assessment reports that forming and compressing radar images aboard two QPS satellites reduced downlink data volume to about one-thousandth in that demonstration. This measures a communications saving for a specific product. Its value depends on link congestion and the buyer's need for the raw data. [Measured radar downlink savings](../wiki/tech/onboard-earth-observation-processing.md) · [JAXA FY2023 evaluation, printed p. 105](https://www.jaxa.jp/about/finance/pdf/2023dokuhouhyoukakekka.pdf#page=106)
 - A purchaser for rapid wildfire monitoring can already be identified. Greece used EU recovery funds for its national programme. ESA reported first imagery from its four-satellite fire system in July 2026. Separately, supplier OroraTech documents a closed beta that uses onboard processing on eight of its own satellites to deliver fire detections. The Greek procurement identifies a public budget. The beta describes a processing method. Neither record discloses a renewal price for individual alerts. [Fire monitoring procurement and beta service](../wiki/tech/onboard-earth-observation-processing.md) · [ESA mission report](https://www.esa.int/Applications/Observing_the_Earth/Hellenic_Fire_System_achieves_first_light) · [OroraTech product documentation](https://help.ororatech.com/nrt-data-beta-info)
@@ -170,6 +172,8 @@ A cheaper launch service and a buyer with unmet ground demand could still arrive
 At the 2036 checkpoint, look for buyers accepting invoices after a trial ends, compare time to a usable alert against a ground pipeline, and record missed events. At the 2046 checkpoint, seek paid job logs, service availability, launched kg/kW and the date and cost of replacing the first chips. For jobs that span satellites, look for an accepted run with link and restart logs and compare the full time and cost to reach the same quality on Earth. If a buyer can get the same result sooner or more cheaply on Earth, the market may stay small even as governments keep specialist sensors flying. [Open questions](../open-questions.md) · [Commercial service buyers](./commercial-space-services.md)
 
 ## Revision history
+
+- **2026-11-29** Added a documented customer renewal and separate flight observation. The 2031 test still needs a renewal within the deadline and a record tying the purchased result to onboard processing. [Open questions research](../sessions/2026-11-29-open-questions-research.md)
 
 - **2026-11-28** Added Adaspace's flight evidence and equipment orders and identified conditions for selling independent jobs and jobs that require several spacecraft. The milestone definitions and estimates carry forward because the records verify tests and hardware procurement. Sustained paid processing still needs buyer records. [Session](../sessions/2026-11-28-orbital-compute-workloads.md)
 

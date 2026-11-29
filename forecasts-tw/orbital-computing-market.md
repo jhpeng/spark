@@ -3,7 +3,7 @@ title: "誰會購買軌道運算服務？"
 id: "orbital-computing-market"
 period: "2027-01-01/2051-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-28"
+updated: "2026-11-29"
 lifecycle: "active"
 ---
 
@@ -48,6 +48,8 @@ lifecycle: "active"
 後兩項均須追溯到自有資金付款的民間最終用戶，且該用戶須獨立於供應商所屬的企業集團。依據買方驗收、飛行與帳務紀錄判定，最後一項另須用電計量或同等的稽核證據。證據不足時，該組分岔標為 `unresolved`。最後一項衡量持續供應的規模和客戶實際使用量。業者可能以受補貼的價格出售服務，達標後仍然虧損。
 
 ## 已完成的飛行與採購
+
+- 澳洲新南威爾斯州森林機構於 2023 年續購野火服務。另據 OroraTech 公布，FOREST-09 在 4 月 4 日的一次火災中比 Aqua 早 15 分鐘偵測到火情。這筆紀錄提供兩次偵測的時間差。判定未來的續購須查買家驗收並續購的產品是否有在軌處理紀錄。要估算節省的成本，可在相同品質下比較透過光通訊下傳後在地面處理的方案。[火情監測訂單與觀測紀錄](../wiki-tw/tech/onboard-earth-observation-processing.md)
 
 - 日本政府 2024 年 8 月的評估記載，兩枚 QPS 衛星在軌將雷達資料製成影像再壓縮，該次實證回傳地面的資料量降為約千分之一。這是特定產品實測的通訊節省量。其價值取決於下行鏈路是否壅塞，以及買方是否需要原始資料。[雷達資料下傳量的實測結果](../wiki-tw/tech/onboard-earth-observation-processing.md) · [JAXA 2023 會計年度評估，內文第 105 頁](https://www.jaxa.jp/about/finance/pdf/2023dokuhouhyoukakekka.pdf#page=106)
 - 快速野火監測已找到具名的出資者。希臘使用歐盟復甦基金推動國家衛星計畫。歐洲太空總署在 2026 年 7 月公布四星火災監測系統的首張影像。另外，供應商 OroraTech 的封閉測試，運用旗下八枚衛星在軌處理影像並提供火點偵測結果。希臘採購案指出公共預算來源，封閉測試則交代了運算方法，兩份資料都未揭露買方續購單筆警報的價格。[火災監測採購與測試服務](../wiki-tw/tech/onboard-earth-observation-processing.md) · [歐洲太空總署任務報告](https://www.esa.int/Applications/Observing_the_Earth/Hellenic_Fire_System_achieves_first_light) · [OroraTech 產品說明](https://help.ororatech.com/nrt-data-beta-info)
@@ -170,6 +172,8 @@ Google 的 2025 年研究假設每公斤發射價為 200 美元。以一款壽�
 2036 年檢查試用結束後，哪些買方驗收並支付了服務費。將火點警報的取得時間和地面處理流程比較，也要計入漏報。2046 年檢查付費工作紀錄、服務可用率、每 kW 須發射的質量，以及首批晶片的汰換時間與成本。對跨星工作，應找一筆已驗收且有星間鏈路與重啟紀錄的工作，比對在地面達到同樣品質所需的完整時間及費用。即使各國持續採購專業感測衛星，只要買方在地面取得同一結果更快或更便宜，民間市場仍可能很小。[待解問題](../open-questions-tw.md) · [商業服務的買方](./commercial-space-services.md)
 
 ## 修訂紀錄
+
+- **2026-11-29** 補入已確認的客戶續購及另一趟飛行的觀測。2031 年仍須查期限內的續購及買方所收結果的在軌處理紀錄。[待解問題研究](../sessions/2026-11-29-open-questions-research.md)
 
 - **2026-11-28** 補入國星宇航的飛行測試與設備訂單，並說明出售獨立工作與跨星共同工作各需要哪些條件。新紀錄支持在軌測試與硬體採購，沿用既有里程碑與機率。持續付費運算仍須有買方紀錄。[討論紀錄](../sessions/2026-11-28-orbital-compute-workloads.md)
 

@@ -54,6 +54,10 @@ NASA 與維吉尼亞州太空港管理局在 2025 年簽訂強化使用租約，
 
 同一民用買方和補給承包商可以在變更發射場後繼續飛行。NASA 向諾斯洛普格魯曼採購的 CRS-19 在 2023 年 8 月從瓦勒普斯起飛。NASA 督察長指出，舊型安塔瑞斯火箭的引擎用罄，補給任務因而暫時改用獵鷹九號。CRS-24 於 2026 年 4 月從卡納維爾角起飛。公部門可能出資保護自有設施，同時科學或太空站客戶因火箭相容性使用別處的發射場。未來民用訂單若指定瓦勒普斯且有可用的發射時段，即可確認當地需求。岸防驗收紀錄則確認防護工程已交付。[NASA CRS-19 任務](https://www.nasa.gov/mission/nasas-northrop-grumman-crs-19/) · [NASA 國際太空站運作稽核 IG-24-020](https://oig.nasa.gov/wp-content/uploads/2024/09/ig-24-020.pdf) · [NASA CRS-24 發射](https://www.nasa.gov/news-release/NASA-science-cargo-launch-aboard-northrop-grumman-crs-24/)
 
+陸軍工兵團 2026 年 4 月的採購計畫把離岸堤與海灘補沙分為兩約，各估 1,000 萬至 2,500 萬美元。11 月的招標預告涵蓋離岸堤。若要比較整套防護系統的維持成本，須分別追查兩項工程的決標與承諾支出。[4 月採購計畫](https://www.nao.usace.army.mil/Portals/31/docs/business/NAO_Workload_Forecast_APR2026.pdf) · [11 月離岸堤招標預告](https://sam.gov/workspace/contract/opp/48eaf2da337a4a7e86a1755f3980d23a/view)
+
+兩種運載系統的規畫，顯示為何要分別查核訂單與瓦勒普斯實際可用的發射時段。Rocket Lab 於 2026 年 11 月 9 日公布多筆中子號火箭的專屬發射訂單。ICEYE 預訂三次，自 2028 年底起飛行，Muon Space 預訂 2029、2030 年各一次，Starcloud 預訂 2029 年一次，Kepler Communications 預訂一次。業者將中子號的專用發射場設在瓦勒普斯，並在季報中指出，首飛因製造問題延至 2027 年。這些訂單確認了商業買方及大致飛行期間。仍需確認火箭可飛及發射場已排定具體時段。同期 NASA 仍安排下一次天鵝號貨運任務 CRS-25 使用獵鷹九號自佛羅里達州起飛。[Rocket Lab 訂單](https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-lands-over-515m-neutron-launch-deals-constellation) · [瓦勒普斯發射場](https://rocketlabcorp.com/launch/neutron/) · [季報第 35 頁](https://investors.rocketlabcorp.com/static-files/e7184018-2d30-4ec7-afed-7ed8659bd281) · [NASA CRS-25 發射準備](https://www.nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival/)
+
 ### 氣候、農業與能源收支
 
 IPCC 評估支持氣候風險增加，以及部分調適方法存在限制；它不代表所有地區均勻惡化，也不代表地球變得比月球更不適合居住。若能源供應增加排放，高耗能調適可能帶來不利副作用。[IPCC：調適限制與不當調適](https://www.ipcc.ch/report/ar6/wg2/downloads/outreach/IPCC_AR6_WGII_SummaryForAll_Adaptation.pdf)
@@ -62,7 +66,9 @@ IPCC 評估支持氣候風險增加，以及部分調適方法存在限制；它
 
 農業應對不必從完全封閉農場開始。FAO 列出的途徑包含土壤保育、水管理、作物多樣化與耐旱品種。[FAO：土地、土壤與水](https://www.fao.org/interactive/2025/how-to-sustainable-agriculture/en/) 環控農業可以降低部分資源需求，但能源與成本限制其用途；葉菜種植成功，不能證明能以同樣方式取代文明規模的主食穀物生產。[FAO：2023 年世界糧食安全與營養狀況](https://www.fao.org/fileadmin/user_upload/faoweb/1__FAO_NEPAL__2022/The_State_of_Food_and_Nutrition_Security_in_the_World.pdf)
 
-目前尚未選定作物組合、地區、產量、照明需求或水量收支，因此本條目不宣稱已量化證明糧食供應或居住設施可行。AI 不會消除守恆、散熱或生物限制。
+2015 年一項比較採用美國亞利桑那州的田間資料，並對尤馬一座假設的水耕溫室建模。每公斤萵苣的估計用量，溫室是 **20 公升水與 90 MJ**，露天種植則是 **250 公升與 1.1 MJ**。在運作階段，每公斤約節省 **230 公升水**、多耗 **88.9 MJ**，換算為 **24.7 kWh** 的能量。模型中，暖房及冷房占溫室耗能的大部分。缺水流域可衡量節水價值、實際能源來源、資本支出和供應可靠性。判斷淨環境負荷，需要以特定作物及場址的實測投入比較相同的可用交貨量，並納入建造與運輸。[Barbosa 等人，2015 年，第 2–3 節及表 1](https://doi.org/10.3390/ijerph120606879)
+
+本分支仍須選定作物組合、地區、目標產量、照明需求與水量收支。糧食供應與居住設施的設計須符合守恆、散熱與生物限制。
 
 ### 地球內遷移與地外居住
 

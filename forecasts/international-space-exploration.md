@@ -3,7 +3,7 @@ title: "International space exploration"
 id: "international-space-exploration"
 period: "2026-11-28/2151-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-28"
+updated: "2026-11-29"
 lifecycle: "active"
 ---
 
@@ -172,6 +172,8 @@ After MAVEN went silent, other orbiters took over its relay work. The subsequent
 
 A programme with recurring surface missions can pay to reserve backup slots or exchange them with a partner. In 2046, check who can call on those slots, which ground route is available and whether an end-to-end test delivers science on time with the busiest relay out of service. Prioritizing one observation could meet the milestone even while routine data accumulate onboard. [Scheduling and radio constraints](../wiki/concepts/independent-planetary-mission-records.md)
 
+The network handbook shows a NASA surface user can relay through an ESA orbiter and antenna while depending on NASA ground processing. A documented return over that route can qualify after an orbital relay interruption. To test a ground processing interruption as well, identify the ground function both paths share and look for an accepted delivery using a different processing path. [Mars Relay Network ground handoff](../wiki/concepts/independent-planetary-mission-records.md#rover-data-after-an-orbiter-fails)
+
 ### 2051 — A backup relay after earlier cross-programme service was missed
 
 - **Inherited path**: `no-mars-partner-relay`
@@ -260,6 +262,8 @@ A later lander can contract with two programmes and test compatible radios befor
 The positive association between the 2031 and 2051 milestones is a judgment about learning, funding continuity and access to launchers. Lunar flight success is an imperfect indicator of those conditions. Clear pairs in four of five historical windows support a relatively high starting estimate for 2051. The five-point difference is a subjective allowance for shared funding and tracking risk. The small historical series cannot calibrate that difference. A limited lunar failure and a thriving planetary programme can coexist. The century projection assumes neither the survival of today’s alliances nor profitable lunar propellant exports. The [lunar industry tree](./lunar-expansion.md#lunar-industry) has separate thresholds for shared services sold to multiple customers. To update this tree, look for funded second flights, a partner changing launch providers after a delay, actual access to tracking time and local repair during a supply interruption. [Open questions](../open-questions.md) · [Physical constraints](../canon/laws.md)
 
 ## Revision history
+
+- **2026-11-29** Added the documented Mars ground handoff as a check on independence beyond the orbital relay. [Open questions research](../sessions/2026-11-29-open-questions-research.md)
 
 - **2026-11-28** First forecast covering all three horizons. The dates and outcome definitions were chosen to make later evaluation possible. [Session record](../sessions/2026-11-28-international-space-exploration.md)
 - **2026-11-28** Revised the conditional planetary estimates from 85% and 65% to 80% and 75%. Parallel missions and recorded cross-support give a single lunar result less diagnostic weight. Recomputed descendant paths under the original milestones. [Reassessment](../sessions/2026-11-28-space-exploration-reassessment.md)

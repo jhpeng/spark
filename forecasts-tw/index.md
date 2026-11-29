@@ -3,7 +3,7 @@ title: "預測樹目錄與共同基準"
 id: "index"
 period: "2026-11-19/2151-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-28"
+updated: "2026-11-29"
 lifecycle: "active"
 ---
 
@@ -82,7 +82,7 @@ lifecycle: "active"
 | 國家航天局刊載的 2025-04-25 探月工程總設計師訪談，提出 2035 年前建成基本型科研站、2045 年前拓展，採長期自主運作、短期有人參與的方式。[科研站計畫](https://www.cnsa.gov.cn/n6758823/n6758844/n10663475/n10663416/c10666366/content.html) | 公布的方向支持探討重複運作；日期與居住模式仍是目標，並非已具備的能力。 · [各國的目標與合作分工](../wiki-tw/concepts/geopolitical-drivers-of-space-expansion.md) |
 | NASA 於 2026-11-07 公布 miniCAST 電力相關組件的採購結果，整合與測試仍在後續階段。[NASA 採購公告](https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/) | 採購比願景具體，但組件合約不代表共用服務已能運作。 · [月面作業地點的可用電力](../wiki-tw/tech/lunar-south-pole-industrial-power.md) |
 | 於 2026-11-19 查核的 NASA 階段頁面，描述 2029–2032 年部署基礎設施，2032 年起組裝前哨站。[NASA 階段規劃](https://www.nasa.gov/moonbase-phases/) | 公布的順序可協助定義里程碑；時程並非確定會實現。 · [公開的月球基地發展階段](../wiki-tw/concepts/lunar-base-development.md) |
-| NASA 於 2026-06-30 公告四項月面貨運，公布金額合計 5.904 億美元。依承包商申報，其中一筆 1.483 億美元訂單截至 9 月底仍含 7,970 萬美元未行使的選擇權。[NASA 採購公告](https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/) · [Intuitive Machines 季報](https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/lunr-20260930.htm) | 三家廠商仍可能仰賴同一個公部門買家。合約上限、選擇權、已支付金額與已驗收酬載各自回答不同問題。 · [預算與交付訂單](../wiki-tw/society/state-funded-space-industry.md) |
+| NASA 於 2026-06-30 公告四項月面貨運，總額 5.904 億美元。11 月 29 日核對到的財政部紀錄顯示，基本合約與已行使選擇權合計約 2.731 億美元，已承諾款約 1.1531 億美元，實際支出約 6,152 萬美元。[NASA 採購公告](https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/) · [四筆訂單紀錄](../wiki-tw/society/state-funded-space-industry.md) | 三家廠商仍可能仰賴同一個公部門買家。預算承諾可查已承諾款，交付則以後續驗收紀錄為準。 |
 | 中國載人航天工程辦公室於 2026-08-23 證實嫦娥七號錯過原訂 2026 年窗口。NASA 於 2026-11-04 說明 Artemis III 以 2027 年地球軌道測試為目標，Artemis IV 則以 2028 年載人登月為目標。[中方公告](https://www.cmse.gov.cn/xwzx/202608/t20260823_57750.html) · [NASA 任務更新](https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/) | 探索計畫可以持續，個別交付仍可能延後。判定時要核對每趟實際的地點與酬載。 · [登月任務與中繼紀錄](../wiki-tw/tech/lunar-landing-and-relay-missions.md) |
 | NASA 於 2026-11-21 完成第 35 次 SpaceX 國際太空站商業補給任務，又於 2026-11-23 為 20 kWe 月面反應爐徵案，目標為 2030 年達可發射狀態。[已完成的軌道補給](https://www.nasa.gov/blogs/spacestation/2026/11/21/dragon-returns-to-earth-packed-with-science-and-cargo/) · [月面反應爐徵案](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/) | 地球軌道已有重複採購的物流客戶。月球能否形成同樣需求、能否在使用地點連續供電，仍要分別查證。 · [太空站進駐與補給](../wiki-tw/society/space-station-occupancy.md) · [月面作業地點的可用電力](../wiki-tw/tech/lunar-south-pole-industrial-power.md) |
 | 民主黨取得下屆國會多數前後，白宮對 NASA 的 2027 財年總經費請求為 188.3 億美元，現屆參院撥款委員會 11 月草案為 249 億美元。民主黨議員有支持 Artemis 的紀錄，也有人質疑削減太空科學經費。[白宮預算案](https://www.nasa.gov/wp-content/uploads/2026/04/fiscal-year-2027-full-budget-request.pdf) · [參院草案](https://www.appropriations.senate.gov/imo/media/doc/fy27_cjs_bill_summary.pdf) · [坎特威爾談 Artemis](https://www.commerce.senate.gov/press/dem/release/cantwell-statement-on-successful-artemis-ii-launch/) · [洛夫格倫談科學經費](https://democrats-science.house.gov/news/press-releases/ranking-member-zoe-lofgren-opening-statement-at-space-weather-hearing) | 預測航班頻率，要看經費分給哪些任務、撥款條件，以及下一趟是否拿到可支用的錢。 · [預算與交付訂單](../wiki-tw/society/state-funded-space-industry.md) |
@@ -117,6 +117,8 @@ NASA 正徵求 ISS 之後的商業站服務。法國已安排飛往 ISS 與規�
 - **範圍與權限**：修訂預測不會將內容提升為正史，也不會變更 `canon/` 中已核准的設定。
 
 ## 修訂紀錄
+
+- `2026-11-29` 將四筆月面運送公告與聯邦授標及支出資料逐筆比對。[待解問題研究](../sessions/2026-11-29-open-questions-research.md)
 
 - `2026-11-28` 複核全部 98 個既有分岔，修訂月面探勘、軌道清除與美國發射採購的估計，並將預測擴展至 17 棵樹、118 個分岔。[複核與判斷紀錄](../sessions/2026-11-28-space-exploration-stress-test.md)
 

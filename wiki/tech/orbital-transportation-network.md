@@ -63,6 +63,15 @@ Checked [canon/laws](../../canon/laws.md), [canon/timeline](../../canon/timeline
 
 The proposed economic benefit is reuse of heavy equipment across many journeys. Regular customers and reliable resource supply would be needed to justify the investment. Comparison with onboard propulsion, ordinary tugs, and other launch infrastructure remains open; physical possibility alone does not establish adoption.
 
+### Where to test demand first
+
+NASA bought at least 20 metric tonnes of ISS cargo delivery from each of two suppliers under its original resupply contracts. In May 2026, NASA recorded the 34th SpaceX resupply mission docking with about 6,500 lb (2.95 tonnes) of cargo. This is a measured reference for a named buyer accepting repeat deliveries at an orbital destination. An electromagnetic service would compete with the complete delivery, including terminal rendezvous and unloading. [NASA resupply contracts](https://www.nasa.gov/commercial-resupply-services-overview/) · [CRS-34 docking and manifest](https://www.nasa.gov/blogs/spacestation/2026/05/17/spacex-dragon-docks-to-station-filled-with-new-science-experiments/)
+
+- `cislunar-depot-freight` assumes two operating depots and contracted repeat shipments between them. Begin the comparison with a single scheduled uncrewed service and an incumbent tug on the same route. The depot operator or agency pays only if deliveries meet its acceptance window and the cost of the usable payload, including docking and braking, competes with the tug. Use module reset times, propellant deliveries and missed bookings to estimate the annual cost and capacity. [Boost and recovery estimates](./modular-orbital-accelerator.md#civil-transport-example-with-a-small-velocity-change)
+- `jovian-depot-freight` requires recurring trade within the Jovian system as well as maintenance and propellant supply there. ESA estimates solar illumination at Jupiter at about one twenty-fifth of Earth's, implying about 25 times the collecting area for the same output at equal efficiency and exposure. Europa Clipper's tour deliberately limits time in intense radiation regions. Route selection would need shielding, actual time in the belts, tidal gradients, disposal, arrival braking and full service costs. The science mission provides a constraint for route selection rather than a freight demand estimate. [ESA Juice design](https://www.esa.int/Science_Exploration/Space_Science/Juice/Juice_spacecraft_specs) · [Jovian mission radiation evidence](./europa-flyby-and-lander-science.md)
+
+The cislunar case gives a nearer place to test whether a depot operator would buy many identical deliveries. Either location needs a paid manifest at a defined receiving point. If flight times or propellant recovery erase savings against an onboard drive, customers can continue with tugs or their own propulsion.
+
 ## Consequences
 
 - Travel becomes dependent on station schedules, compatible vehicle interfaces, and infrastructure availability.

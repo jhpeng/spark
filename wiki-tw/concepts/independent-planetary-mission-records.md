@@ -32,6 +32,8 @@ depends_on:
 
 ### 軌道器故障後的火星車資料回傳
 
+**地面環節。** 2026 年 4 月《火星中繼網路手冊》顯示，NASA 火星車可經 ESA 軌道器及 ESA 的追蹤天線回傳資料。文件所列的 NASA 地表用戶回傳路徑中，地面接收後的資料還要交由 NASA 深太空網路處理和分發，再送達火星車團隊的地面系統。另一具軌道器可補上軌道中繼中斷。要檢驗地面故障，須確認哪個環節失效、有哪些可用的接收站和處理路徑，以及實際送達的資料產品。[JPL《火星中繼網路手冊》，第 2.1 節與圖 3-31](https://assets.science.nasa.gov/content/dam/science/psd/mars/files/mars-relay-network/MRN%20Handbook_v4_final_URS_cleared.pdf)
+
 NASA 於 2025 年 12 月 6 日與 MAVEN 失聯，隨後安排火星奧德賽號、火星勘測軌道器，以及 ESA 的 ExoMars 微量氣體軌道探測器（TGO）增加中繼時段。兩輛火星車的團隊也調整每日作業。NASA 後來確認其他軌道器接手 MAVEN 的中繼工作，在 2026 年 6 月 3 日宣布 MAVEN 任務結束。中繼網路公布的平均值顯示，失聯期間仍有資料持續抵達地球。[12 月作業更新](https://science.nasa.gov/blogs/maven/2025/12/15/nasa-continues-maven-spacecraft-recontact-efforts/) · [6 月任務公告](https://www.nasa.gov/news-release/nasa-says-farewell-to-maven-mars-mission-hosts-media-call-today/) · [NASA 中繼資料量](https://science.nasa.gov/mars/mars-relay-network/)
 
 | 軌道器 | 截至 2025 年的平均（Mb/day） | 2026 年 2–5 月平均（Mb/day） |

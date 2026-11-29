@@ -3,7 +3,7 @@ title: "Who will pay to remove old satellites and rocket stages?"
 id: "orbital-debris-removal"
 period: "2026-11-28/2051-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-28"
+updated: "2026-11-29"
 lifecycle: "active"
 ---
 
@@ -43,6 +43,8 @@ The new fork distinguishes two-country cost sharing within repeat service where 
 - In August 2024 Astroscale reported a JAXA Phase II demonstration contract worth about ¥13.2 billion including tax. It targets the same rocket stage inspected in Phase I and was awarded before reentry. This identifies a demonstration buyer and contract value. NASA’s 2025 portfolio analysis finds that preventing debris, improving tracking and removing existing objects can each change the economic return to the others. Public buyers have competing uses for the next appropriation. [Demonstration price and alternative uses of funding](../wiki/society/orbital-debris-removal-procurement.md) · [Japanese Phase II order](https://www.astroscale.com/en/news/astroscale-japan-secures-contract-for-phase-ii-of-jaxas-commercial-removal) · [NASA portfolio analysis](https://ntrs.nasa.gov/citations/20250005977)
 
 ## Observable milestones
+
+The UK procurement record confirms that the two targets are covered by one £61.34 million before-tax contract signed on 26 October 2026. Earlier insurer-funded retrievals recovered saleable satellites. For a privately funded disposal, look for a buyer that can retain enough value from the reduced risk or another benefit to pay the operator. [Signed UK purchase and salvage comparison](../wiki/society/orbital-debris-removal-procurement.md)
 
 **A verified removal by the end of 2036.** Starting 29 November 2026, an authorized civil mission causes an intact, defunct payload or rocket stage in low Earth orbit to reenter the atmosphere. The object must have flown for another operational purpose, without a dedicated removal interface. Require the client or agency’s mission record and confirmation of reentry from tracking or an official reentry report. A projected decay date, the servicer’s own reentry and a purpose-built test target are insufficient.
 
@@ -136,6 +138,8 @@ The new fork distinguishes two-country cost sharing within repeat service where 
 NASA and lunar procurement are not dependencies. Orbit owners, service providers and beneficiaries can be different parties. Lower launch costs would help a servicer and also make fleet replacement cheaper. Track actual disposal, new obligations and the source of payments at each step. [Purchasing orbital debris removal](../wiki/society/orbital-debris-removal-procurement.md) · [Open questions](../open-questions.md)
 
 ## Revision history
+
+- `2026-11-29` Confirmed the UK contract signing and value and added the distinction between privately funded salvage and disposal. [Open questions research](../sessions/2026-11-29-open-questions-research.md)
 
 - `2026-11-28` Created this forecast of verified removal and repeat purchasing. [Session record](../sessions/2026-11-28-space-events-to-2051.md)
 - **2026-11-28** Verified a Japanese demonstration contract price. Retained the weights on the three existing forks and split both repeat-service histories with no majority-private order by documented international cost sharing. [Reassessment](../sessions/2026-11-28-space-exploration-reassessment.md)

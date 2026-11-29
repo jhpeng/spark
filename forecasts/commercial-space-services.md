@@ -3,7 +3,7 @@ title: "Commercial space services and the governments that buy them"
 id: "commercial-space-services"
 period: "2026-11-28/2151-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-28"
+updated: "2026-11-29"
 lifecycle: "active"
 ---
 
@@ -70,6 +70,8 @@ The 2031 event measures whether operators can deliver. The 2051 test asks who pa
 - **Government leverage and the risk of losing facilities.** Under Article VI of the Outer Space Treaty, private space activities require state authorisation and continuing supervision. Public buyers can negotiate crew safety, partner access and publication of data, or allow providers to set terms. Two station brands using the same crew vehicle can both lose access during a grounding. Follow the number of independently available rides, annual research days, sample returns and eligibility of foreign researchers alongside sales. [State supervision and foreign access](../wiki/society/state-funded-space-industry.md) · [Treaty, Article VI](https://treaties.un.org/doc/Publication/UNTS/Volume%20610/volume-610-I-8843-English.pdf) · [GAO transition review](https://www.gao.gov/products/gao-26-107805)
 
 ## Who would buy a long research stay?
+
+Canada's four named ISS research awards total C$4.75 million and have agreement periods through February or March 2031. A funded study can stay active during after-flight analysis even when it cannot enrol a new crew. ESA's separate award for an experiment on Haven-1 shows that a buyer can reserve a specific experiment earlier than a long crew rotation. To evaluate continuity, check whether one of the funded studies can use a particular successor flight, including crew time and sample return. [Canadian funding and study schedules](../wiki/society/space-station-occupancy.md) · [ESA experiment purchase](../wiki/concepts/commercial-space-exploration.md)
 
 We expect a short research visit to be easier to buy than an eight-month stay by the same astronaut. A Haven-1 visit as designed would supply 4 × 14 = 56 crew-days and 14 consecutive days per participant. NASA's CIPHER study compares individual measurements across missions that can exceed eight months. If the US transition brings only visiting crews at first, experiments with recoverable samples could keep flying while the long-duration human study loses enrolment opportunities. Starlab's four-person continuous-occupancy design offers a different path if an agency buys a long rotation. To detect a gap for a particular research team, compare its last eligible ISS rotation with the first successor rotation it can actually use, including medical measurements and sample return. The 2031 paid visit and the 2036 ESA facility block can both be delivered while that team is still waiting. [Flight evidence by experiment](../wiki/tech/microgravity-research-platforms.md) · [Crew durations, sponsors and station designs](../wiki/society/space-station-occupancy.md)
 
@@ -259,6 +261,8 @@ If a first station fails, another operator has fifteen years to win ESA on price
 Revisit the near estimate at the station procurement awards, hardware integration tests, first crew visit and public disclosure of its buyer. Revisit the medium estimate when customers renew or when a sponsor withdraws. A private market for satellite internet, a scientific success on a company-built lander and an orbital AI prototype each satisfy different tests. None settles a station or deep-space sales gate on its own. [Public buyers](../wiki/society/state-funded-space-industry.md) · [Demand for computing](../wiki/concepts/ai-driven-industrial-demand.md) · [Open questions](../open-questions.md)
 
 ## Revision history
+
+- **2026-11-29** Added signed Canadian experiment awards and ESA's Haven-1 experiment purchase as checks on who pays for research and when a study can use a successor rotation. [Open questions research](../sessions/2026-11-29-open-questions-research.md)
 
 - **2026-11-28** Added the proposed four-mission minimum and the follow-on orders and transport needed to sustain long-duration studies. [Who pays for long station rotations](../sessions/2026-11-28-station-rotation-purchases.md)
 

@@ -3,7 +3,7 @@ title: "Lunar outposts, industry and settlement"
 id: "lunar-expansion"
 period: "2026-11-19/2151-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-28"
+updated: "2026-11-29"
 lifecycle: "active"
 ---
 
@@ -162,6 +162,8 @@ All outcomes are evaluated against stated criteria and deadlines under the share
 
 ### Evidence for the 2027–2031 milestones, checked 2026-11-28
 
+Across the three early CLPS award cohorts, none of eight orders delivered an operating original payload in its originally proposed year. Two early company-led HAKUTO-R attempts also missed their original landing years. These cases inform schedule risk for early-generation systems. A mature lander's repeated orders and the separate polar latitude, payload and relay conditions need their own evidence. [Award cohorts and comparability](../wiki/society/state-funded-space-industry.md)
+
 | Program | Observed commitment or reported test | Forecast implication |
 |---|---|---|
 | NASA, SpaceX and Blue Origin | NASA's Nov 4 update targets an Artemis III rendezvous and docking test in low Earth orbit in 2027 and a crewed Artemis IV landing in 2028. [Crewed test sequence](../wiki/tech/lunar-landing-and-relay-missions.md) · [NASA architecture](https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/) | Contractor tests can reduce risk for the crewed branch. The Earth-orbit flight contributes zero surface payload to the 2027 gate. |
@@ -244,6 +246,8 @@ For each three-year shared-service test, check dated operations or customer reco
 For 2041 and its recovery or later-pivot tests, count one tonne of verified product in the twelve months ending on the assessment date and at least 180 days of qualifying power in those same months. For 2046, use ten tonnes accepted during the final twelve months and operating continuous power at the deadline. For 2051, use documented continuous electrical capacity in service at year-end plus either at least two separately manifested and accepted deliveries to cislunar or orbital customers, or the start of physical construction at a second high-titanium mare site. An order or site announcement alone leaves the corresponding gate open.
 
 ### Why an outpost could persist without a factory
+
+Firefly's Blue Ghost Mission 3 carrier Elytra has a planned six-month hosting service for an Italian-backed navigation experiment, alongside the NASA mission. This is a case where an independently funded user can buy a service from the same vehicle. The 2031 gate requires a surface utility and multi-year commitments, and the 2036 gate requires recorded operations. Check the orbital customer's extension and operating records and seek evidence for the corresponding surface service. [Shared lunar hosting](../wiki/concepts/commercial-space-exploration.md) · [Relay uptake and funding](../wiki/society/state-funded-space-industry.md)
 
 Our 2031 estimate for operating utilities **and** two funded customer programs falls from 60% to 40%. NASA's four lunar deliveries announced in June put cargo on several suppliers' manifests. They share a purchaser. ESA's planned relay has a different financing mechanism: NASA offers transport in exchange for access. Both make shared services plausible. Landing the equipment and renewing two independent user budgets are additional hurdles. The outpost tree follows one sequence through every annual milestone. Its on-schedule path is only one contribution to this broader 40% judgment. [Lunar cargo customers](../wiki/concepts/lunar-base-development.md) · [Relay access and public budgets](../wiki/society/state-funded-space-industry.md) · [NASA delivery awards](https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/) · [ESA relay agreement](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/lunar-science-tech-demos/lunar-pathfinder)
 
@@ -813,6 +817,8 @@ For the 2126 and 2151 habitation paths, Chang'e-4 data yielded a dose-equivalent
 - **Physics and open checks**: Radiation, 1/6 g multigenerational health, full ecosystem closure, and industrial "vitamins" substitution remain unresolved in [open-questions](../open-questions.md). [canon/laws](../canon/laws.md) and [canon/timeline](../canon/timeline.md) remain unchanged.
 
 ## Revision history
+
+- `2026-11-29` Added schedule comparisons through the 2021 CLPS awards and the short-duration independently funded hosting case. [Open questions research](../sessions/2026-11-29-open-questions-research.md)
 
 - `2026-11-28` Revised the 2028 conditional from 70% to 80% for overlap with a preceding prospecting flight and recalculated descendants. The all-on-time contracts path rises from 6.2% to 7.1%. Extended the 21.45% three-miss history to separately operated national sites. Synchronized the three-year use tests and diagrams to require annual service records and allow routine maintenance. [Stress test](../sessions/2026-11-28-space-exploration-stress-test.md)
 

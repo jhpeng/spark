@@ -3,7 +3,7 @@ title: "載人重返月面、火星貨運與人類首次登陸火星"
 id: "crewed-exploration-to-mars"
 period: "2026-11-28/2051-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-28"
+updated: "2026-11-29"
 lifecycle: "active"
 ---
 
@@ -76,6 +76,8 @@ lifecycle: "active"
 - **單次載重量決定至少要送幾趟。** NASA 於 2024 年 12 月比較了無人任務單次已送達約一公噸的實績，以及較精簡的載人參考方案所需的至少 75 公噸著陸載荷總量。另一份 NASA 研究評估每艘能帶 20 公噸載荷的設計。若每趟最多送達十公噸有效載荷，參考方案至少要成功八趟。若每趟能送 20 公噸，至少要四趟。這只是按總質量推算的下限。不可拆分的居住艙或上升段可能對單次運量另有更高要求。[火星著陸質量與航班數](../wiki-tw/tech/mars-expedition-logistics.md) · [NASA 架構文件 §3.4.5.2.1](https://www.nasa.gov/wp-content/uploads/2024/12/esdmd-001-add-rev-b.pdf) · [NASA 著陸研究](https://ntrs.nasa.gov/citations/20200002905)
 - **飛行紀錄已回答部分補給問題。** 國際太空站於 2023 年以濃鹵水處理設備示範了 98% 的整體水回收率。工程團隊記載，2023 年 2 月至 2024 年 2 月更換了六個濃鹵水濾器，一組實驗性抽氣幫浦與分離器運轉約 500 小時後性能開始下降。這讓規劃者能列出實際需要準備的維修品項。火星乘組若錯過一次發射窗口，其備品是否足以支撐到下次補給仍有待驗證。[太空站水系統維修紀錄](../wiki-tw/tech/spaceflight-life-support.md) · [NASA 水回收試驗](https://www.nasa.gov/missions/station/nasa-achieves-water-recovery-milestone-on-international-space-station/) · [太空站工程報告](https://ntrs.nasa.gov/citations/20240005472)
 - **錯過一次補給窗口，需要多承擔多少維生負荷？** NASA 的 2025 年架構更新以至少四人登陸火星為規劃前提。假設四人滯留一個額外的飛行機會間隔，約 26 個月、790 天。依 NASA 艙內參考活動量，氧代謝總量約為 4 × 790 × 0.895 公斤 ≈ **2.8 公噸**。實際須補充的質量取決於氧再生率、停機時間、艙體漏氣與太空衣損失，也須另備維修用料。這個量級可用來檢驗備援設計。[乘組耗氧量](../wiki-tw/tech/spaceflight-life-support.md) · [火星補給間隔](../wiki-tw/tech/mars-expedition-logistics.md) · [NASA 乘組假設](https://www.nasa.gov/wp-content/uploads/2025/12/2025-architecture-update-for-publication.pdf) · [維生參考值，表 3-31](https://ntrs.nasa.gov/api/citations/20210024855/downloads/BVAD_2.15.22-final.pdf) · [火星飛行窗口](https://www.nasa.gov/wp-content/uploads/2024/12/acr24-mars-ascent-propellant-considerations.pdf)
+
+- **對氧回收率的敏感度。** 以 NASA 對 ISS 薩巴捷系統的估計為參考，若有效回收率達 47%，四人停留 790 天僅為補足代謝需求，就須從外部取得 1.50 公噸氧氣當量，另計其他損失。回收率若達 75%，同一需求是 0.71 公噸；若設備全程故障，則需 2.83 公噸。除循環回收、庫存與零件，也須驗證停機時仍可供氧及移除二氧化碳。[氧回收與儲備](../wiki-tw/tech/spaceflight-life-support.md)
 
 ## 涵蓋所有路徑的機率
 
@@ -281,6 +283,8 @@ lifecycle: "active"
 後續檢視時應比較發射承諾、火星地表驗收的貨物、無人上升試驗、備品庫存及乘組維修工時。大宗貨運著陸可釐清其中一項不確定性，長途飛行中的暴露、自主維修和撤離仍待解決。[待解問題](../open-questions-tw.md)持續追蹤這些檢核。2151 年預測另問最後五年內火星表面是否始終有人。兩棵樹共用部分證據，不能假設事件彼此獨立而直接相乘。[國際太空探索](./international-space-exploration.md)
 
 ## 修訂紀錄
+
+- **2026-11-29** 以三種有效氧回收率比較錯過一次補給時，須補充多少代謝用氧。[待解問題研究](../sessions/2026-11-29-open-questions-research.md)
 
 - `2026-11-28` 將其餘七條載人著陸歷史延伸至返抵地球，依著陸時點、航程及貨運條件重新估計；合計約 11.1%。[壓力測試紀錄](../sessions/2026-11-28-space-exploration-stress-test.md)
 

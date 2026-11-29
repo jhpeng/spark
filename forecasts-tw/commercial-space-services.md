@@ -3,7 +3,7 @@ title: "商業太空服務與政府買家"
 id: "commercial-space-services"
 period: "2026-11-28/2151-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-28"
+updated: "2026-11-29"
 lifecycle: "active"
 ---
 
@@ -70,6 +70,8 @@ lifecycle: "active"
 - **政府還能決定什麼，哪些能力可能流失。** 根據《外太空條約》第六條，民間太空活動須由締約國授權並持續監督。政府買家可協商乘組安全、夥伴使用權及資料公開條件，也可讓業者自行制定。若兩站仰賴同一款載人運輸工具，一次停飛就可能讓兩邊都無法換班。除了營收，也應查有多少種能獨立使用的載人運輸、每年可研究天數、樣品返地班次，以及外國研究者的申請資格。[國家監督與國際研究使用權](../wiki-tw/society/state-funded-space-industry.md) · [條約第六條](https://treaties.un.org/doc/Publication/UNTS/Volume%20610/volume-610-I-8843-English.pdf) · [GAO 交接審查](https://www.gao.gov/products/gao-26-107805)
 
 ## 長期研究席位的買家
+
+加拿大四項具名 ISS 研究合計獲約 475 萬加元，協議期間至 2031 年 2 或 3 月。即使團隊無法從新乘組招募，仍可能有經費繼續做飛行後的分析。ESA 另在 Haven-1 採購一項實驗，顯示買家可以先為個別實驗簽約，再安排更長的載人輪值。要判斷研究是否能接續，查其中一項已獲經費的研究是否能使用後繼站的具名航班，包含乘組工時和樣本返地安排。[加拿大出資與研究時程](../wiki-tw/society/space-station-occupancy.md) · [ESA 實驗採購](../wiki-tw/concepts/commercial-space-exploration.md)
 
 我們預期，短期研究訪問會比讓同一位太空人連住八個月更容易買到。以 Haven-1 的設計為例，一次訪問提供 4 × 14 = 56 人日，每位受試者連續在軌的時間則是 14 天。NASA 的 CIPHER 研究要比較每個人隨任務長度發生的變化，其中一組人的任務超過八個月。如果美國最先提供的只有短期訪站，可回收樣品的實驗仍能飛行，長期人體研究卻可能找不到任務合適的受試者。若有機構願意購買長期輪值，Starlab 的四人常駐設計提供另一條路。要知道某個研究團隊實際等了多久，可比對它在 ISS 的最後一次合適輪值，以及後繼站首次讓它排得到的輪值，並核對醫學量測與樣品返地條件。即使 2031 年的付費訪站和 2036 年的 ESA 設施時段都能交付，這個團隊仍可能在等待。[各類實驗的飛行紀錄](../wiki-tw/tech/microgravity-research-platforms.md) · [乘員停留時間、出資方與太空站設計](../wiki-tw/society/space-station-occupancy.md)
 
@@ -259,6 +261,8 @@ ESA 已洽談具體的預留時段與設備。十年給另一家業者承接的�
 在太空站決標、硬體整合測試、首次乘組抵達及買方身分公開時，重新檢視近期估計。等到客戶續約或贊助者撤資，再檢視中期估計。衛星寬頻市場、企業著陸器的科研成果、軌道 AI 原型各自驗證不同的主張，仍須另查太空站與深空任務的銷售。[政府買家](../wiki-tw/society/state-funded-space-industry.md) · [運算需求](../wiki-tw/concepts/ai-driven-industrial-demand.md) · [待解問題](../open-questions-tw.md)
 
 ## 修訂紀錄
+
+- **2026-11-29** 加入加拿大已簽訂的實驗補助及 ESA 的 Haven-1 實驗採購，據此查研究出資與實際可用的後繼站輪值。[待解問題研究](../sessions/2026-11-29-open-questions-research.md)
 
 - **2026-11-28** 補入擬議的四趟最低採購，以及接續長期研究所需的後續訂單與運輸。[長期輪值的買家](../sessions/2026-11-28-station-rotation-purchases.md)
 
