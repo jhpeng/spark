@@ -5,7 +5,7 @@ Applies to `web/`, `assets/media/`, and any visual or interactive presentation o
 ## Core principles
 
 1. **Markdown is the single source of truth.** All worldbuilding, physical validation, forecast trees, stories, session logs, and open questions live in their existing Markdown directories. `web/build.py` deterministically compiles Markdown into static files under `dist/`. Never hand-edit `dist/`, and never duplicate or fork worldbuilding prose inside HTML templates or JavaScript.
-2. **Zero-dependency Python SSG stack.** Build tooling uses Python 3 (standard library first). Frontend output uses semantic HTML5, modular CSS driven by `web/tokens.css`, vanilla ES Modules, SVG/Canvas visualizations, and KaTeX for math. Do not introduce Node.js, npm, React, Tailwind, or alternative CSS/JS frameworks without explicit maintainer approval.
+2. **Zero-dependency Python SSG stack.** Build tooling uses Python 3 (standard library first). Frontend output uses semantic HTML5, modular CSS driven by `web/tokens.css`, vanilla ES Modules, SVG/Canvas visualizations, and KaTeX for math. Do not introduce Node.js, npm, React, Tailwind, or alternative CSS/JS frameworks without explicit maintainer approval. The one approved exception is the dev-time [Modern Web Guidance](#modern-web-guidance) CLI, which never enters the build, `web/check.py`, CI, or `dist/`.
 3. **English for code and rules.** Keep agent guides, component specs, code, identifiers, comments, and schemas in English. User-facing UI strings live exclusively in `web/i18n/en.json` and `web/i18n/zh-tw.json`.
 
 ## Design tokens and styling discipline
@@ -25,6 +25,23 @@ The visual identity is **Editorial Observatory**: a high-craft scientific public
   1. Document its purpose, props/JSON schema, and accessibility behavior in [web/COMPONENTS.md](COMPONENTS.md).
   2. Implement it under `web/js/` using only `web/tokens.css` tokens and respecting `prefers-reduced-motion`.
   3. Register its schema in `web/check.py`.
+
+## Modern Web Guidance
+
+[Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance) (MWG) is a catalog of vetted web-platform guides with Baseline compatibility data. Every agent uses it through its CLI, with or without an agent-specific plugin.
+
+- **Command.** `DISABLE_TELEMETRY=1 npx -y modern-web-guidance@1.0.2`, written `mwg` below. This pinned version is the single place to bump it; `mwg --help` lists commands. It needs Node 22+ and network access on first run. If it is unavailable, continue without it and say so in your report.
+- **Telemetry stays off.** Every MWG call, including calls an agent plugin or skill issues, runs with `DISABLE_TELEMETRY=1` in its environment; add it to any MWG command that lacks it.
+- **Browser support policy.** This project's Baseline target is Baseline Widely available. Use Newly available features only behind feature detection with graceful degradation (`@supports`, `"startViewTransition" in document`). Never add polyfills; use a lightweight fallback or redesign instead.
+- **Precedence.** This guide wins over MWG. Translate guide examples into repository terms: `var(--...)` tokens for every color, UI strings in `web/i18n/`, new components registered through [web/COMPONENTS.md](COMPONENTS.md) and `web/check.py`.
+
+When writing or changing HTML, CSS, or client-side JS in `web/`:
+
+1. Run `mwg search "<capability>"` with a 2–5 word query per capability (`"light dismiss dialog"`, `"balanced heading wrap"`); split compound tasks into separate searches.
+2. Run `mwg retrieve <id>[,<id>...]` for each matching guide plus the discipline guide that applies (`html`, `css`, `js`, `accessibility`, `performance`, `color`, `typography`).
+3. Implement, then check the code against every retrieved guide's patterns and fallbacks under the policy above. Name each guide ID that shaped the change in your report.
+
+For a broad modernization audit, run `mwg legacy-scan web --json`, keep or drop each finding by its `keepWhen` / `dropWhen` rubric, and report the verified findings before editing. The scan checks only about 20% of the catalog, so zero findings does not mean the code is modern.
 
 ## Scientific evidence and reasoning integrity
 
