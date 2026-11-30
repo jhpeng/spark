@@ -249,6 +249,8 @@ For 2041 and its recovery or later-pivot tests, count one tonne of verified prod
 
 Firefly's Blue Ghost Mission 3 carrier Elytra has a planned six-month hosting service for an Italian-backed navigation experiment, alongside the NASA mission. This is a case where an independently funded user can buy a service from the same vehicle. The 2031 gate requires a surface utility and multi-year commitments, and the 2036 gate requires recorded operations. Check the orbital customer's extension and operating records and seek evidence for the corresponding surface service. [Shared lunar hosting](../wiki/concepts/commercial-space-exploration.md) · [Relay uptake and funding](../wiki/society/state-funded-space-industry.md)
 
+For communications, a mission may have its own science budget and receive contacts from the anchor customer's allotment. Trace who can renew each commitment, then match the contracts to delivered service. A failure at a shared relay or ground station can interrupt service for both programmes. Reserved windows and an exercised backup path show whether a second customer can depend on the service through a busy period. Use these as signs of likely renewal and resilience. Score the milestone against the operating and funding criteria above. [Lunar relay capacity and backup paths](../wiki/tech/lunar-landing-and-relay-missions.md#shared-capacity-and-backup-paths)
+
 Our 2031 estimate for operating utilities **and** two funded customer programs falls from 60% to 40%. NASA's four lunar deliveries announced in June put cargo on several suppliers' manifests. They share a purchaser. ESA's planned relay has a different financing mechanism: NASA offers transport in exchange for access. Both make shared services plausible. Landing the equipment and renewing two independent user budgets are additional hurdles. The outpost tree follows one sequence through every annual milestone. Its on-schedule path is only one contribution to this broader 40% judgment. [Lunar cargo customers](../wiki/concepts/lunar-base-development.md) · [Relay access and public budgets](../wiki/society/state-funded-space-industry.md) · [NASA delivery awards](https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/) · [ESA relay agreement](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/lunar-science-tech-demos/lunar-pathfinder)
 
 Given 2031 success, we put 25% on three years of shared operations with a funded industrial pilot, 50% on shared operations without that funding, and 25% on falling short of three years of shared service. Current buyers pay for science, mobility and communications. An industrial customer must also fund an output, accept its quality and cover the cost of delivery. Conflict can protect independent access while splitting the customer base. A fiscal compromise can save the landing and defer the tender for the second flight. Under a sensitivity test that changes only the chance of 2031 success from 40% to 20% or 60%, the 2036 shared-service estimate moves from 51% to 43% or 59%. These are subjective scenarios. [Public funding](../wiki/society/state-funded-space-industry.md) · [Alternative geopolitical paths](../wiki/concepts/geopolitical-drivers-of-space-expansion.md)
@@ -504,9 +506,9 @@ ESA’s November 2025 Argonaut industrial agreements identify a separately spons
 | `no-services-2036` | Still no shared lunar services by 2036 | 65% | 39.0% | `low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
-  - **`delayed-services-2036` (35%)**: A rapid 2032–2033 deployment wave (e.g., ILRS 2035 basic station or recovered NASA Moon Base infrastructure) still meets the 2034–2036 shared-service window.
+  - **`delayed-services-2036` (35%)**: An accelerated deployment gets qualifying shared use underway in 2034. The ILRS basic-station target around 2035 supports this path if two programmes use at least two types of utility between them in 2034. [Station and infrastructure plans](../wiki/society/state-funded-space-industry.md)
   - **`no-services-2036` (65%)**: Missing 2031 leaves only 2 years to build and start a 3-year operating record by 2034, making a 2036 miss likely.
-- **Validation & revision signals**: Track 2032–2034 utility deployments and multi-program access contracts.
+- **Validation & revision signals**: Track 2032–2034 utility deployments, multi-program access contracts and dated acceptance records starting in 2034. Check how late commissioning, priority conflicts or a common outage affect delivery in each required year. [Capacity and backup precedents](../wiki/tech/lunar-landing-and-relay-missions.md#shared-capacity-and-backup-paths)
 
 ### 2036 — Shared lunar services AND external industrial demand signal
 
@@ -817,6 +819,8 @@ For the 2126 and 2151 habitation paths, Chang'e-4 data yielded a dose-equivalent
 - **Physics and open checks**: Radiation, 1/6 g multigenerational health, full ecosystem closure, and industrial "vitamins" substitution remain unresolved in [open-questions](../open-questions.md). [canon/laws](../canon/laws.md) and [canon/timeline](../canon/timeline.md) remain unchanged.
 
 ## Revision history
+
+- `2026-11-30` Added evidence on relay allocation, priority and shared dependencies to the 2031 and 2036 validation. Clarified that a station target in 2035 needs earlier utility use to qualify for the 2034–2036 window. Retained the forecasts at their existing estimates and deadlines. [Shared-service session](../sessions/2026-11-30-shared-lunar-services.md)
 
 - `2026-11-30` Distinguished missing polar measurements, commissioning, funded users and sustained residence from inferred causes of a miss. [Revision record](../sessions/2026-11-30-forecast-paths.md)
 

@@ -249,6 +249,8 @@ lifecycle: "active"
 
 Firefly 藍色幽靈三號的 Elytra 運載太空船，除了執行 NASA 的任務，也規劃為義大利出資的導航實驗提供六個月的託管服務。這提供有獨立經費的用戶向同一載具購買服務的案例。2031 年門檻須有月面設施和多年承諾，2036 年門檻須有實際營運紀錄。查軌道用戶是否續購與實際使用，再另查對應的月面服務。[月球共用載具](../wiki-tw/concepts/commercial-space-exploration.md) · [中繼使用與經費](../wiki-tw/society/state-funded-space-industry.md)
 
+就通訊而言，任務可有自己的科研預算，並使用主要買方提供的通聯配額。查明誰能續訂各項承諾，再比對合約與實際交付。共用的中繼衛星或地面站一旦故障，兩個計畫可能同時失去通聯。預留時段與實際演練過的備援路徑，可用來判斷第二個客戶在需求高峰能否仰賴這項服務。這些紀錄可用來評估續約機會與服務韌性，是否達標仍按上表的營運及經費判準判定。[月球中繼的容量與備援路徑](../wiki-tw/tech/lunar-landing-and-relay-missions.md#共用容量與備援路徑)
+
 對 2031 年「設施運轉，且有兩個獨立計畫取得使用經費」，這次將主觀估計由 60% 調為 40%。NASA 在六月公告的四項月面投送案，讓幾家廠商排入航班，但背後是同一個採購者。ESA 規劃的中繼站則有另一種出資方式：NASA 用運輸換取使用權。這兩件事使共用服務更可信。設備仍要落地運作，兩個使用計畫也要各自拿到預算。前哨樹逐年達標的路徑，只是這個 40% 綜合判斷可能涵蓋的一條路。[月球貨運買方](../wiki-tw/concepts/lunar-base-development.md) · [中繼使用權與公部門預算](../wiki-tw/society/state-funded-space-industry.md) · [NASA 投送採購](https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/) · [ESA 中繼合作](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/lunar-science-tech-demos/lunar-pathfinder)
 
 若 2031 年達標，我們估計連續三年共用且有人出資建試驗工廠的機率為 25%，連續三年共用但沒有這筆工廠資金為 50%，未能維持三年共用為 25%。目前買家願意為科研、移動、通訊付款。工業買家還要指定產品、驗收品質並承擔交貨成本。地緣衝突可以同時提高自主通訊的價值、分散願意共用設施的客戶。預算妥協也可能保住首次登月，卻延後第二趟貨運招標。若只把 2031 年達標機率從 40% 改為 20% 或 60%，2036 年共用服務的估計便從 51% 變為 43% 或 59%。這是情境敏感度分析。[公共經費](../wiki-tw/society/state-funded-space-industry.md) · [地緣政治的不同路徑](../wiki-tw/concepts/geopolitical-drivers-of-space-expansion.md)
@@ -504,9 +506,9 @@ ESA 於 2025 年 11 月簽訂 Argonaut 工業合約，這是另一個有自主�
 | `no-services-2036` | 至 2036 年仍未建成共用月面服務 | 65% | 39.0% | `low` | `pending` | `active` |
 
 - **理由與情境**：
-  - **`delayed-services-2036`（35%）**：2032–2033 快速補建（例如 ILRS 2035 基本站或恢復部署的 NASA 月面設施）仍趕上 2034–2036 的 3 年紀錄。
+  - **`delayed-services-2036`（35%）**：加快部署，使合格的共用服務在 2034 年開始。國際月球科研站的基本站目標約在 2035 年。若兩個計畫在 2034 年已合計使用至少兩類公用設施，就能支持這條路徑。[科研站與基礎設施規劃](../wiki-tw/society/state-funded-space-industry.md)
   - **`no-services-2036`（65%）**：錯過 2031 後只剩 2 年部署期即須在 2034 啟動連續 3 年服務，實務上極易錯過 2036。
-- **驗證與修訂訊號**：追蹤 2032–2034 公用設施部署與跨計畫共用協議。
+- **驗證與修訂訊號**：追蹤 2032–2034 年公用設施部署、跨計畫使用合約，以及自 2034 年起有日期的驗收紀錄。查核啟用延誤、通聯優先次序衝突或共用設備中斷，如何影響每個指定年份的交付。[容量與備援案例](../wiki-tw/tech/lunar-landing-and-relay-missions.md#共用容量與備援路徑)
 
 ### 2036 — 共用月面服務上線與外部工業需求驗證
 
@@ -817,6 +819,8 @@ NASA 於 2020 年以「225 天內生產 10 公噸氧及供推進用的氫」為�
 - **物理與待解檢查**：輻射、1/6 g 跨世代健康、完整生態閉環與工業「維生素」替代，仍追蹤於 [open-questions-tw](../open-questions-tw.md)。[canon/laws-tw](../canon/laws-tw.md) 與 [canon/timeline-tw](../canon/timeline-tw.md) 維持不變。
 
 ## 修訂紀錄
+
+- `2026-11-30` 為 2031、2036 年查核納入中繼配額、優先權及共用設備的相依證據。釐清以 2035 年為目標的科研站，須先有較早的公用設施使用紀錄，才能符合 2034–2036 年觀察期。沿用既有機率與期限。[共用服務討論紀錄](../sessions/2026-11-30-shared-lunar-services.md)
 
 - `2026-11-30` 區分極區實測、設施啟用、使用經費與家戶門檻，並修正把未達標直接歸因於技術失敗的路徑。 [修訂紀錄](../sessions/2026-11-30-forecast-paths.md)
 

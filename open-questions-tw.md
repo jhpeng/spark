@@ -228,8 +228,10 @@
 - 範圍：`state-funded-expansion`、`ai-industrial-expansion`、`earth-development-limits` 與 `climate-adaptation-pressure` 的月球延伸；與 `earth-centered-development` 比較。
 - 已有證據支持的部分 — ESA 的 Lunar Pathfinder 協議以 NASA 的運輸交換預定月球軌道中繼服務的使用權，已可確認採購方與支付方式。多個計畫的實際月使用量，以及月面服務供應，仍須各自取得紀錄。[公共採購與中繼交換](./wiki-tw/society/state-funded-space-industry.md)
 - Firefly 計畫在服務 NASA 藍色幽靈三號的 Elytra 太空船上，為義大利太空總署共同出資的 QASCOM 導航實驗提供六個月服務。查飛行驗收、續約經費及多年使用量，並以付款比對維運及汰換成本。持續共用的月面服務須另行追蹤。[合約與服務期間](./wiki-tw/concepts/commercial-space-exploration.md)
-- 待查 — 量測誰有使用資格、誰實際使用、剩餘容量、費率及服務中斷時間，確認維護與續約由誰付費。月面公用設施、貨物處理及維修須與任務專用設備比較，並檢查優先權或安全規則是否迫使第二個客戶自行建設。[地緣政治討論](./sessions/2026-11-19-geopolitical-drivers-of-space-expansion.md)
+- Lunar Pathfinder 公布的條件區分 ESA 配額、預約的通聯時段及緊急優先權。ESA 為印度登月任務事先安排同步接收，成功送達著陸遙測。Goldstone 故障時則來不及安排備援。查核兩條規劃中的路徑是否依賴同一座地面站或同一套控制系統。[容量與備援紀錄](./wiki-tw/tech/lunar-landing-and-relay-missions.md#共用容量與備援路徑)
+- 待查 — 將各客戶的出資承諾及續約權與逐年服務紀錄比對。需求重疊或服務中斷時，查核哪些預約被挪動、哪些備援在期限前交付可用服務，以及預留容量由誰付費。比較共用服務的經常性付款與備用成本，以及任務專用方案的成本，涵蓋電力、貨物處理及維修。查核安全規定或優先權條款是否使第二個客戶必須自行建置。[月面公用設施推論](./forecasts-tw/lunar-expansion.md#月球工業) · [地緣政治討論](./sessions/2026-11-19-geopolitical-drivers-of-space-expansion.md)
 - 提出於：[sessions/2026-11-19-lunar-bases-and-cargo](./sessions/2026-11-19-lunar-bases-and-cargo.md)
+- 在[月球共用服務討論](./sessions/2026-11-30-shared-lunar-services.md)中縮小查核範圍。
 
 ## 月球氦-3 能否以有競爭力的價格交到地球客戶手中？
 
