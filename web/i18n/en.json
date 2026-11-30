@@ -114,7 +114,12 @@
     "zoom_out": "Zoom Out",
     "zoom_reset": "Fit",
     "baseline": "Baseline",
-    "path_short": "path"
+    "path_short": "path",
+    "branch_happens": "Happens",
+    "branch_not_happens": "Doesn't happen",
+    "by_year": "By {year}",
+    "branch_hint": "Select a branch to see its outcome and rationale.",
+    "end_state": "End state"
   },
   "graph": {
     "title": "Knowledge Dependency Graph",

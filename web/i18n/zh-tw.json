@@ -114,7 +114,12 @@
     "zoom_out": "縮小",
     "zoom_reset": "重設比例",
     "baseline": "基準",
-    "path_short": "路徑"
+    "path_short": "路徑",
+    "branch_happens": "發生",
+    "branch_not_happens": "未發生",
+    "by_year": "{year} 年底前",
+    "branch_hint": "點選分支以查看該結果與推論。",
+    "end_state": "終局"
   },
   "graph": {
     "title": "全站知識依賴圖譜",

@@ -385,6 +385,7 @@ def parse_forecast_tree_block(
             "rationale": fd.get("rationale", ""),
             "signals": fd.get("signals", ""),
             "fork_anchor": fd.get("fork_anchor", ""),
+            "fork_heading": fd.get("fork_heading", ""),
         })
         stack.append((depth, node_id))
 
@@ -415,6 +416,11 @@ def parse_forecast_tree_block(
             "zoom_reset": i18n["forecast"]["zoom_reset"],
             "baseline": i18n["forecast"]["baseline"],
             "path_short": i18n["forecast"]["path_short"],
+            "branch_happens": i18n["forecast"]["branch_happens"],
+            "branch_not_happens": i18n["forecast"]["branch_not_happens"],
+            "by_year": i18n["forecast"]["by_year"],
+            "branch_hint": i18n["forecast"]["branch_hint"],
+            "end_state": i18n["forecast"]["end_state"],
             "res_labels": i18n["resolution"],
             "conf_labels": i18n["confidence"],
             "lifecycle_labels": i18n["lifecycle"],
