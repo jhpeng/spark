@@ -68,7 +68,7 @@ For a broad modernization audit, run `mwg legacy-scan web --json`, keep or drop 
 ## Verification gate
 
 Before committing any web, visual, or content change affecting the portal:
-1. Run `python3 web/check.py` — this executes all static quality gates (frontmatter & enum validation, bilingual 1:1 file and i18n symmetry, zero hardcoded colors in `web/styles/` and `web/js/`, zero inline styles in `web/templates/`, `spark-visual` JSON schema & bilingual parity, image `alt` & path checks, no `sessions/` pages or references in `dist/`) AND runs `python3 web/build.py` to verify zero unresolved placeholders and zero broken internal links in `dist/`.
+1. Run `python3 web/check.py` — this executes all static quality gates (frontmatter & enum validation, bilingual 1:1 file and i18n symmetry, zero hardcoded colors in `web/styles/` and `web/js/`, zero inline styles in `web/templates/`, `spark-visual` JSON schema & bilingual parity, image `alt` & path checks, forecast branch polarity (achieved outcome first in two-outcome forks), no `sessions/` pages or references in `dist/`) AND runs `python3 web/build.py` to verify zero unresolved placeholders and zero broken internal links in `dist/`.
 2. Confirm exit code `0` (`SPARK WEB CHECK PASSED`).
 3. For any visual, layout, or visualization change, visually verify the rendered result (e.g., capture a screenshot via headless Chrome and inspect it directly) to confirm no text clipping, alignment skew, or broken layout before reporting done.
 4. Enable the repository pre-commit hook once per local clone via `git config core.hooksPath .githooks` so [.githooks/pre-commit](../.githooks/pre-commit) runs `python3 web/check.py` automatically before every commit.

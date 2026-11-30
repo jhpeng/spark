@@ -14,6 +14,7 @@ Checks performed:
   6. Clean deterministic build (web/build.py) + zero unresolved placeholders + zero broken internal links
   7. Citation direction from forecasts to wiki knowledge
   8. Unpublished session logs: no session pages, links, or search records in dist/
+  9. Forecast branch polarity: binary forks list the achieved outcome first, in both languages
 """
 
 from __future__ import annotations
@@ -46,6 +47,15 @@ VISUAL_BLOCK_RE = re.compile(r"```spark-visual\s*\n(.*?)\n```", re.DOTALL)
 MD_IMAGE_RE = re.compile(r"!\[([^\]]*)\]\(([^)]+)\)")
 PLACEHOLDER_RE = re.compile(r"\{\{[a-zA-Z0-9_]+\}\}")
 HREF_OR_SRC_RE = re.compile(r'(?:href|src)="([^"]+)"')
+FORK_HEADING_SPLIT_RE = re.compile(r"(?m)^(?=###\s+)")
+OUTCOME_ROW_RE = re.compile(r"^\|\s*`([a-z0-9-]+)`\s*\|\s*([^|]*?)\s*\|")
+# Words that mark an English outcome as the event not achieved. Counted rather than merely
+# detected, because an achieved outcome may still describe earlier misses in its history.
+NEGATION_CUE_RE = re.compile(
+    r"\b(?:no|not|neither|nor|never|none|fewer|below|short|missing|miss|misses|missed|absent"
+    r"|still|yet|pending|persistent|ceases?|fails?)\b",
+    re.IGNORECASE,
+)
 
 
 def validate_visual_spec(raw_json: str, src_rel: str) -> tuple[list[str], tuple[str, str, str] | None]:
@@ -265,6 +275,52 @@ def check_wiki_citations(graph: dict[str, Any], errors: list[str]) -> None:
                 errors.append(f"{path}: cite supporting wiki entries in the same language where their evidence or theory is used")
 
 
+def _forecast_forks(text: str) -> list[tuple[str, list[tuple[str, str]]]]:
+    """Return (heading, [(outcome_id, outcome_label), ...]) for each fork with an outcomes table."""
+    forks = []
+    for chunk in FORK_HEADING_SPLIT_RE.split(text):
+        rows = [m.groups() for line in chunk.splitlines() if (m := OUTCOME_ROW_RE.match(line.strip()))]
+        if rows:
+            forks.append((chunk.splitlines()[0].lstrip("# ").strip(), rows))
+    return forks
+
+
+def check_forecast_branch_polarity(errors: list[str], root: Path = REPO_ROOT) -> None:
+    """The forecast map labels a binary fork's first row "Happens" and its second "Doesn't happen".
+
+    English: the second row must carry more negation cues than the first.
+    Taiwan Traditional Chinese: every fork lists the same outcome IDs in the same order as
+    its English counterpart, so polarity carries over without a CJK word list.
+    """
+    for en_path in sorted((root / "forecasts").rglob("*.md")):
+        if en_path.name in ("index.md", "AGENTS.md"):
+            continue
+        en_rel = en_path.relative_to(root).as_posix()
+        en_forks = _forecast_forks(en_path.read_text(encoding="utf-8"))
+        for heading, rows in en_forks:
+            if len(rows) != 2:
+                continue
+            (first_id, first), (second_id, second) = rows
+            if len(NEGATION_CUE_RE.findall(second)) <= len(NEGATION_CUE_RE.findall(first)):
+                errors.append(
+                    f"{en_rel}: fork '{heading}' must list the achieved outcome first and its complement "
+                    f"second ('{first_id}' then '{second_id}'); the map labels them Happens / Doesn't happen. "
+                    f"If the order is right, state the second outcome plainly as not achieved (e.g. 'No …', 'Fewer than …')."
+                )
+
+        tw_path = root / "forecasts-tw" / en_path.relative_to(root / "forecasts")
+        if not tw_path.exists():
+            continue  # file parity is reported by the bilingual check
+        tw_rel = tw_path.relative_to(root).as_posix()
+        tw_orders = {tuple(i for i, _ in rows) for _, rows in _forecast_forks(tw_path.read_text(encoding="utf-8"))}
+        for heading, rows in en_forks:
+            order = tuple(i for i, _ in rows)
+            if order not in tw_orders:
+                errors.append(
+                    f"{tw_rel}: list outcomes {', '.join(order)} in the same order as fork '{heading}' in {en_rel}"
+                )
+
+
 def check_built_dist(errors: list[str]) -> int:
     """Run web/build.py and verify zero broken links or unresolved placeholders in dist/."""
     try:
@@ -323,6 +379,7 @@ def main() -> int:
     check_css_and_templates(errors)
     i18n_count = check_i18n(errors)
     visuals_by_src = check_markdown_content(errors)
+    check_forecast_branch_polarity(errors)
     page_count = check_built_dist(errors)
 
     if errors:
