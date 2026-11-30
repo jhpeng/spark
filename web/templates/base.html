@@ -29,21 +29,34 @@
 <body data-archetype="{{archetype}}" data-lang="{{lang_code}}" data-root="{{asset_prefix}}">
   <header class="sp-header">
     <div class="sp-header-left">
-      <button type="button" class="sp-btn sp-mobile-nav-btn" data-action="toggle-nav" aria-label="{{menu_open_label}}">☰</button>
+      <button type="button" class="sp-icon-btn sp-mobile-nav-btn" data-action="toggle-nav" aria-label="{{menu_open_label}}">
+        <svg class="sp-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" /></svg>
+      </button>
       <a class="sp-brand" href="{{home_href}}">
-        <span class="sp-brand-mark">SP</span>
+        <svg class="sp-brand-mark" viewBox="0 0 28 28" aria-hidden="true">
+          <circle cx="14" cy="14" r="12.5" fill="none" stroke="currentColor" stroke-opacity="0.35" />
+          <ellipse cx="14" cy="14" rx="12" ry="5" transform="rotate(-28 14 14)" fill="none" stroke="currentColor" stroke-width="1.1" />
+          <circle cx="14" cy="14" r="2.6" fill="currentColor" />
+          <circle cx="23.6" cy="9.2" r="1.6" fill="currentColor" />
+        </svg>
         <span>{{site_name}}</span>
       </a>
       <span class="sp-header-rule">{{rule_banner}}</span>
     </div>
+    <nav class="sp-header-nav" aria-label="Primary Sections">
+      {{top_nav_html}}
+    </nav>
     <div class="sp-header-actions">
-      <nav class="sp-header-nav" aria-label="Primary Sections">
-        {{top_nav_html}}
-      </nav>
-      <span class="sp-header-sep" aria-hidden="true"></span>
-      <button type="button" class="sp-btn" data-action="open-search">{{search_trigger}}</button>
-      <a class="sp-btn" href="{{switch_lang_href}}">{{switch_lang_label}}</a>
-      <button type="button" class="sp-btn sp-btn--primary" data-action="toggle-theme">{{theme_toggle_label}}</button>
+      <button type="button" class="sp-btn sp-search-trigger" data-action="open-search" aria-label="{{search_trigger}}">
+        <svg class="sp-icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.25" fill="none" stroke="currentColor" stroke-width="1.5" /><path d="m12.5 12.5 4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" /></svg>
+        <span class="sp-search-trigger-label" aria-hidden="true">{{search_trigger}}</span>
+        <kbd class="sp-kbd" aria-hidden="true">/</kbd>
+      </button>
+      <a class="sp-btn sp-lang-switch" href="{{switch_lang_href}}">{{switch_lang_label}}</a>
+      <button type="button" class="sp-icon-btn" data-action="toggle-theme" aria-label="{{theme_toggle_label}}" title="{{theme_toggle_label}}">
+        <svg class="sp-icon sp-icon--sun" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.5" fill="none" stroke="currentColor" stroke-width="1.5" /><path d="M10 1.75v2M10 16.25v2M1.75 10h2M16.25 10h2M4.17 4.17l1.41 1.41M14.42 14.42l1.41 1.41M4.17 15.83l1.41-1.41M14.42 5.58l1.41-1.41" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" /></svg>
+        <svg class="sp-icon sp-icon--moon" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.5 12.1A7 7 0 0 1 7.9 3.5a7 7 0 1 0 8.6 8.6Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" /></svg>
+      </button>
     </div>
   </header>
 

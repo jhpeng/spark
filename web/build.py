@@ -145,6 +145,30 @@ def strip_markdown_inline(text: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+def extract_lead(md: str, limit: int = 190) -> str:
+    """Return the first prose paragraph of a Markdown body as plain text, truncated at a sentence or word boundary."""
+    for block in re.split(r"\n\s*\n", md):
+        block = block.strip()
+        if not block or block[0] in "#|>-*`!<" or re.match(r"\d+\.", block):
+            continue
+        # Drop trailing back links such as "[Common baseline](./index.md)".
+        block = re.sub(r"(\s*\[[^\]]*\]\([^)]*\))+\s*$", "", block)
+        text = strip_markdown_inline(block)
+        # Skip jump menus, back links and other short link-only lines.
+        if len(text) < 30:
+            continue
+        if len(text) <= limit:
+            return text
+        cut = text[:limit]
+        sentence_end = max(cut.rfind(mark) for mark in ("。", "？", "！", ". ", "? "))
+        if sentence_end >= limit // 2:
+            return cut[: sentence_end + 1].rstrip()
+        if " " in cut[limit // 2:]:
+            cut = cut[: cut.rfind(" ")]
+        return cut.rstrip(" ,;:，、；：—–-") + "…"
+    return ""
+
+
 def resolve_md_target(from_src_rel: str, href: str) -> tuple[str | None, str]:
     """Resolve a relative .md href to a repo-relative .md path and optional #anchor."""
     if href.startswith(("http://", "https://", "mailto:", "#")):
@@ -1109,9 +1133,12 @@ def build_top_nav_html(lang: str, current_out: str, active_section: str, i18n: d
         ]
     links = []
     for sec_key, label, target_out in items:
-        cls = "sp-btn sp-btn--active" if active_section == sec_key else "sp-btn"
         href = rel_href(current_out, target_out)
-        links.append(f'<a class="{cls}" href="{html.escape(href)}">{html.escape(label)}</a>')
+        if active_section == sec_key:
+            current = ' aria-current="page"' if current_out == target_out else ' aria-current="true"'
+        else:
+            current = ""
+        links.append(f'<a class="sp-topnav-link" href="{html.escape(href)}"{current}>{html.escape(label)}</a>')
     return "\n".join(links)
 
 
@@ -1404,62 +1431,129 @@ def build() -> None:
         lang_docs = [d for d in docs if d.lang == lang]
         wiki_docs = [d for d in lang_docs if d.section == "wiki"]
         forecast_docs = [d for d in lang_docs if d.section == "forecasts"]
-        canon_docs = [d for d in lang_docs if d.section == "canon"]
 
         forecast_href = rel_href(out_rel, "forecasts-tw/index.html" if lang == "zh-tw" else "forecasts/index.html")
         laws_href = rel_href(out_rel, "canon/laws-tw.html" if lang == "zh-tw" else "canon/laws.html")
-        motives_href = rel_href(out_rel, "wiki-tw/concepts/space-expansion-motives.html" if lang == "zh-tw" else "wiki/concepts/space-expansion-motives.html")
         graph_href = rel_href(out_rel, "zh-tw/graph.html" if lang == "zh-tw" else "graph.html")
 
+        timeline_href = rel_href(out_rel, "canon/timeline-tw.html" if lang == "zh-tw" else "canon/timeline.html")
+        oq_href = rel_href(out_rel, "open-questions-tw.html" if lang == "zh-tw" else "open-questions.html")
+        hi = i18n["home"]
+        esc = html.escape
+        arrow = '<span class="sp-arrow" aria-hidden="true">→</span>'
+
         hero_actions_html = "\n".join([
-            f'<a class="sp-btn sp-btn--primary" href="{html.escape(forecast_href)}">{html.escape(i18n["nav"]["forecasts"])}</a>',
-            f'<a class="sp-btn" href="{html.escape(graph_href)}">{html.escape(i18n["nav"]["knowledge_graph"])}</a>',
-            f'<a class="sp-btn" href="{html.escape(motives_href)}">{html.escape(i18n["nav"]["wiki"])}</a>',
-            f'<a class="sp-btn" href="{html.escape(laws_href)}">{html.escape(i18n["nav"]["laws"])}</a>',
+            f'<a class="sp-btn sp-btn--primary sp-btn--lg" href="{esc(forecast_href)}">{esc(i18n["nav"]["forecasts"])} {arrow}</a>',
+            f'<a class="sp-btn sp-btn--lg" href="{esc(graph_href)}">{esc(i18n["nav"]["knowledge_graph"])}</a>',
         ])
 
-        forecast_topic_count = sum(not is_forecast_directory(d) for d in forecast_docs)
-        stats_metrics_html = "\n".join([
-            f'<div class="sp-metric"><div class="sp-metric-value">{forecast_topic_count}</div><div class="sp-metric-label">{html.escape(i18n["forecast"]["topics"])}</div></div>',
-            f'<div class="sp-metric"><div class="sp-metric-value">{len(wiki_docs)}</div><div class="sp-metric-label">{html.escape(i18n["nav"]["wiki"])}</div></div>',
-            f'<div class="sp-metric"><div class="sp-metric-value">{len(canon_docs)}</div><div class="sp-metric-label">{html.escape(i18n["nav"]["canon"])}</div></div>',
-            f'<div class="sp-metric"><div class="sp-metric-value">EN / 繁中</div><div class="sp-metric-label">{html.escape(i18n["site"]["language_label"])}</div></div>',
-        ])
-
-        cards_html = "\n".join([
-            f'<a class="sp-card" href="{html.escape(forecast_href)}"><div class="sp-eyebrow">01 · {html.escape(i18n["nav"]["forecasts"])}</div><div class="sp-card-title">{html.escape(i18n["nav"]["forecasts"])}</div><p>{html.escape(i18n["forecast"]["conditional_prob"])} &amp; {html.escape(i18n["forecast"]["path_prob"])}</p></a>',
-            f'<a class="sp-card" href="{html.escape(laws_href)}"><div class="sp-eyebrow">02 · {html.escape(i18n["nav"]["canon"])}</div><div class="sp-card-title">{html.escape(i18n["nav"]["laws"])}</div><p>{html.escape(i18n["site"]["rule_banner"])}</p></a>',
-            f'<a class="sp-card" href="{html.escape(motives_href)}"><div class="sp-eyebrow">03 · {html.escape(i18n["nav"]["wiki"])}</div><div class="sp-card-title">{html.escape(i18n["nav"]["concepts"])} &amp; {html.escape(i18n["nav"]["tech"])}</div><p>{html.escape(i18n["science"]["validation_heading"])}</p></a>',
-        ])
-
-        # Reading map table
-        rows_html = []
-        for wd in wiki_docs:
-            k_key = str(wd.meta.get("kind") or wd.subsection)
-            s_key = str(wd.meta.get("status") or "draft")
-            g_key = str(wd.meta.get("grounding") or "")
-            href = rel_href(out_rel, wd.out_rel)
-            rows_html.append(
-                f'<tr><td><a href="{html.escape(href)}">{html.escape(wd.title)}</a></td>'
-                f'<td>{html.escape(i18n["kind"].get(k_key, k_key))}</td>'
-                f'<td><span class="sp-badge sp-badge--{html.escape(s_key)}">{html.escape(i18n["status"].get(s_key, s_key))}</span></td>'
-                f'<td><span class="sp-badge sp-badge--{html.escape(g_key)}">{html.escape(i18n["grounding"].get(g_key, g_key))}</span></td></tr>'
+        def section_head(sec_id: str, index: str, eyebrow: str, heading: str, intro: str, link_html: str = "") -> str:
+            return (
+                f'<header class="sp-section-head"><div><div class="sp-eyebrow">{index} · {esc(eyebrow)}</div>'
+                f'<h2 id="{sec_id}">{esc(heading)}</h2><p>{esc(intro)}</p></div>{link_html}</header>'
             )
-        reading_map = (
-            f'<h2>{html.escape(i18n["nav"]["wiki"])}</h2>'
-            f'<table><thead><tr><th>{html.escape(i18n["nav"]["wiki"])}</th><th>{html.escape(i18n["meta"]["kind"])}</th>'
-            f'<th>{html.escape(i18n["meta"]["status"])}</th><th>{html.escape(i18n["meta"]["grounding"])}</th></tr></thead>'
-            f'<tbody>{"".join(rows_html)}</tbody></table>'
+
+        # Repository stats: forecast topics, wiki size, canon vs draft, cross-references.
+        topic_docs = [d for d in forecast_docs if not is_forecast_directory(d)]
+        canon_count = sum(1 for d in wiki_docs if d.meta.get("status") == "canon")
+        draft_count = sum(1 for d in wiki_docs if d.meta.get("status") == "draft")
+        lang_srcs = {d.src_rel for d in lang_docs}
+        xref_count = sum(
+            len({t for t in d.depends_on_rels + d.body_links_rels if t in lang_srcs and t != d.src_rel})
+            for d in lang_docs
+        )
+        stats = [
+            (len(topic_docs), hi["stat_forecasts"], ""),
+            (len(wiki_docs), hi["stat_wiki"], ""),
+            (canon_count, hi["stat_canon"], "canon"),
+            (draft_count, hi["stat_draft"], "draft"),
+            (xref_count, hi["stat_links"], ""),
+        ]
+        stats_metrics_html = "\n".join(
+            f'<div class="sp-stat{" sp-stat--" + key if key else ""}"><dt>{esc(label)}</dt><dd>{value}</dd></div>'
+            for value, label, key in stats
         )
 
+        # Active forecast trees, most recently updated first.
+        active_topics = [d for d in topic_docs if str(d.meta.get("lifecycle") or "active") == "active"]
+        # Most recently updated first; among equals, the most developed tree leads as the featured card.
+        active_topics.sort(key=lambda d: (str(d.meta.get("updated") or ""), d.forecast_node_count, d.title), reverse=True)
+        forecast_cards = []
+        for idx, fd in enumerate(active_topics):
+            featured = idx == 0
+            lead_limit = (170 if featured else 110) if lang == "zh-tw" else (320 if featured else 190)
+            period = str(fd.meta.get("period") or "")
+            years = [part[:4] for part in period.split("/") if part[:4].isdigit()]
+            period_label = "–".join(years) if years else ""
+            lifecycle = str(fd.meta.get("lifecycle") or "active")
+            facts = [f'{esc(i18n["meta"]["evidence_cutoff"])} <span class="sp-mono">{esc(str(fd.meta.get("evidence_cutoff") or "—"))}</span>']
+            if fd.forecast_node_count:
+                facts.append(f'<span class="sp-mono">{fd.forecast_node_count}</span> {esc(hi["tree_nodes"])}')
+            forecast_cards.append(
+                f'<a class="sp-forecast-card{" sp-forecast-card--featured" if featured else ""}" href="{esc(rel_href(out_rel, fd.out_rel))}"><article>'
+                f'<header><span class="sp-forecast-period sp-mono">{esc(period_label)}</span>'
+                f'<span class="sp-badge sp-badge--sm sp-badge--{esc(lifecycle)}">{esc(i18n["lifecycle"].get(lifecycle, lifecycle))}</span></header>'
+                f'<h3>{esc(fd.title)}</h3>'
+                f'<p>{esc(extract_lead(fd.body_md, lead_limit))}</p>'
+                f'<footer>{" · ".join(facts)}</footer>'
+                f'</article></a>'
+            )
+        forecast_section_head = section_head(
+            "home-forecasts", "01", i18n["nav"]["forecasts"], hi["forecasts_heading"], hi["forecasts_intro"],
+            f'<a class="sp-section-link" href="{esc(forecast_href)}">{esc(hi["view_all_forecasts"])} {arrow}</a>',
+        )
+
+        # Reference & tools cards.
+        explore = [
+            (laws_href, i18n["nav"]["canon"], i18n["nav"]["laws"], hi["card_laws"]),
+            (timeline_href, i18n["nav"]["canon"], i18n["nav"]["timeline"], hi["card_timeline"]),
+            (graph_href, i18n["nav"]["knowledge_graph"], i18n["graph"]["title"], hi["card_graph"]),
+            (oq_href, i18n["nav"]["open_questions"], i18n["nav"]["open_questions"], hi["card_open_questions"]),
+        ]
+        cards_html = "\n".join(
+            f'<a class="sp-card" href="{esc(href)}"><article><div class="sp-eyebrow">{esc(eyebrow)}</div>'
+            f'<h3 class="sp-card-title">{esc(title)}</h3><p>{esc(desc)}</p></article></a>'
+            for href, eyebrow, title, desc in explore
+        )
+        explore_section_head = section_head("home-explore", "02", i18n["nav"]["canon"], hi["explore_heading"], hi["explore_intro"])
+
+        # Wiki catalog grouped by kind, each entry labelled with status and grounding.
+        kind_order = [("concepts", "concepts"), ("tech", "tech"), ("society", "society"), ("places", "places"), ("eras", "eras")]
+        columns = []
+        for sub, nav_key in kind_order:
+            group = [wd for wd in wiki_docs if wd.subsection == sub]
+            if not group:
+                continue
+            items = []
+            for wd in group:
+                s_key = str(wd.meta.get("status") or "draft")
+                g_key = str(wd.meta.get("grounding") or "")
+                items.append(
+                    f'<li><a href="{esc(rel_href(out_rel, wd.out_rel))}">{esc(wd.title)}</a>'
+                    f'<span class="sp-catalog-meta">'
+                    f'<span class="sp-tag sp-tag--{esc(s_key)}">{esc(i18n["status"].get(s_key, s_key))}</span>'
+                    f'<span class="sp-tag sp-tag--{esc(g_key)}">{esc(i18n["grounding"].get(g_key, g_key))}</span>'
+                    f'</span></li>'
+                )
+            columns.append(
+                f'<section class="sp-catalog-col sp-catalog-col--{esc(sub)}"><h3>{esc(i18n["nav"][nav_key])}'
+                f' <span class="sp-catalog-count sp-mono">{len(group)}</span></h3><ul>{"".join(items)}</ul></section>'
+            )
+        reading_map = "\n".join(columns)
+        wiki_section_head = section_head("home-wiki", "03", i18n["nav"]["wiki"], hi["wiki_heading"], hi["wiki_intro"])
+
         home_shell = render_template("home.html", {
-            "home_eyebrow": html.escape(i18n["site"]["name"] + " · " + i18n["nav"]["home"]),
-            "hero_headline": html.escape(i18n["site"]["hero_headline"]),
+            "home_eyebrow": esc(i18n["site"]["name"] + " · " + i18n["nav"]["home"]),
+            "hero_headline": esc(i18n["site"]["hero_headline"]),
             "last_modified_html": render_last_modified(modified_times.get(out_rel), i18n),
-            "site_tagline": html.escape(i18n["site"]["tagline"]),
+            "site_tagline": esc(i18n["site"]["tagline"]),
             "hero_actions_html": hero_actions_html,
             "stats_metrics_html": stats_metrics_html,
+            "forecast_section_head_html": forecast_section_head,
+            "forecast_cards_html": "\n".join(forecast_cards),
+            "explore_section_head_html": explore_section_head,
             "section_cards_html": cards_html,
+            "wiki_section_head_html": wiki_section_head,
             "reading_map_html": reading_map,
         })
 

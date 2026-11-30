@@ -26,8 +26,11 @@
   --bg-hover: rgba(242, 239, 233, 0.05);
   --bg-active: rgba(226, 168, 86, 0.12);
   --bg-scrim: rgba(6, 7, 10, 0.78);
-  --bg-hero-glow: radial-gradient(ellipse 75% 55% at 50% 0%, rgba(226, 168, 86, 0.11), transparent 72%);
+  --bg-hero-glow: radial-gradient(ellipse 60% 48% at 50% 0%, rgba(226, 168, 86, 0.13), transparent 72%),
+    radial-gradient(ellipse 38% 34% at 88% 14%, rgba(122, 162, 247, 0.06), transparent 70%);
   --bg-card-sheen: linear-gradient(180deg, rgba(255, 255, 255, 0.03), transparent 45%);
+  --bg-header: rgba(11, 12, 15, 0.74);
+  --bg-card-hover-glow: radial-gradient(ellipse 90% 70% at 50% 0%, rgba(226, 168, 86, 0.07), transparent 70%);
 
   /* Hairline architectural borders */
   --border-subtle: rgba(242, 239, 233, 0.07);
@@ -150,7 +153,7 @@
   --text-xl: 1.4375rem;    /* 23px — h3 */
   --text-2xl: 1.875rem;    /* 30px — h2 */
   --text-3xl: 2.625rem;    /* 42px — page h1 */
-  --text-hero: 3.5rem;     /* 56px — home editorial hero */
+  --text-hero: clamp(2.5rem, 1.55rem + 3.4vw, 4.25rem); /* 40–68px — fluid home editorial hero */
 
   --leading-tight: 1.16;
   --leading-snug: 1.45;
@@ -175,6 +178,8 @@
   --space-16: 4rem;
 
   --header-height: 4rem;
+  --header-row-height: 3.5rem;    /* mobile: brand/actions row */
+  --header-nav-row-height: 2.75rem; /* mobile: scrolling section row */
   --sidebar-width: 16.5rem;
   --toc-width: 16rem;
   --prose-max-width: 46rem;
@@ -218,8 +223,11 @@
   --bg-hover: rgba(23, 22, 20, 0.045);
   --bg-active: rgba(181, 113, 32, 0.1);
   --bg-scrim: rgba(23, 22, 20, 0.45);
-  --bg-hero-glow: radial-gradient(ellipse 75% 55% at 50% 0%, rgba(181, 113, 32, 0.1), transparent 72%);
+  --bg-hero-glow: radial-gradient(ellipse 60% 48% at 50% 0%, rgba(181, 113, 32, 0.11), transparent 72%),
+    radial-gradient(ellipse 38% 34% at 88% 14%, rgba(45, 91, 209, 0.05), transparent 70%);
   --bg-card-sheen: linear-gradient(180deg, rgba(255, 255, 255, 0.8), transparent 45%);
+  --bg-header: rgba(250, 248, 244, 0.8);
+  --bg-card-hover-glow: radial-gradient(ellipse 90% 70% at 50% 0%, rgba(181, 113, 32, 0.06), transparent 70%);
 
   --border-subtle: rgba(23, 22, 20, 0.08);
   --border-default: rgba(23, 22, 20, 0.14);
@@ -266,6 +274,9 @@
   --resolution-occurred-fg: #137a57;
   --resolution-occurred-bg: rgba(19, 122, 87, 0.1);
 
+  --lifecycle-active-fg: #137a57;
+  --lifecycle-retired-fg: #7d776e;
+
   --val-physics-accent: #2d5bd1;
   --val-consistency-accent: #137a57;
   --val-motive-accent: #b57120;
@@ -283,6 +294,12 @@
   --shadow-sm: 0 2px 8px rgba(23, 22, 20, 0.06);
   --shadow-md: 0 12px 28px rgba(23, 22, 20, 0.09);
   --shadow-lg: 0 24px 52px rgba(23, 22, 20, 0.14);
+}
+
+@media (max-width: 820px) {
+  :root {
+    --header-height: calc(var(--header-row-height) + var(--header-nav-row-height));
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

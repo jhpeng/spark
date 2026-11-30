@@ -141,5 +141,24 @@
     "waste_heat": "Waste Heat (Daily Avg)",
     "recoil_note": "Opposite Module Recoil (−mΔv)",
     "velocity_now": "Current Velocity"
+  },
+  "home": {
+    "forecasts_heading": "Active forecast trees",
+    "forecasts_intro": "Evidence-dated probability trees. Every fork carries a conditional probability, a cumulative path probability and explicit resolution criteria.",
+    "view_all_forecasts": "All forecast trees",
+    "explore_heading": "Reference and tools",
+    "explore_intro": "The rules every entry obeys, and the instruments for tracing how entries depend on one another.",
+    "wiki_heading": "Wiki catalog",
+    "wiki_intro": "Each entry shows its canon status and how firmly current science supports it.",
+    "stat_forecasts": "Forecast topics",
+    "stat_wiki": "Wiki entries",
+    "stat_canon": "Canon entries",
+    "stat_draft": "Draft entries",
+    "stat_links": "Cross-references",
+    "tree_nodes": "tree nodes",
+    "card_laws": "The physical constraints every scenario, forecast and story must satisfy.",
+    "card_timeline": "Shared premises and branch-specific chronologies, filterable by branch.",
+    "card_graph": "Every entry and dependency as an interactive map of upstream and downstream links.",
+    "card_open_questions": "Unresolved checks still waiting for evidence or a calculation."
   }
 }

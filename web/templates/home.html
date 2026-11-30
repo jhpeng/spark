@@ -1,9 +1,9 @@
 <!-- Archetype: home -->
 <div class="sp-shell sp-shell--full">
   <main class="sp-main" id="main-content">
-    <div class="sp-prose sp-prose--wide">
+    <div class="sp-prose sp-prose--wide sp-home">
       <section class="sp-hero">
-        <div>
+        <div class="sp-hero-copy">
           <div class="sp-eyebrow">{{home_eyebrow}}</div>
           <h1 class="sp-hero-title">{{hero_headline}}</h1>
           {{last_modified_html}}
@@ -13,27 +13,53 @@
           </div>
         </div>
         <svg class="sp-orbital-art" viewBox="0 0 320 320" aria-hidden="true">
-          <circle cx="160" cy="160" r="138" fill="none" stroke="var(--border-subtle)" stroke-width="1" stroke-dasharray="3 5" />
-          <circle cx="160" cy="160" r="98" fill="none" stroke="var(--border-default)" stroke-width="1" />
-          <ellipse cx="160" cy="160" rx="132" ry="54" transform="rotate(-24 160 160)" fill="none" stroke="var(--border-accent)" stroke-width="1.25" />
-          <ellipse cx="160" cy="160" rx="112" ry="42" transform="rotate(32 160 160)" fill="none" stroke="var(--border-default)" stroke-width="1" />
+          <g class="sp-orbital-stars">
+            <circle cx="34" cy="58" r="1" />
+            <circle cx="292" cy="40" r="1.2" />
+            <circle cx="300" cy="214" r="0.9" />
+            <circle cx="22" cy="190" r="1.1" />
+            <circle cx="120" cy="18" r="0.8" />
+            <circle cx="64" cy="296" r="1" />
+            <circle cx="248" cy="300" r="0.8" />
+            <circle cx="178" cy="306" r="1.1" />
+          </g>
+          <circle class="sp-orbit sp-orbit--d0" cx="160" cy="160" r="138" pathLength="1" fill="none" stroke="var(--border-subtle)" stroke-width="1" />
+          <circle class="sp-orbit sp-orbit--d1" cx="160" cy="160" r="98" pathLength="1" fill="none" stroke="var(--border-default)" stroke-width="1" />
+          <ellipse class="sp-orbit sp-orbit--d2" cx="160" cy="160" rx="132" ry="54" pathLength="1" transform="rotate(-24 160 160)" fill="none" stroke="var(--border-accent)" stroke-width="1.25" />
+          <ellipse class="sp-orbit sp-orbit--d3" cx="160" cy="160" rx="112" ry="42" pathLength="1" transform="rotate(32 160 160)" fill="none" stroke="var(--border-default)" stroke-width="1" />
+          <circle cx="160" cy="160" r="26" fill="var(--bg-active)" opacity="0.5" />
           <circle cx="160" cy="160" r="14" fill="var(--bg-active)" stroke="var(--accent-primary)" stroke-width="1.5" />
           <circle cx="160" cy="160" r="4" fill="var(--accent-primary)" />
-          <circle cx="272" cy="110" r="5" fill="var(--accent-primary)" />
-          <circle cx="88" cy="226" r="4" fill="var(--accent-secondary)" />
-          <circle cx="222" cy="236" r="3.5" fill="var(--status-canon-fg)" />
+          <circle class="sp-orbital-body sp-orbital-body--d1" cx="272" cy="110" r="5" fill="var(--accent-primary)" />
+          <circle class="sp-orbital-body sp-orbital-body--d2" cx="88" cy="226" r="4" fill="var(--accent-secondary)" />
+          <circle class="sp-orbital-body sp-orbital-body--d3" cx="222" cy="236" r="3.5" fill="var(--status-canon-fg)" />
         </svg>
       </section>
 
-      <div class="sp-metric-strip">
+      <dl class="sp-stat-row">
         {{stats_metrics_html}}
-      </div>
+      </dl>
 
-      <section class="sp-card-grid" aria-label="Primary Sections">
-        {{section_cards_html}}
+      <section class="sp-home-section" aria-labelledby="home-forecasts">
+        {{forecast_section_head_html}}
+        <div class="sp-forecast-grid">
+          {{forecast_cards_html}}
+        </div>
       </section>
 
-      {{reading_map_html}}
+      <section class="sp-home-section" aria-labelledby="home-explore">
+        {{explore_section_head_html}}
+        <div class="sp-card-grid">
+          {{section_cards_html}}
+        </div>
+      </section>
+
+      <section class="sp-home-section" aria-labelledby="home-wiki">
+        {{wiki_section_head_html}}
+        <div class="sp-catalog">
+          {{reading_map_html}}
+        </div>
+      </section>
     </div>
   </main>
 </div>

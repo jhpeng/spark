@@ -141,5 +141,24 @@
     "waste_heat": "廢熱排散（日均）",
     "recoil_note": "模組反向衝量（−mΔv）",
     "velocity_now": "當前船速"
+  },
+  "home": {
+    "forecasts_heading": "進行中的預測樹",
+    "forecasts_intro": "標註證據截點的機率樹。每個分岔都附有條件機率、累積路徑機率與明確的判定標準。",
+    "view_all_forecasts": "所有預測樹",
+    "explore_heading": "參考資料與工具",
+    "explore_intro": "所有條目都必須遵守的規則，以及追蹤條目之間依賴關係的工具。",
+    "wiki_heading": "百科目錄",
+    "wiki_intro": "每個條目都標示其正史狀態，以及現有科學對它的支持程度。",
+    "stat_forecasts": "預測主題",
+    "stat_wiki": "百科條目",
+    "stat_canon": "正史條目",
+    "stat_draft": "草稿條目",
+    "stat_links": "交叉引用",
+    "tree_nodes": "個樹節點",
+    "card_laws": "所有情境、預測與故事都必須滿足的物理限制。",
+    "card_timeline": "共同前提與各分支的年表，可依分支篩選。",
+    "card_graph": "以互動地圖呈現所有條目及其上下游依賴關係。",
+    "card_open_questions": "仍在等待證據或計算結果的未解檢查。"
   }
 }
