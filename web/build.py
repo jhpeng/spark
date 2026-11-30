@@ -42,9 +42,10 @@ CONTENT_ROOTS = [
     "wiki-tw",
     "stories",
     "stories-tw",
-    "sessions",
 ]
 ROOT_DOCS = ["open-questions.md", "open-questions-tw.md"]
+# Session logs are internal working records and are never published.
+UNPUBLISHED_ROOT = "sessions/"
 
 
 @dataclass
@@ -53,7 +54,7 @@ class DocPage:
     out_rel: str            # e.g. "wiki/tech/orbital-transportation-network.html"
     lang: str               # "en" | "zh-tw"
     archetype: str          # one of the 6 approved archetypes
-    section: str            # "canon" | "forecasts" | "wiki" | "stories" | "sessions" | "open-questions"
+    section: str            # "canon" | "forecasts" | "wiki" | "stories" | "open-questions"
     subsection: str         # e.g. "tech", "concepts", "society", ""
     title: str
     meta: dict[str, Any]
@@ -158,6 +159,55 @@ def resolve_md_target(from_src_rel: str, href: str) -> tuple[str | None, str]:
     base_dir = posixpath.dirname(from_src_rel)
     resolved = posixpath.normpath(posixpath.join(base_dir, path_part))
     return resolved, anchor
+
+
+_MD_LINK_RE = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
+_SESSION = "\x00SESSION\x00"
+_SESSION_CLAUSE_RULES = [
+    # Parenthetical or dot-separated citations: "created (<S>)." / "<S> · [entry](...)"
+    (re.compile(rf"\s*[(（]\s*{_SESSION}\s*[)）]"), ""),
+    (re.compile(rf"\s*·\s*{_SESSION}|{_SESSION}\s*·\s*"), ""),
+    # Validation clauses keep their claim and lose only the session reference.
+    (re.compile(rf"\bDuring (?:the )?{_SESSION},\s*(\w)"), lambda m: m.group(1).upper()),
+    (re.compile(rf"\s+(?:during|for|when recording) (?:the )?{_SESSION}"), ""),
+    (re.compile(rf"在\s*{_SESSION}\s*期間，"), ""),
+    (re.compile(rf"記錄\s*{_SESSION}\s*時，"), ""),
+    (re.compile(rf"於\s*{_SESSION}\s*(?=檢查)"), ""),
+]
+_SENTENCE_RE = re.compile(r".*?(?:[.!?](?=\s|$)|[。！？]|$)\s*")
+_LINE_PREFIX_RE = re.compile(r"^(\s*(?:[-*+]|\d+\.)\s+|\s*)")
+
+
+def strip_session_references(md: str, src_rel: str) -> str:
+    """Remove links to unpublished session logs, with the sentences that only cite them."""
+    out: list[str] = []
+    in_fence = False
+    for line in md.splitlines():
+        if line.lstrip().startswith("```"):
+            in_fence = not in_fence
+        if in_fence:
+            out.append(line)
+            continue
+
+        def _mark(m: re.Match[str]) -> str:
+            target, _ = resolve_md_target(src_rel, m.group(2).strip())
+            return _SESSION if target and target.startswith(UNPUBLISHED_ROOT) else m.group(0)
+
+        marked = _MD_LINK_RE.sub(_mark, line)
+        if _SESSION not in marked:
+            out.append(line)
+            continue
+        for pattern, repl in _SESSION_CLAUSE_RULES:
+            marked = pattern.sub(repl, marked)
+        if _SESSION in marked and not marked.lstrip().startswith(("|", "#")):
+            prefix = _LINE_PREFIX_RE.match(marked).group(1)
+            sentences = _SENTENCE_RE.findall(marked[len(prefix):])
+            body = "".join(s for s in sentences if _SESSION not in s).rstrip()
+            if not body:
+                continue
+            marked = prefix + body
+        out.append(marked.replace(_SESSION, "").rstrip())
+    return "\n".join(out)
 
 
 def rel_href(from_out_rel: str, to_out_rel: str) -> str:
@@ -904,8 +954,6 @@ def classify_source(src_rel: str) -> tuple[str, str, str, str]:
         return "en", "story", "stories", ""
     if top == "stories-tw":
         return "zh-tw", "story", "stories", ""
-    if top == "sessions":
-        return "en", "index-log", "sessions", ""
     return "en", "index-log", "other", ""
 
 
@@ -961,8 +1009,7 @@ def page_modification_times() -> dict[str, str]:
             prefix = "zh-tw/" if lang == "zh-tw" else ""
             if section in ("wiki", "forecasts", "canon"):
                 timestamps.setdefault(prefix + "index.html", commit_time)
-            if section != "sessions":
-                timestamps.setdefault(prefix + "graph.html", commit_time)
+            timestamps.setdefault(prefix + "graph.html", commit_time)
     return timestamps
 
 
@@ -987,6 +1034,7 @@ def discover_docs() -> list[DocPage]:
         lang, archetype, section, subsection = classify_source(src_rel)
         raw = p.read_text(encoding="utf-8")
         meta, body = parse_frontmatter(raw)
+        body = strip_session_references(body, src_rel)
         title = str(meta.get("title") or extract_first_h1(body) or p.stem)
         plain = strip_markdown_inline(re.sub(r"```.*?```", " ", body, flags=re.DOTALL))
         excerpt = plain[:180].rstrip() + ("…" if len(plain) > 180 else "")
@@ -1073,7 +1121,6 @@ def is_forecast_directory(doc: DocPage) -> bool:
 
 def build_sidebar_html(docs: list[DocPage], lang: str, current_out: str, i18n: dict[str, Any]) -> str:
     lang_docs = [d for d in docs if d.lang == lang]
-    sessions_docs = [d for d in docs if d.section == "sessions"]
 
     def link_item(d: DocPage) -> str:
         href = rel_href(current_out, d.out_rel)
@@ -1095,7 +1142,6 @@ def build_sidebar_html(docs: list[DocPage], lang: str, current_out: str, i18n: d
         (f'{i18n["nav"]["wiki"]} · {i18n["nav"]["eras"]}', [d for d in lang_docs if d.section == "wiki" and d.subsection == "eras"]),
         (i18n["nav"]["stories"], [d for d in lang_docs if d.section == "stories"]),
         (i18n["nav"]["open_questions"], [d for d in lang_docs if d.section == "open-questions"]),
-        (i18n["nav"]["sessions"], sessions_docs),
     ]
 
     blocks: list[str] = []
@@ -1317,16 +1363,10 @@ def build() -> None:
                 "toc_html": toc_html,
             })
         else:
-            notice = (
-                f'<div class="sp-notice">{html.escape(i18n["meta"]["sessions_en_only"])}</div>'
-                if d.section == "sessions"
-                else ""
-            )
             shell_html = render_template("index-log.html", {
                 "nav_html": nav_html,
                 "log_eyebrow": html.escape(f'{d.section} · {d.src_rel}'),
                 **heading,
-                "notice_html": notice,
                 "filter_bar_html": "",
                 "content_html": rendered_bodies[d.src_rel],
             })
@@ -1462,7 +1502,7 @@ def build() -> None:
                 "text": d.plain_text[:1500],
             }
             for d in docs
-            if d.lang == lang or d.section == "sessions"
+            if d.lang == lang
         ]
         (DIST_DIR / filename).write_text(json.dumps(records, ensure_ascii=False, indent=2), encoding="utf-8")
 
@@ -1528,7 +1568,6 @@ def build() -> None:
             "log_eyebrow": html.escape(f'{i18n["site"]["name"]} · {i18n["nav"]["knowledge_graph"]}'),
             "page_title": html.escape(i18n["graph"]["title"]),
             "last_modified_html": render_last_modified(modified_times.get(out_rel), i18n),
-            "notice_html": "",
             "filter_bar_html": "",
             "content_html": kg_body,
         })

@@ -17,7 +17,7 @@ Every generated HTML page in `dist/` must use one of these six templates under `
 | `forecast-tree` | `forecasts/*.md`, `forecasts-tw/*.md` | Forecast overview metadata (`id`, `period`, `evidence_cutoff`, `updated`, `lifecycle`), interactive probability tree canvas, milestone criteria table, and structured fork cards with conditional/cumulative probabilities and revision history. |
 | `canon-doc` | `canon/laws*.md`, `canon/timeline*.md` | Authoritative reference layout: numbered physical-law cards (for `laws`) or filterable shared/branch timeline view (for `timeline`), plus cross-references to dependent entries. |
 | `story` | `stories/*.md`, `stories-tw/*.md` | Distraction-minimized narrative reading column paired with a collapsible "Worldbuilding Basis" panel listing `uses` dependencies, branch scope, and canon/draft status of referenced entries. |
-| `index-log` | `open-questions*.md`, `sessions/*.md`, Knowledge Graph page | Filterable registry or archival log view: filter controls (by branch, category, or date) + structured table/list view. English-only `sessions/` pages display an explicit language notice when viewed from the `zh-tw` UI. |
+| `index-log` | `open-questions*.md`, Knowledge Graph page | Filterable registry or archival log view: filter controls (by branch, category, or date) + structured table/list view. |
 
 Every archetype displays the last modification time below its main heading. The HTML `time` element carries the Git commit timestamp with seconds and its original UTC offset. On page load and navigation, the browser displays it in the reader’s time zone with the local offset, formatted in the page language. Document pages use the last commit affecting their Markdown source. Home and graph pages use the most recent content change in the sections they include for that language, including additions and removals. If the build has no recorded time, it displays a localized “unavailable” value.
 
@@ -30,7 +30,7 @@ All components must consume CSS custom properties exclusively from `web/tokens.c
 | Component | Class Prefix | Contract |
 |---|---|---|
 | Global Header | `.sp-header` | Brand link, search trigger (`/` or `Ctrl/Cmd+K`), exact 1:1 language switcher (`EN` / `繁中`), theme toggle (when enabled), mobile nav drawer button. |
-| Navigation Tree | `.sp-nav` | Collapsible groups matching repository taxonomy (`Forecasts`, `Canon`, `Wiki` → `Concepts / Tech / Society / Places / Eras`, `Stories`, `Open Questions`, `Sessions`). The forecast directory is the first item in its group. Supports filtering by `status` and `grounding`. |
+| Navigation Tree | `.sp-nav` | Collapsible groups matching repository taxonomy (`Forecasts`, `Canon`, `Wiki` → `Concepts / Tech / Society / Places / Eras`, `Stories`, `Open Questions`). The forecast directory is the first item in its group. Supports filtering by `status` and `grounding`. |
 | Metadata Strip | `.sp-meta` | Displays frontmatter key-value pairs as semantic badges (`status`, `grounding`, `kind`, `lifecycle`, `evidence_cutoff`, `updated`). |
 | Validation Evidence Card | `.sp-validation` | Automatically wraps `## Validation` / `## 驗證` subsections (`Physics` / `物理`, `Consistency` / `一致性`, `Motive` / `動機`) with distinct accent borders (`--val-*-accent`), monospace calculation highlights, and an aggregated citation list. |
 | Dependency & Backlink Panel | `.sp-relations` | Renders outbound `depends_on` / `uses` links and build-computed inbound backlinks with each target's `status` and `grounding` indicator. |

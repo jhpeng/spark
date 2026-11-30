@@ -40,8 +40,8 @@ export async function initKnowledgeGraphs() {
       rawGraph = { nodes: [], edges: [] };
     }
 
-    // Filter nodes for current language (exclude sessions for clean conceptual graph)
-    const nodes = (rawGraph.nodes || []).filter((n) => n.lang === lang && n.section !== "sessions");
+    // Filter nodes for current language
+    const nodes = (rawGraph.nodes || []).filter((n) => n.lang === lang);
     const nodeIds = new Set(nodes.map((n) => n.id));
     const edges = (rawGraph.edges || []).filter((e) => nodeIds.has(e.source) && nodeIds.has(e.target));
 

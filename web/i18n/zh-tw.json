@@ -23,7 +23,6 @@
     "eras": "時代",
     "stories": "故事",
     "open_questions": "待解問題",
-    "sessions": "討論紀錄",
     "knowledge_graph": "知識圖譜",
     "menu_open": "開啟導覽選單",
     "menu_close": "關閉導覽選單"
@@ -48,8 +47,7 @@
     "depends_on": "相依條目",
     "backlinks": "反向引用",
     "toc": "本頁目錄",
-    "none": "無",
-    "sessions_en_only": "討論紀錄僅保留英文原檔。"
+    "none": "無"
   },
   "status": {
     "canon": "正史",

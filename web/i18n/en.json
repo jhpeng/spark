@@ -23,7 +23,6 @@
     "eras": "Eras",
     "stories": "Stories",
     "open_questions": "Open Questions",
-    "sessions": "Sessions",
     "knowledge_graph": "Knowledge Graph",
     "menu_open": "Open navigation",
     "menu_close": "Close navigation"
@@ -48,8 +47,7 @@
     "depends_on": "Depends On",
     "backlinks": "Referenced By",
     "toc": "On This Page",
-    "none": "None",
-    "sessions_en_only": "Session logs are archived in English only."
+    "none": "None"
   },
   "status": {
     "canon": "Canon",

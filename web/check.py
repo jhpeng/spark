@@ -13,6 +13,7 @@ Checks performed:
   5. Image alt-text and local asset existence checks
   6. Clean deterministic build (web/build.py) + zero unresolved placeholders + zero broken internal links
   7. Citation direction from forecasts to wiki knowledge
+  8. Unpublished session logs: no session pages, links, or search records in dist/
 """
 
 from __future__ import annotations
@@ -277,9 +278,15 @@ def check_built_dist(errors: list[str]) -> int:
         errors.append("dist/ contains no HTML files after build")
         return 0
 
+    session_root = spark_build.UNPUBLISHED_ROOT
+    if (DIST_DIR / session_root).exists():
+        errors.append(f"dist/{session_root} exists: session logs must not be published")
+
     for hf in html_files:
         rel = hf.relative_to(DIST_DIR).as_posix()
         text = hf.read_text(encoding="utf-8")
+        if session_root in text:
+            errors.append(f"dist/{rel}: contains a reference to unpublished '{session_root}' logs")
         phs = PLACEHOLDER_RE.findall(text)
         if phs:
             errors.append(f"dist/{rel}: unresolved template placeholder(s): {phs[:5]}")
@@ -298,8 +305,11 @@ def check_built_dist(errors: list[str]) -> int:
         if not jp.is_file():
             errors.append(f"Missing build artifact dist/{json_name}")
         else:
+            raw_json = jp.read_text(encoding="utf-8")
+            if spark_build.UNPUBLISHED_ROOT in raw_json:
+                errors.append(f"dist/{json_name}: contains a reference to unpublished '{spark_build.UNPUBLISHED_ROOT}' logs")
             try:
-                data = json.loads(jp.read_text(encoding="utf-8"))
+                data = json.loads(raw_json)
                 if json_name == "graph.json":
                     check_wiki_citations(data, errors)
             except json.JSONDecodeError as exc:

@@ -4,7 +4,7 @@ Applies to `web/`, `assets/media/`, and any visual or interactive presentation o
 
 ## Core principles
 
-1. **Markdown is the single source of truth.** All worldbuilding, physical validation, forecast trees, stories, session logs, and open questions live in their existing Markdown directories. `web/build.py` deterministically compiles Markdown into static files under `dist/`. Never hand-edit `dist/`, and never duplicate or fork worldbuilding prose inside HTML templates or JavaScript.
+1. **Markdown is the single source of truth.** All worldbuilding, physical validation, forecast trees, stories, session logs, and open questions live in their existing Markdown directories. `web/build.py` deterministically compiles Markdown into static files under `dist/`. Session logs are internal working records and are never published: the build skips `sessions/` and drops content's session citations, removing a whole sentence or list item when it exists only to cite a session. Do not add session pages, navigation, search records, or links to the portal. Never hand-edit `dist/`, and never duplicate or fork worldbuilding prose inside HTML templates or JavaScript.
 2. **Zero-dependency Python SSG stack.** Build tooling uses Python 3 (standard library first). Frontend output uses semantic HTML5, modular CSS driven by `web/tokens.css`, vanilla ES Modules, SVG/Canvas visualizations, and KaTeX for math. Do not introduce Node.js, npm, React, Tailwind, or alternative CSS/JS frameworks without explicit maintainer approval. The one approved exception is the dev-time [Modern Web Guidance](#modern-web-guidance) CLI, which never enters the build, `web/check.py`, CI, or `dist/`.
 3. **English for code and rules.** Keep agent guides, component specs, code, identifiers, comments, and schemas in English. User-facing UI strings live exclusively in `web/i18n/en.json` and `web/i18n/zh-tw.json`.
 
@@ -63,12 +63,12 @@ For a broad modernization audit, run `mwg legacy-scan web --json`, keep or drop 
 ## Bilingual UI synchronization
 
 - Never hardcode user-visible UI labels in templates or JS. Add every UI key to both `web/i18n/en.json` and `web/i18n/zh-tw.json` in the same change.
-- Language switching must link exact bilingual counterparts (`wiki/` ↔ `wiki-tw/`, `forecasts/` ↔ `forecasts-tw/`, `stories/` ↔ `stories-tw/`, `canon/<name>.md` ↔ `canon/<name>-tw.md`, `open-questions.md` ↔ `open-questions-tw.md`) and clearly label English-only `sessions/` logs.
+- Language switching must link exact bilingual counterparts (`wiki/` ↔ `wiki-tw/`, `forecasts/` ↔ `forecasts-tw/`, `stories/` ↔ `stories-tw/`, `canon/<name>.md` ↔ `canon/<name>-tw.md`, `open-questions.md` ↔ `open-questions-tw.md`).
 
 ## Verification gate
 
 Before committing any web, visual, or content change affecting the portal:
-1. Run `python3 web/check.py` — this executes all static quality gates (frontmatter & enum validation, bilingual 1:1 file and i18n symmetry, zero hardcoded colors in `web/styles/` and `web/js/`, zero inline styles in `web/templates/`, `spark-visual` JSON schema & bilingual parity, image `alt` & path checks) AND runs `python3 web/build.py` to verify zero unresolved placeholders and zero broken internal links in `dist/`.
+1. Run `python3 web/check.py` — this executes all static quality gates (frontmatter & enum validation, bilingual 1:1 file and i18n symmetry, zero hardcoded colors in `web/styles/` and `web/js/`, zero inline styles in `web/templates/`, `spark-visual` JSON schema & bilingual parity, image `alt` & path checks, no `sessions/` pages or references in `dist/`) AND runs `python3 web/build.py` to verify zero unresolved placeholders and zero broken internal links in `dist/`.
 2. Confirm exit code `0` (`SPARK WEB CHECK PASSED`).
 3. For any visual, layout, or visualization change, visually verify the rendered result (e.g., capture a screenshot via headless Chrome and inspect it directly) to confirm no text clipping, alignment skew, or broken layout before reporting done.
 4. Enable the repository pre-commit hook once per local clone via `git config core.hooksPath .githooks` so [.githooks/pre-commit](../.githooks/pre-commit) runs `python3 web/check.py` automatically before every commit.

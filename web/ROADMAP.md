@@ -12,7 +12,7 @@
 
 1. **單一真相來源（Single Source of Truth）**
    - 所有世界觀、物理驗證、預測樹、故事、討論紀錄與待解問題，皆持續維護於既有 Markdown 目錄（`canon/`、`wiki/`、`wiki-tw/`、`forecasts/`、`forecasts-tw/`、`stories/`、`stories-tw/`、`sessions/`、`open-questions*.md`）。
-   - 網頁層（`web/`）只負責讀取 Markdown 與結構化資料並建置靜態網站至 `dist/`。**禁止任何 Agent 直接手改 `dist/` 產物。**
+   - 網頁層（`web/`）只負責讀取 Markdown 與結構化資料並建置靜態網站至 `dist/`。討論紀錄（`sessions/`）是內部工作紀錄，不發布到網站；建置時一併略去內容中指向討論紀錄的引用。**禁止任何 Agent 直接手改 `dist/` 產物。**
 2. **技術路線（方案 A：Python 零依賴靜態建置器）**
    - 建置工具：`Python 3` 標準函式庫（可選極少數純 Python 解析依賴，但**不引入 Node.js / npm / React / Tailwind 等重型前端框架**），確保環境零依賴漂移、極易被不同模型理解與維護。
    - 前端技術：語意化 HTML5 + 集中式 CSS Design Tokens（`web/tokens.css`）+ 原生 ES Modules JS + SVG / Canvas 視覺化引擎。
@@ -95,7 +95,7 @@ spark/
      - 自動配對雙語版本（如 `wiki/...` ↔ `wiki-tw/...`、`canon/laws.md` ↔ `canon/laws-tw.md`）。
      - 產生離線搜尋索引 `dist/search-index-en.json` 與 `dist/search-index-zh-tw.json`。
   2. `web/templates/` 與 `web/styles/`：實作 6 種標準版型與三欄式閱讀架構：
-     - **左欄**：可摺疊分類導覽樹（Canon / Forecasts / Wiki 5 大類 / Stories / Open Questions / Sessions）+ 狀態篩選。
+     - **左欄**：可摺疊分類導覽樹（Canon / Forecasts / Wiki 5 大類 / Stories / Open Questions）+ 狀態篩選。
      - **中欄**：條目標頭 Metadata 卡片 + 結構化長文內容 + 上一篇／下一篇或相關條目。
      - **右欄**：頁內目錄（Sticky TOC）+ 依賴條目（`depends_on`）+ 反向引用（Backlinks）。
   3. `web/js/app.js` 與 `web/js/search.js`：繁中／EN 同頁面切換、鍵盤快捷搜尋（`/` 或 `Cmd/Ctrl+K`）、行動裝置響應式側欄。
