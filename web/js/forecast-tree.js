@@ -90,7 +90,7 @@ export function initForecastMindMaps() {
       return set;
     }
 
-    canvas.innerHTML = "";
+    canvas.replaceChildren();
 
     // Toolbar: Resolution filters + Leaf sum check + Zoom controls
     const toolbar = document.createElement("div");
@@ -320,7 +320,7 @@ export function initForecastMindMaps() {
     }
 
     function render() {
-      svg.innerHTML = "";
+      svg.replaceChildren();
       const activeSet = selectedId ? getAncestorSet(selectedId) : null;
 
       // Subtle column period headers & vertical alignment guides

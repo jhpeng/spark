@@ -22,7 +22,7 @@ export function mountEnergyBudget(figure, stage, controls, payload) {
   resetBtn.textContent = labels.reset || "Reset";
   controls.appendChild(resetBtn);
 
-  stage.innerHTML = "";
+  stage.replaceChildren();
 
   // Sliders container
   const slidersWrap = document.createElement("div");

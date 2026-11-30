@@ -498,7 +498,7 @@
     let selectedId = "local-supply-households-2126";
 
     function renderMindMap() {
-      svg.innerHTML = "";
+      svg.replaceChildren();
       const activeSet = selectedId ? getAncestorSet(selectedId) : null;
 
       // Draw smooth Bézier connectors first

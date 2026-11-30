@@ -93,7 +93,7 @@ export async function initKnowledgeGraphs() {
     }
 
     // Build toolbar
-    mount.innerHTML = "";
+    mount.replaceChildren();
     const toolbar = document.createElement("div");
     toolbar.className = "sp-kg-toolbar";
 
@@ -228,7 +228,7 @@ export async function initKnowledgeGraphs() {
       elBadges.innerHTML = badges.join("");
 
       const makeRelList = (ids, targetEl) => {
-        targetEl.innerHTML = "";
+        targetEl.replaceChildren();
         if (!ids.length) {
           targetEl.innerHTML = `<li class="sp-mono">—</li>`;
           return;
@@ -253,7 +253,7 @@ export async function initKnowledgeGraphs() {
     }
 
     function render() {
-      svg.innerHTML = "";
+      svg.replaceChildren();
       const curEdges = activeEdges();
       const upstreamSet = new Set(curEdges.filter((e) => e.source === selectedId).map((e) => e.target));
       const downstreamSet = new Set(curEdges.filter((e) => e.target === selectedId).map((e) => e.source));

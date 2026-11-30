@@ -20,7 +20,7 @@ export function mountPhaseProgression(figure, stage, controls, payload) {
   resetBtn.textContent = labels.reset || "Reset";
   controls.append(playBtn, resetBtn);
 
-  stage.innerHTML = "";
+  stage.replaceChildren();
   const track = document.createElement("div");
   track.className = "sp-pp-track";
 

@@ -44,7 +44,7 @@ export function mountOrbitalTransfer(figure, stage, controls, payload) {
   svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
   svg.setAttribute("role", "img");
   svg.setAttribute("aria-label", payload.title || "Orbital Transfer Schematic");
-  stage.innerHTML = "";
+  stage.replaceChildren();
   stage.appendChild(svg);
 
   function el(tag, attrs = {}) {
