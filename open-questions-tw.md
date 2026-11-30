@@ -73,6 +73,7 @@
 - 已知一個火星中繼服務的潛在付款者。NASA 於 2026 年 9 月 1 日選定藍色起源，合約金額上限約 7 億美元。要判斷任務獨立性，還要查中繼器是否已飛行、誰預約時數，以及中繼器失效時還有哪些鏈路。國際太空站維修紀錄也指出一年內更換了六次濃鹵水濾芯。仰賴地球製備件的乘員，仍須驗證庫存能否撐過錯失的補給窗口。[NASA 中繼器採購](https://www.nasa.gov/news-release/nasa-selects-blue-origin-as-mars-telecommunications-network-provider/) · [太空站維修紀錄](https://ntrs.nasa.gov/citations/20240005472) · [載人飛行預測](./forecasts-tw/crewed-exploration-to-mars.md) · [火星中繼服務採購](./wiki-tw/tech/mars-expedition-logistics.md) · [太空站維修紀錄](./wiki-tw/tech/spaceflight-life-support.md)
 - 四名乘員若多等一個約 26 個月的發射間隔，代謝約需 2.83 公噸氧氣。以 ISS 薩巴捷系統的估計為參考，若有效回收率達 47%，僅代謝需求須補約 1.50 公噸氧氣當量。仍須在同一補給中斷情境查實際漏失、停機與備件。[氧回收與補給假設](./wiki-tw/tech/spaceflight-life-support.md) · [火星補給情境](./forecasts-tw/crewed-exploration-to-mars.md)
 - 待查 — 機器人任務應分別查明誰出資、誰主導、使用哪一種發射載具家族、預約多少追蹤時數，以及時段衝突時有何備援。載人火星任務則要查實際故障與修復頻率，以及備件與耗材庫存能否撐過錯失一次補給機會。2051 年的預測允許兩項任務共用地面站。
+- 若人類在 2051 年後才首次登陸火星，哪些已獲經費的貨運與乘員輪替班次能讓 2147–2151 年全程有人？若首次登陸晚於該區間的起點，期初就有空窗；若更早登陸，仍需核對乘員交接日期。這些紀錄可用來重估[探索時間線](./forecasts-tw/index.md)對延後登陸的假設。
 - 一次實際中斷說明備援的限制。2026 年 11 月毅力號的中繼無線電無法使用時，仍可直聯地球，但科學作業暫停。2023 年的網路稽核則指出尖峰需求曾高於可用時數達 40%。未來任務仍須證明備援能在必要時段提供足夠的科學資料率。[火星作業報告](https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/) · [網路稽核](https://oig.nasa.gov/audits/ig-23-016/) · [備援鏈路的限制](./wiki-tw/concepts/geopolitical-drivers-of-space-expansion.md)
 - 在[國際太空探索討論](./sessions/2026-11-28-international-space-exploration.md)提出，並在[MAVEN 中繼備援討論](./sessions/2026-11-28-mars-relay-continuity.md)縮小待查範圍。
 
