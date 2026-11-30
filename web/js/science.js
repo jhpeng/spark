@@ -10,7 +10,7 @@ export function initScienceWidgets() {
           delimiters: [
             { left: "$$", right: "$$", display: true },
             { left: "\\[", right: "\\]", display: true },
-            { left: "$", right: "$", display: false },
+            // Inline $...$ becomes \(...\) at build time (web/build.py), so a bare $ here stays currency.
             { left: "\\(", right: "\\)", display: false }
           ],
           ignoredTags: ["script", "noscript", "style", "textarea", "pre", "code"],

@@ -452,6 +452,16 @@ def render_markdown(
             return f"\x00CODE{idx}\x00"
 
         text = re.sub(r"`([^`]+)`", _save_code, text)
+
+        # Inline math $...$ with Pandoc's rule, so currency such as "$200 or $810" stays text:
+        # the opening $ precedes a non-space, the closing $ follows a non-space and precedes no digit.
+        # Emitted as \(...\), which KaTeX renders client-side; tokens keep math out of emphasis parsing.
+        def _save_math(match: re.Match[str]) -> str:
+            idx = len(code_tokens)
+            code_tokens.append(html.escape(f"\\({match.group(1)}\\)"))
+            return f"\x00CODE{idx}\x00"
+
+        text = re.sub(r"(?<![\\$\w])\$(?=[^\s$])([^$\n]*?[^\s$\\])\$(?![\d$])", _save_math, text)
         text = html.escape(text)
 
         # Images ![alt](src)
