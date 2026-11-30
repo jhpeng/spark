@@ -112,7 +112,9 @@
     "signals_label": "Validation & Revision Signals",
     "zoom_in": "Zoom In",
     "zoom_out": "Zoom Out",
-    "zoom_reset": "Fit"
+    "zoom_reset": "Fit",
+    "baseline": "Baseline",
+    "path_short": "path"
   },
   "graph": {
     "title": "Knowledge Dependency Graph",

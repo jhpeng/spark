@@ -112,7 +112,9 @@
     "signals_label": "驗證與修訂訊號",
     "zoom_in": "放大",
     "zoom_out": "縮小",
-    "zoom_reset": "重設比例"
+    "zoom_reset": "重設比例",
+    "baseline": "基準",
+    "path_short": "路徑"
   },
   "graph": {
     "title": "全站知識依賴圖譜",

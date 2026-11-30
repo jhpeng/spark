@@ -318,7 +318,7 @@ def parse_forecast_tree_block(
             nodes.append({
                 "id": root_id,
                 "parent": None,
-                "eyebrow": "BASELINE",
+                "eyebrow": i18n["forecast"]["baseline"],
                 "label": raw.strip(),
                 "short_label": raw.strip(),
                 "cond": "100%",
@@ -413,7 +413,11 @@ def parse_forecast_tree_block(
             "zoom_in": i18n["forecast"]["zoom_in"],
             "zoom_out": i18n["forecast"]["zoom_out"],
             "zoom_reset": i18n["forecast"]["zoom_reset"],
+            "baseline": i18n["forecast"]["baseline"],
+            "path_short": i18n["forecast"]["path_short"],
             "res_labels": i18n["resolution"],
+            "conf_labels": i18n["confidence"],
+            "lifecycle_labels": i18n["lifecycle"],
         },
     }
 
