@@ -3,7 +3,7 @@ title: "Who can make binding rules for an off-Earth settlement?"
 id: "settlement-government"
 period: "2026-11-28/2076-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-28"
+updated: "2026-11-30"
 lifecycle: "active"
 ---
 
@@ -17,13 +17,15 @@ An operator might sell every seat to a station while an Earth agency decides who
 
 ```text
 2026 baseline (index)
-├── 2051 · Someone makes a private habitat their primary home for a year: resident-by-2051 (20% | path 20%) [pending]
-│   ├── 2076 · A company applies a public rule to a nonemployee resident: company-rule-after-residence (30% | path 6%) [pending] *
+├── 2051 · Someone makes a privately operated habitat their primary home for a full year: resident-by-2051 (20% | path 20%) [pending]
+│   ├── 2076 · A company applies delegated public authority to a resident outside its workforce: company-rule-after-residence (30% | path 6%) [pending] *
 │   └── 2076 · No company exercises the specified power: no-company-rule-after-residence (70% | path 14%) [pending] *
 └── 2051 · No qualifying year of residence: no-resident-by-2051 (80% | path 80%) [pending]
-    ├── 2076 · A later settlement sees a company apply a public rule: company-rule-after-delay (5% | path 4%) [pending] *
+    ├── 2076 · A company applies delegated public authority to a resident outside its workforce: company-rule-after-delay (5% | path 4%) [pending] *
     └── 2076 · No company exercises the specified power: no-company-rule-after-delay (95% | path 76%) [pending] *
 ```
+
+The 5% branch after a 2051 miss includes two developments by 2076. A site first meets the residence test and a company there then uses a public power over a nonemployee. The remaining 95% includes a town with residents governed by a public council as well as histories where nobody establishes a home. It cannot measure the chance that a town forms.
 
 ## Evidence and resolution
 
@@ -41,7 +43,7 @@ An operator might sell every seat to a station while an Earth agency decides who
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `resident-by-2051` | A private habitat houses a resident for a year | 20% | 20% | `low` | `pending` | `active` |
+| `resident-by-2051` | Someone makes a privately operated habitat their primary home for a full year | 20% | 20% | `low` | `pending` | `active` |
 | `no-resident-by-2051` | No qualifying year of residence | 80% | 80% | `low` | `pending` | `active` |
 
 - **`resident-by-2051`**: One site and one resident suffice. A wealthy household or a sponsor seeking experienced on-site staff could cover a berth and a return trip well before a self-sufficient settlement exists.
@@ -58,7 +60,7 @@ An operator might sell every seat to a station while an Earth agency decides who
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `company-rule-after-residence` | A company applies a delegated rule to a nonemployee resident | 30% | 6% | `low` | `pending` | `active` |
+| `company-rule-after-residence` | A company applies delegated public authority to a resident outside its workforce | 30% | 6% | `low` | `pending` | `active` |
 | `no-company-rule-after-residence` | No company exercises the specified power | 70% | 14% | `low` | `pending` | `active` |
 
 - **`company-rule-after-residence`**: A public sponsor could delegate levy-setting to the operator responsible for common life-support costs. An early household gives time for other employers, nonemployee residents and disputes to emerge.
@@ -73,7 +75,7 @@ An operator might sell every seat to a station while an Earth agency decides who
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `company-rule-after-delay` | A later settlement sees a company apply a delegated rule | 5% | 4% | `low` | `pending` | `active` |
+| `company-rule-after-delay` | A company applies delegated public authority to a resident outside its workforce | 5% | 4% | `low` | `pending` | `active` |
 | `no-company-rule-after-delay` | No company exercises the specified power | 95% | 76% | `low` | `pending` | `active` |
 
 - **`company-rule-after-delay`**: A new concession could fund both homes and local administration from the outset. A company would still have to exercise the power after the habitat met the residence test.
@@ -85,6 +87,10 @@ An operator might sell every seat to a station while an Earth agency decides who
 With these subjective weights the chance of the specified exercise of public authority by 2076 is 20% × 30% + 80% × 5% = **10%**. The denominator includes futures with no settlement. Informal control over a resident's life, resident-led government and international recognition each need different evidence. There is no historical off-Earth sample against which to calibrate these priors. [Conditional and joint probabilities](../wiki/concepts/conditional-and-joint-probability.md)
 
 Since 2017 covered seafarers facing abandonment have had direct claims on financial security for essentials and repatriation. Public regulators in California kept the Sativa water system in service under temporary management before permanent ownership transferred. At the ISS, the replacement for a leaking Soyuz docked about 73 days after detection, with the station still operating. A household relying on an exit guarantee needs a claim that covers its members, usable supplies through pickup and seats it can actually board. A sponsor or council that can appoint a funded on-site operator may instead keep some or all households safely in place while ownership and disputes are settled. Such authority to keep services running can make long leases viable. Evidence of a rule governing a nonemployee's right to stay still comes from the public instrument and a documented decision. [Financial guarantees, interim operation and alternative transport](../wiki/society/migration-contracts-and-resident-rights.md)
+
+## Revision history
+
+- `2026-11-30` Restated the joint residence-and-authority condition after a delayed first residence. [Revision record](../sessions/2026-11-30-forecast-paths.md)
 
 - `2026-11-28` Added a way to check whether independently controlled reserves cover a handover or evacuation after operator failure. Retained the estimates because the cases show how to verify arrangements without establishing their prevalence in off-Earth residence. [Resident service continuity session](../sessions/2026-11-28-resident-service-continuity.md)
 

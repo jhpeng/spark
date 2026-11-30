@@ -3,42 +3,30 @@ title: "International space exploration"
 id: "international-space-exploration"
 period: "2026-11-28/2151-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-29"
+updated: "2026-11-30"
 lifecycle: "active"
 ---
 
 # International space exploration
 
-Japan, China, India, Australia and the EU can influence which experiments fly, which launchers stay in production and who gets telescope or antenna time. One tree follows lunar science, planetary arrivals and Mars crews. A second asks whether partners can keep Mars surface science flowing through a relay outage. The user chose the actors and horizons. The milestones, time windows and probabilities are our judgments as of 28 November 2026. [Dated baseline](./index.md) · [National roles and sources](../wiki/concepts/geopolitical-drivers-of-space-expansion.md)
+Japan, China, India, Australia and the EU can influence which experiments fly, which launchers stay in production and who gets telescope or antenna time. The trees follow international robotic science, partner relays during a Mars outage, and the history of people living on Mars. The user chose the actors and horizons. The milestones, time windows and probabilities are our judgments as of 28 November 2026. [Dated baseline](./index.md) · [National roles and sources](../wiki/concepts/geopolitical-drivers-of-space-expansion.md)
 
 [Annual to year 5](#near-term) · [Every five years to year 25](#medium-term) · [Every 25 years to year 125](#long-term)
 
 ## Tree overview
 
-### Lunar science, planetary arrivals and Mars crews
+### International lunar and planetary science
 
-Each line gives the conditional and cumulative probability. The twelve terminal paths sum to exactly 100%.
+A partner instrument returning lunar data is modest evidence that agencies can keep hardware and tracking commitments. The five-point difference between the later branches reflects that shared risk. A failure confined to one lander would give little reason to revise unrelated planetary missions.
 
 ```text
 2026 baseline (index)
 ├── 2031 · New lunar data from a partner instrument: partner-lunar-science (75% | path 75%) [pending]
-│   ├── 2051 · Two separately led missions return planetary science: two-programmes-after-lunar-data (80% | path 60%) [pending]
-│   │   ├── 2151 · Continuous Mars surface crew in 2147–2151: continuous-mars-two-lunar-data (30% | path 18%) [pending] *
-│   │   ├── 2151 · Human Mars landing with a gap in final five-year surface presence: episodic-mars-two-lunar-data (45% | path 27%) [pending] *
-│   │   └── 2151 · No living person has landed on Mars: no-mars-landing-two-lunar-data (25% | path 15%) [pending] *
-│   └── 2051 · Fewer than two qualifying planetary missions: fewer-programmes-after-lunar-data (20% | path 15%) [pending]
-│       ├── 2151 · Continuous Mars surface crew in 2147–2151: continuous-mars-fewer-lunar-data (15% | path 2.25%) [pending] *
-│       ├── 2151 · Human Mars landing with a gap in final five-year surface presence: episodic-mars-fewer-lunar-data (40% | path 6%) [pending] *
-│       └── 2151 · No living person has landed on Mars: no-mars-landing-fewer-lunar-data (45% | path 6.75%) [pending] *
+│   ├── 2051 · Two separately led missions return planetary science: two-programmes-after-lunar-data (80% | path 60%) [pending] *
+│   └── 2051 · Fewer than two qualifying planetary missions: fewer-programmes-after-lunar-data (20% | path 15%) [pending] *
 └── 2031 · Cross-border lunar measurement still pending: no-partner-lunar-science (25% | path 25%) [pending]
-    ├── 2051 · Two separately led missions return planetary science: two-programmes-after-lunar-miss (75% | path 18.75%) [pending]
-    │   ├── 2151 · Continuous Mars surface crew in 2147–2151: continuous-mars-two-lunar-miss (30% | path 5.625%) [pending] *
-    │   ├── 2151 · Human Mars landing with a gap in final five-year surface presence: episodic-mars-two-lunar-miss (45% | path 8.4375%) [pending] *
-    │   └── 2151 · No living person has landed on Mars: no-mars-landing-two-lunar-miss (25% | path 4.6875%) [pending] *
-    └── 2051 · Fewer than two qualifying planetary missions: fewer-programmes-after-lunar-miss (25% | path 6.25%) [pending]
-        ├── 2151 · Continuous Mars surface crew in 2147–2151: continuous-mars-fewer-lunar-miss (15% | path 0.9375%) [pending] *
-        ├── 2151 · Human Mars landing with a gap in final five-year surface presence: episodic-mars-fewer-lunar-miss (40% | path 2.5%) [pending] *
-        └── 2151 · No living person has landed on Mars: no-mars-landing-fewer-lunar-miss (45% | path 2.8125%) [pending] *
+    ├── 2051 · Two separately led missions return planetary science: two-programmes-after-lunar-miss (75% | path 18.75%) [pending] *
+    └── 2051 · Fewer than two qualifying planetary missions: fewer-programmes-after-lunar-miss (25% | path 6.25%) [pending] *
 ```
 
 ### Returning science through another programme’s Mars orbiter
@@ -55,6 +43,17 @@ This tree starts separately at the 2026 baseline. The final histories sum to 100
     └── 2051 · No qualifying science return during an outage: no-outage-science-after-no-partner (85% | path 21.25%) [pending] *
 ```
 
+### Human landings and sustained presence on Mars
+
+A first landing earns a place in the crew record even if the expedition leaves without relief. To reach the continuous-presence outcome, crew and supply rotations must keep at least one person on the surface throughout the final five years. The three weights are the previous all-history estimates rounded to whole percentages.
+
+```text
+2026 baseline (index)
+├── 2151 · People are on Mars throughout 2147–2151: continuous-mars-presence (27% | path 27%) [pending] *
+├── 2151 · People land on Mars but the surface is unoccupied during part of 2147–2151: mars-landing-with-gaps (44% | path 44%) [pending] *
+└── 2151 · No living person has landed on Mars by 2151: no-human-mars-landing (29% | path 29%) [pending] *
+```
+
 ## What could happen over five, twenty-five and 125 years?
 
 | By | Estimate across all paths | What the result would tell us |
@@ -63,7 +62,7 @@ This tree starts separately at the 2026 baseline. The final histories sum to 100
 | 2051 | **78.75%** for two separately led robotic missions using different rocket families to reach primary targets beyond the Earth–Moon system and return science in 2047–2051. | Several institutions retain the ability to commission planetary science. They may compete for samples and still share ground stations. Two successful programmes could nevertheless have the same component supplier. |
 | 2151 | About **27%** for uninterrupted human presence on Mars in the final five years, **44%** for a landing without that continuity, **29%** for no human landing. | Robots can explore in any of the three futures. Keeping a crew alive through rotations and cargo delays makes different demands on finance and engineering from landing one expedition. |
 
-These are subjective estimates. The 2051 total is 75% × 80% + 25% × 75% = 78.75%. The century-scale weights depend on the 2051 outcome. The estimate for continuous presence on Mars is 78.75% × 30% + 21.25% × 15% ≈ 27%. Moving ten points in each scenario from continuity to visits reduces that total to about 17%. Confidence in the century-scale weights is very low.
+The 2051 robotic estimate is 75% × 80% + 25% × 75% = 78.75%. The Mars estimate is far more uncertain. Shifting ten percentage points from continuous occupation to visits would leave 17% for uninterrupted presence, without changing the probability of a first landing.
 
 Giving planetary missions 80% under either lunar outcome would put the total at 80%, close to the current 78.75%. The distinction matters if the lunar measurement is missed. The revised estimate then gives planetary missions 75%, up from 65%. A failure report identifying a specific lander problem would warrant a different update from the cancellation of several programme budgets.
 
@@ -189,79 +188,30 @@ A later lander can contract with two programmes and test compatible radios befor
 
 ## Long term
 
-### 2151 — Mars crews following lunar science and two planetary missions
+### 2151 — How long do people stay on Mars?
 
-- **Inherited path**: `two-programmes-after-lunar-data`
-- **Question**: By the end of 2151, will human Mars exploration have reached continuous occupation, a landing only, or neither?
+- **Inherited path**: `index`
+- **Question**: Has anyone landed, and was the surface continuously occupied throughout 2147–2151?
 - **Deadline**: `2151-12-31` · **Evidence cutoff**: `2026-11-28`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `continuous-mars-two-lunar-data` | Continuous Mars surface crew in 2147–2151 | 30% | 18% | `very-low` | `pending` | `active` |
-| `episodic-mars-two-lunar-data` | Human Mars landing with a gap in final five-year surface presence | 45% | 27% | `very-low` | `pending` | `active` |
-| `no-mars-landing-two-lunar-data` | No living person has landed on Mars | 25% | 15% | `very-low` | `pending` | `active` |
+| `continuous-mars-presence` | People are on Mars throughout 2147–2151 | 27% | 27% | `very-low` | `pending` | `active` |
+| `mars-landing-with-gaps` | People land on Mars but the surface is unoccupied during part of 2147–2151 | 44% | 44% | `very-low` | `pending` | `active` |
+| `no-human-mars-landing` | No living person has landed on Mars by 2151 | 29% | 29% | `very-low` | `pending` | `active` |
 
-- **`continuous-mars-two-lunar-data`**: Multiple sponsors and launch families make rotation and cargo alternatives more plausible. Continuous funding, repair and crew health still have to hold together.
-- **`episodic-mars-two-lunar-data`**: Sponsors may finance an expedition and then shift spending or leave a robotic station when the crew departs.
-- **`no-mars-landing-two-lunar-data`**: Planetary science and crew transport need different equipment and institutions. Multiple successful robotic programmes may keep buying robots.
-- **Validation & revision signals**: At the 2076, 2101 and 2126 reviews check funded crew-return demonstrations, surface habitat records and tested supply reserves. Resolve using crew arrival and departure records.
-
-### 2151 — Mars crews following lunar science and fewer planetary missions
-
-- **Inherited path**: `fewer-programmes-after-lunar-data`
-- **Question**: By the end of 2151, will human Mars exploration have reached continuous occupation, a landing only, or neither?
-- **Deadline**: `2151-12-31` · **Evidence cutoff**: `2026-11-28`
-
-| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
-|---|---|---:|---:|---|---|---|
-| `continuous-mars-fewer-lunar-data` | Continuous Mars surface crew in 2147–2151 | 15% | 2.25% | `very-low` | `pending` | `active` |
-| `episodic-mars-fewer-lunar-data` | Human Mars landing with a gap in final five-year surface presence | 40% | 6% | `very-low` | `pending` | `active` |
-| `no-mars-landing-fewer-lunar-data` | No living person has landed on Mars | 45% | 6.75% | `very-low` | `pending` | `active` |
-
-- **`continuous-mars-fewer-lunar-data`**: A later sponsor could build a durable rotation system even after a weak planetary decade, provided it can maintain reserves at Mars.
-- **`episodic-mars-fewer-lunar-data`**: A single consortium can concentrate resources on one voyage. Another crew or its cargo may lack a funded return opportunity.
-- **`no-mars-landing-fewer-lunar-data`**: Limited funding, risk tolerance or a preference for robotic science could keep human missions near Earth throughout the period.
-- **Validation & revision signals**: At the 2076, 2101 and 2126 reviews check funded crew-return demonstrations, surface habitat records and tested supply reserves. Resolve using crew arrival and departure records.
-
-### 2151 — Mars crews following a lunar delay and two planetary missions
-
-- **Inherited path**: `two-programmes-after-lunar-miss`
-- **Question**: By the end of 2151, will human Mars exploration have reached continuous occupation, a landing only, or neither?
-- **Deadline**: `2151-12-31` · **Evidence cutoff**: `2026-11-28`
-
-| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
-|---|---|---:|---:|---|---|---|
-| `continuous-mars-two-lunar-miss` | Continuous Mars surface crew in 2147–2151 | 30% | 5.625% | `very-low` | `pending` | `active` |
-| `episodic-mars-two-lunar-miss` | Human Mars landing with a gap in final five-year surface presence | 45% | 8.4375% | `very-low` | `pending` | `active` |
-| `no-mars-landing-two-lunar-miss` | No living person has landed on Mars | 25% | 4.6875% | `very-low` | `pending` | `active` |
-
-- **`continuous-mars-two-lunar-miss`**: Multiple sponsors and launch families make rotation and cargo alternatives more plausible. Continuous funding, repair and crew health still have to hold together.
-- **`episodic-mars-two-lunar-miss`**: Sponsors may finance an expedition and then shift spending or leave a robotic station when the crew departs.
-- **`no-mars-landing-two-lunar-miss`**: Planetary science and crew transport need different equipment and institutions. Multiple successful robotic programmes may keep buying robots.
-- **Validation & revision signals**: At the 2076, 2101 and 2126 reviews check funded crew-return demonstrations, surface habitat records and tested supply reserves. Resolve using crew arrival and departure records.
-
-### 2151 — Mars crews following a lunar delay and fewer planetary missions
-
-- **Inherited path**: `fewer-programmes-after-lunar-miss`
-- **Question**: By the end of 2151, will human Mars exploration have reached continuous occupation, a landing only, or neither?
-- **Deadline**: `2151-12-31` · **Evidence cutoff**: `2026-11-28`
-
-| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
-|---|---|---:|---:|---|---|---|
-| `continuous-mars-fewer-lunar-miss` | Continuous Mars surface crew in 2147–2151 | 15% | 0.9375% | `very-low` | `pending` | `active` |
-| `episodic-mars-fewer-lunar-miss` | Human Mars landing with a gap in final five-year surface presence | 40% | 2.5% | `very-low` | `pending` | `active` |
-| `no-mars-landing-fewer-lunar-miss` | No living person has landed on Mars | 45% | 2.8125% | `very-low` | `pending` | `active` |
-
-- **`continuous-mars-fewer-lunar-miss`**: A later sponsor could build a durable rotation system even after a weak planetary decade, provided it can maintain reserves at Mars.
-- **`episodic-mars-fewer-lunar-miss`**: A single consortium can concentrate resources on one voyage. Another crew or its cargo may lack a funded return opportunity.
-- **`no-mars-landing-fewer-lunar-miss`**: Limited funding, risk tolerance or a preference for robotic science could keep human missions near Earth throughout the period.
-- **Validation & revision signals**: At the 2076, 2101 and 2126 reviews check funded crew-return demonstrations, surface habitat records and tested supply reserves. Resolve using crew arrival and departure records.
+- **`continuous-mars-presence`**: Repeat freight, local repair and crew handovers can keep the surface occupied throughout the final five years.
+- **`mars-landing-with-gaps`**: A sponsor can fund one expedition and then defer its successor. A first landing partway through the final five years also belongs here, even if everyone stays.
+- **`no-human-mars-landing`**: Sponsors can continue buying robotic exploration while deferring the transport and life support needed to land a crew. A crew remaining in Mars orbit also leaves the landing milestone unmet.
+- **Validation & revision signals**: At the 2076, 2101 and 2126 reviews, check funded crew transport and tested reserves. Resolve the outcome against dated crew arrivals and departures. [Mars logistics](../wiki/tech/mars-expedition-logistics.md)
 
 ## Dependencies and unresolved questions
 
 The positive association between the 2031 and 2051 milestones is a judgment about learning, funding continuity and access to launchers. Lunar flight success is an imperfect indicator of those conditions. Clear pairs in four of five historical windows support a relatively high starting estimate for 2051. The five-point difference is a subjective allowance for shared funding and tracking risk. The small historical series cannot calibrate that difference. A limited lunar failure and a thriving planetary programme can coexist. The century projection assumes neither the survival of today’s alliances nor profitable lunar propellant exports. The [lunar industry tree](./lunar-expansion.md#lunar-industry) has separate thresholds for shared services sold to multiple customers. To update this tree, look for funded second flights, a partner changing launch providers after a delay, actual access to tracking time and local repair during a supply interruption. [Open questions](../open-questions.md) · [Physical constraints](../canon/laws.md)
 
 ## Revision history
+
+- `2026-11-30` Retired the four Mars-crew forks conditioned on robotic science and carried their rounded aggregate into a separate forecast. [Revision record](../sessions/2026-11-30-forecast-paths.md) · [Retired paths, outcome IDs and estimates](https://github.com/jhpeng/spark/blob/e42351cb7c9ab65a72ad278aefd61ecd2b8c9cf2/forecasts/international-space-exploration.md)
 
 - **2026-11-29** Added the documented Mars ground handoff as a check on independence beyond the orbital relay. [Open questions research](../sessions/2026-11-29-open-questions-research.md)
 

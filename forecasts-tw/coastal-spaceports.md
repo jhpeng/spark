@@ -3,7 +3,7 @@ title: "瓦勒普斯的海岸防護與民用太空飛行"
 id: "coastal-spaceports"
 period: "2027-01-01/2051-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-29"
+updated: "2026-11-30"
 lifecycle: "active"
 ---
 
@@ -15,15 +15,17 @@ lifecycle: "active"
 
 ```text
 2026 基準 (index)
-├── 2031 · 新的岸防工程完工：early-shoreline-work (80% | 路徑 80%) [pending]
+├── 2031 · 瓦勒普斯完成新的發射場岸防工程：early-shoreline-work (80% | 路徑 80%) [pending]
 │   ├── 2051 · 後期有岸防工程，也有民用發射：early-work-late-work-and-flight (55% | 路徑 44%) [pending] *
 │   ├── 2051 · 有民用發射，無後期岸防工程：early-work-flight-only (25% | 路徑 20%) [pending] *
-│   └── 2051 · 無合格民用發射：early-work-no-civil-flight (20% | 路徑 16%) [pending] *
+│   └── 2051 · 無論岸防工程是否完工，均無合格民用發射：early-work-no-civil-flight (20% | 路徑 16%) [pending] *
 └── 2031 · 至 2031 年仍無新工程完工：no-early-shoreline-work (20% | 路徑 20%) [pending]
     ├── 2051 · 後期有岸防工程，也有民用發射：delayed-work-and-flight (35% | 路徑 7%) [pending] *
     ├── 2051 · 有民用發射，無後期岸防工程：delayed-flight-only (30% | 路徑 6%) [pending] *
-    └── 2051 · 無合格民用發射：delayed-no-civil-flight (35% | 路徑 7%) [pending] *
+    └── 2051 · 無論岸防工程是否完工，均無合格民用發射：delayed-no-civil-flight (35% | 路徑 7%) [pending] *
 ```
+
+2031 年已開工但尚未完工，與仍在等經費，走的是同一支。後期的民用班次可能沿用舊岸防；即使民用客戶改到他處發射，其他使用者仍可能出資施工。51% 指後期工程與民用發射都發生。沒有合格民用班次的 23% 路徑，仍容許岸防完工。
 
 加總 2031 年兩條路徑，2051 年有 **51%** 的機會同時出現後期岸防工程與民用發射，**26%** 有民用發射但沒有後期工程，**23%** 沒有合格民用發射。最後一項包含設施持續供其他單位使用的情況。這組聯合機率是針對一處發射場的主觀推估。
 
@@ -44,7 +46,7 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `early-shoreline-work` | 新的岸防工程完工 | 80% | 80% | `low` | `pending` | `active` |
+| `early-shoreline-work` | 瓦勒普斯完成新的發射場岸防工程 | 80% | 80% | `low` | `pending` | `active` |
 | `no-early-shoreline-work` | 至 2031 年仍無新工程完工 | 20% | 20% | `low` | `pending` | `active` |
 
 聯邦過去曾出資，陸軍工兵團也已在 2026 年 11 月發布離岸堤工程招標預告，因此再次施工的機會高。這一標預計自開工令發布起約 325 天完工，即使 NASA 七年計畫的其餘工程較晚，單標工程仍有機會在 2027–2031 年內完工達標。經費受限、核准較晚，或依海灘監測結果延後施工，都可能讓完工延至 2031 年之後。[工程規模、工期與出資紀錄](../wiki-tw/concepts/climate-adaptation-pressure.md)
@@ -61,11 +63,11 @@ lifecycle: "active"
 |---|---|---:|---:|---|---|---|
 | `early-work-late-work-and-flight` | 後期有岸防工程，也有民用發射 | 55% | 44% | `very-low` | `pending` | `active` |
 | `early-work-flight-only` | 有民用發射，無後期岸防工程 | 25% | 20% | `very-low` | `pending` | `active` |
-| `early-work-no-civil-flight` | 無合格民用發射 | 20% | 16% | `very-low` | `pending` | `active` |
+| `early-work-no-civil-flight` | 無論岸防工程是否完工，均無合格民用發射 | 20% | 16% | `very-low` | `pending` | `active` |
 
 早期完工顯示出資者願意保護場地。過去工程曾用公款，租金也提供另一種資金來源。離岸堤保護範圍以外的岸線可能繼續侵蝕，因此後期再度施工仍是本路徑的最大一支。此路徑給後期民用任務 80%。民用任務要回到瓦勒普斯，買方還需要可用的火箭與發射時段。較舊的瓦勒普斯運載火箭退役後，NASA 的諾斯洛普格魯曼補給服務改從佛州起飛。未來民用客戶也可能繼續在別處發射，而聯邦用戶仍出資維護瓦勒普斯。[出資歷史、岸線侵蝕與補給先例](../wiki-tw/concepts/climate-adaptation-pressure.md)
 
-### 2051 — 早期未施工後的長期運作
+### 2051 — 早期工程未如期完工，後來還有民用發射嗎？
 
 - **前置路徑**: `no-early-shoreline-work`
 - **問題**: 早期限期未完工後，後期工程與發射如何發展？
@@ -75,9 +77,9 @@ lifecycle: "active"
 |---|---|---:|---:|---|---|---|
 | `delayed-work-and-flight` | 後期有岸防工程，也有民用發射 | 35% | 7% | `very-low` | `pending` | `active` |
 | `delayed-flight-only` | 有民用發射，無後期岸防工程 | 30% | 6% | `very-low` | `pending` | `active` |
-| `delayed-no-civil-flight` | 無合格民用發射 | 35% | 7% | `very-low` | `pending` | `active` |
+| `delayed-no-civil-flight` | 無論岸防工程是否完工，均無合格民用發射 | 35% | 7% | `very-low` | `pending` | `active` |
 
-早期未施工可能是侵蝕較慢或工程順延，因此後期仍給民用任務 65%。若長期流失客戶，或屢次修繕排擠酬載整合，機會會下降。停用場地、補給任務改由別處發射，兩者都可能落在最後一支。[實際工程成本與使用者](../wiki-tw/concepts/climate-adaptation-pressure.md)
+早期沒有完工紀錄，可能是侵蝕較慢或工程順延，因此後期仍給民用任務 65%。若長期流失客戶，或屢次修繕排擠酬載整合，機會會下降。停用場地、補給任務改由別處發射，兩者都可能落在最後一支。[實際工程成本與使用者](../wiki-tw/concepts/climate-adaptation-pressure.md)
 
 ## 依賴與修訂訊號
 
@@ -86,6 +88,8 @@ Rocket Lab 公布中子號的具名訂單，包括 ICEYE 和 Muon Space 等民�
 2031 年預測應核對經費科目、契約承諾金額、開工令及驗收日期。後期岸防則用岸線監測比對已取得經費的後續工程範圍，並查撥款或租金是否持續挹注。若民用酬載訂單指定瓦勒普斯，且有相容的運載火箭和可用時段，2051 年民用發射的機會就提高。即使防護改善，改訂其他發射場仍會降低機率。80% 與 65% 的差異把早期完工視為場地持續獲得投資的訊號。這些主觀估計描述條件關聯，風暴是否可歸因於氣候變遷需另行研究。氣候面向由使用者指定，場址、門檻和機率是本次推演的選擇。[證據與限制](../wiki-tw/concepts/climate-adaptation-pressure.md) · [尚待釐清的出資者](../open-questions-tw.md)
 
 ## 修訂紀錄
+
+- `2026-11-30` 區分工程未如期完工與決定不施工，釐清沒有民用班次時仍可能完工。 [修訂紀錄](../sessions/2026-11-30-forecast-paths.md)
 
 - `2026-11-29` 加入具名中子號訂單及民用火箭的就緒訊號。[待解問題研究](../sessions/2026-11-29-open-questions-research.md)
 

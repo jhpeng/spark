@@ -3,7 +3,7 @@ title: "Who will pay to remove old satellites and rocket stages?"
 id: "orbital-debris-removal"
 period: "2026-11-28/2051-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-29"
+updated: "2026-11-30"
 lifecycle: "active"
 ---
 
@@ -20,16 +20,18 @@ The user asked for political, commercial and environmental paths through 2051. T
 ├── 2036 · A legacy object reenters after an authorized removal: legacy-reentry (65% | path 65%) [pending]
 │   ├── 2051 · Repeat removals include a privately financed order: private-order-after-reentry (20% | path 13%) [pending] *
 │   ├── 2051 · Repeat removals with no majority-private order: other-orders-after-reentry (40% | path 26%) [pending]
-│   │   ├── 2051 · Two countries share a removal bill: shared-public-order-after-reentry (25% | path 6.5%) [pending] *
+│   │   ├── 2051 · Two countries each commit at least 20% of the price of the same removal order: shared-public-order-after-reentry (25% | path 6.5%) [pending] *
 │   │   └── 2051 · No order meets the two-country funding threshold: no-shared-public-order-after-reentry (75% | path 19.5%) [pending] *
 │   └── 2051 · Too few repeat removals or orders in the final five years: few-orders-after-reentry (40% | path 26%) [pending] *
 └── 2036 · No qualifying reentry by 2036: no-legacy-reentry (35% | path 35%) [pending]
     ├── 2051 · Repeat removals include a privately financed order after delay: private-order-after-delay (5% | path 1.75%) [pending] *
     ├── 2051 · Repeat removals with no majority-private order after delay: other-orders-after-delay (20% | path 7%) [pending]
-    │   ├── 2051 · Two countries share a removal bill: shared-public-order-after-delay (15% | path 1.05%) [pending] *
+    │   ├── 2051 · Two countries each commit at least 20% of the price of the same removal order: shared-public-order-after-delay (15% | path 1.05%) [pending] *
     │   └── 2051 · No order meets the two-country funding threshold: no-shared-public-order-after-delay (85% | path 5.95%) [pending] *
     └── 2051 · Too few repeat removals or orders after delay: few-orders-after-delay (75% | path 26.25%) [pending] *
 ```
+
+The two-country split is evaluated only among repeated removals with no majority-private order. The 7.55% joint path counts cost sharing within that group. A service that also wins a private order could still have a different order jointly funded by two states. That possibility sits on the private-order branch and has no separate estimate.
 
 Across both histories, the probability of repeat removal in the final five years is 65% × 60% + 35% × 25% = **47.75%**. A majority-private order contributes **14.75%** across all paths. **33%** reach repeat service with all orders at most half privately financed, and **52.25%** miss the repeat-service threshold. Raising or lowering only the early success estimate by ten percentage points changes the repeat-service estimate by 3.5 points.
 
@@ -111,7 +113,7 @@ The UK procurement record confirms that the two targets are covered by one £61.
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `shared-public-order-after-reentry` | Two countries share a removal bill | 25% | 6.5% | `very-low` | `pending` | `active` |
+| `shared-public-order-after-reentry` | Two countries each commit at least 20% of the price of the same removal order | 25% | 6.5% | `very-low` | `pending` | `active` |
 | `no-shared-public-order-after-reentry` | No order meets the two-country funding threshold | 75% | 19.5% | `very-low` | `pending` | `active` |
 
 - **`shared-public-order-after-reentry`**: Flight heritage leaves time to negotiate authority and a division of the bill.
@@ -126,7 +128,7 @@ The UK procurement record confirms that the two targets are covered by one £61.
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `shared-public-order-after-delay` | Two countries share a removal bill | 15% | 1.05% | `very-low` | `pending` | `active` |
+| `shared-public-order-after-delay` | Two countries each commit at least 20% of the price of the same removal order | 15% | 1.05% | `very-low` | `pending` | `active` |
 | `no-shared-public-order-after-delay` | No order meets the two-country funding threshold | 85% | 5.95% | `very-low` | `pending` | `active` |
 
 - **`shared-public-order-after-delay`**: Agencies with assets exposed in the same orbital region could combine a later purchase after a delayed first success.
@@ -138,6 +140,8 @@ The UK procurement record confirms that the two targets are covered by one £61.
 NASA and lunar procurement are not dependencies. Orbit owners, service providers and beneficiaries can be different parties. Lower launch costs would help a servicer and also make fleet replacement cheaper. Track actual disposal, new obligations and the source of payments at each step. [Purchasing orbital debris removal](../wiki/society/orbital-debris-removal-procurement.md) · [Open questions](../open-questions.md)
 
 ## Revision history
+
+- `2026-11-30` Identified the population included in the two-country cost-sharing estimate. [Revision record](../sessions/2026-11-30-forecast-paths.md)
 
 - `2026-11-29` Confirmed the UK contract signing and value and added the distinction between privately funded salvage and disposal. [Open questions research](../sessions/2026-11-29-open-questions-research.md)
 

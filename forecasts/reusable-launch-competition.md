@@ -3,7 +3,7 @@ title: "Operators that repeatedly launch orbital payloads on reused first stages
 id: "reusable-launch-competition"
 period: "2026-11-28/2051-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-28"
+updated: "2026-11-30"
 lifecycle: "active"
 ---
 
@@ -25,19 +25,21 @@ If constellation work sustains only one operator or a rival loses a launch site,
 2026 baseline (index)
 ├── 2031 · Two or more operators deliver six reflights each: two-operators (70% | path 70%) [pending]
 │   ├── 2036 · Three or more operators deliver six reflights each: three-early (70% | path 49%) [pending]
-│   │   ├── 2051 · Three or more operators each deliver twelve reflights in both years: sustained-three-early (80% | path 39.2%) [pending] *
+│   │   ├── 2051 · The same three or more operators each make at least 12 reflight deliveries in both 2050 and 2051: sustained-three-early (80% | path 39.2%) [pending] *
 │   │   └── 2051 · Fewer than three operators reach the two-year cadence: below-cadence-three-early (20% | path 9.8%) [pending] *
 │   └── 2036 · Fewer than three operators deliver six each: fewer-early (30% | path 21%) [pending]
-│       ├── 2051 · Three or more operators each deliver twelve reflights in both years: sustained-fewer-early (55% | path 11.55%) [pending] *
+│       ├── 2051 · The same three or more operators each make at least 12 reflight deliveries in both 2050 and 2051: sustained-fewer-early (55% | path 11.55%) [pending] *
 │       └── 2051 · Fewer than three operators reach the two-year cadence: below-cadence-fewer-early (45% | path 9.45%) [pending] *
 └── 2031 · Fewer than two operators deliver six each: fewer-than-two (30% | path 30%) [pending]
     ├── 2036 · Three or more operators deliver six reflights each: three-late (30% | path 9%) [pending]
-    │   ├── 2051 · Three or more operators each deliver twelve reflights in both years: sustained-three-late (80% | path 7.2%) [pending] *
+    │   ├── 2051 · The same three or more operators each make at least 12 reflight deliveries in both 2050 and 2051: sustained-three-late (80% | path 7.2%) [pending] *
     │   └── 2051 · Fewer than three operators reach the two-year cadence: below-cadence-three-late (20% | path 1.8%) [pending] *
     └── 2036 · Fewer than three operators deliver six each: fewer-late (70% | path 21%) [pending]
-        ├── 2051 · Three or more operators each deliver twelve reflights in both years: sustained-fewer-late (55% | path 11.55%) [pending] *
+        ├── 2051 · The same three or more operators each make at least 12 reflight deliveries in both 2050 and 2051: sustained-fewer-late (55% | path 11.55%) [pending] *
         └── 2051 · Fewer than three operators reach the two-year cadence: below-cadence-fewer-late (45% | path 9.45%) [pending] *
 ```
+
+The group of operators can change between 2031, 2036 and 2050. If A, B and C meet the flight count in 2050, then A, B and D meet it in 2051, only A and B have sustained the cadence. That history goes on the below-threshold branch even though each year had three busy fleets.
 
 ## Flight evidence through November 2026
 
@@ -118,7 +120,7 @@ An operator controls the launch manifest and the decision to return stages to fl
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `sustained-three-early` | Three or more operators each deliver twelve reflights in both years | 80% | 39.2% | `very-low` | `pending` | `active` |
+| `sustained-three-early` | The same three or more operators each make at least 12 reflight deliveries in both 2050 and 2051 | 80% | 39.2% | `very-low` | `pending` | `active` |
 | `below-cadence-three-early` | Fewer than three operators reach the two-year cadence | 20% | 9.8% | `very-low` | `pending` | `active` |
 
 - **`sustained-three-early`**: Existing production and contracted replacement launches make sustained higher rates plausible.
@@ -133,7 +135,7 @@ An operator controls the launch manifest and the decision to return stages to fl
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `sustained-fewer-early` | Three or more operators each deliver twelve reflights in both years | 55% | 11.55% | `very-low` | `pending` | `active` |
+| `sustained-fewer-early` | The same three or more operators each make at least 12 reflight deliveries in both 2050 and 2051 | 55% | 11.55% | `very-low` | `pending` | `active` |
 | `below-cadence-fewer-early` | Fewer than three operators reach the two-year cadence | 45% | 9.45% | `very-low` | `pending` | `active` |
 
 - **`sustained-fewer-early`**: More than a decade before the start of the test leaves room for later entrants and new domestic demand.
@@ -148,7 +150,7 @@ An operator controls the launch manifest and the decision to return stages to fl
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `sustained-three-late` | Three or more operators each deliver twelve reflights in both years | 80% | 7.2% | `very-low` | `pending` | `active` |
+| `sustained-three-late` | The same three or more operators each make at least 12 reflight deliveries in both 2050 and 2051 | 80% | 7.2% | `very-low` | `pending` | `active` |
 | `below-cadence-three-late` | Fewer than three operators reach the two-year cadence | 20% | 1.8% | `very-low` | `pending` | `active` |
 
 - **`sustained-three-late`**: Existing production and contracted replacement launches make sustained higher rates plausible.
@@ -163,7 +165,7 @@ An operator controls the launch manifest and the decision to return stages to fl
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `sustained-fewer-late` | Three or more operators each deliver twelve reflights in both years | 55% | 11.55% | `very-low` | `pending` | `active` |
+| `sustained-fewer-late` | The same three or more operators each make at least 12 reflight deliveries in both 2050 and 2051 | 55% | 11.55% | `very-low` | `pending` | `active` |
 | `below-cadence-fewer-late` | Fewer than three operators reach the two-year cadence | 45% | 9.45% | `very-low` | `pending` | `active` |
 
 - **`sustained-fewer-late`**: More than a decade before the start of the test leaves room for later entrants and new domestic demand.
@@ -179,6 +181,8 @@ A simple cost check illustrates why the ticket price stays open. For fixed annua
 In April 2025 US Space Systems Command projected 28, 19 and seven missions for SpaceX, ULA and Blue Origin respectively in one procurement. These 54 assignments span the ordering period and can use new hardware. They do not imply six reflights per supplier in any calendar year. A government buying assured access can keep a third supplier in business on a few orders while a civil science team still lacks a suitable flight. In 2041 look for two eligible quotations for the same unaffiliated civil payload. By 2046 check whether both suppliers have delivered comparable orders. Defence purchases and an operator’s own constellation can support the fleet while leaving civil prices and spare slots unobserved. [Projected orders and actual assignments](../wiki/society/launch-service-procurement.md) · [Space Systems Command’s 2025 award](https://www.spaceforce.mil/News/Article-Display/Article/4146459/space-systems-command-awards-national-security-space-launch-phase-3-lane-2-cont/)
 
 ## Revision history
+
+- `2026-11-30` Specified fleet turnover and the requirement for the same operators in the final two years. [Revision record](../sessions/2026-11-30-forecast-paths.md)
 
 - **2026-11-28** Initial forecast of repeated first-stage use across separately controlled operators. [Session record](../sessions/2026-11-28-space-events-to-2051.md)
 - **2026-11-28** Reduced the 2031 estimate from 80% to 70% for correlated pad downtime and the transition from recovery to repeated delivery. The subsequent conditional weights are retained. The 2036 and 2051 marginals move from 62% and 70.5% to 58% and 69.5%. [Reassessment](../sessions/2026-11-28-space-exploration-reassessment.md)

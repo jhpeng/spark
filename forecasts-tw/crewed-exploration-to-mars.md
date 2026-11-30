@@ -3,7 +3,7 @@ title: "載人重返月面、火星貨運與人類首次登陸火星"
 id: "crewed-exploration-to-mars"
 period: "2026-11-28/2051-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-29"
+updated: "2026-11-30"
 lifecycle: "active"
 ---
 
@@ -20,7 +20,7 @@ lifecycle: "active"
 ```text
 2026 基準 (index)
 ├── 2031 · 人類重返月面: crew-back-on-moon (75% | 路徑 75%) [pending]
-│   ├── 2041 · 單次在火星著陸送達十公噸貨物: heavy-cargo-after-moon (40% | 路徑 30%) [pending]
+│   ├── 2041 · 單趟無人火星著陸送達至少十公噸可用酬載: heavy-cargo-after-moon (40% | 路徑 30%) [pending]
 │   │   ├── 2051 · 最遲於 2046 年首次載人登陸火星: early-mars-moon-cargo (20% | 路徑 6%) [pending]
 │   │   │   ├── 2051 · 首次登陸的乘員中至少一人平安返回地球：early-mars-crew-returned-2051 (75% | 路徑 4.5%) [pending] *
 │   │   │   └── 2051 · 截至 2051 年底，首次登陸的乘員中尚無人平安返回地球：early-mars-crew-away-2051 (25% | 路徑 1.5%) [pending] *
@@ -28,7 +28,7 @@ lifecycle: "active"
 │   │   │   ├── 2051 · 首次登陸的乘員至少一人平安返回地球：later-mars-moon-cargo-returned (40% | 路徑 3.6%) [pending] *
 │   │   │   └── 2051 · 至期限尚無首次登陸的乘員平安返抵地球：later-mars-moon-cargo-away (60% | 路徑 5.4%) [pending] *
 │   │   └── 2051 · 至 2051 年底仍無人登陸火星: no-mars-moon-cargo (50% | 路徑 15%) [pending] *
-│   └── 2041 · 單次火星著陸送達量未達十公噸: cargo-late-after-moon (60% | 路徑 45%) [pending]
+│   └── 2041 · 沒有單趟無人火星著陸送達十公噸可用酬載: cargo-late-after-moon (60% | 路徑 45%) [pending]
 │       ├── 2051 · 最遲於 2046 年首次載人登陸火星: early-mars-moon-light (2% | 路徑 0.9%) [pending]
 │       │   ├── 2051 · 首次登陸的乘員至少一人平安返回地球：early-mars-moon-light-returned (60% | 路徑 0.54%) [pending] *
 │       │   └── 2051 · 至期限尚無首次登陸的乘員平安返抵地球：early-mars-moon-light-away (40% | 路徑 0.36%) [pending] *
@@ -37,7 +37,7 @@ lifecycle: "active"
 │       │   └── 2051 · 至期限尚無首次登陸的乘員平安返抵地球：later-mars-moon-light-away (70% | 路徑 2.52%) [pending] *
 │       └── 2051 · 至 2051 年底仍無人登陸火星: no-mars-moon-light (90% | 路徑 40.5%) [pending] *
 └── 2031 · 2031 年底仍無新的載人登月: lunar-return-late (25% | 路徑 25%) [pending]
-    ├── 2041 · 單次在火星著陸送達十公噸貨物: heavy-cargo-after-delay (20% | 路徑 5%) [pending]
+    ├── 2041 · 單趟無人火星著陸送達至少十公噸可用酬載: heavy-cargo-after-delay (20% | 路徑 5%) [pending]
     │   ├── 2051 · 最遲於 2046 年首次載人登陸火星: early-mars-late-cargo (10% | 路徑 0.5%) [pending]
     │   │   ├── 2051 · 首次登陸的乘員至少一人平安返回地球：early-mars-late-cargo-returned (75% | 路徑 0.375%) [pending] *
     │   │   └── 2051 · 至期限尚無首次登陸的乘員平安返抵地球：early-mars-late-cargo-away (25% | 路徑 0.125%) [pending] *
@@ -45,7 +45,7 @@ lifecycle: "active"
     │   │   ├── 2051 · 首次登陸的乘員至少一人平安返回地球：later-mars-late-cargo-returned (40% | 路徑 0.6%) [pending] *
     │   │   └── 2051 · 至期限尚無首次登陸的乘員平安返抵地球：later-mars-late-cargo-away (60% | 路徑 0.9%) [pending] *
     │   └── 2051 · 至 2051 年底仍無人登陸火星: no-mars-late-cargo (60% | 路徑 3%) [pending] *
-    └── 2041 · 單次火星著陸送達量未達十公噸: cargo-late-after-delay (80% | 路徑 20%) [pending]
+    └── 2041 · 沒有單趟無人火星著陸送達十公噸可用酬載: cargo-late-after-delay (80% | 路徑 20%) [pending]
         ├── 2051 · 最遲於 2046 年首次載人登陸火星: early-mars-late-light (1% | 路徑 0.2%) [pending]
         │   ├── 2051 · 首次登陸的乘員至少一人平安返回地球：early-mars-late-light-returned (60% | 路徑 0.12%) [pending] *
         │   └── 2051 · 至期限尚無首次登陸的乘員平安返抵地球：early-mars-late-light-away (40% | 路徑 0.08%) [pending] *
@@ -54,6 +54,8 @@ lifecycle: "active"
         │   └── 2051 · 至期限尚無首次登陸的乘員平安返抵地球：later-mars-late-light-away (70% | 路徑 0.56%) [pending] *
         └── 2051 · 至 2051 年底仍無人登陸火星: no-mars-late-light (95% | 路徑 19%) [pending] *
 ```
+
+多趟小型貨運可以備齊遠征物資，卻仍落在單趟未滿十公噸的分支。反過來，另一個計畫成功送達十公噸，也可能降在乘組用不到的地點。要判斷是否真的支援載人任務，得比對酬載清單、著陸地點與使用權。返航還要看實際登陸日期。即使 2051 年底才登陸、當年已來不及返回地球，首次載人登陸仍算達成。
 
 ## 可觀測里程碑
 
@@ -112,8 +114,8 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `heavy-cargo-after-moon` | 單次在火星著陸送達十公噸貨物 | 40% | 30% | `low` | `pending` | `active` |
-| `cargo-late-after-moon` | 單次火星著陸送達量未達十公噸 | 60% | 45% | `low` | `pending` | `active` |
+| `heavy-cargo-after-moon` | 單趟無人火星著陸送達至少十公噸可用酬載 | 40% | 30% | `low` | `pending` | `active` |
+| `cargo-late-after-moon` | 沒有單趟無人火星著陸送達十公噸可用酬載 | 60% | 45% | `low` | `pending` | `active` |
 
 重返月面有機會保留飛行團隊、預算及重型運輸能力，贊助者可能進一步出資把電力設備或居住艙送到火星。但後續一系列登月任務也會動用同一批工程師與預算，月球更無法提供進入火星大氣層的飛行驗證。因此仍以火星貨運延後的 60% 高於達標的 40%。若有著陸器取得正式合約，且公開有效載荷和赴火星的發射時段，將上調後者。
 
@@ -125,8 +127,8 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `heavy-cargo-after-delay` | 單次在火星著陸送達十公噸貨物 | 20% | 5% | `low` | `pending` | `active` |
-| `cargo-late-after-delay` | 單次火星著陸送達量未達十公噸 | 80% | 20% | `low` | `pending` | `active` |
+| `heavy-cargo-after-delay` | 單趟無人火星著陸送達至少十公噸可用酬載 | 20% | 5% | `low` | `pending` | `active` |
+| `cargo-late-after-delay` | 沒有單趟無人火星著陸送達十公噸可用酬載 | 80% | 20% | `low` | `pending` | `active` |
 
 影響整體運載能力或預算的問題會同時拖慢兩個目的地。保留 20% 給貨運先行，是考慮到問題可能限於登月機，也可能有企業或政府直接出資示範火星貨運。兩條貨運路徑之後都仍可能有人登月。應查證由誰承擔示範失敗的損失，以及第二次機會是否已有經費。
 
@@ -283,6 +285,8 @@ lifecycle: "active"
 後續檢視時應比較發射承諾、火星地表驗收的貨物、無人上升試驗、備品庫存及乘組維修工時。大宗貨運著陸可釐清其中一項不確定性，長途飛行中的暴露、自主維修和撤離仍待解決。[待解問題](../open-questions-tw.md)持續追蹤這些檢核。2151 年預測另問最後五年內火星表面是否始終有人。兩棵樹共用部分證據，不能假設事件彼此獨立而直接相乘。[國際太空探索](./international-space-exploration.md)
 
 ## 修訂紀錄
+
+- `2026-11-30` 區分無人貨運的單趟實績、乘組能使用的物資，以及期限內是否來得及返航。 [修訂紀錄](../sessions/2026-11-30-forecast-paths.md)
 
 - **2026-11-29** 以三種有效氧回收率比較錯過一次補給時，須補充多少代謝用氧。[待解問題研究](../sessions/2026-11-29-open-questions-research.md)
 

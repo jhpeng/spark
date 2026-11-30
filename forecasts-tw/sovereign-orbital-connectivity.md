@@ -3,7 +3,7 @@ title: "歐洲公共衛星通訊"
 id: "sovereign-orbital-connectivity"
 period: "2026-11-28/2051-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-28"
+updated: "2026-11-30"
 lifecycle: "active"
 ---
 
@@ -22,32 +22,34 @@ lifecycle: "active"
 ├── 2031 · 會員國民政機關使用 IRIS² 衛星: civil-use (60% | 路徑 60%) [pending]
 │   ├── 2041 · 新增公款訂單交付民用服務: funded-early (80% | 路徑 48%) [pending]
 │   │   ├── 2051 · 會員國與境外夥伴均連用兩年: cross-border-funded-early (70% | 路徑 33.6%) [pending]
-│   │   │   ├── 2051 · 境外民政機關在緊急事件中取得危機容量: external-crisis-funded-early (40% | 路徑 13.44%) [pending] *
-│   │   │   └── 2051 · 境外民用未達危機容量啟用門檻: no-external-crisis-funded-early (60% | 路徑 20.16%) [pending] *
+│   │   │   ├── 2051 · 連年使用服務的境外夥伴在實際緊急事件中用到保留容量: external-crisis-funded-early (40% | 路徑 13.44%) [pending] *
+│   │   │   └── 2051 · 連年使用服務的境外夥伴未在實際緊急事件中動用合格配額: no-external-crisis-funded-early (60% | 路徑 20.16%) [pending] *
 │   │   ├── 2051 · 有會員國連用兩年，未有境外夥伴連用兩年: member-use-funded-early (20% | 路徑 9.6%) [pending] *
 │   │   └── 2051 · 沒有會員國連用兩年: no-member-use-funded-early (10% | 路徑 4.8%) [pending] *
 │   └── 2041 · 至 2041 年尚無後續訂單交付達標: unfunded-early (20% | 路徑 12%) [pending]
 │       ├── 2051 · 會員國與境外夥伴均連用兩年: cross-border-unfunded-early (35% | 路徑 4.2%) [pending]
-│       │   ├── 2051 · 境外民政機關在緊急事件中取得危機容量: external-crisis-unfunded-early (25% | 路徑 1.05%) [pending] *
-│       │   └── 2051 · 境外民用未達危機容量啟用門檻: no-external-crisis-unfunded-early (75% | 路徑 3.15%) [pending] *
+│       │   ├── 2051 · 連年使用服務的境外夥伴在實際緊急事件中用到保留容量: external-crisis-unfunded-early (25% | 路徑 1.05%) [pending] *
+│       │   └── 2051 · 連年使用服務的境外夥伴未在實際緊急事件中動用合格配額: no-external-crisis-unfunded-early (75% | 路徑 3.15%) [pending] *
 │       ├── 2051 · 有會員國連用兩年，未有境外夥伴連用兩年: member-use-unfunded-early (35% | 路徑 4.2%) [pending] *
 │       └── 2051 · 沒有會員國連用兩年: no-member-use-unfunded-early (30% | 路徑 3.6%) [pending] *
 └── 2031 · 至 2031 年尚無民用達標: civil-delay (40% | 路徑 40%) [pending]
     ├── 2041 · 新增公款訂單交付民用服務: funded-late (50% | 路徑 20%) [pending]
     │   ├── 2051 · 會員國與境外夥伴均連用兩年: cross-border-funded-late (70% | 路徑 14%) [pending]
-    │   │   ├── 2051 · 境外民政機關在緊急事件中取得危機容量: external-crisis-funded-late (40% | 路徑 5.6%) [pending] *
-    │   │   └── 2051 · 境外民用未達危機容量啟用門檻: no-external-crisis-funded-late (60% | 路徑 8.4%) [pending] *
+    │   │   ├── 2051 · 連年使用服務的境外夥伴在實際緊急事件中用到保留容量: external-crisis-funded-late (40% | 路徑 5.6%) [pending] *
+    │   │   └── 2051 · 連年使用服務的境外夥伴未在實際緊急事件中動用合格配額: no-external-crisis-funded-late (60% | 路徑 8.4%) [pending] *
     │   ├── 2051 · 有會員國連用兩年，未有境外夥伴連用兩年: member-use-funded-late (20% | 路徑 4%) [pending] *
     │   └── 2051 · 沒有會員國連用兩年: no-member-use-funded-late (10% | 路徑 2%) [pending] *
     └── 2041 · 至 2041 年尚無後續訂單交付達標: unfunded-late (50% | 路徑 20%) [pending]
         ├── 2051 · 會員國與境外夥伴均連用兩年: cross-border-unfunded-late (35% | 路徑 7%) [pending]
-        │   ├── 2051 · 境外民政機關在緊急事件中取得危機容量: external-crisis-unfunded-late (25% | 路徑 1.75%) [pending] *
-        │   └── 2051 · 境外民用未達危機容量啟用門檻: no-external-crisis-unfunded-late (75% | 路徑 5.25%) [pending] *
+        │   ├── 2051 · 連年使用服務的境外夥伴在實際緊急事件中用到保留容量: external-crisis-unfunded-late (25% | 路徑 1.75%) [pending] *
+        │   └── 2051 · 連年使用服務的境外夥伴未在實際緊急事件中動用合格配額: no-external-crisis-unfunded-late (75% | 路徑 5.25%) [pending] *
         ├── 2051 · 有會員國連用兩年，未有境外夥伴連用兩年: member-use-unfunded-late (35% | 路徑 7%) [pending] *
         └── 2051 · 沒有會員國連用兩年: no-member-use-unfunded-late (30% | 路徑 6%) [pending] *
 ```
 
-在兩側均連續使用的路徑下，2041 年已有續購者占總體 47.6%，其餘占 11.2%。對已續購的境外夥伴，估計期末兩年間啟用危機配額的機率為 40%；續購未達標則估 25%，因為較短的準備時間影響訓練、配額與可用終端設備。這些是對服務準備情況與緊急事件出現機會的主觀判斷，尚無實際使用頻率可供校準。跨境連續服務且啟用危機容量的合計機率為 47.6% × 40% ＋ 11.2% × 25% ＝ **21.84%**。
+夥伴可以連續兩年日常使用服務，期間卻沒有發生緊急事件。即使終端和配額都已就緒，這仍歸入未動用的一支。21.84% 衡量的是跨境持續使用且確實動用配額的機率。若要估緊急事件發生時能否成功供應，分母應是合格的緊急事件。
+
+在兩側均連續使用的路徑下，2041 年已有續購者占總體 47.6%，其餘占 11.2%。若歐盟或參與政府已出資續購服務，估計境外夥伴在期末兩年間啟用危機配額的機率為 40%；續購未達標則估 25%，因為較短的準備時間影響訓練、配額與可用終端設備。這些是對服務準備情況與緊急事件出現機會的主觀判斷，尚無實際使用頻率可供校準。跨境連續服務且啟用危機容量的合計機率為 47.6% × 40% ＋ 11.2% × 25% ＝ **21.84%**。
 
 即使民用首次使用延後，後續預算仍可能補回服務。若 2031 年的首次民用機率從 60% 降到 40%，其餘條件機率維持不變，則 2037–2041 年新訂單交付服務的機率為 62%，2050、2051 連續兩年皆有歐盟與境外用戶的機率為 56.7%。若改將兩種持續使用情境下的危機備援實際動用機率各減半，持續跨境使用且確實動用備援的合計機率會由 21.84% 降至 10.92%。對境外民用機關，更有辨識力的紀錄是確實發生的緊急事件、適用的容量分配，以及實際接通。政府可能基於安全需求編列汰換衛星的經費，同時仍在洪災期間限制各方可用的頻寬。[參與資格、危機備援與汰換需求](../wiki-tw/society/pooled-satellite-connectivity.md)
 
@@ -192,8 +194,8 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `external-crisis-funded-early` | 境外民政機關在緊急事件中取得危機容量 | 40% | 13.44% | `very-low` | `pending` | `active` |
-| `no-external-crisis-funded-early` | 境外民用未達危機容量啟用門檻 | 60% | 20.16% | `very-low` | `pending` | `active` |
+| `external-crisis-funded-early` | 連年使用服務的境外夥伴在實際緊急事件中用到保留容量 | 40% | 13.44% | `very-low` | `pending` | `active` |
+| `no-external-crisis-funded-early` | 連年使用服務的境外夥伴未在實際緊急事件中動用合格配額 | 60% | 20.16% | `very-low` | `pending` | `active` |
 
 - **`external-crisis-funded-early`**: 續購可維持境外用戶訓練及危機容量，遇到適當事件時能啟用。
 - **`no-external-crisis-funded-early`**: 境外夥伴可長期執行例行公務，即使發生緊急事件也可能用常規配額或國家網路。
@@ -207,8 +209,8 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `external-crisis-unfunded-early` | 境外民政機關在緊急事件中取得危機容量 | 25% | 1.05% | `very-low` | `pending` | `active` |
-| `no-external-crisis-unfunded-early` | 境外民用未達危機容量啟用門檻 | 75% | 3.15% | `very-low` | `pending` | `active` |
+| `external-crisis-unfunded-early` | 連年使用服務的境外夥伴在實際緊急事件中用到保留容量 | 25% | 1.05% | `very-low` | `pending` | `active` |
+| `no-external-crisis-unfunded-early` | 連年使用服務的境外夥伴未在實際緊急事件中動用合格配額 | 75% | 3.15% | `very-low` | `pending` | `active` |
 
 - **`external-crisis-unfunded-early`**: 即使續購延誤，後來恢復的系統仍可支援有準備的境外應變單位。
 - **`no-external-crisis-unfunded-early`**: 恢復後的民用服務可能只夠例行用途；這兩年也可能沒有符合條件的事故。
@@ -222,8 +224,8 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `external-crisis-funded-late` | 境外民政機關在緊急事件中取得危機容量 | 40% | 5.6% | `very-low` | `pending` | `active` |
-| `no-external-crisis-funded-late` | 境外民用未達危機容量啟用門檻 | 60% | 8.4% | `very-low` | `pending` | `active` |
+| `external-crisis-funded-late` | 連年使用服務的境外夥伴在實際緊急事件中用到保留容量 | 40% | 5.6% | `very-low` | `pending` | `active` |
+| `no-external-crisis-funded-late` | 連年使用服務的境外夥伴未在實際緊急事件中動用合格配額 | 60% | 8.4% | `very-low` | `pending` | `active` |
 
 - **`external-crisis-funded-late`**: 續購可維持境外用戶訓練及危機容量，遇到適當事件時能啟用。
 - **`no-external-crisis-funded-late`**: 境外夥伴可長期執行例行公務，即使發生緊急事件也可能用常規配額或國家網路。
@@ -237,8 +239,8 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `external-crisis-unfunded-late` | 境外民政機關在緊急事件中取得危機容量 | 25% | 1.75% | `very-low` | `pending` | `active` |
-| `no-external-crisis-unfunded-late` | 境外民用未達危機容量啟用門檻 | 75% | 5.25% | `very-low` | `pending` | `active` |
+| `external-crisis-unfunded-late` | 連年使用服務的境外夥伴在實際緊急事件中用到保留容量 | 25% | 1.75% | `very-low` | `pending` | `active` |
+| `no-external-crisis-unfunded-late` | 連年使用服務的境外夥伴未在實際緊急事件中動用合格配額 | 75% | 5.25% | `very-low` | `pending` | `active` |
 
 - **`external-crisis-unfunded-late`**: 即使續購延誤，後來恢復的系統仍可支援有準備的境外應變單位。
 - **`no-external-crisis-unfunded-late`**: 恢復後的民用服務可能只夠例行用途；這兩年也可能沒有符合條件的事故。
@@ -251,6 +253,8 @@ lifecycle: "active"
 **汰換數量估算。** 若採用規劃中的 330 顆較高軌位低軌衛星，並假設平均服役五至十年，待星群服役年齡均勻分布後，每年約須汰換 33–66 顆（330 除以服役年數）。這是情境假設，IRIS² 的實際平均壽命仍待測量。若首批衛星年齡集中，日後數年的發射需求也可能集中。可追蹤退役年齡、產能、發射批次與汰換出資者。上述使用機率容許 2051 年規模與原定不同，也容許消費者寬頻未能獲利。[衛星汰換量與出資方式](../wiki-tw/society/pooled-satellite-connectivity.md) · [規劃部署數量](https://eu-space.europa.eu/news/observer-how-european-union-accelerating-and-reinforcing-iris2) · [物理限制](../canon/laws-tw.md) · [買家與成本回收的待解問題](../open-questions-tw.md)
 
 ## 修訂紀錄
+
+- `2026-11-30` 區分緊急配額的實際動用與就緒狀態，並區別續購出資者與境外使用者。 [修訂紀錄](../sessions/2026-11-30-forecast-paths.md)
 
 - **2026-11-28** 初次推估民用服務、後續公款採購與境外夥伴持續使用。 [工作階段紀錄](../sessions/2026-11-28-space-events-to-2051.md)
 - **2026-11-28** 保留民用首發、續購、境外持續使用的權重。在四條跨境民用路徑加入緊急事件中實際動用危機預留容量的條件。 [複核紀錄](../sessions/2026-11-28-space-exploration-reassessment.md)

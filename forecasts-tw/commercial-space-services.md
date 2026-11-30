@@ -3,43 +3,35 @@ title: "商業太空服務與政府買家"
 id: "commercial-space-services"
 period: "2026-11-28/2151-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-29"
+updated: "2026-11-30"
 lifecycle: "active"
 ---
 
 # 商業太空服務與政府買家
 
-誰會買下 ISS 退役後的服務？第一棵樹追蹤載人商業太空站的客戶與深空探測成果的買家。第二棵樹追蹤歐洲太空總署（ESA）能否在民間太空站取得長期實驗設施並續購。使用者提出公私部門需求可能不同，這兩棵預測樹的里程碑與機率是依 2026 年 11 月 28 日證據做的主觀估計。[共用基準](./index.md) · [太空公司的商業模式](../wiki-tw/concepts/commercial-space-exploration.md) · [國際太空探索預測](./international-space-exploration.md)
+ISS 退役後，誰會購買民營太空站的服務？兩棵樹分別追蹤站方的收入來源，以及歐洲太空總署（ESA）是否續購實驗室時段。另一棵樹追蹤地月系統以外的探索由誰出資。公私部門的需求差異由使用者提出，機率是根據 2026 年 11 月資料所作的主觀判斷。[共用基準](./index.md) · [太空公司的商業模式](../wiki-tw/concepts/commercial-space-exploration.md) · [國際太空探索預測](./international-space-exploration.md)
 
 [短期（5 年內，逐年）](#短期預測) · [中期（25 年內，每 5 年）](#中期預測) · [長期（125 年內，每 25 年）](#長期預測)
 
 ## 樹狀總覽
 
-### 太空站營收與深空探索訂單
+### 誰會付費使用太空站？
 
-各項權重都是主觀判斷。中期估計為 65% × 30% ＋ 35% × 15% ＝ 24.75%。推到最後一層，我們對 2051 年結果相同的路徑給予相同權重，加總得 24.75% × 40% ＋ 75.25% × 15% ≈ 21%。這些條件機率的差距反映我們對長期培養獨立買家的判斷。這裡沒有假定特定公司存續，也容許民間載人站市場尚未形成，就先有民間行星探測。下表保留精確乘積供核對。
+付費訪站證明業者能交付服務。第一筆訂單可以來自政府，往後幾十年政府也可能一直是最大買家。合計如期與延後訪站兩條路徑，2049–2051 年有一座站每年過半服務收入來自民間的機率是 65% × 30% ＋ 35% × 15% ＝ **24.75%**。
 
 ```text
 2026 年基準（index）
 ├── 2031 · 商業太空站接待付費客戶: paid-station-visit (65% | 路徑 65%) [pending]
-│   ├── 2051 · 有一座太空站的營收過半來自民間終端客戶: majority-private-station-visit (30% | 路徑 19.5%) [pending]
-│   │   ├── 2151 · 民間客戶支付兩次深空探索交付的大部分成本: repeat-deep-space-private-station-visit (40% | 路徑 7.8%) [pending] *
-│   │   └── 2151 · 符合條件的深空探索交付少於兩次: no-repeat-deep-space-private-station-visit (60% | 路徑 11.7%) [pending] *
-│   └── 2051 · 尚無太空站達成民間營收門檻: other-revenue-station-visit (70% | 路徑 45.5%) [pending]
-│       ├── 2151 · 民間客戶支付兩次深空探索交付的大部分成本: repeat-deep-space-other-station-visit (15% | 路徑 6.825%) [pending] *
-│       └── 2151 · 符合條件的深空探索交付少於兩次: no-repeat-deep-space-other-station-visit (85% | 路徑 38.675%) [pending] *
+│   ├── 2051 · 有一座太空站的營收過半來自民間終端客戶: majority-private-station-visit (30% | 路徑 19.5%) [pending] *
+│   └── 2051 · 尚無太空站達成民間營收門檻: other-revenue-station-visit (70% | 路徑 45.5%) [pending] *
 └── 2031 · 付費商業太空站訪問尚未達標: no-paid-station-visit (35% | 路徑 35%) [pending]
-    ├── 2051 · 有一座太空站的營收過半來自民間終端客戶: majority-private-station-delay (15% | 路徑 5.25%) [pending]
-    │   ├── 2151 · 民間客戶支付兩次深空探索交付的大部分成本: repeat-deep-space-private-station-delay (40% | 路徑 2.1%) [pending] *
-    │   └── 2151 · 符合條件的深空探索交付少於兩次: no-repeat-deep-space-private-station-delay (60% | 路徑 3.15%) [pending] *
-    └── 2051 · 尚無太空站達成民間營收門檻: other-revenue-station-delay (85% | 路徑 29.75%) [pending]
-        ├── 2151 · 民間客戶支付兩次深空探索交付的大部分成本: repeat-deep-space-other-station-delay (15% | 路徑 4.4625%) [pending] *
-        └── 2151 · 符合條件的深空探索交付少於兩次: no-repeat-deep-space-other-station-delay (85% | 路徑 25.2875%) [pending] *
+    ├── 2051 · 有一座太空站的營收過半來自民間終端客戶: majority-private-station-delay (15% | 路徑 5.25%) [pending] *
+    └── 2051 · 尚無太空站達成民間營收門檻: other-revenue-station-delay (85% | 路徑 29.75%) [pending] *
 ```
 
 ### ESA 使用商業太空站實驗設施
 
-兩棵樹分別從共同基準出發。一座營收主要來自政府的太空站仍可能支援歐洲研究。ESA 最後五年續購的估計為 45% × 65% ＋ 55% × 30% ＝ **45.75%**。
+一座營收主要來自政府的太空站仍可能支援歐洲研究。ESA 最後五年續購的估計為 45% × 65% ＋ 55% × 30% ＝ **45.75%**。
 
 ```text
 2026 年基準（index）
@@ -49,6 +41,16 @@ lifecycle: "active"
 └── 2036 · ESA 尚未用完合格的實驗設施時段: no-esa-lab-block (55% | 路徑 55%) [pending]
     ├── 2051 · ESA 在起步延遲後仍跨年使用並續購: esa-repeat-after-delay (30% | 路徑 16.5%) [pending] *
     └── 2051 · ESA 起步延遲，續購或使用未達門檻: no-esa-repeat-after-delay (70% | 路徑 38.5%) [pending] *
+```
+
+### 民間購買深空探索成果
+
+買家可能先購買一次小行星勘查成果，確認它有價值後，再委託第二趟任務。可查驗的是兩趟任務各有客戶驗收成果，且各自的實收款超過直接成本的一半。購買近地軌道太空站研究時段的可以是另一群客戶。
+
+```text
+2026 基準 (index)
+├── 2151 · 兩趟深空任務各由民間買家支付過半直接成本：private-deep-space-deliveries (21% | 路徑 21%) [pending] *
+└── 2151 · 由民間買家支付過半直接成本的深空任務少於兩趟：fewer-private-deep-space-deliveries (79% | 路徑 79%) [pending] *
 ```
 
 ## 怎樣判斷商業化進展？
@@ -83,7 +85,7 @@ NASA 在 2019 年的需求研究中估計，模擬深空任務需要四人共同
 
 GAO 在 2026 年 6 月記錄，一名 NASA 官員認為預算可能只夠支持一站。受訪企業也表示，即使空窗只有一、兩年，營收或能力仍會受損。獨立飛行的民營站只要履行一次訂單，就能達成 2031 年的門檻，故保留 65%。2051 年卻要有民間買家自費，連續三年營收過半。若能提早訪站，少數專攻旅遊的業者仍有近二十年爭取客戶，估 30%。若起步延誤，供應商退出、依賴公共訂單的風險較高，估 15%。到了 2036 年可查是否有政府買下多次研究時段，2046 年再查私人旅客及民間實驗室是否自費續購。這能分辨公款續約維繫研究、主要客群轉向旅遊，以及太空站停業三種發展。[GAO 對預算、需求與營運空窗的調查，第 8–10 頁](https://www.gao.gov/assets/gao-26-107805.pdf)
 
-中國與巴基斯坦已示範另一條路。2026 年 11 月，一名巴基斯坦酬載專家經雙邊安排搭神舟二十四號前往天宮。政府可能選擇向夥伴國取得席位，民間站也可能靠外國政府買實驗時段維持營運。兩種情況都需要追溯付款義務。對 2151 年的結果，可做一項敏感度檢查。若經過百年，到 2051 年的載人站客群已無法區分後來的深空需求，四種歷史一律給 20%，合計即為 20%。與原估約 21% 接近，但在民間營收過半的歷史下，條件機率就從 40% 降至 20%，可見總數接近也無法驗證百年關聯。[雙邊協議與研究買家](../wiki-tw/concepts/commercial-space-exploration.md)
+中國與巴基斯坦已示範另一條路。2026 年 11 月，一名巴基斯坦酬載專家經雙邊安排搭神舟二十四號前往天宮。政府可能選擇向夥伴國取得席位，民間站也可能靠外國政府買實驗時段維持營運。兩種情況都需要追溯付款義務。 [雙邊協議與研究買家](../wiki-tw/concepts/commercial-space-exploration.md)
 
 ### 首批任務後的長期輪值由誰出資
 
@@ -196,71 +198,28 @@ ESA 已洽談具體的預留時段與設備。十年給另一家業者承接的�
 
 ## 長期預測
 
-### 2151 — 已付費訪站、後續民間站務營收過半
+### 2151 — 誰為兩趟深空探索的成果付費？
 
-- **前置路徑**: `majority-private-station-visit`
+- **前置路徑**: `index`
 - **問題**: 2142–2151 年間，是否有兩趟完成交付的深空探索任務，各自由民間終端客戶支付過半直接成本？
 - **期限**: `2151-12-31` · **證據截點**: `2026-11-28`
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `repeat-deep-space-private-station-visit` | 民間客戶支付兩次深空探索交付的大部分成本 | 40% | 7.8% | `very-low` | `pending` | `active` |
-| `no-repeat-deep-space-private-station-visit` | 符合條件的深空探索交付少於兩次 | 60% | 11.7% | `very-low` | `pending` | `active` |
+| `private-deep-space-deliveries` | 兩趟深空任務各由民間買家支付過半直接成本 | 21% | 21% | `very-low` | `pending` | `active` |
+| `fewer-private-deep-space-deliveries` | 由民間買家支付過半直接成本的深空任務少於兩趟 | 79% | 79% | `very-low` | `pending` | `active` |
 
-- **`repeat-deep-space-private-station-visit`**: 民間客戶若習慣持續購買太空服務，向遠處天體訂購觀測或探勘的機會會上升。交付物仍須值得客戶支付任務的大部分成本。
-- **`no-repeat-deep-space-private-station-visit`**: 軌道旅客與實驗室客戶未必需要其他行星的資料。深空科學仍可能主要由公共經費支應。
-- **驗證與修訂訊號**: 查客戶驗收的目標資料或樣品、有資金的後續訂單、買家與承包商關係、政府分攤金額及任務直接支出。
-
-### 2151 — 已付費訪站、後續民間站務營收未達門檻
-
-- **前置路徑**: `other-revenue-station-visit`
-- **問題**: 2142–2151 年間，是否有兩趟完成交付的深空探索任務，各自由民間終端客戶支付過半直接成本？
-- **期限**: `2151-12-31` · **證據截點**: `2026-11-28`
-
-| 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
-|---|---|---:|---:|---|---|---|
-| `repeat-deep-space-other-station-visit` | 民間客戶支付兩次深空探索交付的大部分成本 | 15% | 6.825% | `very-low` | `pending` | `active` |
-| `no-repeat-deep-space-other-station-visit` | 符合條件的深空探索交付少於兩次 | 85% | 38.675% | `very-low` | `pending` | `active` |
-
-- **`repeat-deep-space-other-station-visit`**: 即使載人站市場有限，若無人載具能以低成本再訪，仍可能出現小行星資料或材料市場。
-- **`no-repeat-deep-space-other-station-visit`**: 即使缺乏付費客戶，政府或捐助者仍可支持探測，公司仍可承造太空船，也容得下任務中斷的情境。
-- **驗證與修訂訊號**: 查客戶驗收的目標資料或樣品、有資金的後續訂單、買家與承包商關係、政府分攤金額及任務直接支出。
-
-### 2151 — 付費訪站延誤、後續民間站務營收過半
-
-- **前置路徑**: `majority-private-station-delay`
-- **問題**: 2142–2151 年間，是否有兩趟完成交付的深空探索任務，各自由民間終端客戶支付過半直接成本？
-- **期限**: `2151-12-31` · **證據截點**: `2026-11-28`
-
-| 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
-|---|---|---:|---:|---|---|---|
-| `repeat-deep-space-private-station-delay` | 民間客戶支付兩次深空探索交付的大部分成本 | 40% | 2.1% | `very-low` | `pending` | `active` |
-| `no-repeat-deep-space-private-station-delay` | 符合條件的深空探索交付少於兩次 | 60% | 3.15% | `very-low` | `pending` | `active` |
-
-- **`repeat-deep-space-private-station-delay`**: 民間客戶若習慣持續購買太空服務，向遠處天體訂購觀測或探勘的機會會上升。交付物仍須值得客戶支付任務的大部分成本。
-- **`no-repeat-deep-space-private-station-delay`**: 軌道旅客與實驗室客戶未必需要其他行星的資料。深空科學仍可能主要由公共經費支應。
-- **驗證與修訂訊號**: 查客戶驗收的目標資料或樣品、有資金的後續訂單、買家與承包商關係、政府分攤金額及任務直接支出。
-
-### 2151 — 付費訪站延誤、後續民間站務營收未達門檻
-
-- **前置路徑**: `other-revenue-station-delay`
-- **問題**: 2142–2151 年間，是否有兩趟完成交付的深空探索任務，各自由民間終端客戶支付過半直接成本？
-- **期限**: `2151-12-31` · **證據截點**: `2026-11-28`
-
-| 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
-|---|---|---:|---:|---|---|---|
-| `repeat-deep-space-other-station-delay` | 民間客戶支付兩次深空探索交付的大部分成本 | 15% | 4.4625% | `very-low` | `pending` | `active` |
-| `no-repeat-deep-space-other-station-delay` | 符合條件的深空探索交付少於兩次 | 85% | 25.2875% | `very-low` | `pending` | `active` |
-
-- **`repeat-deep-space-other-station-delay`**: 即使載人站市場有限，若無人載具能以低成本再訪，仍可能出現小行星資料或材料市場。
-- **`no-repeat-deep-space-other-station-delay`**: 即使缺乏付費客戶，政府或捐助者仍可支持探測，公司仍可承造太空船，也容得下任務中斷的情境。
-- **驗證與修訂訊號**: 查客戶驗收的目標資料或樣品、有資金的後續訂單、買家與承包商關係、政府分攤金額及任務直接支出。
+- **`private-deep-space-deliveries`**: 客戶可能在驗收小行星勘查成果後委託下一趟任務，也可能是兩個不同客戶各買一次。21% 是舊版四條成功路徑合計 21.1875% 的整數估值。
+- **`fewer-private-deep-space-deliveries`**: 只有一趟任務取得足額的民間訂單，或每趟都由公款支付大部分成本，深空探索都能持續。
+- **驗證與修訂訊號**: 逐趟核對驗收、直接成本，以及支付成果費用的最終買家。[探索服務的買家與成本](../wiki-tw/concepts/commercial-space-exploration.md)
 
 ## 檢查點與依賴條件
 
 在太空站決標、硬體整合測試、首次乘組抵達及買方身分公開時，重新檢視近期估計。等到客戶續約或贊助者撤資，再檢視中期估計。衛星寬頻市場、企業著陸器的科研成果、軌道 AI 原型各自驗證不同的主張，仍須另查太空站與深空任務的銷售。[政府買家](../wiki-tw/society/state-funded-space-industry.md) · [運算需求](../wiki-tw/concepts/ai-driven-industrial-demand.md) · [待解問題](../open-questions-tw.md)
 
 ## 修訂紀錄
+
+- `2026-11-30` 退役四組依太空站歷史判定的深空分岔。太空站營收有助研判站務續購，推估百年後購買深空成果的客戶則需要另外的證據。 [修訂紀錄](../sessions/2026-11-30-forecast-paths.md) · [已退役的路徑、結果 ID 與估值](https://github.com/jhpeng/spark/blob/e42351cb7c9ab65a72ad278aefd61ecd2b8c9cf2/forecasts-tw/commercial-space-services.md)
 
 - **2026-11-29** 加入加拿大已簽訂的實驗補助及 ESA 的 Haven-1 實驗採購，據此查研究出資與實際可用的後繼站輪值。[待解問題研究](../sessions/2026-11-29-open-questions-research.md)
 

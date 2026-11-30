@@ -3,7 +3,7 @@ title: "誰有權替地外聚落制定對居民有約束力的規則？"
 id: "settlement-government"
 period: "2026-11-28/2076-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-28"
+updated: "2026-11-30"
 lifecycle: "active"
 ---
 
@@ -17,13 +17,15 @@ lifecycle: "active"
 
 ```text
 2026 基準（總覽）
-├── 2051 · 有人在民營設施以居民身分住滿一年: resident-by-2051 (20% | 路徑 20%) [pending]
-│   ├── 2076 · 公司制定的公共規則實際適用於非員工居民: company-rule-after-residence (30% | 路徑 6%) [pending] *
+├── 2051 · 有人在民營太空設施連續住滿一年，並以此為主要住所: resident-by-2051 (20% | 路徑 20%) [pending]
+│   ├── 2076 · 公司依公共授權對非員工居民行使居留或徵費權: company-rule-after-residence (30% | 路徑 6%) [pending] *
 │   └── 2076 · 未有公司行使此項公權力: no-company-rule-after-residence (70% | 路徑 14%) [pending] *
 └── 2051 · 未有人符合居住一年的門檻: no-resident-by-2051 (80% | 路徑 80%) [pending]
-    ├── 2076 · 公司在較晚形成的聚落實際行使此項公權力: company-rule-after-delay (5% | 路徑 4%) [pending] *
+    ├── 2076 · 公司依公共授權對非員工居民行使居留或徵費權: company-rule-after-delay (5% | 路徑 4%) [pending] *
     └── 2076 · 未有公司行使此項公權力: no-company-rule-after-delay (95% | 路徑 76%) [pending] *
 ```
+
+錯過 2051 年門檻後的 5% 包含兩步：到 2076 年，有據點先符合主要住所條件，接著公司在該處對非員工居民行使獲授的公權力。其餘 95% 同時容納居民由公共議會治理，以及一直無人定居的情況。要估聚落形成的機率，仍須分辨這兩種歷史。
 
 ## 證據與判定
 
@@ -41,7 +43,7 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `resident-by-2051` | 有人在民營設施以居民身分住滿一年 | 20% | 20% | `low` | `pending` | `active` |
+| `resident-by-2051` | 有人在民營太空設施連續住滿一年，並以此為主要住所 | 20% | 20% | `low` | `pending` | `active` |
 | `no-resident-by-2051` | 未有人符合居住一年的門檻 | 80% | 80% | `low` | `pending` | `active` |
 
 - **`resident-by-2051`**: 一處設施、一位居民即可成立。即使聚落距離自給自足還很遠，富裕家戶或想留住熟手的出資者也可能付得起床位與返航費用。
@@ -58,7 +60,7 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `company-rule-after-residence` | 公司制定的公共規則實際適用於非員工居民 | 30% | 6% | `low` | `pending` | `active` |
+| `company-rule-after-residence` | 公司依公共授權對非員工居民行使居留或徵費權 | 30% | 6% | `low` | `pending` | `active` |
 | `no-company-rule-after-residence` | 未有公司行使此項公權力 | 70% | 14% | `low` | `pending` | `active` |
 
 - **`company-rule-after-residence`**: 公部門可能委託負擔共同維生成本的業者訂定公費。較早有家戶入住，也給其他雇主、非員工居民及民事爭議留下發展時間。
@@ -73,7 +75,7 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `company-rule-after-delay` | 公司在較晚形成的聚落實際行使此項公權力 | 5% | 4% | `low` | `pending` | `active` |
+| `company-rule-after-delay` | 公司依公共授權對非員工居民行使居留或徵費權 | 5% | 4% | `low` | `pending` | `active` |
 | `no-company-rule-after-delay` | 未有公司行使此項公權力 | 95% | 76% | `low` | `pending` | `active` |
 
 - **`company-rule-after-delay`**: 新的特許契約可以從頭就為住居與地方行政編列經費。設施達到居住門檻後，公司仍須實際行使授予的權力。
@@ -85,6 +87,10 @@ lifecycle: "active"
 按這組主觀權重，到 2076 年出現上述受委託公共治理權的機率為 20% × 30% + 80% × 5% = **10%**。分母包括從未形成聚落的未來。公司非正式支配居民生活、居民自治、國際承認，各自需要不同證據。目前沒有地外聚落的歷史樣本能用來校準這些估計。[條件機率與聯合機率](../wiki-tw/concepts/conditional-and-joint-probability.md)
 
 2017 年起，適用海事勞工規範的被遺棄海員可以直接向擔保機構求償必要生活支援與遣返費用。加州主管機關在永久產權移轉前，透過臨時接管維持 Sativa 供水系統運轉。國際太空站在偵測到聯盟號冷卻液外洩後持續運作，替代飛船在約 73 天後停靠。仰賴返程擔保的家戶須有涵蓋全體的請求權、足以撐到接人時的可用物資，以及實際搭得上的座位。若贊助者或議會能任命並出資支持現場接手的營運商，在處理產權與爭議期間，部分或全部家戶也可安全留在原地。能夠保障服務運轉，有助於落實長租。要確認有人制定影響非員工居留權的規則，仍須查公共授權與實際適用紀錄。[財務擔保、臨時接管與替代載具](../wiki-tw/society/migration-contracts-and-resident-rights.md)
+
+## 修訂紀錄
+
+- `2026-11-30` 釐清較晚定居的路徑同時要求有人長住，以及公司對非員工行使受委託的公權力。 [修訂紀錄](../sessions/2026-11-30-forecast-paths.md)
 
 - `2026-11-28` 新增查核方式，比對營運商退出後獨立控制的儲備能否撐到接手或撤離。案例可用於查核安排是否可行，現有資料仍不足以估計這些安排在地外居住有多普遍，因此保留原估計。[居民維生接管討論](../sessions/2026-11-28-resident-service-continuity.md)
 

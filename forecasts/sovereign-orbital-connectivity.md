@@ -3,7 +3,7 @@ title: "European public satellite connectivity"
 id: "sovereign-orbital-connectivity"
 period: "2026-11-28/2051-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-28"
+updated: "2026-11-30"
 lifecycle: "active"
 ---
 
@@ -22,30 +22,32 @@ The estimates are subjective. Across all paths, the chance of a follow-on delive
 ├── 2031 · An EU civil authority uses an IRIS² spacecraft: civil-use (60% | path 60%) [pending]
 │   ├── 2041 · A new public order delivers civil service: funded-early (80% | path 48%) [pending]
 │   │   ├── 2051 · An EU member and an external partner both use the service in both years: cross-border-funded-early (70% | path 33.6%) [pending]
-│   │   │   ├── 2051 · An external civil authority receives crisis capacity: external-crisis-funded-early (40% | path 13.44%) [pending] *
-│   │   │   └── 2051 · External civil use falls short of the crisis allocation test: no-external-crisis-funded-early (60% | path 20.16%) [pending] *
+│   │   │   ├── 2051 · A recurring external user receives reserved capacity during a real emergency: external-crisis-funded-early (40% | path 13.44%) [pending] *
+│   │   │   └── 2051 · No qualifying emergency draw by a recurring external user: no-external-crisis-funded-early (60% | path 20.16%) [pending] *
 │   │   ├── 2051 · An EU member uses the service in both years without a recurring external partner: member-use-funded-early (20% | path 9.6%) [pending] *
 │   │   └── 2051 · No EU member uses the service in both years: no-member-use-funded-early (10% | path 4.8%) [pending] *
 │   └── 2041 · No qualifying follow-on delivery by 2041: unfunded-early (20% | path 12%) [pending]
 │       ├── 2051 · An EU member and an external partner both use the service in both years: cross-border-unfunded-early (35% | path 4.2%) [pending]
-│       │   ├── 2051 · An external civil authority receives crisis capacity: external-crisis-unfunded-early (25% | path 1.05%) [pending] *
-│       │   └── 2051 · External civil use falls short of the crisis allocation test: no-external-crisis-unfunded-early (75% | path 3.15%) [pending] *
+│       │   ├── 2051 · A recurring external user receives reserved capacity during a real emergency: external-crisis-unfunded-early (25% | path 1.05%) [pending] *
+│       │   └── 2051 · No qualifying emergency draw by a recurring external user: no-external-crisis-unfunded-early (75% | path 3.15%) [pending] *
 │       ├── 2051 · An EU member uses the service in both years without a recurring external partner: member-use-unfunded-early (35% | path 4.2%) [pending] *
 │       └── 2051 · No EU member uses the service in both years: no-member-use-unfunded-early (30% | path 3.6%) [pending] *
 └── 2031 · No qualifying civil use by 2031: civil-delay (40% | path 40%) [pending]
     ├── 2041 · A new public order delivers civil service: funded-late (50% | path 20%) [pending]
     │   ├── 2051 · An EU member and an external partner both use the service in both years: cross-border-funded-late (70% | path 14%) [pending]
-    │   │   ├── 2051 · An external civil authority receives crisis capacity: external-crisis-funded-late (40% | path 5.6%) [pending] *
-    │   │   └── 2051 · External civil use falls short of the crisis allocation test: no-external-crisis-funded-late (60% | path 8.4%) [pending] *
+    │   │   ├── 2051 · A recurring external user receives reserved capacity during a real emergency: external-crisis-funded-late (40% | path 5.6%) [pending] *
+    │   │   └── 2051 · No qualifying emergency draw by a recurring external user: no-external-crisis-funded-late (60% | path 8.4%) [pending] *
     │   ├── 2051 · An EU member uses the service in both years without a recurring external partner: member-use-funded-late (20% | path 4%) [pending] *
     │   └── 2051 · No EU member uses the service in both years: no-member-use-funded-late (10% | path 2%) [pending] *
     └── 2041 · No qualifying follow-on delivery by 2041: unfunded-late (50% | path 20%) [pending]
         ├── 2051 · An EU member and an external partner both use the service in both years: cross-border-unfunded-late (35% | path 7%) [pending]
-        │   ├── 2051 · An external civil authority receives crisis capacity: external-crisis-unfunded-late (25% | path 1.75%) [pending] *
-        │   └── 2051 · External civil use falls short of the crisis allocation test: no-external-crisis-unfunded-late (75% | path 5.25%) [pending] *
+        │   ├── 2051 · A recurring external user receives reserved capacity during a real emergency: external-crisis-unfunded-late (25% | path 1.75%) [pending] *
+        │   └── 2051 · No qualifying emergency draw by a recurring external user: no-external-crisis-unfunded-late (75% | path 5.25%) [pending] *
         ├── 2051 · An EU member uses the service in both years without a recurring external partner: member-use-unfunded-late (35% | path 7%) [pending] *
         └── 2051 · No EU member uses the service in both years: no-member-use-unfunded-late (30% | path 6%) [pending] *
 ```
+
+A partner can use the service in ordinary operations in both years and face no emergency. That history belongs in the no-draw branch even if its terminals and reserve allocation were ready. The 21.84% measures recurring cross-border use together with an actual draw. Estimating performance during emergencies would require counting eligible emergencies as the denominator.
 
 Among recurring cross-border histories, those with a 2041 follow-on order carry 47.6% of all paths and those without carry 11.2%. We assign conditional crisis draws of 40% and 25% respectively. A later restart can leave less time to train staff, reserve capacity and equip terminals. These estimates combine readiness with the chance of a qualifying emergency. There is no observed frequency with which to calibrate them. Recurring cross-border service with a crisis draw therefore totals 47.6% × 40% + 11.2% × 25% = **21.84%**.
 
@@ -192,8 +194,8 @@ A delay in first civil use can be recovered with later appropriations. If its 20
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `external-crisis-funded-early` | An external civil authority receives crisis capacity | 40% | 13.44% | `very-low` | `pending` | `active` |
-| `no-external-crisis-funded-early` | External civil use falls short of the crisis allocation test | 60% | 20.16% | `very-low` | `pending` | `active` |
+| `external-crisis-funded-early` | A recurring external user receives reserved capacity during a real emergency | 40% | 13.44% | `very-low` | `pending` | `active` |
+| `no-external-crisis-funded-early` | No qualifying emergency draw by a recurring external user | 60% | 20.16% | `very-low` | `pending` | `active` |
 
 - **`external-crisis-funded-early`**: Follow-on funding can sustain trained external users and a reserve they can activate in a qualifying emergency.
 - **`no-external-crisis-funded-early`**: Recurring users can rely on routine allocations or a national network during a crisis.
@@ -207,8 +209,8 @@ A delay in first civil use can be recovered with later appropriations. If its 20
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `external-crisis-unfunded-early` | An external civil authority receives crisis capacity | 25% | 1.05% | `very-low` | `pending` | `active` |
-| `no-external-crisis-unfunded-early` | External civil use falls short of the crisis allocation test | 75% | 3.15% | `very-low` | `pending` | `active` |
+| `external-crisis-unfunded-early` | A recurring external user receives reserved capacity during a real emergency | 25% | 1.05% | `very-low` | `pending` | `active` |
+| `no-external-crisis-unfunded-early` | No qualifying emergency draw by a recurring external user | 75% | 3.15% | `very-low` | `pending` | `active` |
 
 - **`external-crisis-unfunded-early`**: A later restart can still give an external emergency authority access when it needs more capacity.
 - **`no-external-crisis-unfunded-early`**: A restarted service could cover routine duty, or no qualifying emergency may occur during those two years.
@@ -222,8 +224,8 @@ A delay in first civil use can be recovered with later appropriations. If its 20
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `external-crisis-funded-late` | An external civil authority receives crisis capacity | 40% | 5.6% | `very-low` | `pending` | `active` |
-| `no-external-crisis-funded-late` | External civil use falls short of the crisis allocation test | 60% | 8.4% | `very-low` | `pending` | `active` |
+| `external-crisis-funded-late` | A recurring external user receives reserved capacity during a real emergency | 40% | 5.6% | `very-low` | `pending` | `active` |
+| `no-external-crisis-funded-late` | No qualifying emergency draw by a recurring external user | 60% | 8.4% | `very-low` | `pending` | `active` |
 
 - **`external-crisis-funded-late`**: Follow-on funding can sustain trained external users and a reserve they can activate in a qualifying emergency.
 - **`no-external-crisis-funded-late`**: Recurring users can rely on routine allocations or a national network during a crisis.
@@ -237,8 +239,8 @@ A delay in first civil use can be recovered with later appropriations. If its 20
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `external-crisis-unfunded-late` | An external civil authority receives crisis capacity | 25% | 1.75% | `very-low` | `pending` | `active` |
-| `no-external-crisis-unfunded-late` | External civil use falls short of the crisis allocation test | 75% | 5.25% | `very-low` | `pending` | `active` |
+| `external-crisis-unfunded-late` | A recurring external user receives reserved capacity during a real emergency | 25% | 1.75% | `very-low` | `pending` | `active` |
+| `no-external-crisis-unfunded-late` | No qualifying emergency draw by a recurring external user | 75% | 5.25% | `very-low` | `pending` | `active` |
 
 - **`external-crisis-unfunded-late`**: A later restart can still give an external emergency authority access when it needs more capacity.
 - **`no-external-crisis-unfunded-late`**: A restarted service could cover routine duty, or no qualifying emergency may occur during those two years.
@@ -251,6 +253,8 @@ In 2029–2031 watch first launches, ground-terminal accreditation and the first
 **Replacement check.** At the planned 330-satellite higher-LEO fleet size, an illustrative mean service life of five to ten years would require about 33–66 replacements annually in a mature staggered fleet (330 divided by lifetime). The range is an assumption, not a measured IRIS² lifetime. A synchronized first generation could concentrate launches in fewer years. Check actual retirement ages, production slots, launch batches and who finances replacement. The access estimates do not assume either a particular fleet size in 2051 or profitable consumer broadband. [Fleet replacement and financing](../wiki/society/pooled-satellite-connectivity.md) · [Planned spacecraft count](https://eu-space.europa.eu/news/observer-how-european-union-accelerating-and-reinforcing-iris2) · [Physical constraints](../canon/laws.md) · [Open questions on buyers and cost recovery](../open-questions.md)
 
 ## Revision history
+
+- `2026-11-30` Distinguished a reserve draw from readiness and identified the payer of the follow-on order. [Revision record](../sessions/2026-11-30-forecast-paths.md)
 
 - **2026-11-28** Initial forecast of civil use, public renewal and recurring access for external partners. [Session record](../sessions/2026-11-28-space-events-to-2051.md)
 - **2026-11-28** Retained first-use, renewal and cross-border weights. Added actual crisis-reserve access under all four recurring cross-border histories. [Reassessment](../sessions/2026-11-28-space-exploration-reassessment.md)

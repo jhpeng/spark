@@ -3,43 +3,35 @@ title: "Commercial space services and the governments that buy them"
 id: "commercial-space-services"
 period: "2026-11-28/2151-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-29"
+updated: "2026-11-30"
 lifecycle: "active"
 ---
 
 # Commercial space services and the governments that buy them
 
-Who buys services as the ISS approaches retirement? The first tree follows crewed-station customers and the buyers of deep-space results. The second follows long-duration laboratory access and renewal by the European Space Agency (ESA) at privately controlled stations. The user raised the distinction between public and private demand. The milestones and probabilities are our judgments as of 28 November 2026. [Common baseline](./index.md) · [Commercial business models](../wiki/concepts/commercial-space-exploration.md) · [International exploration forecast](./international-space-exploration.md)
+Who buys services as the ISS approaches retirement? Two trees follow station customers and repeat ESA laboratory purchases. A third asks who pays for exploration beyond the Earth–Moon system. The user raised the distinction between public and private demand. The probabilities are our judgments at the November 2026 cutoff. [Common baseline](./index.md) · [Commercial business models](../wiki/concepts/commercial-space-exploration.md) · [International exploration forecast](./international-space-exploration.md)
 
 [Annual to year 5](#near-term) · [Every five years to year 25](#medium-term) · [Every 25 years to year 125](#long-term)
 
 ## Tree overview
 
-### Station revenue and deep-space purchases
+### Who pays for station services?
 
-All weights are subjective. The middle estimate is 65% × 30% + 35% × 15% = 24.75%. For the final gate we use the same weights for histories with the same 2051 result. Combining them gives 24.75% × 40% + 75.25% × 15% ≈ 21%. The difference between these conditional weights is a judgment about the chances of selling services to independent customers over many years. We assume neither the survival of specific firms nor a causal requirement for private stations before private interplanetary missions. Exact values below are for checking the arithmetic.
+A paid visit establishes that a station can serve a customer. A government can buy that visit and continue buying most of the service for decades. Across the early and delayed routes the chance of a station earning a private majority in each of 2049–2051 is 65% × 30% + 35% × 15% = **24.75%**.
 
 ```text
 2026 baseline (index)
 ├── 2031 · A paying customer uses a crewed commercial station: paid-station-visit (65% | path 65%) [pending]
-│   ├── 2051 · One station earns a majority from nongovernment customers: majority-private-station-visit (30% | path 19.5%) [pending]
-│   │   ├── 2151 · Nongovernment buyers fund two deep-space exploration deliveries: repeat-deep-space-private-station-visit (40% | path 7.8%) [pending] *
-│   │   └── 2151 · Fewer than two qualifying deep-space deliveries: no-repeat-deep-space-private-station-visit (60% | path 11.7%) [pending] *
-│   └── 2051 · No station meets the private-revenue test: other-revenue-station-visit (70% | path 45.5%) [pending]
-│       ├── 2151 · Nongovernment buyers fund two deep-space exploration deliveries: repeat-deep-space-other-station-visit (15% | path 6.825%) [pending] *
-│       └── 2151 · Fewer than two qualifying deep-space deliveries: no-repeat-deep-space-other-station-visit (85% | path 38.675%) [pending] *
+│   ├── 2051 · One station earns a majority from nongovernment customers: majority-private-station-visit (30% | path 19.5%) [pending] *
+│   └── 2051 · No station meets the private-revenue test: other-revenue-station-visit (70% | path 45.5%) [pending] *
 └── 2031 · No qualifying crewed station visit yet: no-paid-station-visit (35% | path 35%) [pending]
-    ├── 2051 · One station earns a majority from nongovernment customers: majority-private-station-delay (15% | path 5.25%) [pending]
-    │   ├── 2151 · Nongovernment buyers fund two deep-space exploration deliveries: repeat-deep-space-private-station-delay (40% | path 2.1%) [pending] *
-    │   └── 2151 · Fewer than two qualifying deep-space deliveries: no-repeat-deep-space-private-station-delay (60% | path 3.15%) [pending] *
-    └── 2051 · No station meets the private-revenue test: other-revenue-station-delay (85% | path 29.75%) [pending]
-        ├── 2151 · Nongovernment buyers fund two deep-space exploration deliveries: repeat-deep-space-other-station-delay (15% | path 4.4625%) [pending] *
-        └── 2151 · Fewer than two qualifying deep-space deliveries: no-repeat-deep-space-other-station-delay (85% | path 25.2875%) [pending] *
+    ├── 2051 · One station earns a majority from nongovernment customers: majority-private-station-delay (15% | path 5.25%) [pending] *
+    └── 2051 · No station meets the private-revenue test: other-revenue-station-delay (85% | path 29.75%) [pending] *
 ```
 
 ### ESA use of commercial station laboratories
 
-Both trees start from the common baseline and are scored separately. A station earning most of its revenue from governments could still sustain European research. Across both ESA histories, the chance of repeat access in the final five years is 45% × 65% + 55% × 30% = **45.75%**.
+A station earning most of its revenue from governments could still sustain European research. Across both ESA histories, the chance of repeat access in the final five years is 45% × 65% + 55% × 30% = **45.75%**.
 
 ```text
 2026 baseline (index)
@@ -49,6 +41,16 @@ Both trees start from the common baseline and are scored separately. A station e
 └── 2036 · ESA has yet to complete a qualifying laboratory block: no-esa-lab-block (55% | path 55%) [pending]
     ├── 2051 · ESA uses and renews laboratory time after delay: esa-repeat-after-delay (30% | path 16.5%) [pending] *
     └── 2051 · ESA falls short of the repeat-access threshold after delay: no-esa-repeat-after-delay (70% | path 38.5%) [pending] *
+```
+
+### Private purchases of deep-space exploration results
+
+A buyer might pay for an asteroid survey, then commission a second mission if the first result proves valuable. The observable chain is a purchase, an accepted delivery and enough sales to cover most of each mission’s direct cost. Research at an Earth-orbiting station can succeed with an entirely different set of buyers.
+
+```text
+2026 baseline (index)
+├── 2151 · Private buyers cover most costs on two deep-space missions: private-deep-space-deliveries (21% | path 21%) [pending] *
+└── 2151 · Fewer than two deep-space missions recover most costs from private sales: fewer-private-deep-space-deliveries (79% | path 79%) [pending] *
 ```
 
 ## What would count as a commercial transition?
@@ -83,7 +85,7 @@ At the 2036 review, record when the first volunteer completes the protocol and w
 
 In June 2026 GAO reported that one NASA official expected the budget might support just one station. Interviewed businesses expected even a one- to two-year access gap to cost them revenue or capability. A single free-flying station visit can satisfy the 2031 gate, so we retain 65%. The 2051 gate needs private buyers spending their own funds across three successive years. After an early visit, a specialist passenger station has almost two decades to build such a clientele, giving 30%. A delayed transition exposes suppliers to attrition and greater reliance on public orders, giving 15%. In 2036 check whether agencies buy repeat research time. In 2046 check whether passengers and labs renew from private budgets. These records distinguish continued public research, a shift toward tourism and closure. [GAO on budgets, customers and gaps, pp. 8–10](https://www.gao.gov/assets/gao-26-107805.pdf)
 
-China and Pakistan demonstrated another route in November 2026 when a Pakistani payload specialist flew to Tiangong under a bilateral agreement. An agency may obtain a seat from a partner government or keep a commercial station operating by buying laboratory time. Trace the obligation in either case. There is also a century of uncertainty after the 2051 revenue test. If that customer mix loses all predictive value, assigning 20% to the final deep-space test on every history yields 20% overall. This is close to the central 21%, yet halves the 40% conditional estimate on private-majority histories. The similar total offers little evidence for the assumed century-long association. [Bilateral access and research customers](../wiki/concepts/commercial-space-exploration.md)
+China and Pakistan demonstrated another route in November 2026 when a Pakistani payload specialist flew to Tiangong under a bilateral agreement. An agency may obtain a seat from a partner government or keep a commercial station operating by buying laboratory time. Trace the obligation in either case. [Bilateral access and research customers](../wiki/concepts/commercial-space-exploration.md)
 
 ### Who pays for the next long rotations?
 
@@ -196,71 +198,28 @@ If a first station fails, another operator has fifteen years to win ESA on price
 
 ## Long term
 
-### 2151 — Deep-space sales after a station visit and private-majority sales
+### 2151 — Who buys the results of two deep-space missions?
 
-- **Inherited path**: `majority-private-station-visit`
+- **Inherited path**: `index`
 - **Question**: During 2142–2151, will private end users pay most of the direct cost on two completed deep-space exploration missions?
 - **Deadline**: `2151-12-31` · **Evidence cutoff**: `2026-11-28`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `repeat-deep-space-private-station-visit` | Nongovernment buyers fund two deep-space exploration deliveries | 40% | 7.8% | `very-low` | `pending` | `active` |
-| `no-repeat-deep-space-private-station-visit` | Fewer than two qualifying deep-space deliveries | 60% | 11.7% | `very-low` | `pending` | `active` |
+| `private-deep-space-deliveries` | Private buyers cover most costs on two deep-space missions | 21% | 21% | `very-low` | `pending` | `active` |
+| `fewer-private-deep-space-deliveries` | Fewer than two deep-space missions recover most costs from private sales | 79% | 79% | `very-low` | `pending` | `active` |
 
-- **`repeat-deep-space-private-station-visit`**: If private buyers learn to buy space services repeatedly, contracts for observations or prospecting at distant targets become more plausible. Buyers must still value the deliveries enough to pay for the missions.
-- **`no-repeat-deep-space-private-station-visit`**: Orbital passengers and lab users may have little use for data from another planet. Distant science can remain mostly publicly financed.
-- **Validation & revision signals**: Look for accepted target data or samples, funded follow-on orders, buyer independence, agency contributions and mission cost statements.
-
-### 2151 — Deep-space sales after a station visit and weaker private sales
-
-- **Inherited path**: `other-revenue-station-visit`
-- **Question**: During 2142–2151, will private end users pay most of the direct cost on two completed deep-space exploration missions?
-- **Deadline**: `2151-12-31` · **Evidence cutoff**: `2026-11-28`
-
-| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
-|---|---|---:|---:|---|---|---|
-| `repeat-deep-space-other-station-visit` | Nongovernment buyers fund two deep-space exploration deliveries | 15% | 6.825% | `very-low` | `pending` | `active` |
-| `no-repeat-deep-space-other-station-visit` | Fewer than two qualifying deep-space deliveries | 85% | 38.675% | `very-low` | `pending` | `active` |
-
-- **`repeat-deep-space-other-station-visit`**: An asteroid-data or materials market could develop independently of crewed stations, particularly if an uncrewed vehicle can make repeat visits cheaply.
-- **`no-repeat-deep-space-other-station-visit`**: Without paying users, governments or donors can still explore, and firms can still build the spacecraft. Service interruption also remains possible.
-- **Validation & revision signals**: Look for accepted target data or samples, funded follow-on orders, buyer independence, agency contributions and mission cost statements.
-
-### 2151 — Deep-space sales after a station delay and private-majority sales
-
-- **Inherited path**: `majority-private-station-delay`
-- **Question**: During 2142–2151, will private end users pay most of the direct cost on two completed deep-space exploration missions?
-- **Deadline**: `2151-12-31` · **Evidence cutoff**: `2026-11-28`
-
-| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
-|---|---|---:|---:|---|---|---|
-| `repeat-deep-space-private-station-delay` | Nongovernment buyers fund two deep-space exploration deliveries | 40% | 2.1% | `very-low` | `pending` | `active` |
-| `no-repeat-deep-space-private-station-delay` | Fewer than two qualifying deep-space deliveries | 60% | 3.15% | `very-low` | `pending` | `active` |
-
-- **`repeat-deep-space-private-station-delay`**: If private buyers learn to buy space services repeatedly, contracts for observations or prospecting at distant targets become more plausible. Buyers must still value the deliveries enough to pay for the missions.
-- **`no-repeat-deep-space-private-station-delay`**: Orbital passengers and lab users may have little use for data from another planet. Distant science can remain mostly publicly financed.
-- **Validation & revision signals**: Look for accepted target data or samples, funded follow-on orders, buyer independence, agency contributions and mission cost statements.
-
-### 2151 — Deep-space sales after a station delay and weaker private sales
-
-- **Inherited path**: `other-revenue-station-delay`
-- **Question**: During 2142–2151, will private end users pay most of the direct cost on two completed deep-space exploration missions?
-- **Deadline**: `2151-12-31` · **Evidence cutoff**: `2026-11-28`
-
-| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
-|---|---|---:|---:|---|---|---|
-| `repeat-deep-space-other-station-delay` | Nongovernment buyers fund two deep-space exploration deliveries | 15% | 4.4625% | `very-low` | `pending` | `active` |
-| `no-repeat-deep-space-other-station-delay` | Fewer than two qualifying deep-space deliveries | 85% | 25.2875% | `very-low` | `pending` | `active` |
-
-- **`repeat-deep-space-other-station-delay`**: An asteroid-data or materials market could develop independently of crewed stations, particularly if an uncrewed vehicle can make repeat visits cheaply.
-- **`no-repeat-deep-space-other-station-delay`**: Without paying users, governments or donors can still explore, and firms can still build the spacecraft. Service interruption also remains possible.
-- **Validation & revision signals**: Look for accepted target data or samples, funded follow-on orders, buyer independence, agency contributions and mission cost statements.
+- **`private-deep-space-deliveries`**: A customer buying an asteroid survey might commission another mission after receiving useful results. Different buyers can also pay for the two deliveries. The 21% estimate rounds the previous overall weight of 21.1875%.
+- **`fewer-private-deep-space-deliveries`**: A private sale on just one mission, or public funding that pays most of the cost on every mission, can sustain exploration on this branch.
+- **Validation & revision signals**: Check accepted deliveries, mission accounts and the end buyer paying for each result. [Exploration purchases and costs](../wiki/concepts/commercial-space-exploration.md)
 
 ## Checks and dependencies
 
 Revisit the near estimate at the station procurement awards, hardware integration tests, first crew visit and public disclosure of its buyer. Revisit the medium estimate when customers renew or when a sponsor withdraws. A private market for satellite internet, a scientific success on a company-built lander and an orbital AI prototype each satisfy different tests. None settles a station or deep-space sales gate on its own. [Public buyers](../wiki/society/state-funded-space-industry.md) · [Demand for computing](../wiki/concepts/ai-driven-industrial-demand.md) · [Open questions](../open-questions.md)
 
 ## Revision history
+
+- `2026-11-30` Retired the four station-conditioned deep-space forks. Station revenue can inform station renewals, but the buyer of a deep-space result a century later needs separate evidence. [Revision record](../sessions/2026-11-30-forecast-paths.md) · [Retired paths, outcome IDs and estimates](https://github.com/jhpeng/spark/blob/e42351cb7c9ab65a72ad278aefd61ecd2b8c9cf2/forecasts/commercial-space-services.md)
 
 - **2026-11-29** Added signed Canadian experiment awards and ESA's Haven-1 experiment purchase as checks on who pays for research and when a study can use a successor rotation. [Open questions research](../sessions/2026-11-29-open-questions-research.md)
 

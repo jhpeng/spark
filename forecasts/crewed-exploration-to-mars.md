@@ -3,7 +3,7 @@ title: "Crewed lunar return, Mars cargo and the first human landing on Mars"
 id: "crewed-exploration-to-mars"
 period: "2026-11-28/2051-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-29"
+updated: "2026-11-30"
 lifecycle: "active"
 ---
 
@@ -20,7 +20,7 @@ Each line gives the conditional probability and the cumulative probability from 
 ```text
 2026 baseline (index)
 ├── 2031 · People return to the lunar surface: crew-back-on-moon (75% | path 75%) [pending]
-│   ├── 2041 · Ten tonnes of cargo landed on Mars in one flight: heavy-cargo-after-moon (40% | path 30%) [pending]
+│   ├── 2041 · One uncrewed Mars landing delivers at least ten tonnes of useful payload: heavy-cargo-after-moon (40% | path 30%) [pending]
 │   │   ├── 2051 · First human on Mars by 2046: early-mars-moon-cargo (20% | path 6%) [pending]
 │   │   │   ├── 2051 · A first-landing crew member returns alive to Earth: early-mars-crew-returned-2051 (75% | path 4.5%) [pending] *
 │   │   │   └── 2051 · No first-landing crew member back on Earth alive by 2051: early-mars-crew-away-2051 (25% | path 1.5%) [pending] *
@@ -28,7 +28,7 @@ Each line gives the conditional probability and the cumulative probability from 
 │   │   │   ├── 2051 · A member of the first landing crew returns alive to Earth: later-mars-moon-cargo-returned (40% | path 3.6%) [pending] *
 │   │   │   └── 2051 · No member of the first landing crew back alive on Earth by the deadline: later-mars-moon-cargo-away (60% | path 5.4%) [pending] *
 │   │   └── 2051 · No human on Mars by 2051: no-mars-moon-cargo (50% | path 15%) [pending] *
-│   └── 2041 · Single-flight Mars cargo below ten tonnes: cargo-late-after-moon (60% | path 45%) [pending]
+│   └── 2041 · No single uncrewed landing delivers ten tonnes of useful Mars payload: cargo-late-after-moon (60% | path 45%) [pending]
 │       ├── 2051 · First human on Mars by 2046: early-mars-moon-light (2% | path 0.9%) [pending]
 │       │   ├── 2051 · A member of the first landing crew returns alive to Earth: early-mars-moon-light-returned (60% | path 0.54%) [pending] *
 │       │   └── 2051 · No member of the first landing crew back alive on Earth by the deadline: early-mars-moon-light-away (40% | path 0.36%) [pending] *
@@ -37,7 +37,7 @@ Each line gives the conditional probability and the cumulative probability from 
 │       │   └── 2051 · No member of the first landing crew back alive on Earth by the deadline: later-mars-moon-light-away (70% | path 2.52%) [pending] *
 │       └── 2051 · No human on Mars by 2051: no-mars-moon-light (90% | path 40.5%) [pending] *
 └── 2031 · No new crewed lunar landing by 2031: lunar-return-late (25% | path 25%) [pending]
-    ├── 2041 · Ten tonnes of cargo landed on Mars in one flight: heavy-cargo-after-delay (20% | path 5%) [pending]
+    ├── 2041 · One uncrewed Mars landing delivers at least ten tonnes of useful payload: heavy-cargo-after-delay (20% | path 5%) [pending]
     │   ├── 2051 · First human on Mars by 2046: early-mars-late-cargo (10% | path 0.5%) [pending]
     │   │   ├── 2051 · A member of the first landing crew returns alive to Earth: early-mars-late-cargo-returned (75% | path 0.375%) [pending] *
     │   │   └── 2051 · No member of the first landing crew back alive on Earth by the deadline: early-mars-late-cargo-away (25% | path 0.125%) [pending] *
@@ -45,7 +45,7 @@ Each line gives the conditional probability and the cumulative probability from 
     │   │   ├── 2051 · A member of the first landing crew returns alive to Earth: later-mars-late-cargo-returned (40% | path 0.6%) [pending] *
     │   │   └── 2051 · No member of the first landing crew back alive on Earth by the deadline: later-mars-late-cargo-away (60% | path 0.9%) [pending] *
     │   └── 2051 · No human on Mars by 2051: no-mars-late-cargo (60% | path 3%) [pending] *
-    └── 2041 · Single-flight Mars cargo below ten tonnes: cargo-late-after-delay (80% | path 20%) [pending]
+    └── 2041 · No single uncrewed landing delivers ten tonnes of useful Mars payload: cargo-late-after-delay (80% | path 20%) [pending]
         ├── 2051 · First human on Mars by 2046: early-mars-late-light (1% | path 0.2%) [pending]
         │   ├── 2051 · A member of the first landing crew returns alive to Earth: early-mars-late-light-returned (60% | path 0.12%) [pending] *
         │   └── 2051 · No member of the first landing crew back alive on Earth by the deadline: early-mars-late-light-away (40% | path 0.08%) [pending] *
@@ -54,6 +54,8 @@ Each line gives the conditional probability and the cumulative probability from 
         │   └── 2051 · No member of the first landing crew back alive on Earth by the deadline: later-mars-late-light-away (70% | path 0.56%) [pending] *
         └── 2051 · No human on Mars by 2051: no-mars-late-light (95% | path 19%) [pending] *
 ```
+
+Several smaller cargo flights can supply an expedition while missing the single-flight threshold. A qualifying ten-tonne landing by another programme may demonstrate delivery capability without placing supplies at the crew’s site. Use the manifest, landing site and access agreements to distinguish those histories. The 2051 return test also depends on the actual touchdown date. A first landing late in 2051 can count as a landing even when the crew has no time to reach Earth that year.
 
 ## Observable milestones
 
@@ -112,8 +114,8 @@ Two programmes have flight hardware and several years beyond their stated target
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `heavy-cargo-after-moon` | Ten tonnes of cargo landed on Mars in one flight | 40% | 30% | `low` | `pending` | `active` |
-| `cargo-late-after-moon` | Single-flight Mars cargo below ten tonnes | 60% | 45% | `low` | `pending` | `active` |
+| `heavy-cargo-after-moon` | One uncrewed Mars landing delivers at least ten tonnes of useful payload | 40% | 30% | `low` | `pending` | `active` |
+| `cargo-late-after-moon` | No single uncrewed landing delivers ten tonnes of useful Mars payload | 60% | 45% | `low` | `pending` | `active` |
 
 A lunar return leaves flight teams, budgets and heavy transport in place. A sponsor could pay to deliver a Mars surface power plant or habitat. A second series of lunar sorties competes for many of the same engineers and appropriations, and the Moon gives no flight test of atmospheric entry at Mars. We therefore still favour missing the cargo deadline, 60% to 40%. A contracted lander with a disclosed payload and a Mars launch slot would raise the latter estimate.
 
@@ -125,8 +127,8 @@ A lunar return leaves flight teams, budgets and heavy transport in place. A spon
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `heavy-cargo-after-delay` | Ten tonnes of cargo landed on Mars in one flight | 20% | 5% | `low` | `pending` | `active` |
-| `cargo-late-after-delay` | Single-flight Mars cargo below ten tonnes | 80% | 20% | `low` | `pending` | `active` |
+| `heavy-cargo-after-delay` | One uncrewed Mars landing delivers at least ten tonnes of useful payload | 20% | 5% | `low` | `pending` | `active` |
+| `cargo-late-after-delay` | No single uncrewed landing delivers ten tonnes of useful Mars payload | 80% | 20% | `low` | `pending` | `active` |
 
 A systemic launch or budget problem would make both destinations harder to reach. The remaining 20% allows a lunar-specific lander problem or a private or state sponsor that directly finances a Mars cargo demonstration. A later lunar landing is possible on either cargo branch. Check who bears losses if a demonstrator fails and whether a replacement flight is financed.
 
@@ -283,6 +285,8 @@ In 2032–2036, watch whether a sponsor pays for a **second** crewed surface fli
 At the next reviews, compare launch commitments, accepted cargo at the surface, uncrewed ascent results, stocks of spares and crew maintenance hours. A cargo landing removes one major uncertainty while leaving exposure in transit, autonomous repair and evacuation unresolved. The [open questions](../open-questions.md) track these checks. The 2151 tree separately asks whether people remain on the surface throughout its final five years. The two estimates share evidence and cannot be multiplied as independent events. [International exploration](./international-space-exploration.md)
 
 ## Revision history
+
+- `2026-11-30` Distinguished delivered cargo from supplies accessible to a crew, and landing from return within the scoring window. [Revision record](../sessions/2026-11-30-forecast-paths.md)
 
 - **2026-11-29** Compared metabolic makeup requirements over a missed resupply opportunity using three effective oxygen recovery fractions. [Open questions research](../sessions/2026-11-29-open-questions-research.md)
 

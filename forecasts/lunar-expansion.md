@@ -3,7 +3,7 @@ title: "Lunar outposts, industry and settlement"
 id: "lunar-expansion"
 period: "2026-11-19/2151-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-29"
+updated: "2026-11-30"
 lifecycle: "active"
 ---
 
@@ -27,23 +27,23 @@ The 11 active leaves sum to 100% before rounding. Two distinct histories secure 
 
 ```text
 2026 baseline (index)
-├── 2027 · Repeatable uncrewed South Pole landings & relay established: south-pole-access-2027 (35% | path 35.0%) [pending]
+├── 2027 · At least two polar landings deliver 500 kg in total and a relay or navigation node operates: south-pole-access-2027 (35% | path 35.0%) [pending]
 │   ├── 2028 · Crewed lunar return or polar recon rover launched: crewed-or-recon-2028 (80% | path 28.0%) [pending]
 │   │   ├── 2029 · In-situ polar volatile survey & basic night survival: polar-survey-night-survival-2029 (65% | path 18.2%) [pending]
-│   │   │   ├── 2030 · First initial surface utility deployed (power/comms/mobility): initial-utility-deployed-2030 (60% | path 10.9%) [pending]
+│   │   │   ├── 2030 · A South Pole utility serving multiple missions is deployed and operating: initial-utility-deployed-2030 (60% | path 10.9%) [pending]
 │   │   │   │   ├── 2031 · Multi-year shared utility contracts locked in: shared-service-contracts-2031 (65% | path 7.1%) [pending] *
 │   │   │   │   └── 2031 · No qualifying multi-year shared utility commitment: isolated-missions-only-2031 (35% | path 3.8%) [pending] *
 │   │   │   └── 2030 · No initial surface utility deployed by 2030: no-initial-utility-2030 (40% | path 7.3%) [pending]
-│   │   │       ├── 2031 · Initial surface utility recovered by 2031: delayed-utility-2031 (60% | path 4.4%) [pending] *
+│   │   │       ├── 2031 · A South Pole utility serving multiple missions is deployed and operating: delayed-utility-2031 (60% | path 4.4%) [pending] *
 │   │   │       └── 2031 · Multi-mission surface utility still absent at end of 2031: flags-and-footprints-only-2031 (40% | path 2.9%) [pending] *
 │   │   └── 2029 · Polar volatile survey or night-survival demo missed: no-polar-survey-2029 (35% | path 9.8%) [pending]
 │   │       ├── 2031 · Polar survey & night survival recovered by 2031: delayed-survey-2031 (60% | path 5.9%) [pending] *
-│   │       └── 2031 · Persistent polar-operations bottleneck through 2031: polar-ops-bottleneck-2031 (40% | path 3.9%) [pending] *
+│   │       └── 2031 · Polar survey data or a demonstration of operation after darkness is still missing: polar-ops-bottleneck-2031 (40% | path 3.9%) [pending] *
 │   └── 2028 · Neither crewed landing nor polar recon launch achieved: no-crewed-or-recon-2028 (20% | path 7.0%) [pending]
 │       ├── 2030 · Crewed return or polar recon recovered by 2030: delayed-crewed-or-recon-2030 (65% | path 4.6%) [pending] *
 │       └── 2030 · Neither crewed landing nor polar recon launch by end of 2030: program-stretchout-2030 (35% | path 2.5%) [pending] *
 └── 2027 · Polar landing, payload or relay threshold missed: no-south-pole-access-2027 (65% | path 65.0%) [pending]
-    ├── 2029 · Uncrewed South Pole access recovered by 2029 (2-yr slip): delayed-access-recovery-2029 (65% | path 42.3%) [pending]
+    ├── 2029 · Polar landings, delivered mass and relay or navigation service reach the access threshold: delayed-access-recovery-2029 (65% | path 42.3%) [pending]
     │   ├── 2031 · Surface utility operating with two funded programs after delayed access: late-access-utility-buyers-2031 (45% | path 19.0%) [pending] *
     │   └── 2031 · Operating utility or two funded commitments missing: late-access-no-utility-buyers-2031 (55% | path 23.2%) [pending] *
     └── 2029 · Polar access threshold still missed by end of 2029: chronic-access-stall-2029 (35% | path 22.8%) [pending] *
@@ -57,7 +57,7 @@ Percentages show conditional and cumulative path probability at the 2026-11-28 c
 
 ```text
 2026 baseline (index)
-├── 2031 · Initial South Pole utility & 2032–2036 service contracts locked in: outpost-utilities-2031 (40% | path 40.0%) [pending]
+├── 2031 · A South Pole utility operates and at least two programs have funded commitments to use it: outpost-utilities-2031 (40% | path 40.0%) [pending]
 │   ├── 2036 · Shared lunar services operating + industrial demand funded: services-and-demand-2036 (25% | path 10.0%) [pending]
 │   │   ├── 2041 · Factory #0 pads, ≥40 kWe power & ≥1 t/yr pilot ISRU: pilot-factory-2041 (60% | path 6.0%) [pending]
 │   │   │   ├── 2046 · At least 0.5 MWe and ten tonnes of accepted annual output: mw-industrial-park-2046 (35% | path 2.1%) [pending]
@@ -70,8 +70,8 @@ Percentages show conditional and cumulative path probability at the 2026-11-28 c
 │   ├── 2036 · Shared services operating without a funded industrial pilot: services-science-only-2036 (50% | path 20.0%) [pending]
 │   │   ├── 2046 · An industrial buyer funds the qualifying pilot and it operates: late-industrial-pivot-2046 (35% | path 7.0%) [pending] *
 │   │   └── 2046 · No qualifying pilot factory by 2046: permanent-science-outpost-2046 (65% | path 13.0%) [pending] *
-│   └── 2036 · Early utilities stall before 3-year shared services: services-stalled-2036 (25% | path 10.0%) [pending] *
-└── 2031 · No initial South Pole utility or shared commitment by 2031: no-outpost-utilities-2031 (60% | path 60.0%) [pending]
+│   └── 2036 · Shared use falls short in at least one of 2034–2036: services-stalled-2036 (25% | path 10.0%) [pending] *
+└── 2031 · Operating South Pole utility or two funded user commitments still missing: no-outpost-utilities-2031 (60% | path 60.0%) [pending]
     ├── 2036 · Late recovery achieves shared lunar services by 2036: delayed-services-2036 (35% | path 21.0%) [pending] *
     └── 2036 · Still no shared lunar services by 2036: no-services-2036 (65% | path 39.0%) [pending]
         ├── 2051 · Shared lunar services operate in 2049–2051 after both misses: shared-services-after-two-misses-2051 (45% | path 17.55%) [pending] *
@@ -98,7 +98,7 @@ Percentages show `(conditional probability | cumulative path probability)` under
 │   │   └── 2101 · Multi-site output below threshold or industry ceases: single-hub-industry-2101 (45% | path 16.1%) [pending] *
 │   └── 2076 · No routine lunar water/O2: no-local-consumables-2076 (45% | path 29.3%) [pending]
 │       ├── 2126 · Lunar households established (import/late path): import-path-households-2126 (15% | path 4.4%) [pending] *
-│       └── 2126 · No lunar households (import path): import-path-no-households-2126 (85% | path 24.9%) [pending] *
+│       └── 2126 · No site sustains 100 residents including ten households throughout 2117–2126: import-path-no-households-2126 (85% | path 24.9%) [pending] *
 └── 2051 · No sustained shared lunar services by 2051: no-lunar-services-2051 (35% | path 35.0%) [pending]
     ├── 2076 · Delayed shared lunar services operating: delayed-lunar-services-2076 (45% | path 15.8%) [pending]
     │   ├── 2101 · Spacecraft regularly take delivery of lunar liquid oxygen: late-hub-oxygen-deliveries-2101 (40% | path 6.3%) [pending]
@@ -321,7 +321,7 @@ On the delayed-services path, count lunar-origin liquid oxygen by the mass that 
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `south-pole-access-2027` | Repeatable uncrewed South Pole landings & relay established | 35% | 35.0% | `low` | `pending` | `active` |
+| `south-pole-access-2027` | At least two polar landings deliver 500 kg in total and a relay or navigation node operates | 35% | 35.0% | `low` | `pending` | `active` |
 | `no-south-pole-access-2027` | Polar landing, payload or relay threshold missed | 65% | 65.0% | `low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
@@ -355,7 +355,7 @@ As a sensitivity check, suppose three candidates each have an independent 45% ch
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `delayed-access-recovery-2029` | Uncrewed South Pole access recovered by 2029 (2-yr slip) | 65% | 42.3% | `low` | `pending` | `active` |
+| `delayed-access-recovery-2029` | Polar landings, delivered mass and relay or navigation service reach the access threshold | 65% | 42.3% | `low` | `pending` | `active` |
 | `chronic-access-stall-2029` | Polar access threshold still missed by end of 2029 | 35% | 22.8% | `low` | `pending` | `active` |
 
 For the 2029 recovery, count eligible landings and payload cumulatively from the start of 2026 through 2029 and verify an operating relay at the 2029 deadline.
@@ -405,7 +405,7 @@ For the 2029 recovery, count eligible landings and payload cumulatively from the
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `initial-utility-deployed-2030` | First initial surface utility deployed (power/comms/mobility) | 60% | 10.9% | `very-low` | `pending` | `active` |
+| `initial-utility-deployed-2030` | A South Pole utility serving multiple missions is deployed and operating | 60% | 10.9% | `very-low` | `pending` | `active` |
 | `no-initial-utility-2030` | No initial surface utility deployed by 2030 | 40% | 7.3% | `very-low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
@@ -416,17 +416,17 @@ For the 2029 recovery, count eligible landings and payload cumulatively from the
 ### 2031 (Recovery fork) — Consequences of missing 2029 survey or night survival
 
 - **Inherited path**: `index` → `south-pole-access-2027` → `crewed-or-recon-2028` → `no-polar-survey-2029`
-- **Question**: After missing 2029, are polar survey data and basic night survival recovered by `2031-12-31`, or do polar-operations bottlenecks persist?
+- **Question**: After missing 2029, are polar survey data and basic night survival recovered by `2031-12-31`, or does either milestone remain unmet?
 - **Deadline**: `2031-12-31` · **Evidence cutoff**: `2026-11-28`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
 | `delayed-survey-2031` | Polar survey & night survival recovered by 2031 | 60% | 5.9% | `very-low` | `pending` | `active` |
-| `polar-ops-bottleneck-2031` | Persistent polar-operations bottleneck through 2031 | 40% | 3.9% | `very-low` | `pending` | `active` |
+| `polar-ops-bottleneck-2031` | Polar survey data or a demonstration of operation after darkness is still missing | 40% | 3.9% | `very-low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
   - **`delayed-survey-2031` (60%)**: Follow-on robotic missions recover volatile measurements and night survival ~2 years late, delaying infrastructure siting decisions into the early 2030s.
-  - **`polar-ops-bottleneck-2031` (40%)**: Dust fouling and cryogenic mechanical failures keep polar assets short-lived, preventing transition from single sorties to persistent infrastructure.
+  - **`polar-ops-bottleneck-2031` (40%)**: A late payload can miss the survey deadline even if a different asset survives the darkness. Equipment damage can prevent post-night operation even if composition data arrive. Check the two mission records separately before attributing either miss to a persistent polar failure.
 - **Validation & revision signals**: Track robotic heater/RHU/battery night-survival rates and dust-mitigation test results.
 
 ### 2031 (Recovery fork) — Consequences of missing 2030 initial utility deployment
@@ -437,7 +437,7 @@ For the 2029 recovery, count eligible landings and payload cumulatively from the
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `delayed-utility-2031` | Initial surface utility recovered by 2031 | 60% | 4.4% | `very-low` | `pending` | `active` |
+| `delayed-utility-2031` | A South Pole utility serving multiple missions is deployed and operating | 60% | 4.4% | `very-low` | `pending` | `active` |
 | `flags-and-footprints-only-2031` | Multi-mission surface utility still absent at end of 2031 | 40% | 2.9% | `very-low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
@@ -482,12 +482,12 @@ ESA’s November 2025 Argonaut industrial agreements identify a separately spons
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `outpost-utilities-2031` | Initial South Pole utility & 2032–2036 service contracts locked in | 40% | 40.0% | `low` | `pending` | `active` |
-| `no-outpost-utilities-2031` | No initial South Pole utility or shared commitment by 2031 | 60% | 60.0% | `low` | `pending` | `active` |
+| `outpost-utilities-2031` | A South Pole utility operates and at least two programs have funded commitments to use it | 40% | 40.0% | `low` | `pending` | `active` |
+| `no-outpost-utilities-2031` | Operating South Pole utility or two funded user commitments still missing | 60% | 60.0% | `low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
   - **`outpost-utilities-2031` (40%)**: Captures both on-time and minor-slip 2027–2031 histories where NASA (CLPS 2 / Artemis lunar infrastructure) and/or CNSA (ILRS basic elements) put initial kW-class utilities on the ground and fund 2032–2036 operations.
-  - **`no-outpost-utilities-2031` (60%)**: Captures heavy-lander delays (Starship/Blue Moon), chronic landing failures, or post-landing political fatigue reverting to flags-and-footprints visits.
+  - **`no-outpost-utilities-2031` (60%)**: A working installation with only one funded customer falls on this branch. So do contracts for a utility still awaiting delivery. Distinguish a customer shortfall from a hardware delay by checking the commissioning record and each buyer’s budget.
 - **Validation & revision signals**: Verify operating hardware, independently renewable budgets and agreements to use the service. Follow the 2031 procurement outcomes on near-term branches that currently stop at recovered landings. [South Pole outposts](#south-pole-outposts)
 
 ## Medium term
@@ -518,7 +518,7 @@ ESA’s November 2025 Argonaut industrial agreements identify a separately spons
 |---|---|---:|---:|---|---|---|
 | `services-and-demand-2036` | Shared lunar services operating + industrial demand funded | 25% | 10.0% | `low` | `pending` | `active` |
 | `services-science-only-2036` | Shared services operating without a funded industrial pilot | 50% | 20.0% | `low` | `pending` | `active` |
-| `services-stalled-2036` | Early utilities stall before 3-year shared services | 25% | 10.0% | `low` | `pending` | `active` |
+| `services-stalled-2036` | Shared use falls short in at least one of 2034–2036 | 25% | 10.0% | `low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
   - **`services-and-demand-2036` (25%)**: The critical **motive gate** — either `ai-industrial-expansion` (e.g., commercially viable orbital compute placing cislunar supply/propellant orders), `earth-development-limits`, or sustained `state-funded-expansion` strategic logistics funds a real ≥1 t/yr pilot factory.
@@ -775,7 +775,7 @@ Each site's logs must document civil science or logistics on ≥90 distinct UTC 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
 | `import-path-households-2126` | Lunar households established (import/late path) | 15% | 4.4% | `very-low` | `pending` | `active` |
-| `import-path-no-households-2126` | No lunar households (import path) | 85% | 24.9% | `very-low` | `pending` | `active` |
+| `import-path-no-households-2126` | No site sustains 100 residents including ten households throughout 2117–2126 | 85% | 24.9% | `very-low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
   - **`import-path-households-2126` (15%)**: Reserves a path for strongly funded community/state settlements supported by cheap Earth transport or post-2076 local production.
@@ -817,6 +817,8 @@ For the 2126 and 2151 habitation paths, Chang'e-4 data yielded a dose-equivalent
 - **Physics and open checks**: Radiation, 1/6 g multigenerational health, full ecosystem closure, and industrial "vitamins" substitution remain unresolved in [open-questions](../open-questions.md). [canon/laws](../canon/laws.md) and [canon/timeline](../canon/timeline.md) remain unchanged.
 
 ## Revision history
+
+- `2026-11-30` Distinguished missing polar measurements, commissioning, funded users and sustained residence from inferred causes of a miss. [Revision record](../sessions/2026-11-30-forecast-paths.md)
 
 - `2026-11-29` Added schedule comparisons through the 2021 CLPS awards and the short-duration independently funded hosting case. [Open questions research](../sessions/2026-11-29-open-questions-research.md)
 

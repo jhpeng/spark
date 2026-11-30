@@ -3,7 +3,7 @@ title: "Forecast tree directory and shared baseline"
 id: "index"
 period: "2026-11-19/2151-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-29"
+updated: "2026-11-30"
 lifecycle: "active"
 ---
 
@@ -13,15 +13,17 @@ This directory holds evidence-based prediction trees built from the repository's
 
 ## Active forecast trees
 
+The 13 topics contain 21 trees. Each starts at the same dated baseline and has its own probability total. For example, the Europa lander team can use reconnaissance of Europa when choosing a site. It can do that regardless of what Ramses sees at Apophis. A comparison across trees needs a stated assumption about how the events are related. [Conditional and joint probabilities](../wiki/concepts/conditional-and-joint-probability.md)
+
 | Topic | Forecast years | Evidence cutoff | Lifecycle | Scope |
 |---|---|---|---|---|
 | [Lunar outposts, industry and settlement](./lunar-expansion.md) | 2027–2031, 2036, 2041, 2046, 2051, 2076, 2101, 2126, 2151 | 2026-11-28 | `active` | Polar landings and funded utilities, industrial purchases and production, and the conditions for sustained household residence. |
-| [International space exploration](./international-space-exploration.md) | 2031, 2036, 2051, 2151 | 2026-11-28 | `active` | A new robotic lunar landing returns measurements from a foreign partner’s surface instrument by 2031. During 2047–2051, two robotic missions with different program leads and launch vehicle families each reach a primary target beyond the Earth–Moon system and return science data. A second tree tracks partner relay of Mars surface measurements in normal operation and during an outage. At the end of 2151, compare no crewed Mars landing, a landing with gaps in surface presence during the final five years, and continuous surface presence throughout those years. |
-| [Commercial space services and their buyers](./commercial-space-services.md) | 2031, 2036, 2051, 2151 | 2026-11-28 | `active` | Tracks a paying customer aboard a free-flying commercial station, the end payers of station revenue, and two missions beyond the Earth–Moon system funded mainly by private customer purchases. A second tree follows ESA purchases of commercial laboratory time. |
-| [Spacecraft observations of Apophis and Europa](./robotic-flyby-science.md) | 2029, 2031, 2051 | 2026-11-28 | `active` | Images taken before and after an asteroid encounter, science from a dedicated Europa flyby, and a measurement returned from Europa’s surface. |
+| [International space exploration](./international-space-exploration.md) | 2031, 2036, 2051, 2151 | 2026-11-28 | `active` | One tree follows a foreign partner’s lunar measurement and two separately led planetary arrivals. A second follows Mars surface science through partner relays and outages. A third scores human landings and continuous presence on Mars through 2151. |
+| [Commercial space services and their buyers](./commercial-space-services.md) | 2031, 2036, 2051, 2151 | 2026-11-28 | `active` | Station service and the mix of end payers, ESA laboratory purchases and renewal, and a separate estimate for two deep-space deliveries funded mainly by private customers. |
+| [Spacecraft observations of Apophis and Europa](./robotic-flyby-science.md) | 2029, 2031, 2051 | 2026-11-28 | `active` | Ramses imaging across closest approach to Earth. A separate Europa tree follows Clipper flyby science and the prospects for a later lander measurement. |
 | [Competition among reusable launch operators](./reusable-launch-competition.md) | 2031, 2036, 2051 | 2026-11-28 | `active` | Count separate launch operators delivering payloads with reflown first stages at a sustained cadence. |
 | [European public satellite connectivity](./sovereign-orbital-connectivity.md) | 2031, 2041, 2051 | 2026-11-28 | `active` | Civil use of new IRIS² satellites, funded follow-on service, repeated cross-border use and access to reserved capacity in an emergency. |
-| [Who buys orbital computing?](./orbital-computing-market.md) | 2031, 2041, 2051 | 2026-11-28 | `active` | Repeat purchases of processed Earth observations, private orders for ground-origin jobs and actual power serving them. |
+| [Who buys orbital computing?](./orbital-computing-market.md) | 2031, 2041, 2051 | 2026-11-28 | `active` | Repeat orders for onboard Earth-observation products. A separate market forecast follows private buyers of Earth-origin computing jobs and the power actually used to serve them. |
 | [Who governs a privately operated settlement?](./settlement-government.md) | 2051, 2076 | 2026-11-28 | `active` | A year of primary residence in a private habitat and a company exercising public authority over someone outside its workforce. |
 | [Who buys orbital cleanup?](./orbital-debris-removal.md) | 2036, 2051 | 2026-11-28 | `active` | Verified reentry of a legacy object, repeat purchases, the end payer and a removal bill shared by two countries. |
 | [Crewed exploration from the Moon to Mars](./crewed-exploration-to-mars.md) | 2031, 2041, 2046, 2051 | 2026-11-28 | `active` | Actual lunar touchdown, delivery of ten tonnes of Mars cargo in one flight, the date of the first human Mars landing, and a first-crew member’s live return to Earth on all landing paths. |
@@ -117,6 +119,8 @@ The November 2026 US election changes the next Congress. The immediate funding d
 - **Scope and authority**: Forecast revisions neither promote content to canon nor alter approved claims in `canon/`.
 
 ## Revision history
+
+- `2026-11-30` Reviewed all 13 topics. Four cross-mission or cross-market forecasts now start at their own baseline, and late Mars sample access explicitly follows physical return. [Path review](../sessions/2026-11-30-forecast-paths.md)
 
 - `2026-11-29` Matched the four announced lunar delivery orders to federal award and spending records. [Open questions research](../sessions/2026-11-29-open-questions-research.md)
 

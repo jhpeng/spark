@@ -1,38 +1,40 @@
 ---
-title: "From the Apophis and Europa flybys to a Europa surface measurement"
+title: "Apophis imaging and Europa exploration"
 id: "robotic-flyby-science"
 period: "2027-01-01/2051-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-28"
+updated: "2026-11-30"
 lifecycle: "active"
 ---
 
-# From the Apophis and Europa flybys to a Europa surface measurement
+# Apophis imaging and Europa exploration
 
-Ramses has one chance to observe asteroid Apophis before and after it passes Earth. Europa Clipper has a series of planned flybys of Jupiter's moon Europa. Across all branches we estimate **65%** for Ramses to return a before-and-after image pair by the end of 2029, and **85%** for Clipper to return its first close Europa science by the end of 2031. For the full 25-year horizon, we estimate **about 19%** for a robotic lander to return a measurement from the surface of Europa by the end of 2051. The user supplied the horizon. The criteria and probabilities are agent judgments. [Common baseline](./index.md) · [International exploration](./international-space-exploration.md)
+Ramses has one chance to observe asteroid Apophis before and after it passes Earth. Europa Clipper has a series of planned flybys of Jupiter's moon Europa. From the common baseline we estimate **65%** for Ramses to return a before-and-after image pair by the end of 2029, and **85%** for Clipper to return its first close Europa science by the end of 2031. For the full 25-year horizon, we estimate **about 19%** for a robotic lander to return a measurement from the surface of Europa by the end of 2051. The user supplied the horizon. The criteria and probabilities are agent judgments. [Common baseline](./index.md) · [International exploration](./international-space-exploration.md)
 
 [Annual to year 5](#near-term) · [Every five years to year 25](#medium-term)
 
 ## Tree overview
 
-The Europa observation has probability 65% × 85% + 35% × 85% = 85%. The path on which both science milestones occur accounts for 55.25%. The probability of a surface science return is 85% × 20% + 15% × 10% = 18.5%.
+### Apophis before and after closest approach
 
 ```text
 2026 baseline (index)
-├── 2029 · Ramses returns images before and after closest approach: paired-apophis-images (65% | path 65%) [pending]
-│   ├── 2031 · Clipper returns close Europa science: europa-science-after-image-pair (85% | path 55.25%) [pending]
-│   │   ├── 2051 · Earth receives a Europa surface measurement: landed-science-after-both-flybys (20% | path 11.05%) [pending] *
-│   │   └── 2051 · No qualifying Europa surface measurement: no-landed-science-after-both-flybys (80% | path 44.2%) [pending] *
-│   └── 2031 · Clipper returns no qualifying Europa observation: no-europa-science-after-image-pair (15% | path 9.75%) [pending]
-│       ├── 2051 · Earth receives a Europa surface measurement: landed-science-after-apophis-only (10% | path 0.975%) [pending] *
-│       └── 2051 · No qualifying Europa surface measurement: no-landed-science-after-apophis-only (90% | path 8.775%) [pending] *
-└── 2029 · Ramses returns no qualifying image pair: no-paired-apophis-images (35% | path 35%) [pending]
-    ├── 2031 · Clipper returns close Europa science: europa-science-without-image-pair (85% | path 29.75%) [pending]
-    │   ├── 2051 · Earth receives a Europa surface measurement: landed-science-after-europa-only (20% | path 5.95%) [pending] *
-    │   └── 2051 · No qualifying Europa surface measurement: no-landed-science-after-europa-only (80% | path 23.8%) [pending] *
-    └── 2031 · Clipper returns no qualifying Europa observation: no-europa-science-without-image-pair (15% | path 5.25%) [pending]
-        ├── 2051 · Earth receives a Europa surface measurement: landed-science-after-missed-flybys (10% | path 0.525%) [pending] *
-        └── 2051 · No qualifying Europa surface measurement: no-landed-science-after-missed-flybys (90% | path 4.725%) [pending] *
+├── 2029 · Ramses returns images before and after closest approach: paired-apophis-images (65% | path 65%) [pending] *
+└── 2029 · Ramses returns no qualifying image pair: no-paired-apophis-images (35% | path 35%) [pending] *
+```
+
+### From a Europa flyby to surface science
+
+A timely Clipper observation gives a later lander team more time to survey a site. A missed deadline still leaves later flybys or another reconnaissance mission. Across those two histories the chance of receiving surface science is 85% × 20% + 15% × 10% = **18.5%**.
+
+```text
+2026 baseline (index)
+├── 2031 · Clipper returns science from a close Europa flyby: clipper-flyby-science (85% | path 85%) [pending]
+│   ├── 2051 · Earth receives a measurement from the surface of Europa: surface-science-after-flyby (20% | path 17%) [pending] *
+│   └── 2051 · No measurement from the surface of Europa reaches Earth: no-surface-science-after-flyby (80% | path 68%) [pending] *
+└── 2031 · No science returned from a close Clipper flyby of Europa: no-clipper-flyby-science (15% | path 15%) [pending]
+    ├── 2051 · Earth receives a measurement from the surface of Europa: surface-science-after-flyby-miss (10% | path 1.5%) [pending] *
+    └── 2051 · No measurement from the surface of Europa reaches Earth: no-surface-science-after-flyby-miss (90% | path 13.5%) [pending] *
 ```
 
 ## The encounter date and the three science milestones
@@ -49,9 +51,9 @@ ESA reported a first integrated power-up of the Ramses core on 23 September 2026
 
 Clipper had already launched and completed its March 2025 Mars assist. On 25 November 2026 JPL reported preparations for the Earth gravity assist scheduled for 3 December. The December assist, capture into Jupiter orbit, survival in its radiation environment and instrument downlink still enter our 85% estimate. The first flyby planned for spring leaves some time before the scoring deadline. Review tracking after each encounter and the first returned Europa observation. [Clipper trajectory and radiation exposure](../wiki/tech/europa-flyby-and-lander-science.md) · [JPL flight update](https://www.jpl.nasa.gov/news/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/) · [Jupiter tour design](https://www.jpl.nasa.gov/press-kits/europa-clipper/mission/)
 
-Known orbital mechanics supplies the dates and distance. Both programmes have public sponsors and their own spacecraft, targets and mission operations. We assume a Ramses imaging result alone gives little information about Clipper's probability, so the same 85% is used under both histories. New evidence of disruption across programmes would warrant revising that assumption. With no conclusive flight or science records, mark the affected fork `unresolved`. [Physical laws](../canon/laws.md) · [Shared timeline](../canon/timeline.md) · [Unresolved questions about exploration support](../open-questions.md)
+Known orbital mechanics supplies the dates and distance. Both programmes have public sponsors and their own spacecraft, targets and mission operations. We assume a Ramses imaging result alone gives little information about Clipper's probability, so Clipper has its own 85% baseline estimate. New evidence of disruption across programmes would warrant revising that assumption. With no conclusive flight or science records, mark the affected fork `unresolved`. [Physical laws](../canon/laws.md) · [Shared timeline](../canon/timeline.md) · [Unresolved questions about exploration support](../open-questions.md)
 
-Hera’s November 2026 arrival images give the design used by Ramses an in-flight precedent. The schedule still depends on a different launcher and a fixed encounter, so we retain 65%. Consider a slip that puts the image-pair probability at 45% while Clipper stays at 85%. The chance of both science returns falls from 55.25% to 38.25%, while the Europa lander estimate stays 18.5% because the funding and terrain assumptions in that fork depend on the Clipper result. [Hera and Ramses flight heritage](../wiki/tech/apophis-encounter-observations.md)
+Hera’s arrival images support the flight heritage of the Ramses design. A launch slip could still cost Ramses its pre-encounter image. Reassess Europa separately when tracking or instrument records change. [Hera and Ramses flight heritage](../wiki/tech/apophis-encounter-observations.md)
 
 ## Why would a flyby lead to a separately funded landing?
 
@@ -74,87 +76,56 @@ With timely Clipper science, subsequent maps could give a sponsor enough informa
 
 The integrated core supports an on-time arrival. A delay beyond the encounter permanently loses the earlier image. Check the acquisition time and receipt of each image.
 
-### 2031 — Europa observations after an Apophis image pair
+### 2031 — Clipper returns close-flyby science
 
-- **Inherited path**: `paired-apophis-images`
-- **Question**: Will Clipper return a qualifying science observation from a dedicated Europa flyby?
+- **Inherited path**: `index`
+- **Question**: Will Clipper return a science observation from a dedicated close Europa flyby?
 - **Deadline**: `2031-12-31` · **Evidence cutoff**: `2026-11-28`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `europa-science-after-image-pair` | Clipper returns close Europa science | 85% | 55.25% | `medium` | `pending` | `active` |
-| `no-europa-science-after-image-pair` | Clipper returns no qualifying Europa observation | 15% | 9.75% | `medium` | `pending` | `active` |
+| `clipper-flyby-science` | Clipper returns science from a close Europa flyby | 85% | 85% | `medium` | `pending` | `active` |
+| `no-clipper-flyby-science` | No science returned from a close Clipper flyby of Europa | 15% | 15% | `medium` | `pending` | `active` |
 
-Even after a successful Ramses observation, Clipper must complete its own capture and flyby and send data home. Verify the instrument, target, flyby and first receipt.
-
-### 2031 — Europa observations without the Apophis image pair
-
-- **Inherited path**: `no-paired-apophis-images`
-- **Question**: Will Clipper return a qualifying science observation from a dedicated Europa flyby?
-- **Deadline**: `2031-12-31` · **Evidence cutoff**: `2026-11-28`
-
-| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
-|---|---|---:|---:|---|---|---|
-| `europa-science-without-image-pair` | Clipper returns close Europa science | 85% | 29.75% | `medium` | `pending` | `active` |
-| `no-europa-science-without-image-pair` | Clipper returns no qualifying Europa observation | 15% | 5.25% | `medium` | `pending` | `active` |
-
-A missed Ramses deadline leaves Clipper's independently launched spacecraft on its own trajectory. Reassess on evidence about its Jupiter arrival, instrument status or data return.
+- **`clipper-flyby-science`**: Clipper reaches Jupiter, completes a close pass with a working science instrument and sends the observation home.
+- **`no-clipper-flyby-science`**: A late first pass or a loss of usable instrument data could put receipt beyond 2031 even if the spacecraft reaches Jupiter.
+- **Validation & revision signals**: Confirm the target, instrument, acquisition time and Earth receipt against the mission record.
 
 ## Medium term
 
-### 2051 — Europa surface science after both early science returns
+### 2051 — Landing after timely flyby science
 
-- **Inherited path**: `europa-science-after-image-pair`
-- **Question**: Will a spacecraft land on Europa and return a qualifying surface measurement?
+- **Inherited path**: `clipper-flyby-science`
+- **Question**: Will Earth receive science from a robotic instrument after controlled touchdown on Europa by the deadline?
 - **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `landed-science-after-both-flybys` | Earth receives a Europa surface measurement | 20% | 11.05% | `very-low` | `pending` | `active` |
-| `no-landed-science-after-both-flybys` | No qualifying Europa surface measurement | 80% | 44.2% | `very-low` | `pending` | `active` |
+| `surface-science-after-flyby` | Earth receives a measurement from the surface of Europa | 20% | 17% | `very-low` | `pending` | `active` |
+| `no-surface-science-after-flyby` | No measurement from the surface of Europa reaches Earth | 80% | 68% | `very-low` | `pending` | `active` |
 
-Early Europa measurements can help investigators select terrain for a follow-up. Funding the landing and accepting its surface risks still require a separate decision.
+- **`surface-science-after-flyby`**: Early terrain observations can guide site selection while a sponsor develops a lander.
+- **`no-surface-science-after-flyby`**: Even with terrain data, the landing mission can lose funding or miss the launch window needed for a 2051 measurement.
+- **Validation & revision signals**: Look for site maps, flight hardware purchases, and a trajectory with time for touchdown and downlink. [Lander design and flight time](../wiki/tech/europa-flyby-and-lander-science.md)
 
-### 2051 — Europa surface science after the Apophis images alone
+### 2051 — Landing after a missed flyby-science deadline
 
-- **Inherited path**: `no-europa-science-after-image-pair`
-- **Question**: Will a spacecraft land on Europa and return a qualifying surface measurement?
+- **Inherited path**: `no-clipper-flyby-science`
+- **Question**: Will Earth receive science from a robotic instrument after controlled touchdown on Europa by the deadline?
 - **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `landed-science-after-apophis-only` | Earth receives a Europa surface measurement | 10% | 0.975% | `very-low` | `pending` | `active` |
-| `no-landed-science-after-apophis-only` | No qualifying Europa surface measurement | 90% | 8.775% | `very-low` | `pending` | `active` |
+| `surface-science-after-flyby-miss` | Earth receives a measurement from the surface of Europa | 10% | 1.5% | `very-low` | `pending` | `active` |
+| `no-surface-science-after-flyby-miss` | No measurement from the surface of Europa reaches Earth | 90% | 13.5% | `very-low` | `pending` | `active` |
 
-The asteroid images inform small-body science. A Europa sponsor still needs reconnaissance of the ice. A later Clipper pass can recover some information if the spacecraft survives.
-
-### 2051 — Europa surface science after the Europa flyby alone
-
-- **Inherited path**: `europa-science-without-image-pair`
-- **Question**: Will a spacecraft land on Europa and return a qualifying surface measurement?
-- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
-
-| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
-|---|---|---:|---:|---|---|---|
-| `landed-science-after-europa-only` | Earth receives a Europa surface measurement | 20% | 5.95% | `very-low` | `pending` | `active` |
-| `no-landed-science-after-europa-only` | No qualifying Europa surface measurement | 80% | 23.8% | `very-low` | `pending` | `active` |
-
-Missing the Apophis window leaves the Europa site data available. Competing missions may take the available flagship funding even after Clipper returns science.
-
-### 2051 — Europa surface science after both early gates are missed
-
-- **Inherited path**: `no-europa-science-without-image-pair`
-- **Question**: Will a spacecraft land on Europa and return a qualifying surface measurement?
-- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
-
-| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
-|---|---|---:|---:|---|---|---|
-| `landed-science-after-missed-flybys` | Earth receives a Europa surface measurement | 10% | 0.525% | `very-low` | `pending` | `active` |
-| `no-landed-science-after-missed-flybys` | No qualifying Europa surface measurement | 90% | 4.725% | `very-low` | `pending` | `active` |
-
-A delayed flyby or another spacecraft could still supply terrain data. A lost mission or a long procurement pause would consume the years available for a landing.
+- **`surface-science-after-flyby-miss`**: Later Clipper passes or a replacement spacecraft could still provide reconnaissance in time for a lander.
+- **`no-surface-science-after-flyby-miss`**: If the spacecraft is lost, waiting for a replacement can consume the time needed to choose a site and fly a landing mission.
+- **Validation & revision signals**: Review revised encounter dates and funded launch opportunities for a lander.
 
 ## Revision history
+
+- `2026-11-30` Separated the Ramses encounter from the Clipper and Europa lander sequence. The former cross-mission outcomes and their weights are recorded in the linked history. [Revision record](../sessions/2026-11-30-forecast-paths.md) · [Retired paths, outcome IDs and estimates](https://github.com/jhpeng/spark/blob/e42351cb7c9ab65a72ad278aefd61ecd2b8c9cf2/forecasts/robotic-flyby-science.md)
 
 - **2026-11-28** Rechecked hardware maturity, the fixed asteroid window and Clipper flight progress. Retained both early estimates and extended all four histories through a Europa surface measurement in 2051. [Reassessment](../sessions/2026-11-28-space-exploration-reassessment.md)
 

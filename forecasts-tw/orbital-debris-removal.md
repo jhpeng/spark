@@ -3,7 +3,7 @@ title: "誰會付費清除老舊衛星與火箭上面級？"
 id: "orbital-debris-removal"
 period: "2026-11-28/2051-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-29"
+updated: "2026-11-30"
 lifecycle: "active"
 ---
 
@@ -20,16 +20,18 @@ lifecycle: "active"
 ├── 2036 · 一件既有廢棄物經授權移除後重返大氣層: legacy-reentry (65% | 路徑 65%) [pending]
 │   ├── 2051 · 清除服務持續，且有民間出資為主的訂單: private-order-after-reentry (20% | 路徑 13%) [pending] *
 │   ├── 2051 · 清除服務持續，各筆訂單的民間出資都未過半: other-orders-after-reentry (40% | 路徑 26%) [pending]
-│   │   ├── 2051 · 兩國公部門分攤同一筆清除費: shared-public-order-after-reentry (25% | 路徑 6.5%) [pending] *
+│   │   ├── 2051 · 兩國公部門各承諾負擔同一筆清除訂單至少兩成價款: shared-public-order-after-reentry (25% | 路徑 6.5%) [pending] *
 │   │   └── 2051 · 所有清除訂單均未達兩國分攤門檻: no-shared-public-order-after-reentry (75% | 路徑 19.5%) [pending] *
 │   └── 2051 · 最後五年的清除件數或續購不足: few-orders-after-reentry (40% | 路徑 26%) [pending] *
 └── 2036 · 截至 2036 年仍未達成再入: no-legacy-reentry (35% | 路徑 35%) [pending]
     ├── 2051 · 延遲後清除服務持續，且有民間出資為主的訂單: private-order-after-delay (5% | 路徑 1.75%) [pending] *
     ├── 2051 · 延遲後清除服務持續，各筆訂單的民間出資都未過半: other-orders-after-delay (20% | 路徑 7%) [pending]
-    │   ├── 2051 · 兩國公部門分攤同一筆清除費: shared-public-order-after-delay (15% | 路徑 1.05%) [pending] *
+    │   ├── 2051 · 兩國公部門各承諾負擔同一筆清除訂單至少兩成價款: shared-public-order-after-delay (15% | 路徑 1.05%) [pending] *
     │   └── 2051 · 所有清除訂單均未達兩國分攤門檻: no-shared-public-order-after-delay (85% | 路徑 5.95%) [pending] *
     └── 2051 · 延遲後清除件數或續購仍不足: few-orders-after-delay (75% | 路徑 26.25%) [pending] *
 ```
+
+兩國分攤這一層，只在已有續購且每筆訂單的民間出資都未過半時判定。7.55% 是同時滿足這些條件且有兩國分攤的機率。業者也可能先接民間出資為主的訂單，另一筆再由兩國合買；這種情況落在民間訂單分支，目前沒有單獨估值。
 
 納入兩條早期路徑，最後五年達成續購的機率為 65% × 60% + 35% × 25% = **47.75%**。其中，至少一筆訂單由民間出資過半的路徑合計占全部情境的 **14.75%**；達成續購且所有訂單的民間出資均未過半占 **33%**；其餘 **52.25%** 未達續購門檻。單獨把早期清除成功率上、下調十個百分點，續購率就跟著上、下移動 3.5 個百分點。
 
@@ -111,7 +113,7 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `shared-public-order-after-reentry` | 兩國公部門分攤同一筆清除費 | 25% | 6.5% | `very-low` | `pending` | `active` |
+| `shared-public-order-after-reentry` | 兩國公部門各承諾負擔同一筆清除訂單至少兩成價款 | 25% | 6.5% | `very-low` | `pending` | `active` |
 | `no-shared-public-order-after-reentry` | 所有清除訂單均未達兩國分攤門檻 | 75% | 19.5% | `very-low` | `pending` | `active` |
 
 - **`shared-public-order-after-reentry`**: 已有飛行實績，兩國有時間談妥授權與經費。
@@ -126,7 +128,7 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `shared-public-order-after-delay` | 兩國公部門分攤同一筆清除費 | 15% | 1.05% | `very-low` | `pending` | `active` |
+| `shared-public-order-after-delay` | 兩國公部門各承諾負擔同一筆清除訂單至少兩成價款 | 15% | 1.05% | `very-low` | `pending` | `active` |
 | `no-shared-public-order-after-delay` | 所有清除訂單均未達兩國分攤門檻 | 85% | 5.95% | `very-low` | `pending` | `active` |
 
 - **`shared-public-order-after-delay`**: 兩國若面臨同一片軌道的風險，可在首次成功後以共同出資加快第二次採購。
@@ -138,6 +140,8 @@ lifecycle: "active"
 本樹可獨立於 NASA 與月球採購發展。物主、清除業者與受益者可能各不相同。較低的發射成本能幫助清除業者，也會降低星系業者替換衛星的成本。應分別查核實際再入、追加採購及款項來源。[軌道廢棄物清除服務的採購](../wiki-tw/society/orbital-debris-removal-procurement.md) · [待解問題](../open-questions-tw.md)
 
 ## 修訂紀錄
+
+- `2026-11-30` 明列兩國分攤估值所涵蓋的訂單與服務歷史。 [修訂紀錄](../sessions/2026-11-30-forecast-paths.md)
 
 - `2026-11-29` 確認英國合約簽署日期與金額，補上民間出資回收的支付依據。[待解問題研究](../sessions/2026-11-29-open-questions-research.md)
 

@@ -3,7 +3,7 @@ title: "承接美國國安發射的業者也會承運民用行星探測任務嗎
 id: "security-launch-and-planetary-science"
 period: "2026-11-28/2051-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-28"
+updated: "2026-11-30"
 lifecycle: "active"
 ---
 
@@ -18,24 +18,26 @@ lifecycle: "active"
 ```text
 2026 基準 (index)
 ├── 2031 · 至少三家完成國安發射：three-security-operators (50% | 路徑 50%) [pending]
-│   ├── 2041 · 至少兩家也承運行星任務：two-science-after-three (65% | 路徑 32.5%) [pending]
-│   │   ├── 2051 · 至少兩家也交付行星任務：multiple-final-two-science-after-three (75% | 路徑 24.375%) [pending] *
-│   │   ├── 2051 · 恰好一家也交付行星任務：one-final-two-science-after-three (20% | 路徑 6.5%) [pending] *
-│   │   └── 2051 · 兩類任務都交付的業者為零家：none-final-two-science-after-three (5% | 路徑 1.625%) [pending] *
+│   ├── 2041 · 本期至少兩家業者各先完成國安發射，再送出一艘民用行星探測器：two-science-after-three (65% | 路徑 32.5%) [pending]
+│   │   ├── 2051 · 本期至少兩家業者各先完成國安發射，再送出一艘民用行星探測器：multiple-final-two-science-after-three (75% | 路徑 24.375%) [pending] *
+│   │   ├── 2051 · 本期恰有一家業者先完成國安發射，再交付民用行星任務：one-final-two-science-after-three (20% | 路徑 6.5%) [pending] *
+│   │   └── 2051 · 本期沒有業者先後完成這兩類交付：none-final-two-science-after-three (5% | 路徑 1.625%) [pending] *
 │   └── 2041 · 兼營行星任務的業者少於兩家：fewer-science-after-three (35% | 路徑 17.5%) [pending]
-│       ├── 2051 · 至少兩家也交付行星任務：multiple-final-fewer-science-after-three (45% | 路徑 7.875%) [pending] *
-│       ├── 2051 · 恰好一家也交付行星任務：one-final-fewer-science-after-three (40% | 路徑 7%) [pending] *
-│       └── 2051 · 兩類任務都交付的業者為零家：none-final-fewer-science-after-three (15% | 路徑 2.625%) [pending] *
+│       ├── 2051 · 本期至少兩家業者各先完成國安發射，再送出一艘民用行星探測器：multiple-final-fewer-science-after-three (45% | 路徑 7.875%) [pending] *
+│       ├── 2051 · 本期恰有一家業者先完成國安發射，再交付民用行星任務：one-final-fewer-science-after-three (40% | 路徑 7%) [pending] *
+│       └── 2051 · 本期沒有業者先後完成這兩類交付：none-final-fewer-science-after-three (15% | 路徑 2.625%) [pending] *
 └── 2031 · 完成國安發射的業者少於三家：fewer-security-operators (50% | 路徑 50%) [pending]
-    ├── 2041 · 至少兩家也承運行星任務：two-science-after-fewer (45% | 路徑 22.5%) [pending]
-    │   ├── 2051 · 至少兩家也交付行星任務：multiple-final-two-science-after-fewer (75% | 路徑 16.875%) [pending] *
-    │   ├── 2051 · 恰好一家也交付行星任務：one-final-two-science-after-fewer (20% | 路徑 4.5%) [pending] *
-    │   └── 2051 · 兩類任務都交付的業者為零家：none-final-two-science-after-fewer (5% | 路徑 1.125%) [pending] *
+    ├── 2041 · 本期至少兩家業者各先完成國安發射，再送出一艘民用行星探測器：two-science-after-fewer (45% | 路徑 22.5%) [pending]
+    │   ├── 2051 · 本期至少兩家業者各先完成國安發射，再送出一艘民用行星探測器：multiple-final-two-science-after-fewer (75% | 路徑 16.875%) [pending] *
+    │   ├── 2051 · 本期恰有一家業者先完成國安發射，再交付民用行星任務：one-final-two-science-after-fewer (20% | 路徑 4.5%) [pending] *
+    │   └── 2051 · 本期沒有業者先後完成這兩類交付：none-final-two-science-after-fewer (5% | 路徑 1.125%) [pending] *
     └── 2041 · 兼營行星任務的業者少於兩家：fewer-science-after-fewer (55% | 路徑 27.5%) [pending]
-        ├── 2051 · 至少兩家也交付行星任務：multiple-final-fewer-science-after-fewer (45% | 路徑 12.375%) [pending] *
-        ├── 2051 · 恰好一家也交付行星任務：one-final-fewer-science-after-fewer (40% | 路徑 11%) [pending] *
-        └── 2051 · 兩類任務都交付的業者為零家：none-final-fewer-science-after-fewer (15% | 路徑 4.125%) [pending] *
+        ├── 2051 · 本期至少兩家業者各先完成國安發射，再送出一艘民用行星探測器：multiple-final-fewer-science-after-fewer (45% | 路徑 12.375%) [pending] *
+        ├── 2051 · 本期恰有一家業者先完成國安發射，再交付民用行星任務：one-final-fewer-science-after-fewer (40% | 路徑 11%) [pending] *
+        └── 2051 · 本期沒有業者先後完成這兩類交付：none-final-fewer-science-after-fewer (15% | 路徑 4.125%) [pending] *
 ```
+
+每個十年都用該期的新飛行紀錄計算。某業者即使到 2041 年已飛過兩類任務，後來沒有再次先後交付兩類任務，就不計入下一期。新業者即使 2031 年未獲訂單，也有機會列入。因此先前有兩家、後一期卻為零，兩種結果可以先後成立。
 
 ## 有日期的證據
 
@@ -81,7 +83,7 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `two-science-after-three` | 至少兩家也承運行星任務 | 65% | 32.5% | `very-low` | `pending` | `active` |
+| `two-science-after-three` | 本期至少兩家業者各先完成國安發射，再送出一艘民用行星探測器 | 65% | 32.5% | `very-low` | `pending` | `active` |
 | `fewer-science-after-three` | 兼營行星任務的業者少於兩家 | 35% | 17.5% | `very-low` | `pending` | `active` |
 
 - **`two-science-after-three`**：較多家業者持續營運，增加科學機構向其中兩家訂到班次的機會。科學任務已有跨業者採購實績。
@@ -96,7 +98,7 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `two-science-after-fewer` | 至少兩家也承運行星任務 | 45% | 22.5% | `very-low` | `pending` | `active` |
+| `two-science-after-fewer` | 本期至少兩家業者各先完成國安發射，再送出一艘民用行星探測器 | 45% | 22.5% | `very-low` | `pending` | `active` |
 | `fewer-science-after-fewer` | 兼營行星任務的業者少於兩家 | 55% | 27.5% | `very-low` | `pending` | `active` |
 
 - **`two-science-after-fewer`**：原有兩家業者已可能達標，第三家的認證延誤也可能在其後十年解決。
@@ -111,9 +113,9 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `multiple-final-two-science-after-three` | 至少兩家也交付行星任務 | 75% | 24.375% | `very-low` | `pending` | `active` |
-| `one-final-two-science-after-three` | 恰好一家也交付行星任務 | 20% | 6.5% | `very-low` | `pending` | `active` |
-| `none-final-two-science-after-three` | 兩類任務都交付的業者為零家 | 5% | 1.625% | `very-low` | `pending` | `active` |
+| `multiple-final-two-science-after-three` | 本期至少兩家業者各先完成國安發射，再送出一艘民用行星探測器 | 75% | 24.375% | `very-low` | `pending` | `active` |
+| `one-final-two-science-after-three` | 本期恰有一家業者先完成國安發射，再交付民用行星任務 | 20% | 6.5% | `very-low` | `pending` | `active` |
+| `none-final-two-science-after-three` | 本期沒有業者先後完成這兩類交付 | 5% | 1.625% | `very-low` | `pending` | `active` |
 
 - **`multiple-final-two-science-after-three`**：重複整合酬載累積的經驗，加上不同任務各自獲得撥款，可讓多家業者持續承運。
 - **`one-final-two-science-after-three`**：行星發射訂單可能集中給一家業者，其他業者仍靠國安或民間衛星訂單維持。
@@ -128,9 +130,9 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `multiple-final-fewer-science-after-three` | 至少兩家也交付行星任務 | 45% | 7.875% | `very-low` | `pending` | `active` |
-| `one-final-fewer-science-after-three` | 恰好一家也交付行星任務 | 40% | 7% | `very-low` | `pending` | `active` |
-| `none-final-fewer-science-after-three` | 兩類任務都交付的業者為零家 | 15% | 2.625% | `very-low` | `pending` | `active` |
+| `multiple-final-fewer-science-after-three` | 本期至少兩家業者各先完成國安發射，再送出一艘民用行星探測器 | 45% | 7.875% | `very-low` | `pending` | `active` |
+| `one-final-fewer-science-after-three` | 本期恰有一家業者先完成國安發射，再交付民用行星任務 | 40% | 7% | `very-low` | `pending` | `active` |
+| `none-final-fewer-science-after-three` | 本期沒有業者先後完成這兩類交付 | 15% | 2.625% | `very-low` | `pending` | `active` |
 
 - **`multiple-final-fewer-science-after-three`**：十年間若有新一輪科學撥款或新業者加入，仍可出現第二家承運商。
 - **`one-final-fewer-science-after-three`**：行星發射訂單可能集中給一家業者，其他業者仍靠國安或民間衛星訂單維持。
@@ -145,9 +147,9 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `multiple-final-two-science-after-fewer` | 至少兩家也交付行星任務 | 75% | 16.875% | `very-low` | `pending` | `active` |
-| `one-final-two-science-after-fewer` | 恰好一家也交付行星任務 | 20% | 4.5% | `very-low` | `pending` | `active` |
-| `none-final-two-science-after-fewer` | 兩類任務都交付的業者為零家 | 5% | 1.125% | `very-low` | `pending` | `active` |
+| `multiple-final-two-science-after-fewer` | 本期至少兩家業者各先完成國安發射，再送出一艘民用行星探測器 | 75% | 16.875% | `very-low` | `pending` | `active` |
+| `one-final-two-science-after-fewer` | 本期恰有一家業者先完成國安發射，再交付民用行星任務 | 20% | 4.5% | `very-low` | `pending` | `active` |
+| `none-final-two-science-after-fewer` | 本期沒有業者先後完成這兩類交付 | 5% | 1.125% | `very-low` | `pending` | `active` |
 
 - **`multiple-final-two-science-after-fewer`**：重複整合酬載累積的經驗，加上不同任務各自獲得撥款，可讓多家業者持續承運。
 - **`one-final-two-science-after-fewer`**：行星發射訂單可能集中給一家業者，其他業者仍靠國安或民間衛星訂單維持。
@@ -162,9 +164,9 @@ lifecycle: "active"
 
 | 結果 ID | 結果 | 條件機率 | 路徑機率 | 信心度 | 判定狀態 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `multiple-final-fewer-science-after-fewer` | 至少兩家也交付行星任務 | 45% | 12.375% | `very-low` | `pending` | `active` |
-| `one-final-fewer-science-after-fewer` | 恰好一家也交付行星任務 | 40% | 11% | `very-low` | `pending` | `active` |
-| `none-final-fewer-science-after-fewer` | 兩類任務都交付的業者為零家 | 15% | 4.125% | `very-low` | `pending` | `active` |
+| `multiple-final-fewer-science-after-fewer` | 本期至少兩家業者各先完成國安發射，再送出一艘民用行星探測器 | 45% | 12.375% | `very-low` | `pending` | `active` |
+| `one-final-fewer-science-after-fewer` | 本期恰有一家業者先完成國安發射，再交付民用行星任務 | 40% | 11% | `very-low` | `pending` | `active` |
+| `none-final-fewer-science-after-fewer` | 本期沒有業者先後完成這兩類交付 | 15% | 4.125% | `very-low` | `pending` | `active` |
 
 - **`multiple-final-fewer-science-after-fewer`**：十年間若有新一輪科學撥款或新業者加入，仍可出現第二家承運商。
 - **`one-final-fewer-science-after-fewer`**：行星發射訂單可能集中給一家業者，其他業者仍靠國安或民間衛星訂單維持。
@@ -178,6 +180,8 @@ lifecycle: "active"
 2036、2046 年複查時，應查已獲經費、正在等候發射的探測器有多少，並核對相容的報價，以及第二家業者能否趕上同一個發射窗口。兩家業者可能飛的是要求完全不同的兩項任務。要判斷個別買家是否因此取得議價空間，仍需有條件相近的第二份報價。即使美國的業者家數未達標，歐洲、中國、日本、印度或其他國家仍可能自行出資取得新的科學成果。[公共採購](../wiki-tw/society/state-funded-space-industry.md) · [待解問題](../open-questions-tw.md) · [物理定律](../canon/laws-tw.md)
 
 ## 修訂紀錄
+
+- `2026-11-30` 釐清後期按新期間內同一業者先後完成的兩項交付重新計數。 [修訂紀錄](../sessions/2026-11-30-forecast-paths.md)
 
 - **2026-11-28** 建立預測樹。依國防採購紀錄與民用科學發射實績，為兩類客戶分別訂定交付判準。[本次推演紀錄](../sessions/2026-11-28-space-exploration-reassessment.md)
 

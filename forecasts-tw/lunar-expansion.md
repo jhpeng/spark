@@ -3,7 +3,7 @@ title: "月球前哨、工業與聚落"
 id: "lunar-expansion"
 period: "2026-11-19/2151-12-31"
 evidence_cutoff: "2026-11-28"
-updated: "2026-11-29"
+updated: "2026-11-30"
 lifecycle: "active"
 ---
 
@@ -27,23 +27,23 @@ lifecycle: "active"
 
 ```text
 2026 基準 (index)
-├── 2027 · 可重複無人南極軟著陸與中繼到位：south-pole-access-2027 (35% | 路徑 35.0%) [pending]
+├── 2027 · 兩次以上南極著陸合計送達至少 500 公斤，且有中繼或導航節點運作：south-pole-access-2027 (35% | 路徑 35.0%) [pending]
 │   ├── 2028 · 載人重返月球或極區探勘車發射：crewed-or-recon-2028 (80% | 路徑 28.0%) [pending]
 │   │   ├── 2029 · 極區揮發分原位實測與基礎越夜存活：polar-survey-night-survival-2029 (65% | 路徑 18.2%) [pending]
-│   │   │   ├── 2030 · 首座初期月面公用設施部署（電／訊／移動）：initial-utility-deployed-2030 (60% | 路徑 10.9%) [pending]
+│   │   │   ├── 2030 · 供多個任務使用的南極設施已部署並開始運作：initial-utility-deployed-2030 (60% | 路徑 10.9%) [pending]
 │   │   │   │   ├── 2031 · 鎖定多年期共用公用設施合約：shared-service-contracts-2031 (65% | 路徑 7.1%) [pending] *
 │   │   │   │   └── 2031 · 未達成符合條件的多年期共用服務承諾：isolated-missions-only-2031 (35% | 路徑 3.8%) [pending] *
 │   │   │   └── 2030 · 2030 年前未部署初期月面公用設施：no-initial-utility-2030 (40% | 路徑 7.3%) [pending]
-│   │   │       ├── 2031 · 2031 年前補完初期公用設施部署：delayed-utility-2031 (60% | 路徑 4.4%) [pending] *
+│   │   │       ├── 2031 · 供多個任務使用的南極設施已部署並開始運作：delayed-utility-2031 (60% | 路徑 4.4%) [pending] *
 │   │   │       └── 2031 · 至 2031 年底仍無符合條件的多任務月面設施：flags-and-footprints-only-2031 (40% | 路徑 2.9%) [pending] *
 │   │   └── 2029 · 極區探勘數據或越夜存活示範未達標：no-polar-survey-2029 (35% | 路徑 9.8%) [pending]
 │   │       ├── 2031 · 2031 年前補齊極區探勘與越夜存活：delayed-survey-2031 (60% | 路徑 5.9%) [pending] *
-│   │       └── 2031 · 極區運作瓶頸持續至 2031 年：polar-ops-bottleneck-2031 (40% | 路徑 3.9%) [pending] *
+│   │       └── 2031 · 仍缺極區探勘資料，或尚未證實設備能在長時間黑暗後恢復運作：polar-ops-bottleneck-2031 (40% | 路徑 3.9%) [pending] *
 │   └── 2028 · 載人著陸與極區探勘發射均未達成：no-crewed-or-recon-2028 (20% | 路徑 7.0%) [pending]
 │       ├── 2030 · 2030 年前恢復載人登月或極區探勘：delayed-crewed-or-recon-2030 (65% | 路徑 4.6%) [pending] *
 │       └── 2030 · 至 2030 年底仍未達成載人著陸或極區探勘發射：program-stretchout-2030 (35% | 路徑 2.5%) [pending] *
 └── 2027 · 極區著陸次數、酬載量或中繼未達門檻：no-south-pole-access-2027 (65% | 路徑 65.0%) [pending]
-    ├── 2029 · 2029 年前恢復南極無人著陸（延遲 2 年）：delayed-access-recovery-2029 (65% | 路徑 42.3%) [pending]
+    ├── 2029 · 南極著陸次數、送達質量與中繼或導航服務補齊門檻：delayed-access-recovery-2029 (65% | 路徑 42.3%) [pending]
     │   ├── 2031 · 補上著陸進度後，月面設施運作且兩個計畫已取得使用經費：late-access-utility-buyers-2031 (45% | 路徑 19.0%) [pending] *
     │   └── 2031 · 月面設施運作或兩筆使用承諾未達標：late-access-no-utility-buyers-2031 (55% | 路徑 23.2%) [pending] *
     └── 2029 · 至 2029 年底仍未達成極區運輸與中繼門檻：chronic-access-stall-2029 (35% | 路徑 22.8%) [pending] *
@@ -57,7 +57,7 @@ lifecycle: "active"
 
 ```text
 2026 基準 (index)
-├── 2031 · 南極初期公用設施部署並鎖定 2032–2036 合約：outpost-utilities-2031 (40% | 路徑 40.0%) [pending]
+├── 2031 · 南極設施已運作，且至少兩個計畫已有經費使用它：outpost-utilities-2031 (40% | 路徑 40.0%) [pending]
 │   ├── 2036 · 共用月面服務上線且工業需求獲資助：services-and-demand-2036 (25% | 路徑 10.0%) [pending]
 │   │   ├── 2041 · 第零號停機坪、≥40 kWe 供電與 ≥1 噸/年試驗 ISRU：pilot-factory-2041 (60% | 路徑 6.0%) [pending]
 │   │   │   ├── 2046 · 供電達 0.5 MWe，且年度驗收產量達十公噸：mw-industrial-park-2046 (35% | 路徑 2.1%) [pending]
@@ -70,8 +70,8 @@ lifecycle: "active"
 │   ├── 2036 · 共用月面服務上線，工業試驗廠經費未達標：services-science-only-2036 (50% | 路徑 20.0%) [pending]
 │   │   ├── 2046 · 工業買家出資的試驗工廠開始達標運作：late-industrial-pivot-2046 (35% | 路徑 7.0%) [pending] *
 │   │   └── 2046 · 截至 2046 年仍未建成達標的試驗工廠：permanent-science-outpost-2046 (65% | 路徑 13.0%) [pending] *
-│   └── 2036 · 初期公用設施受挫，未能達 3 年共用服務：services-stalled-2036 (25% | 路徑 10.0%) [pending] *
-└── 2031 · 2031 年前未部署初期公用設施或鎖定共用承諾：no-outpost-utilities-2031 (60% | 路徑 60.0%) [pending]
+│   └── 2036 · 2034 至 2036 年間，至少一年未達共用服務門檻：services-stalled-2036 (25% | 路徑 10.0%) [pending] *
+└── 2031 · 南極設施尚未運作，或已落實經費的使用計畫少於兩個：no-outpost-utilities-2031 (60% | 路徑 60.0%) [pending]
     ├── 2036 · 延後復原仍於 2036 年前達成共用月面服務：delayed-services-2036 (35% | 路徑 21.0%) [pending] *
     └── 2036 · 至 2036 年仍未建成共用月面服務：no-services-2036 (65% | 路徑 39.0%) [pending]
         ├── 2051 · 前兩關未達標後，2049–2051 年共用服務運作：shared-services-after-two-misses-2051 (45% | 路徑 17.55%) [pending] *
@@ -98,7 +98,7 @@ lifecycle: "active"
 │   │   └── 2101 · 多據點產量未達標或工業停運：single-hub-industry-2101 (45% | 路徑 16.1%) [pending] *
 │   └── 2076 · 未達在地水氧常態使用：no-local-consumables-2076 (45% | 路徑 29.3%) [pending]
 │       ├── 2126 · 形成持續月球家戶居住（進口／晚期路徑）：import-path-households-2126 (15% | 路徑 4.4%) [pending] *
-│       └── 2126 · 未形成持續月球家戶（進口路徑）：import-path-no-households-2126 (85% | 路徑 24.9%) [pending] *
+│       └── 2126 · 2117–2126 年間，沒有據點持續住滿 100 人且包含十戶以此為家者：import-path-no-households-2126 (85% | 路徑 24.9%) [pending] *
 └── 2051 · 至 2051 年仍未建成持續共用月面服務：no-lunar-services-2051 (35% | 路徑 35.0%) [pending]
     ├── 2076 · 延後建成共用月面服務：delayed-lunar-services-2076 (45% | 路徑 15.8%) [pending]
     │   ├── 2101 · 太空船定期在月面接收月產液氧：late-hub-oxygen-deliveries-2101 (40% | 路徑 6.3%) [pending]
@@ -321,7 +321,7 @@ Firefly 藍色幽靈三號的 Elytra 運載太空船，除了執行 NASA 的任�
 
 | 結果 ID | 結果 | 條件機率 | 累計路徑機率 | 信心度 | 判定 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `south-pole-access-2027` | 可重複無人南極軟著陸與中繼到位 | 35% | 35.0% | `low` | `pending` | `active` |
+| `south-pole-access-2027` | 兩次以上南極著陸合計送達至少 500 公斤，且有中繼或導航節點運作 | 35% | 35.0% | `low` | `pending` | `active` |
 | `no-south-pole-access-2027` | 極區著陸次數、酬載量或中繼未達門檻 | 65% | 65.0% | `low` | `pending` | `active` |
 
 - **理由與情境**：
@@ -355,7 +355,7 @@ Firefly 藍色幽靈三號的 Elytra 運載太空船，除了執行 NASA 的任�
 
 | 結果 ID | 結果 | 條件機率 | 累計路徑機率 | 信心度 | 判定 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `delayed-access-recovery-2029` | 2029 年前恢復南極無人著陸（延遲 2 年） | 65% | 42.3% | `low` | `pending` | `active` |
+| `delayed-access-recovery-2029` | 南極著陸次數、送達質量與中繼或導航服務補齊門檻 | 65% | 42.3% | `low` | `pending` | `active` |
 | `chronic-access-stall-2029` | 至 2029 年底仍未達成極區運輸與中繼門檻 | 35% | 22.8% | `low` | `pending` | `active` |
 
 判定 2029 年是否補齊運輸門檻時，自 2026 年初累計至 2029 年底的合格著陸與酬載，並查核中繼在 2029 年底是否運作。
@@ -405,7 +405,7 @@ Firefly 藍色幽靈三號的 Elytra 運載太空船，除了執行 NASA 的任�
 
 | 結果 ID | 結果 | 條件機率 | 累計路徑機率 | 信心度 | 判定 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `initial-utility-deployed-2030` | 首座初期月面公用設施部署（電／訊／移動） | 60% | 10.9% | `very-low` | `pending` | `active` |
+| `initial-utility-deployed-2030` | 供多個任務使用的南極設施已部署並開始運作 | 60% | 10.9% | `very-low` | `pending` | `active` |
 | `no-initial-utility-2030` | 2030 年前未部署初期月面公用設施 | 40% | 7.3% | `very-low` | `pending` | `active` |
 
 - **理由與情境**：
@@ -416,17 +416,17 @@ Firefly 藍色幽靈三號的 Elytra 運載太空船，除了執行 NASA 的任�
 ### 2031（復原分岔）— 錯過 2029 探勘或越夜存活的後果
 
 - **承接路徑**：`index` → `south-pole-access-2027` → `crewed-or-recon-2028` → `no-polar-survey-2029`
-- **問題**：錯過 2029 後，能否在 `2031-12-31` 前補齊探勘與越夜存活，還是極區運作瓶頸持續？
+- **問題**：錯過 2029 後，能否在 `2031-12-31` 前補齊探勘與越夜存活，還是仍有一項未完成？
 - **期限**：`2031-12-31` · **證據截點**：`2026-11-28`
 
 | 結果 ID | 結果 | 條件機率 | 累計路徑機率 | 信心度 | 判定 | 生命週期 |
 |---|---|---:|---:|---|---|---|
 | `delayed-survey-2031` | 2031 年前補齊極區探勘與越夜存活 | 60% | 5.9% | `very-low` | `pending` | `active` |
-| `polar-ops-bottleneck-2031` | 極區運作瓶頸持續至 2031 年 | 40% | 3.9% | `very-low` | `pending` | `active` |
+| `polar-ops-bottleneck-2031` | 仍缺極區探勘資料，或尚未證實設備能在長時間黑暗後恢復運作 | 40% | 3.9% | `very-low` | `pending` | `active` |
 
 - **理由與情境**：
   - **`delayed-survey-2031`（60%）**：後續機器人任務晚約 2 年補齊揮發分數據與越夜能力，選址與設施決策順延至 2030 年代初期。
-  - **`polar-ops-bottleneck-2031`（40%）**：月塵汙染與極寒機械故障讓極區資產壽命過短，無法從單次任務過渡到常設基礎設施。
+  - **`polar-ops-bottleneck-2031`（40%）**：即使另一具設備成功越夜，探勘酬載延後仍可能錯過量測期限。也可能已收到成分資料，設備卻在黑暗過後未能恢復運作。應分別查驗兩項紀錄，才能判斷是否存在長期的極區作業瓶頸。
 - **驗證與修訂訊號**：追蹤放射性加熱器／電池越夜成功率與防塵機構測試結果。
 
 ### 2031（復原分岔）— 錯過 2030 初期公用設施部署的後果
@@ -437,7 +437,7 @@ Firefly 藍色幽靈三號的 Elytra 運載太空船，除了執行 NASA 的任�
 
 | 結果 ID | 結果 | 條件機率 | 累計路徑機率 | 信心度 | 判定 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `delayed-utility-2031` | 2031 年前補完初期公用設施部署 | 60% | 4.4% | `very-low` | `pending` | `active` |
+| `delayed-utility-2031` | 供多個任務使用的南極設施已部署並開始運作 | 60% | 4.4% | `very-low` | `pending` | `active` |
 | `flags-and-footprints-only-2031` | 至 2031 年底仍無符合條件的多任務月面設施 | 40% | 2.9% | `very-low` | `pending` | `active` |
 
 - **理由與情境**：
@@ -482,12 +482,12 @@ ESA 於 2025 年 11 月簽訂 Argonaut 工業合約，這是另一個有自主�
 
 | 結果 ID | 結果 | 條件機率 | 累計路徑機率 | 信心度 | 判定 | 生命週期 |
 |---|---|---:|---:|---|---|---|
-| `outpost-utilities-2031` | 南極初期公用設施部署並鎖定 2032–2036 合約 | 40% | 40.0% | `low` | `pending` | `active` |
-| `no-outpost-utilities-2031` | 2031 年前未部署初期公用設施或鎖定共用承諾 | 60% | 60.0% | `low` | `pending` | `active` |
+| `outpost-utilities-2031` | 南極設施已運作，且至少兩個計畫已有經費使用它 | 40% | 40.0% | `low` | `pending` | `active` |
+| `no-outpost-utilities-2031` | 南極設施尚未運作，或已落實經費的使用計畫少於兩個 | 60% | 60.0% | `low` | `pending` | `active` |
 
 - **理由與情境**：
   - **`outpost-utilities-2031`（40%）**：涵蓋 2027–2031 準時與輕微遞延路徑，NASA（CLPS 2／月面設施部署）與／或中國（ILRS 基本組件）完成初期數 kW 設施並編列 2032–2036 預算。
-  - **`no-outpost-utilities-2031`（60%）**：反映重型登月器（Starship／Blue Moon）嚴重延期、連續失敗或載人登月後政治降溫退回插旗造訪。
+  - **`no-outpost-utilities-2031`（60%）**：設施已運作、只有一個使用計畫取得經費，會落在這一支。客戶已簽約、設備卻尚未送達也一樣。要分辨是客戶不足還是交付延誤，可比對啟用紀錄與各買方預算。
 - **驗證與修訂訊號**：核對在役設備、兩份可獨立續訂的計畫預算與雙方的使用合約。前哨樹有些分支止於著陸復原，仍須追蹤其 2031 年採購結果。[月球南極前哨](#月球南極前哨)
 
 ## 中期預測
@@ -518,7 +518,7 @@ ESA 於 2025 年 11 月簽訂 Argonaut 工業合約，這是另一個有自主�
 |---|---|---:|---:|---|---|---|
 | `services-and-demand-2036` | 共用月面服務上線且工業需求獲資助 | 25% | 10.0% | `low` | `pending` | `active` |
 | `services-science-only-2036` | 共用月面服務上線，工業試驗廠經費未達標 | 50% | 20.0% | `low` | `pending` | `active` |
-| `services-stalled-2036` | 初期公用設施受挫，未能達 3 年共用服務 | 25% | 10.0% | `low` | `pending` | `active` |
+| `services-stalled-2036` | 2034 至 2036 年間，至少一年未達共用服務門檻 | 25% | 10.0% | `low` | `pending` | `active` |
 
 - **理由與情境**：
   - **`services-and-demand-2036`（25%）**：最核心的**動機門檻**——`ai-industrial-expansion`（如具備商業競爭力的軌道算力下訂推進劑與結構）、`earth-development-limits` 或持續的 `state-funded-expansion` 戰略後勤，實際出資啟動 ≥1 噸／年試驗工廠。
@@ -775,7 +775,7 @@ NASA 於 2020 年以「225 天內生產 10 公噸氧及供推進用的氫」為�
 | 結果 ID | 結果 | 條件機率 | 累計路徑機率 | 信心度 | 判定 | 生命週期 |
 |---|---|---:|---:|---|---|---|
 | `import-path-households-2126` | 形成持續月球家戶居住（進口／晚期路徑） | 15% | 4.4% | `very-low` | `pending` | `active` |
-| `import-path-no-households-2126` | 未形成持續月球家戶（進口路徑） | 85% | 24.9% | `very-low` | `pending` | `active` |
+| `import-path-no-households-2126` | 2117–2126 年間，沒有據點持續住滿 100 人且包含十戶以此為家者 | 85% | 24.9% | `very-low` | `pending` | `active` |
 
 - **理由與情境**：
   - **`import-path-households-2126`（15%）**：保留高動機且獲資金支持的社群／國家聚落，靠廉價地球運輸或 2076 年後補齊在地供應實現定居。
@@ -817,6 +817,8 @@ NASA 於 2020 年以「225 天內生產 10 公噸氧及供推進用的氫」為�
 - **物理與待解檢查**：輻射、1/6 g 跨世代健康、完整生態閉環與工業「維生素」替代，仍追蹤於 [open-questions-tw](../open-questions-tw.md)。[canon/laws-tw](../canon/laws-tw.md) 與 [canon/timeline-tw](../canon/timeline-tw.md) 維持不變。
 
 ## 修訂紀錄
+
+- `2026-11-30` 區分極區實測、設施啟用、使用經費與家戶門檻，並修正把未達標直接歸因於技術失敗的路徑。 [修訂紀錄](../sessions/2026-11-30-forecast-paths.md)
 
 - `2026-11-29` 納入 2021 年 CLPS 訂單的時程比較，以及有獨立經費的短期託管案例。[待解問題研究](../sessions/2026-11-29-open-questions-research.md)
 
