@@ -9,4 +9,4 @@ __pycache__/
 .DS_Store
 
 # Private agent guides (clone of jhpeng/my-skills; see AGENTS.md)
-.agents/
+.agents/my-skills/
