@@ -86,7 +86,27 @@ NASA 首批商業月球運送訂單提供了一組分母已知的小樣本。201
 
 **2021 年授標的交付案**包括 Firefly 的 TO19D（原訂 2023 年月面交付）與直覺機器公司的 CP-11（原訂 2024 年）。**0/2** 如期抵達月球。截至 2026 年 11 月 28 日，**1/2** 已取得原酬載在月面回傳的資料。首艘藍色幽靈於 2025 年 1 月發射、3 月 2 日著陸並操作酬載。直覺機器截至 2026 年 9 月的季報仍記載 IM-3 正籌備發射，交付合約的履約期至 2027 年 3 月。目前三批合計有 **0/8** 在原訂年度結束前交付月面酬載。已有飛行經驗的著陸器及後續採購應另建比較組，也要留意一次發射失敗或計畫延期可能同時影響多個客戶。[TO19D 授標](https://www.nasa.gov/news-release/nasa-selects-firefly-aerospace-for-artemis-commercial-moon-delivery-in-2023/) · [CP-11 授標](https://www.nasa.gov/news-release/nasa-selects-intuitive-machines-for-new-lunar-science-delivery/) · [NASA 稽核報告表 2](https://oig.nasa.gov/wp-content/uploads/2024/06/final-report-ig-24-013-nasas-commercial-lunar-payload-services-initiative.pdf) · [首艘藍色幽靈成果](https://www.nasa.gov/news-release/nasa-science-continues-after-fireflys-first-moon-mission-concludes/) · [IM-3 季報第 52 頁](https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/lunr-20260930.htm)
 
-日本 ispace 提供另一組商業開發案例。2019 年 8 月公布的時程首度明訂，HAKUTO-R 第一次任務於 2021 年搭載客戶酬載軟著陸，第二次任務於 2023 年著陸並部署探測車。第一次任務更早的計畫只涉及繞月，故以 2019 年 8 月為著陸比較的起點。兩艘探測器都抵達月球軌道，分別於 2023、2025 年嘗試著陸時失去載具。兩次任務由業者和夥伴出資，並搭載客戶酬載。它們共用供應商及設計基礎，且排程性質與 NASA 任務訂單不同，因此不宜合併估計成功率。[ispace 2019 年時程](https://2022.ispace-inc.com/wp-content/uploads/2019/08/EN_HAKUTO_R_change_190822.pdf) · [第一次任務紀錄](https://www.ispace-inc.com/mission-1/) · [第二次任務結果](https://ispace-inc.com/wp-content/uploads/2025/06/20250624-M2-Tech-Cause-Analysis-Press-Release.pdf) · [計畫結案](https://ispace-inc.com/wp-content/uploads/2025/12/20251205_HAKUTO-R_End.pdf)
+#### 2022 至 2023 年的 CLPS 月面投送訂單
+
+**截至 2026 年 12 月 3 日的觀測。** 納入 NASA 監察長辦公室表 2 所列、於 2022 與 2023 曆年授予的所有獨立月面投送訂單，共增加兩次可供比較的飛行。Firefly 的 CS-4 採購 CS-3 同次飛行在繞月軌道提供的射頻校準服務。CS-3 只計一次，並以軟著陸後至少一項原訂酬載在月面運作為準。查核報告的發射日期與最初公開的目標可能對應不同里程碑。[NASA 查核報告表 2](https://oig.nasa.gov/wp-content/uploads/2024/06/final-report-ig-24-013-nasas-commercial-lunar-payload-services-initiative.pdf#page=19) · [軌道校準工作範圍](https://oig.nasa.gov/wp-content/uploads/2024/06/final-report-ig-24-013-nasas-commercial-lunar-payload-services-initiative.pdf#page=10) · [參照類別方法](../concepts/reference-class-evidence.md)
+
+| 飛行與授予時間 | 最初公開目標與查核日期 | 業者與飛行架構的成熟度 | 截至觀測日的發射、著陸與原訂酬載月面運作 |
+|---|---|---|---|
+| Draper CP-12，2022 年 7 月 | 2025 年投送至月面。查核報告記載原定 2025 年 3 月發射，截至 2024 年 2 月已改為 2026 年 3 月。 | Draper 委託 ispace-U.S. 提供尚待首飛的著陸器。為了符合酬載需求，著陸器設計加大，後續重新設計使飛行延後。 | 三項均未發生。據兩家公司公告，Draper 與 NASA 於 2026 年 7 月合意終止 CP-12。[NASA 授予公告](https://www.nasa.gov/news-release/nasa-selects-draper-to-fly-research-to-far-side-of-moon/) · [重新設計與延誤](https://oig.nasa.gov/wp-content/uploads/2024/06/final-report-ig-24-013-nasas-commercial-lunar-payload-services-initiative.pdf#page=26) · [合約終止公告](https://www.ispace-inc.com/2026/07/15/ispace-u-s-update-on-contract-with-draper/) |
+| Firefly CS-3，2023 年 3 月 | 2026 年發射。查核報告記載原定 2026 年 1 月發射。業者 2026 年 11 月公布的時程為最早 2027 年發射。 | Firefly 已於 2025 年讓首艘 Blue Ghost 著陸並操作 10 項 NASA 酬載。第二次任務是 Blue Ghost 與 Elytra 組合架構的首飛。 | 截至觀測日三項均未發生。公布的時程已延後，飛行及其最終結果皆待觀察。[NASA 授予公告](https://www.nasa.gov/news-release/nasa-picks-firefly-aerospace-for-robotic-delivery-to-far-side-of-moon/) · [NASA 第一次任務成果](https://www.nasa.gov/news-release/nasa-science-continues-after-fireflys-first-moon-mission-concludes/) · [業者 11 月時程，第 11 頁](https://investors.fireflyspace.com/static-files/c4bd3642-b9c4-4ef7-ad39-ce42606c6eb6#page=11) · [第二次任務飛行紀錄](https://fireflyspace.com/missions/blue-ghost-mission-2/) |
+
+截至 2026 年 12 月 3 日，兩筆訂單觀測到的發射、軟著陸和原訂酬載月面運作各為 **0/2**。CP-12 已確定未能依該訂單在 2025 年完成投送。CS-3 最初公開的曆年目標是發射，觀測時 2026 年尚未結束。任務訂單原訂的 2026 年 1 月已過，公布的時程也已延至最早 2027 年。追蹤期尚未涵蓋最終投送結果，因此 CS-3 的結果仍屬右設限。NASA 採購全程投送服務，Draper 為主承包商，ispace-U.S. 為運輸分包商。查核報告記錄了 CP-12 為符合酬載要求而重新設計。Firefly 第一次著陸已展示月面運作，CS-3 還需完成軌道部署、中繼與月球背面作業。共用載具、業者或買方可使數筆訂單一同延後。估計不同成熟度計畫的時程風險時，應分開使用早期與後期組別。這些觀測涵蓋不限於極區的月面投送。極區聯合條件還需要著陸緯度、實際投送質量，以及評估當日運作中的中繼服務。[NASA 查核報告的設計變更與連帶延誤](https://oig.nasa.gov/wp-content/uploads/2024/06/final-report-ig-24-013-nasas-commercial-lunar-payload-services-initiative.pdf#page=26) · [CP-12 分包及終止](https://www.ispace-inc.com/2026/07/15/ispace-u-s-update-on-contract-with-draper/) · [CS-3 軌道與月面作業流程](https://fireflyspace.com/missions/blue-ghost-mission-2/)
+
+#### 業者主導的 HAKUTO-R 飛行
+
+採用 ispace 於 2019 年 8 月公布的兩次月面投送飛行及其著陸年份。2018 年 9 月的計畫安排 2020 年繞月飛行，並預定第二次任務在 2021 年中著陸。2019 年的計畫取消繞月示範，改為第一次任務於 2021 年攜帶客戶酬載著陸，第二次任務於 2023 年著陸並部署探測車。以 2019 年的共同基準比較，可將兩次飛行皆視為月面任務。[ispace 2018 年計畫](https://ispace-inc.com/wp-content/uploads/2018/09/ispace_HAKUTO-R_Launch_Announcement_ENG-Sept261.pdf#page=2) · [ispace 2019 年時程](https://www.ispace-inc.com/2019/08/22/mission-timeline-adjustment-for-the-hakuto-r-program/)
+
+| 飛行 | 2019 年公布的著陸目標 | 發射與下降結果 | 2025 年底前原訂酬載在月面運作 |
+|---|---|---|---|
+| HAKUTO-R 第一次任務 | 2021 年 | 2022 年 12 月 11 日發射並進入月球軌道。2023 年 4 月 26 日（日本時間）嘗試著陸時失聯。調查發現著陸器的高度估算有缺陷。 | 無。[任務里程碑](https://www.ispace-inc.com/mission-1/) · [業者下降過程分析](https://ispace-inc.com/wp-content/uploads/2023/05/EN_ispace_release_20230506_Final-Results.pdf) |
+| HAKUTO-R 第二次任務 | 2023 年 | 2025 年 1 月 15 日發射並進入月球軌道。依業者調查，測距儀異常導致 2025 年 6 月 6 日（日本時間）硬著陸。 | 無。[任務里程碑](https://www.ispace-inc.com/mission-2/) · [業者下降過程分析](https://ispace-inc.com/wp-content/uploads/2025/06/20250624-M2-Tech-Cause-Analysis-Press_Release.pdf) |
+
+截至 2019 年時程所列的各自目標年底，發射、軟著陸及原訂酬載月面運作各為 **0/2**。採用第二次任務更早的 2021 年目標，計數相同。截至 2025 年 12 月 31 日，發射為 **2/2**，軟著陸及原訂酬載月面運作皆為 **0/2**。這兩次搭載客戶酬載的開發飛行由業者與夥伴出資。ispace 將第一次飛行的經驗用於下一艘著陸器，並在第二次下降失敗後檢討後續改進。這些案例反映沿用設計與持續籌資的風險。政府投送訂單或其他機構的著陸器應另行比較。[HAKUTO-R 計畫結案](https://www.ispace-inc.com/2025/12/05/ispace-announces-conclusion-of-pioneering-hakuto-r-lunar-exploration-program/) · [第二次任務的設計延續](https://www.ispace-inc.com/mission-2/) · [外部審查](https://www.ispace-inc.com/2026/03/27/external-review-task-force-delivers-report-following-conclusion-of-hakuto-r-mission-2/)
 
 ### 新衛星升空前也能共用容量
 

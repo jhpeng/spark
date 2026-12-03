@@ -38,7 +38,7 @@ This session was Adrian iteration 001. The agent offered three candidate topics.
   - Visualization: "I want a new sector for scoring which is the visualization. Which judge if topic provide useful and great visuaization." Then: "That sector is to score the 3d visual for each page." Visualization became the eighth Adrian scoring sector, scoring the 3D visual on each page.
   - Translation: "Please also provide traditional chiese version for the review page. The switcher to different language should be the same as other page."
 - **Review decision:** `approve`, followed by "What are you trying to do? approve only mean approve step 5. I will strart step 6 on other agent." The approval covered the evaluation only, and the retro ran as a separate step. The human gave no sector scores. The final agent medians are Evidence grounding 4, Probability coherence 4, Calibration 3, Causal depth 3, Resolvability 4, Integration 4, Topic leverage 4 and Visualization 1.
-- **Skill proposals:** `apply all proposals.` The retro wrote eight proposals, and all eight (P1–P8) were applied to the Adrian skill and recorded as applied in [Adrian's proposal record](../adrian/proposals.md):
+- **Skill proposals:** `apply all proposals.` The retro wrote eight proposals, and all eight (P1–P8) were applied to the Adrian skill and recorded as applied in [Adrian's proposal record](https://github.com/jhpeng/spark/blob/cfeeb3aa69e3062719989fd127b7d95bacd0fc28/adrian/proposals.md):
   - P1: `approve` ends the run after Step 5.
   - P2: human-directed skill changes go through a recorded proposal.
   - P3: Visualization stays unscored while the `scene-3d` engine is unbuilt. This iteration's ledger therefore records `V` as `-`, although Step 5 scored it 1.

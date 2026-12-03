@@ -2,8 +2,8 @@
 title: "Lunar outposts, industry and settlement"
 id: "lunar-expansion"
 period: "2026-11-19/2151-12-31"
-evidence_cutoff: "2026-11-28"
-updated: "2026-11-30"
+evidence_cutoff: "2026-12-03"
+updated: "2026-12-03"
 lifecycle: "active"
 ---
 
@@ -23,30 +23,30 @@ How does a lunar landing lead to shared utilities, paying industrial customers o
 
 The outpost tree follows the path from polar landings and reconnaissance to a utility shared by several programs. Governments already buy exploration and transport. The business case for sustained lunar production depends on what customers will actually use and what they would pay for Earth deliveries.
 
-The 11 active leaves sum to 100% before rounding. Two distinct histories secure 2032–2036 contracts by the end of 2031. The all-on-time path contributes 7.1%, and recovery of polar access by 2029 followed by an operating utility and funded users contributes 19.0%. Together they account for about **26.1%** of all histories. Unexpanded paths can also secure contracts. The [Lunar industry](#lunar-industry) asks what happens across every history and requires an operating utility at the 2031 deadline.
+The 11 active leaves sum to 100% before rounding. Two distinct histories secure 2032–2036 contracts by the end of 2031. The all-on-time path contributes 7.2%, and recovery of polar access by 2029 followed by an operating utility and funded users contributes 20.5%. Together they account for about **27.7%** of all histories. Unexpanded paths can also secure contracts. The [Lunar industry](#lunar-industry) asks what happens across every history and requires an operating utility at the 2031 deadline.
 
 ```text
 2026 baseline (index)
-├── 2027 · At least two polar landings deliver 500 kg in total and a relay or navigation node operates: south-pole-access-2027 (35% | path 35.0%) [pending]
-│   ├── 2028 · Crewed lunar return or polar recon rover launched: crewed-or-recon-2028 (80% | path 28.0%) [pending]
-│   │   ├── 2029 · In-situ polar volatile survey & basic night survival: polar-survey-night-survival-2029 (65% | path 18.2%) [pending]
-│   │   │   ├── 2030 · A South Pole utility serving multiple missions is deployed and operating: initial-utility-deployed-2030 (60% | path 10.9%) [pending]
-│   │   │   │   ├── 2031 · Multi-year shared utility contracts locked in: shared-service-contracts-2031 (65% | path 7.1%) [pending] *
-│   │   │   │   └── 2031 · No qualifying multi-year shared utility commitment: isolated-missions-only-2031 (35% | path 3.8%) [pending] *
-│   │   │   └── 2030 · No initial surface utility deployed by 2030: no-initial-utility-2030 (40% | path 7.3%) [pending]
+├── 2027 · At least two polar landings deliver 500 kg in total and a relay or navigation node operates: south-pole-access-2027 (31% | path 31.0%) [pending]
+│   ├── 2028 · Crewed lunar return or polar recon mission launched: crewed-or-recon-2028 (92% | path 28.5%) [pending]
+│   │   ├── 2029 · In-situ polar volatile survey & basic night survival: polar-survey-night-survival-2029 (65% | path 18.5%) [pending]
+│   │   │   ├── 2030 · A South Pole utility serving multiple missions is deployed and operating: initial-utility-deployed-2030 (60% | path 11.1%) [pending]
+│   │   │   │   ├── 2031 · Multi-year shared utility contracts locked in: shared-service-contracts-2031 (65% | path 7.2%) [pending] *
+│   │   │   │   └── 2031 · No qualifying multi-year shared utility commitment: isolated-missions-only-2031 (35% | path 3.9%) [pending] *
+│   │   │   └── 2030 · No initial surface utility deployed by 2030: no-initial-utility-2030 (40% | path 7.4%) [pending]
 │   │   │       ├── 2031 · A South Pole utility serving multiple missions is deployed and operating: delayed-utility-2031 (60% | path 4.4%) [pending] *
-│   │   │       └── 2031 · Multi-mission surface utility still absent at end of 2031: flags-and-footprints-only-2031 (40% | path 2.9%) [pending] *
-│   │   └── 2029 · Polar volatile survey or night-survival demo missed: no-polar-survey-2029 (35% | path 9.8%) [pending]
-│   │       ├── 2031 · Polar survey & night survival recovered by 2031: delayed-survey-2031 (60% | path 5.9%) [pending] *
-│   │       └── 2031 · Polar survey data or a demonstration of operation after darkness is still missing: polar-ops-bottleneck-2031 (40% | path 3.9%) [pending] *
-│   └── 2028 · Neither crewed landing nor polar recon launch achieved: no-crewed-or-recon-2028 (20% | path 7.0%) [pending]
-│       ├── 2030 · Crewed return or polar recon recovered by 2030: delayed-crewed-or-recon-2030 (65% | path 4.6%) [pending] *
-│       └── 2030 · Neither crewed landing nor polar recon launch by end of 2030: program-stretchout-2030 (35% | path 2.5%) [pending] *
-└── 2027 · Polar landing, payload or relay threshold missed: no-south-pole-access-2027 (65% | path 65.0%) [pending]
-    ├── 2029 · Polar landings, delivered mass and relay or navigation service reach the access threshold: delayed-access-recovery-2029 (65% | path 42.3%) [pending]
-    │   ├── 2031 · Surface utility operating with two funded programs after delayed access: late-access-utility-buyers-2031 (45% | path 19.0%) [pending] *
-    │   └── 2031 · Operating utility or two funded commitments missing: late-access-no-utility-buyers-2031 (55% | path 23.2%) [pending] *
-    └── 2029 · Polar access threshold still missed by end of 2029: chronic-access-stall-2029 (35% | path 22.8%) [pending] *
+│   │   │       └── 2031 · Multi-mission surface utility still absent at end of 2031: flags-and-footprints-only-2031 (40% | path 3.0%) [pending] *
+│   │   └── 2029 · Polar volatile survey or night-survival demo missed: no-polar-survey-2029 (35% | path 10.0%) [pending]
+│   │       ├── 2031 · Polar survey & night survival recovered by 2031: delayed-survey-2031 (60% | path 6.0%) [pending] *
+│   │       └── 2031 · Polar survey data or a demonstration of operation after darkness is still missing: polar-ops-bottleneck-2031 (40% | path 4.0%) [pending] *
+│   └── 2028 · Neither crewed landing nor polar recon launch achieved: no-crewed-or-recon-2028 (8% | path 2.5%) [pending]
+│       ├── 2030 · Crewed return or polar recon recovered by 2030: delayed-crewed-or-recon-2030 (65% | path 1.6%) [pending] *
+│       └── 2030 · Neither crewed landing nor polar recon launch by end of 2030: program-stretchout-2030 (35% | path 0.9%) [pending] *
+└── 2027 · Polar landing, payload or relay threshold missed: no-south-pole-access-2027 (69% | path 69.0%) [pending]
+    ├── 2029 · Polar landings, delivered mass and relay or navigation service reach the access threshold: delayed-access-recovery-2029 (66% | path 45.5%) [pending]
+    │   ├── 2031 · Surface utility operating with two funded programs after delayed access: late-access-utility-buyers-2031 (45% | path 20.5%) [pending] *
+    │   └── 2031 · Operating utility or two funded commitments missing: late-access-no-utility-buyers-2031 (55% | path 25.0%) [pending] *
+    └── 2029 · Polar access threshold still missed by end of 2029: chronic-access-stall-2029 (34% | path 23.5%) [pending] *
 ```
 
 ### Lunar industry
@@ -132,14 +132,14 @@ Percentages show `(conditional probability | cumulative path probability)` under
       {
         "code": "2028",
         "label": "Crewed Return / Recon Launch",
-        "metric": "Crewed landing OR polar rover",
-        "summary": "Either a crewed lunar landing succeeds OR a dedicated polar resource-prospecting rover (PROMISE/Chang'e-7 class) launches toward the South Pole."
+        "metric": "Crewed landing OR polar recon launch",
+        "summary": "A crewed lunar landing succeeds, or a dedicated polar prospecting or ISRU-demo rover or lander launches onto a translunar trajectory."
       },
       {
         "code": "2029",
         "label": "Volatile Survey & Night Survival",
         "metric": "In-situ data · ≥1 lunar night",
-        "summary": "Direct in-situ South Pole regolith/volatile measurements are returned AND a surface asset survives at least one full lunar night/eclipse."
+        "summary": "Direct in-situ South Pole regolith/volatile measurements are returned AND a surface asset resumes operation after a full lunar night or multi-day polar eclipse."
       },
       {
         "code": "2030",
@@ -180,6 +180,103 @@ Across the three early CLPS award cohorts, none of eight orders delivered an ope
 | **2029** | **In-situ polar survey & night survival** | With a late-2028 launch, PROMISE could return data during its planned 18-month mission. A second asset could independently meet the survival test. | Direct surface measurements of South Pole regolith/volatile composition are returned, AND at least one surface asset survives and resumes operations after a full lunar night or multi-day polar eclipse. |
 | **2030** | **First initial surface utility deployed** | NASA’s Phase Two spans 2029–2032. Its Nov 23 solicitation seeks a 20 kW electrical reactor ready for launch by 2030. The deployment test requires service on the surface. [Polar surface power](../wiki/tech/lunar-south-pole-industrial-power.md) · [NASA solicitation](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/) | At least one dedicated multi-mission surface utility element (small kW-class power station, surface comms hub, or shared mobility/cargo asset) is deployed and operating at the South Pole. |
 | **2031** | **Shared utility contracts locked in** | Recurring public procurement could fund a shared surface service if two independently funded programs commit to using it. | Funded multi-year contracts or appropriations commit ≥2 independent programs to use shared South Pole power, comms, or cargo handling across 2032–2036. (Does **not** require a factory or ISRU plant.) |
+
+### Polar access and recovery calculation
+
+The mission roster checked through 3 December 2026 narrows the plausible windows. Griffin-1 completed environmental testing and targets January 2027. Chang’e-7 reached the pad before losing its 2026 window. NASA lists IM-4 for 2027 and the operator reports a performance period through August 2028. Endurance is an operator-funded demonstration with shared New Glenn launch risk. Later MK1 deliveries also depend on NASA orders and the VIPER delivery option. Firefly's polar Blue Ghost Mission 4 completed design review and targets no earlier than 2029. The model gives a completed test, a manifested payload, an exercised delivery option and an operating relay different roles. [Mission roster and relay records](../wiki/tech/lunar-landing-and-relay-missions.md#polar-landing-and-survey-roster)
+
+The early CLPS awards delivered 0/8 operating original payloads in the originally targeted years. The two 2022–2023 awards have 0/2 operations observed at cutoff, with one terminated and the other still pending after a published schedule slip. The two company-led HAKUTO-R surface flights launched after their target years and neither soft-landed. The first two comparisons inform schedule and contract risk from award to operation. The third illustrates descent risk after launch. Griffin's readiness and Chang’e-7's pad transfer motivate higher early weights than the first-flight commercial cases. These historical counts cover destinations across the Moon. All date, landing, service, mass and operating inputs below are forecast judgments or sensitivities. The user chose the topic. [Award and company-led cohorts](../wiki/society/state-funded-space-industry.md) · [Reference class design](../wiki/concepts/reference-class-evidence.md)
+
+#### Weighted landing and relay histories
+
+Each group has mutually exclusive states. A state lists **by 2027 / additional in 2028–2029 / weight**. A dash gives no eligible touchdown in that interval, which covers failed descent, a date outside the window or an ineligible latitude. Multiply one state weight per row to get a history weight. Rows are independent in the central model. Dependencies within groups include Chang’e-8 following earlier reconnaissance, the shared MK1 family and MoonFall's single carrier. The central China states give Chang’e-8 an eligible touchdown only when Chang’e-7 also lands by 2029. The separate reconnaissance calculation scores successful launch onto a translunar trajectory by 2028, including possible launches that yield no eligible landing. [Mission readiness and dependencies](../wiki/tech/lunar-landing-and-relay-missions.md#polar-landing-and-survey-roster)
+
+| Group | Eligible touchdown states in order |
+| --- | --- |
+| Griffin | Griffin / FLIP / — / 45% · — / Griffin / FLIP / 25% · — / — / 30% |
+| Chang’e | Chang’e-7 / Chang’e-8 / 12% · Chang’e-7 / — / 40% · — / Chang’e-7 + Chang’e-8 / 5% · — / Chang’e-7 / 18% · — / — / 25% |
+| Intuitive Machines | IM-4 / — / 20% · — / IM-4 / 45% · — / — / 35% |
+| MK1 family | MK1 Endurance + VIPER / CLV-1 + Pegasus / 8% · MK1 Endurance / VIPER + CLV-1 + Pegasus / 12% · MK1 Endurance / CLV-1 / 15% · — / MK1 Endurance + CLV-1 + Pegasus / 12% · — / MK1 Endurance / 20% · — / — / 33% |
+| LUPEX | — / LUPEX / 20% · — / — / 80% |
+| Firefly polar lander | — / Blue Ghost Mission 4 / 25% · — / — / 75% |
+| ispace / MAGPIE | — / ispace Mission 4 / MAGPIE / 15% · — / — / 85% |
+| MoonFall | — / 2 MoonFall drones / 10% · — / 3 MoonFall drones / 13% · — / 4 MoonFall drones / 7% · — / — / 70% |
+
+For the **December 2027 and December 2029** relay states, multiply by **76% both, 8% 2027 only, 11% 2029 only or 5% neither**. Queqiao-2 has completed in-orbit tests. Later Pathfinder, Altus, CAPSTONE 02 and Elytra routes add opportunities. A launch or contract still requires verification of actual service. The aggregate state approximates dependencies between individual missions and their own relays. Resolution requires a commissioned service, usable coverage and dated operations or customer contact records around the deadline. [Relay evidence tests](../wiki/tech/lunar-landing-and-relay-missions.md#relay-and-navigation-records)
+
+| Flight or payload | Low kg | Central kg | High kg |
+| --- | --- | --- | --- |
+| Griffin / FLIP | 430 | 480 | 500 |
+| Chang’e-7 | 120 | 200 | 300 |
+| Chang’e-8 | 50 | 150 | 250 |
+| IM-4 | 50 | 79 | 110 |
+| MK1 Endurance | 10 | 35 | 100 |
+| VIPER | 380 | 450 | 460 |
+| CLV-1 | 100 | 200 | 350 |
+| Pegasus | 100 | 200 | 350 |
+| LUPEX | 300 | 350 | 420 |
+| Blue Ghost Mission 4 | 30 | 100 | 180 |
+| ispace Mission 4 / MAGPIE | 15 | 40 | 75 |
+| MoonFall per drone | 5 | 10 | 20 |
+
+The central Griffin case uses FLIP's 480 kg design and IM-4 uses NASA's planned 79 kg. The central and high LUPEX cases use different published JAXA designs. The other values explore uncertain manifests and accepted cargo, including small instruments on Endurance, whose general 3 t rating measures capacity. Chang’e-8's international allocation includes interface hardware and can differ from its combined manifested or accepted mass. Count each distinct payload once. PROMISE may share an already-counted terrain-vehicle delivery, so it adds no touchdown or kilograms in this model. Known nonpolar landings contribute zero payload. IM-3 still has a possible service contribution. IM-5 needs a qualifying site and manifest. [Mass and coordinates](../wiki/tech/lunar-landing-and-relay-missions.md#delivery-survey-and-survival-checks)
+
+Each MoonFall drone contributes assumed instrument mass upon its first verified eligible touchdown. The central calculation excludes the descent vehicle, propellant and repeat hops. The alternate calculation treats the drone as cargo and assigns **180 kg arriving per verified drone** including instruments. The first touchdown count is identical and Elytra contributes zero touchdowns. The wet mass aboard Elytra cannot establish the mass arriving on the surface. [MoonFall transport and touchdown accounting](../wiki/tech/lunar-landing-and-relay-missions.md#delivery-survey-and-survival-checks)
+
+#### Access results and sensitivity
+
+For each history, tally touchdowns at 80°S or farther south and distinct landed payload over 2026–2027 and over 2026–2029. A deadline passes given at least two touchdowns, at least 500 kg and service operating that December. Griffin and IM-4 give 480 + 79 = 559 kg and two touchdowns if both land at eligible sites. Griffin alone misses both tests. An IM-4 slip that leaves the same 559 kg delivered by 2029 passes recovery if 2029 service operates. A service outage also defeats the on-time 559 kg case. [Delivery and service validation](../wiki/tech/lunar-landing-and-relay-missions.md#delivery-survey-and-survival-checks)
+
+| Scenario | 2027 access | 2027 miss and 2029 recovery | Recovery given 2027 miss |
+| --- | --- | --- | --- |
+| Central | 30.64% | 46.05% | 66.40% |
+| Low payload | 23.03% | 42.46% | 55.16% |
+| High payload | 33.36% | 49.47% | 74.23% |
+| Shared MK1 delay. Use 4/6/10/12/20/48% in MK1 state order. | 27.33% | 45.98% | 63.27% |
+| Persistent service loss. Use 61/8/11/20% in relay state order. | 25.17% | 38.80% | 51.86% |
+| Both shared stresses | 22.45% | 38.67% | 49.86% |
+| MoonFall drone mass included | 30.64% | 49.55% | 71.44% |
+
+The central totals are **30.64%** meeting 2027, **46.05%** missing 2027 and meeting 2029, and **23.31%** missing both. Recovery conditional on missing 2027 is **46.0517 / 69.3581 = 66.40%**. Assign recovered histories to the first applicable category. As contributions to all histories, **4.01** points had enough early landings and mass and waited for service. In **29.67** points one additional touchdown suffices. In **3.51** points the history requires multiple additional touchdowns, relies on later MK1 mass or count and includes multiple late MK1 flights. Other late cargo combinations account for **8.86** points. A cancellation or common delay can limit which replacement deliveries exist and increase the mass burden on those that fly. The linked relay stress has a larger effect on recovery than the MK1 stress in these cases. [Operational evidence and common dependencies](../wiki/tech/lunar-landing-and-relay-missions.md#delivery-survey-and-survival-checks) · [Procurement and cancellations](../wiki/society/state-funded-space-industry.md)
+
+#### 2028 launch conditional on early access
+
+Chang’e-7 and VIPER can meet the dedicated polar volatile prospecting criterion. A 2027 touchdown entails the qualifying launch. For Chang’e-7 in the no-eligible-touchdown state, allow an 8% chance of qualifying launch by 2027 without a qualifying landing. These paths give **23.69%** of all histories with early access and an already qualifying launch, or **77.30%** of early access histories. FLIP primarily demonstrates mobility, IM-4 carries a multipurpose science suite and MoonFall primarily scouts terrain. [Prospecting purposes and qualification evidence](../wiki/tech/lunar-landing-and-relay-missions.md#delivery-survey-and-survival-checks)
+
+For states with early access still needing qualification, give Chang’e-7 a further **45%** launch chance if it lands later and **10%** in the no-eligible-landing state. Use **32%** for LUPEX if it lands by 2029 and **5%** otherwise. These weights discount open windows and an FY2028 target that extends into the next calendar year. Artemis IV is a crewed landing route and gets **20%** if Endurance lands early or **10%** otherwise, reflecting a shared readiness signal and further crew-specific tests. For VIPER and PROMISE use the state-specific chances below. The weights reflect delivery options and allow some launches followed by late, failed or ineligible landings. [Rover, option and crew evidence](../wiki/tech/lunar-landing-and-relay-missions.md#polar-landing-and-survey-roster)
+
+| MK1 state in the same order | VIPER additional chance | PROMISE additional chance |
+| --- | --- | --- |
+| MK1 Endurance + VIPER / CLV-1 + Pegasus | 100% | 45% |
+| MK1 Endurance / VIPER + CLV-1 + Pegasus | 55% | 45% |
+| MK1 Endurance / CLV-1 | 10% | 30% |
+| — / MK1 Endurance + CLV-1 + Pegasus | 5% | 22% |
+| — / MK1 Endurance | 3% | 8% |
+| — / — | 1% | 3% |
+
+Add each state's already-qualified probability to its remaining probability times **1 − product of (1 − additional route probability)**. Additional routes are independent given the programme schedule state. They fill **4.64** percentage points of all histories among the **6.96** points with early access still needing qualification. Total weight is **28.33%** of all histories, or **28.3316 / 30.6419 = 92.46%** conditional on access. If both borderline roles count, give IM-4 early touchdowns automatic launch credit, other IM-4 states **75%** with a later touchdown and **15%** otherwise, and MoonFall **60%** with later touchdowns and **18%** otherwise. The 2028 conditional rises to **98.96%**. This sensitivity changes which observed mission purposes count. [Mission and vehicle roles](../wiki/tech/lunar-landing-and-relay-missions.md#polar-landing-and-survey-roster)
+
+#### 2029 survey and operation after darkness
+
+In histories meeting early access and the 2028 launch or crewed criterion, give each landed asset a joint row for direct South Pole composition data and operation after a full lunar night or multi-day polar eclipse by 2029. Late arrivals can have time for daytime measurements while missing a restart. Group MoonFall's operations on one row to reflect shared deployment. For each early-access state with history weight **w**, let **q** be its probability of satisfying the 2028 criterion. If at least one terrain-vehicle delivery lands, let **p = 0.60 × P(PROMISE launch by 2028 given this state)**. Otherwise set **p = 0**. The 0.60 factor allows for exercising the option and achieving surface delivery in time on the same ride. A qualifying PROMISE launch itself satisfies the 2028 gate, so its operations subset lies inside **q**. Apply **w × p** to results with the PROMISE row and **w × (q − p)** to results with the other landed assets alone. The launch input is conditional on the schedule state whether or not another mission has already qualified. A crewed arrival gives no automatic credit for either observation. [Surface experiments and post-darkness evidence](../wiki/tech/lunar-landing-and-relay-missions.md#delivery-survey-and-survival-checks)
+
+| Landed asset | Both | Data only | Restart only |
+| --- | --- | --- | --- |
+| Griffin / FLIP | 10% | 25% | 10% |
+| Chang’e-7 | 35% | 35% | 10% |
+| Chang’e-8 | 15% | 30% | 15% |
+| IM-4 | 0% | 55% | 0% |
+| MK1 Endurance | 0% | 0% | 0% |
+| VIPER | 0% | 70% | 0% |
+| CLV-1 | 0% | 0% | 0% |
+| Pegasus | 0% | 0% | 0% |
+| LUPEX | 25% | 40% | 10% |
+| Blue Ghost Mission 4 | 20% | 35% | 10% |
+| ispace Mission 4 / MAGPIE | 0% | 65% | 0% |
+| MoonFall combined | 25% | 35% | 5% |
+| PROMISE | 45% | 20% | 10% |
+
+The remainder of each asset row gives neither observation. For each landed set, multiply asset-level probabilities of missing data, missing restart and missing both, respectively. The probability of both observations is **1 − P(no data) − P(no restart) + P(neither)**. IM-4 or MAGPIE daytime data can combine with a separate FLIP or MoonFall restart. Distinct assets' operations are treated as independent after applying the landing and common-ride gates. Of all histories, the inherited launch-qualified weight is **28.33%**, with **26.84%** yielding data, **19.03%** a restart and **18.37%** both. Conditional on the inherited path these are **94.73%, 67.15% and 64.84%**. Data with no timely restart account for **29.89%** of this path. Require dated darkness and resumed operations to verify survival. [Flight and illumination verification](../wiki/tech/lunar-landing-and-relay-missions.md#delivery-survey-and-survival-checks)
 
 ### From an outpost to an industrial buyer
 
@@ -319,69 +416,71 @@ On the delayed-services path, count lunar-origin liquid oxygen by the mass that 
 
 - **Inherited path**: `index` (2026 baseline)
 - **Question**: Are repeatable uncrewed South Pole soft landings (≥2 landings, ≥500 kg) and an operational relay node established by `2027-12-31`?
-- **Deadline**: `2027-12-31` · **Evidence cutoff**: `2026-11-28`
+- **Deadline**: `2027-12-31` · **Evidence cutoff**: `2026-12-03`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `south-pole-access-2027` | At least two polar landings deliver 500 kg in total and a relay or navigation node operates | 35% | 35.0% | `low` | `pending` | `active` |
-| `no-south-pole-access-2027` | Polar landing, payload or relay threshold missed | 65% | 65.0% | `low` | `pending` | `active` |
+| `south-pole-access-2027` | At least two polar landings deliver 500 kg in total and a relay or navigation node operates | 31% | 31.0% | `low` | `pending` | `active` |
+| `no-south-pole-access-2027` | Polar landing, payload or relay threshold missed | 69% | 69.0% | `low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
-  - **`south-pole-access-2027` (35%)**: Griffin-1's ground tests and China's polar mission hardware make qualifying landings plausible. Queqiao-2 completed relay tests in 2024. An existing relay can satisfy the operational requirement if it is still in service at the deadline. [Relay flight record](../wiki/tech/lunar-landing-and-relay-missions.md) · [Relay tests](https://english.www.gov.cn/news/202404/12/content_WS6618a4a4c6d0868f4e8e5f98.html)
-  - **`no-south-pole-access-2027` (65%)**: Two soft landings at or beyond 80°S and 500 kg of cumulative payload must coincide with relay availability. Another missed launch window or too little landed payload can defeat this combined test even if several missions fly elsewhere. The 35/65 split is a low-confidence judgment.
-As a sensitivity check, suppose three candidates each have an independent 45% chance of an eligible soft landing by the deadline. The chance of at least two is 3 × 0.45² × 0.55 + 0.45³ = 42.525%. If those histories have an 80% chance of also meeting the combined mass and relay tests, the whole gate is about 34%. Both inputs are illustrative. Hardware and calendar slips can be shared. The 2019 and 2020 NASA purchase cohorts give a reason to discount early schedules, while Griffin ground tests and a tested relay distinguish the present hardware. Replace these assumptions with updated manifests, launch opportunities and evidence on joint delays. [Lunar procurement cohorts](../wiki/society/state-funded-space-industry.md) [Choosing a comparable delivery cohort](../wiki/concepts/reference-class-evidence.md)
+  - **`south-pole-access-2027` (31%)**. The shared history calculation gives 30.64% across all histories. Griffin, Chang’e-7, IM-4, Endurance and VIPER can contribute under different schedules. A light touchdown can complete the count when a working service and a heavier delivery already exist. [Calculation](#polar-access-and-recovery-calculation) · [Dated mission roster](../wiki/tech/lunar-landing-and-relay-missions.md#polar-landing-and-survey-roster)
+  - **`no-south-pole-access-2027` (69%)**. Delay, a light manifest and an outage can each break the conjunction. The original-year misses across early CLPS awards support caution about target dates. The low-payload case gives 23.03% access and the combined MK1 and service stress gives 22.45%. [Award cohorts](../wiki/society/state-funded-space-industry.md) · [Relay records](../wiki/tech/lunar-landing-and-relay-missions.md#relay-and-navigation-records)
+- **Validation & revision signals**. Verify eligibility from dated touchdown coordinates, actual accepted cargo and evidence of December service. Watch for updated Chang’e-7 timing, Griffin cargo reconciliation, the VIPER option and relay commissioning.
 
-- **Validation & revision signals**: Track CLPS, Artemis prep, and Chang'e-7 landing outcomes, delivered mass, and relay uptime.
 
-### 2028 — Crewed lunar return or polar reconnaissance rover launched
+### 2028 — Crewed lunar return or polar reconnaissance mission launched
 
 - **Inherited path**: `index` → `south-pole-access-2027`
-- **Question**: Does either a crewed lunar landing succeed OR a dedicated polar resource-prospecting rover launch by `2028-12-31`?
-- **Deadline**: `2028-12-31` · **Evidence cutoff**: `2026-11-28`
+- **Question**: Does a crewed lunar landing succeed or a dedicated polar volatile-prospecting or ISRU-demo rover or lander successfully launch onto a translunar trajectory by `2028-12-31`?
+- **Deadline**: `2028-12-31` · **Evidence cutoff**: `2026-12-03`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `crewed-or-recon-2028` | Crewed lunar return or polar recon rover launched | 80% | 28.0% | `low` | `pending` | `active` |
-| `no-crewed-or-recon-2028` | Neither crewed landing nor polar recon launch achieved | 20% | 7.0% | `low` | `pending` | `active` |
+| `crewed-or-recon-2028` | Crewed lunar return or polar recon mission launched | 92% | 28.5% | `low` | `pending` | `active` |
+| `no-crewed-or-recon-2028` | Neither crewed landing nor polar recon launch achieved | 8% | 2.5% | `low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
-  - **`crewed-or-recon-2028` (80%)**: If Chang’e-7 supplies one of the qualifying 2027 landings, its earlier translunar launch already satisfies the 2028 prospecting test. We judge that half of histories passing the 2027 gate already have a qualifying prospecting launch, and that 60% of the others produce a qualifying launch or crewed landing by end-2028, for example through PROMISE or Artemis IV. This gives 50% + 50% × 60% = 80%. Varying the already-qualified share from 25% to 75% gives 70–90% with the other term fixed. Both inputs are judgments about candidate missions and schedules. [Chang’e-7 mission specification and delay](../wiki/tech/lunar-landing-and-relay-missions.md)
-  - **`no-crewed-or-recon-2028` (20%)**: Heavy-lander development delays (HLS) combined with rover payload slips can push both past 2028.
-- **Validation & revision signals**: Track HLS uncrewed flight tests, Artemis crewed readiness, and PROMISE integration milestones ([wiki/concepts/lunar-base-development](../wiki/concepts/lunar-base-development.md)).
+  - **`crewed-or-recon-2028` (92%)**. Early access selects for Chang’e-7 or VIPER launch in many of its histories. About 77% of access histories already have a qualified launch and later launch or crewed routes lift the conditional result to 92.46%. IM-4 and MoonFall give an eligibility sensitivity close to 99% under the model's launch assumptions. [Calculation](#polar-access-and-recovery-calculation) · [Mission purpose evidence](../wiki/tech/lunar-landing-and-relay-missions.md#delivery-survey-and-survival-checks)
+  - **`no-crewed-or-recon-2028` (8%)**. A mobility or technology touchdown can supply access while dedicated prospects launch later and crewed readiness still lags. [Prospecting and crewed schedules](../wiki/tech/lunar-landing-and-relay-missions.md#polar-landing-and-survey-roster)
+- **Validation & revision signals**. Check translunar trajectory records and purpose against the existing test. Track the VIPER and PROMISE options, Japan and India's joint launch date and crewed-lander tests.
+
 
 ### 2029 (Recovery fork) — Consequences of missing 2027 uncrewed access
 
 - **Inherited path**: `index` → `no-south-pole-access-2027`
 - **Question**: If 2027 access is missed, is repeatable uncrewed South Pole access recovered by `2029-12-31`?
-- **Deadline**: `2029-12-31` · **Evidence cutoff**: `2026-11-28`
+- **Deadline**: `2029-12-31` · **Evidence cutoff**: `2026-12-03`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `delayed-access-recovery-2029` | Polar landings, delivered mass and relay or navigation service reach the access threshold | 65% | 42.3% | `low` | `pending` | `active` |
-| `chronic-access-stall-2029` | Polar access threshold still missed by end of 2029 | 35% | 22.8% | `low` | `pending` | `active` |
+| `delayed-access-recovery-2029` | Polar landings, delivered mass and relay or navigation service reach the access threshold | 66% | 45.5% | `low` | `pending` | `active` |
+| `chronic-access-stall-2029` | Polar access threshold still missed by end of 2029 | 34% | 23.5% | `low` | `pending` | `active` |
 
 For the 2029 recovery, count eligible landings and payload cumulatively from the start of 2026 through 2029 and verify an operating relay at the 2029 deadline.
 
 - **Rationale & scenarios**:
-  - **`delayed-access-recovery-2029` (65%)**: Two extra years give funded follow-on missions time to test fixes and complete polar deliveries. Meeting the access test still leaves future demand and utility contracts open.
-  - **`chronic-access-stall-2029` (35%)**: A thin payload manifest or one delayed polar landing can keep the combined test out of reach. Lost funding is one possible cause.
-- **Validation & revision signals**: Monitor lander failure reviews, contract renewals, and agency budget changes.
+  - **`delayed-access-recovery-2029` (66%)**. Among paths missing 2027, most recover as later landings add mass to earlier deliveries or service comes into operation. The calculation retains failed, pending and delayed missions and scores each deadline's service separately. [Calculation](#polar-access-and-recovery-calculation) · [Delivery and service evidence](../wiki/tech/lunar-landing-and-relay-missions.md#delivery-survey-and-survival-checks)
+  - **`chronic-access-stall-2029` (34%)**. A common MK1 delay can hold multiple payloads while a persistent service outage can undo the benefit of adequate landings. The combined stress reduces the recovery conditional to 49.86%. Cancelled awards leave fewer replacement rides. [Mission dependencies](../wiki/tech/lunar-landing-and-relay-missions.md#polar-landing-and-survey-roster) · [Procurement cohort](../wiki/society/state-funded-space-industry.md)
+- **Validation & revision signals**. Check which late payloads share a ride, count each accepted cargo once, and verify December 2029 service after any outage.
+
 
 ### 2029 — In-situ polar volatile survey and basic lunar-night survival
 
 - **Inherited path**: `index` → `south-pole-access-2027` → `crewed-or-recon-2028`
-- **Question**: Are direct South Pole regolith/volatile measurements returned AND at least one surface asset survives a lunar night/eclipse by `2029-12-31`?
-- **Deadline**: `2029-12-31` · **Evidence cutoff**: `2026-11-28`
+- **Question**: By `2029-12-31`, are direct South Pole regolith or volatile measurements returned and has at least one surface asset resumed operation after a full lunar night or multi-day polar eclipse?
+- **Deadline**: `2029-12-31` · **Evidence cutoff**: `2026-12-03`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `polar-survey-night-survival-2029` | In-situ polar volatile survey & basic night survival | 65% | 18.2% | `low` | `pending` | `active` |
-| `no-polar-survey-2029` | Polar volatile survey or night-survival demo missed | 35% | 9.8% | `low` | `pending` | `active` |
+| `polar-survey-night-survival-2029` | In-situ polar volatile survey & basic night survival | 65% | 18.5% | `low` | `pending` | `active` |
+| `no-polar-survey-2029` | Polar volatile survey or night-survival demo missed | 35% | 10.0% | `low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
-  - **`polar-survey-night-survival-2029` (65%)**: A timely reconnaissance mission could return measurements for the particular soil and depth it sampled. A documented restart tests survival under the darkness actually experienced there. Mine-scale continuity and industrial uptime require additional observations.
-  - **`no-polar-survey-2029` (35%)**: Extreme <40 K thermal environments, abrasive lunar dust, or short lander battery life can prevent night survival or volatile sampling. [Polar surface environment](../wiki/tech/lunar-landing-and-relay-missions.md)
-- **Validation & revision signals**: Track PROMISE / polar rover telemetry, volatile assay papers, and post-eclipse wake-up records.
+  - **`polar-survey-night-survival-2029` (65%)**. The inherited mix of landed assets gives 64.84% for both observations. For example, a daylight assay may combine with a later restart from a different asset. PROMISE or MoonFall can support both observations if their common delivery and operations succeed. [Calculation](#polar-access-and-recovery-calculation) · [Surface and darkness checks](../wiki/tech/lunar-landing-and-relay-missions.md#delivery-survey-and-survival-checks)
+  - **`no-polar-survey-2029` (35%)**. The calculation gives about 30% on this inherited path for returned daytime data without a timely restart. A planned night-capable power or thermal system still needs an actual dark interval and later functioning hardware. [Operating evidence](../wiki/tech/lunar-landing-and-relay-missions.md#delivery-survey-and-survival-checks)
+- **Validation & revision signals**. Require returned direct measurements, documented darkness at the site and dated resumed operations. Track landing delays that leave insufficient time for a night or eclipse at the site.
+
 
 ### 2030 (Recovery fork) — Consequences of missing 2028 crewed/recon gate
 
@@ -391,8 +490,8 @@ For the 2029 recovery, count eligible landings and payload cumulatively from the
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `delayed-crewed-or-recon-2030` | Crewed return or polar recon recovered by 2030 | 65% | 4.6% | `low` | `pending` | `active` |
-| `program-stretchout-2030` | Neither crewed landing nor polar recon launch by end of 2030 | 35% | 2.5% | `low` | `pending` | `active` |
+| `delayed-crewed-or-recon-2030` | Crewed return or polar recon recovered by 2030 | 65% | 1.6% | `low` | `pending` | `active` |
+| `program-stretchout-2030` | Neither crewed landing nor polar recon launch by end of 2030 | 35% | 0.9% | `low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
   - **`delayed-crewed-or-recon-2030` (65%)**: Parallel US and Chinese lunar programs create strong political incentives to recover within two years (matching China's pre-2030 crewed goal).
@@ -407,8 +506,8 @@ For the 2029 recovery, count eligible landings and payload cumulatively from the
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `initial-utility-deployed-2030` | A South Pole utility serving multiple missions is deployed and operating | 60% | 10.9% | `very-low` | `pending` | `active` |
-| `no-initial-utility-2030` | No initial surface utility deployed by 2030 | 40% | 7.3% | `very-low` | `pending` | `active` |
+| `initial-utility-deployed-2030` | A South Pole utility serving multiple missions is deployed and operating | 60% | 11.1% | `very-low` | `pending` | `active` |
+| `no-initial-utility-2030` | No initial surface utility deployed by 2030 | 40% | 7.4% | `very-low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
   - **`initial-utility-deployed-2030` (60%)**: Aligns with NASA's 2029–2032 initial infrastructure phase (e.g., miniCAST-derived power/comms node, vertical solar array, or pressurized rover) and early ILRS basic-station elements. Still exploration-scale (kW-class), not an industrial factory.
@@ -423,8 +522,8 @@ For the 2029 recovery, count eligible landings and payload cumulatively from the
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `delayed-survey-2031` | Polar survey & night survival recovered by 2031 | 60% | 5.9% | `very-low` | `pending` | `active` |
-| `polar-ops-bottleneck-2031` | Polar survey data or a demonstration of operation after darkness is still missing | 40% | 3.9% | `very-low` | `pending` | `active` |
+| `delayed-survey-2031` | Polar survey & night survival recovered by 2031 | 60% | 6.0% | `very-low` | `pending` | `active` |
+| `polar-ops-bottleneck-2031` | Polar survey data or a demonstration of operation after darkness is still missing | 40% | 4.0% | `very-low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
   - **`delayed-survey-2031` (60%)**: Follow-on robotic missions recover volatile measurements and night survival ~2 years late, delaying infrastructure siting decisions into the early 2030s.
@@ -440,7 +539,7 @@ For the 2029 recovery, count eligible landings and payload cumulatively from the
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
 | `delayed-utility-2031` | A South Pole utility serving multiple missions is deployed and operating | 60% | 4.4% | `very-low` | `pending` | `active` |
-| `flags-and-footprints-only-2031` | Multi-mission surface utility still absent at end of 2031 | 40% | 2.9% | `very-low` | `pending` | `active` |
+| `flags-and-footprints-only-2031` | Multi-mission surface utility still absent at end of 2031 | 40% | 3.0% | `very-low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
   - **`delayed-utility-2031` (60%)**: One extra year for integrated hardware and delivery still falls inside NASA’s Phase Two. A late utility can be used by a single mission or serve later shared demand.
@@ -455,8 +554,8 @@ For the 2029 recovery, count eligible landings and payload cumulatively from the
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `shared-service-contracts-2031` | Multi-year shared utility contracts locked in | 65% | 7.1% | `very-low` | `pending` | `active` |
-| `isolated-missions-only-2031` | No qualifying multi-year shared utility commitment | 35% | 3.8% | `very-low` | `pending` | `active` |
+| `shared-service-contracts-2031` | Multi-year shared utility contracts locked in | 65% | 7.2% | `very-low` | `pending` | `active` |
+| `isolated-missions-only-2031` | No qualifying multi-year shared utility commitment | 35% | 3.9% | `very-low` | `pending` | `active` |
 
 - **Rationale & scenarios**:
   - **`shared-service-contracts-2031` (65%)**: An operating surface utility can draw commitments from two funded programs that need compatible power, communications or cargo handling. Whether those commitments become sustained operations or induce a paying industrial customer is assessed in the [Lunar industry](#lunar-industry).
@@ -471,8 +570,8 @@ For the 2029 recovery, count eligible landings and payload cumulatively from the
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `late-access-utility-buyers-2031` | Surface utility operating with two funded programs after delayed access | 45% | 19.0% | `very-low` | `pending` | `active` |
-| `late-access-no-utility-buyers-2031` | Operating utility or two funded commitments missing | 55% | 23.2% | `very-low` | `pending` | `active` |
+| `late-access-utility-buyers-2031` | Surface utility operating with two funded programs after delayed access | 45% | 20.5% | `very-low` | `pending` | `active` |
+| `late-access-no-utility-buyers-2031` | Operating utility or two funded commitments missing | 55% | 25.0% | `very-low` | `pending` | `active` |
 
 ESA’s November 2025 Argonaut industrial agreements identify a separately sponsored cargo system designed to deliver up to 1.5 tonnes per landing. Several suppliers building one ESA lander constitute a single customer budget. A delayed landing leaves two years to put the utility into operation and secure a second user. We assign 45% given the recovery. Revise on signed user commitments, independent appropriations and commissioning reports. [Argonaut cargo capacity and funding](../wiki/tech/lunar-landing-and-relay-missions.md) · [ESA Argonaut agreements](https://www.esa.int/media/argonaut-lunar-lander)
 
@@ -831,6 +930,8 @@ For the 2126 and 2151 habitation paths, Chang'e-4 data yielded a dose-equivalent
 - `2026-11-28` Brought the three lunar trees into one topic and ordered their forks by deadline. [Session record](../sessions/2026-11-28-forecast-organization.md)
 
 ### South Pole outpost revisions
+
+- `2026-12-03` Replaced the illustrative independent three-lander access calculation with the dated mission roster, correlated programme schedules and separate year-end relay states. Early access moves from 35% to 31%, 2028 prospecting or crewed return from 80% to 92% conditional on early access, and 2029 recovery from 65% to 66% conditional on the early miss. Conditioning on landed assets gives 64.84% for survey plus post-darkness operation and retains 65% after rounding. Recomputed each outpost path from those four sibling pairs, including paths whose published conditional estimates retain their previous values. The all-on-time 2031 contracts path changes from 7.1% to 7.2%, and the recovered-access contracts path from 19.0% to 20.5%. Original fork criteria and deadlines provide the comparison. [Polar payload delivery session](../sessions/2026-12-03-lunar-polar-payload-delivery.md)
 
 - `2026-11-28` Extended the former 42.25% recovered-access leaf through 2031. Recomputed the original nine forks and retained their conditional estimates. Candidate combined landing, mass and relay success remains a low-confidence 35% at the first gate. [Reassessment](../sessions/2026-11-28-space-exploration-reassessment.md)
 
