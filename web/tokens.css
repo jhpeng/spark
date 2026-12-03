@@ -56,7 +56,7 @@
   --accent-focus-ring: rgba(226, 168, 86, 0.45);
 
   /* --------------------------------------------------------------------------
-   * 4. Domain Semantic Tokens — Entry Status (canon/AGENTS.md)
+   * 4. Domain Semantic Tokens — Entry Status (agent canon guide; see AGENTS.md)
    * ----------------------------------------------------------------------- */
   --status-canon-fg: #66cfa8;
   --status-canon-bg: rgba(102, 207, 168, 0.11);
@@ -71,7 +71,7 @@
   --status-retconned-border: rgba(224, 122, 139, 0.32);
 
   /* --------------------------------------------------------------------------
-   * 5. Domain Semantic Tokens — Scientific Grounding (wiki/AGENTS.md)
+   * 5. Domain Semantic Tokens — Scientific Grounding (agent wiki guide; see AGENTS.md)
    * ----------------------------------------------------------------------- */
   --grounding-established-fg: #66cfa8;
   --grounding-established-bg: rgba(102, 207, 168, 0.1);
@@ -86,7 +86,7 @@
   --grounding-speculative-border: rgba(194, 157, 242, 0.28);
 
   /* --------------------------------------------------------------------------
-   * 6. Domain Semantic Tokens — Wiki Kind (wiki/AGENTS.md)
+   * 6. Domain Semantic Tokens — Wiki Kind (agent wiki guide; see AGENTS.md)
    * ----------------------------------------------------------------------- */
   --kind-concept-fg: #7aa2f7;
   --kind-tech-fg: #66cfa8;
@@ -137,7 +137,7 @@
   --viz-node-bg-active: #1f1b16;
   --viz-highlight: #e2a856;
 
-  /* 3D scene material roles & lighting (web/SCENES-3D.md — Observatory Maquette).
+  /* 3D scene material roles & lighting (agent 3D scene standard, web/SCENES-3D.md; see AGENTS.md — Observatory Maquette).
    * Read by web/js/three/kit.js via getComputedStyle; opaque colors only. */
   --viz3d-hull: #d9d4ca;
   --viz3d-structure: #8d877c;

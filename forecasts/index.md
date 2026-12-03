@@ -9,7 +9,7 @@ lifecycle: "active"
 
 # Forecast tree directory and shared baseline
 
-This directory holds evidence-based prediction trees built from the repository's worldbuilding scenarios. Each topic has one file for its forecast trees under `forecasts/` (with a synchronized counterpart in `forecasts-tw/`). Rules live in [forecasts/AGENTS.md](./AGENTS.md).
+This directory holds evidence-based prediction trees built from the repository's worldbuilding scenarios. Each topic has one file for its forecast trees under `forecasts/` (with a synchronized counterpart in `forecasts-tw/`).
 
 ## Space exploration outlook, 2027–2151
 

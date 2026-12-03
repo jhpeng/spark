@@ -7,7 +7,7 @@ updated: "<YYYY-MM-DD>"
 lifecycle: "active"
 ---
 
-<!-- Use the topic alone for the title and H1. Follow ../forecasts/AGENTS.md for the common year grid, boundary years, probability accounting and annual rollover. Keep only populated tiers and repeat the dated fork record below for each question, in deadline order. Remove authoring comments before publication. -->
+<!-- Use the topic alone for the title and H1. Follow the agent forecast guide (see AGENTS.md) for the common year grid, boundary years, probability accounting and annual rollover. Keep only populated tiers and repeat the dated fork record below for each question, in deadline order. Remove authoring comments before publication. -->
 
 # <預測主題>
 

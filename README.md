@@ -6,7 +6,7 @@ A hard-science exploration of possible futures for human civilization across the
 
 ## Layout
 
-- [forecasts/](forecasts/index.md) — evolving prediction trees with conditional probabilities; [shared rules](forecasts/AGENTS.md).
+- [forecasts/](forecasts/index.md) — evolving prediction trees with conditional probabilities.
 - [canon/](canon/) — the laws of physics we obey and the master timeline.
 - [wiki/](wiki/) — entries on eras, technology, society, places, and concepts.
 - [stories/](stories/) — fiction set in the world, linked to the entries it relies on.
@@ -45,6 +45,6 @@ Start with [motives for space expansion](wiki/concepts/space-expansion-motives.m
 
 Follow a forecast's citations to the wiki for the observations, theories and methods behind it. Each knowledge entry explains what its sources establish and under which conditions. Independently useful subjects get their own entries, so the same evidence can support or challenge several possible futures.
 
-The wiki and forecast trees are an evolving co-research workspace: both user premises and autonomous agent extrapolations can become `draft` entries or new forecast branches as long as they obey known physics and clearly mark their provenance. Entries are classified by subject and can be revised, split, merged, moved, or removed as understanding develops. Session logs preserve the discussion history. Only `canon` promotion and substantive replacements of approved `canon` require user approval; competing `draft` branches remain open. See [AGENTS.md](AGENTS.md) for the full agent rules.
+The wiki and forecast trees are an evolving co-research workspace: both user premises and autonomous agent extrapolations can become `draft` entries or new forecast branches as long as they obey known physics and clearly mark their provenance. Entries are classified by subject and can be revised, split, merged, moved, or removed as understanding develops. Session logs preserve the discussion history. Only `canon` promotion and substantive replacements of approved `canon` require user approval; competing `draft` branches remain open. The agent rules live in a private companion repository; [AGENTS.md](AGENTS.md) explains where.
 
-Browse it in any Markdown viewer. Internal links use standard Markdown with relative file paths and `.md` extensions, so editors such as VS Code can open them with Command-click on macOS or Ctrl-click on Windows/Linux. See [format and language rules](templates/AGENTS.md) for authoring conventions.
+Browse it in any Markdown viewer. Internal links use standard Markdown with relative file paths and `.md` extensions, so editors such as VS Code can open them with Command-click on macOS or Ctrl-click on Windows/Linux.

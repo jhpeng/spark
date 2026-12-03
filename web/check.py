@@ -2,7 +2,7 @@
 """
 Spark Automated Web & Consistency Quality Gate (web/check.py)
 
-Enforces web/AGENTS.md, web/COMPONENTS.md, and templates/AGENTS.md across all
+Enforces the agent guides' web, component-registry, and format rules (see AGENTS.md) across all
 agents and models. Returns exit code 0 on pass, 1 on any violation.
 
 Checks performed:
@@ -59,7 +59,7 @@ NEGATION_CUE_RE = re.compile(
 
 
 def validate_visual_spec(raw_json: str, src_rel: str) -> tuple[list[str], tuple[str, str, str] | None]:
-    """Validate a single `spark-visual` JSON block against web/COMPONENTS.md schemas."""
+    """Validate a single `spark-visual` JSON block against the component registry's schemas (agent guide web/COMPONENTS.md; see AGENTS.md)."""
     errs: list[str] = []
     try:
         spec = json.loads(raw_json)

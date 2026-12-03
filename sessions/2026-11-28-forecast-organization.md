@@ -17,7 +17,7 @@ topic: Organizing forecast trees by topic and year
 
 ## Entries created or changed
 
-- The [forecast guide](../forecasts/AGENTS.md) and the English and Taiwan Traditional Chinese forecast templates now use the same naming and checkpoint conventions.
+- The forecast guide and the English and Taiwan Traditional Chinese forecast templates now use the same naming and checkpoint conventions.
 - Both forecast directories list 11 forecast topics. All 98 existing forks retain their original deadlines, outcomes and estimates. [English directory](../forecasts/index.md) · [Taiwan Traditional Chinese directory](../forecasts-tw/index.md)
 - The [lunar forecast topic](../forecasts/lunar-expansion.md) brings together the three previously separate files and their dated revision histories. The other ten topics group their existing forks under the populated tiers.
 

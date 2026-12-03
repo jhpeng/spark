@@ -7,3 +7,6 @@ __pycache__/
 
 # OS artifacts
 .DS_Store
+
+# Private agent guides (clone of jhpeng/my-skills; see AGENTS.md)
+.agents/

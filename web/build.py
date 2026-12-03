@@ -5,7 +5,7 @@ Spark Deterministic Static Site Generator (web/build.py)
 Compiles repository Markdown files into a bilingual static website under dist/
 using only Python 3 standard library modules.
 
-Follows web/AGENTS.md and web/COMPONENTS.md:
+Follows the agent guides' web rules and component registry (see AGENTS.md):
 - Markdown files remain the single source of truth.
 - All generated pages use the six approved archetypes in web/templates/.
 - All UI labels come from web/i18n/{en,zh-tw}.json.

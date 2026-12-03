@@ -7,7 +7,7 @@ topic: Wiki evidence used by the existing forecasts
 
 ## Decisions
 
-The user requested a growing, cross-disciplinary wiki with one-way citations from inferences to their supporting knowledge. The [wiki rule](../wiki/AGENTS.md#knowledge-used-in-an-inference) now covers new work and retrospective reviews. It calls for a source, date where relevant, conditions and limits, and for an entry even on first use when the subject warrants one. Authors can cite the same entry in competing branches.
+The user requested a growing, cross-disciplinary wiki with one-way citations from inferences to their supporting knowledge. The wiki rule on knowledge used in an inference now covers new work and retrospective reviews. It calls for a source, date where relevant, conditions and limits, and for an entry even on first use when the subject warrants one. Authors can cite the same entry in competing branches.
 
 ## Evidence audit
 
