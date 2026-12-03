@@ -10,7 +10,7 @@ Read the applicable guides before starting the task; directory placement alone d
 | Using evidence or theory in an inference; classifying, writing, or maintaining entries in `wiki/` or `wiki-tw/` | [wiki/AGENTS.md](wiki/AGENTS.md) | Knowledge capture, citation direction, autonomous drafts, classification, provenance and grounding |
 | Writing or changing stories in `stories/` or `stories-tw/` | [stories/AGENTS.md](stories/AGENTS.md) | Story scope and links to worldbuilding |
 | Creating, editing, translating, moving, removing, or retconning content; changing templates | [templates/AGENTS.md](templates/AGENTS.md) | Formats, links, bilingual synchronization |
-| Building, styling, or modifying web presentation, visual components, animations, or media in `web/` or `assets/media/` | [web/AGENTS.md](web/AGENTS.md) | Single source of truth, design tokens, page archetypes, component whitelist, Modern Web Guidance, visual checks |
+| Building, styling, or modifying web presentation, visual components, animations, 3D scenes, or media in `web/` or `assets/media/`, or embedding a visual block in any page | [web/AGENTS.md](web/AGENTS.md) | Single source of truth, design tokens, page archetypes, component whitelist, 3D scenes, Modern Web Guidance, visual checks |
 
 **Before committing:** Whenever you change repository content (`canon/`, `forecasts/`, `forecasts-tw/`, `wiki/`, `wiki-tw/`, `stories/`, `stories-tw/`, `sessions/`, `open-questions*.md`), `web/`, or `assets/media/`, run `python3 web/check.py` and confirm exit code `0`. Enable the local Git hook once per clone with `git config core.hooksPath .githooks` so `.githooks/pre-commit` runs this check automatically on every commit.
 

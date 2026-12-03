@@ -39,6 +39,7 @@ spark/
 │   ├── ROADMAP.md             # 本文件：分階段開發藍圖與進度追蹤
 │   ├── AGENTS.md              # 網頁呈現與視覺一致性權威規則（英文）
 │   ├── COMPONENTS.md          # 核准元件、版型與宣告式動畫白名單及 JSON Schema
+│   ├── SCENES-3D.md           # 3D 場景標準：觀測台模型風格、區塊 Schema、套件與模型契約
 │   ├── tokens.css             # 全站唯一 Design Tokens（色彩、字體、間距、狀態色）
 │   ├── styles/                # 模組化樣式（layout.css, prose.css, science.css, components.css）
 │   ├── templates/             # 6 種標準頁面版型（Page Archetypes）
@@ -50,7 +51,10 @@ spark/
 │   │   ├── search.js          # 全站離線搜尋
 │   │   ├── forecast-tree.js   # 互動式預測樹引擎
 │   │   ├── knowledge-graph.js # 全站依賴與分支知識圖譜
-│   │   └── animations/        # 宣告式物理／工程動畫引擎集合
+│   │   ├── animations/        # 宣告式物理／工程動畫引擎集合
+│   │   └── three/             # 3D 場景：stage.js（引擎）、kit.js（風格套件）、models/（各主題模型）
+│   ├── vendor/
+│   │   └── three/             # 釘選版本並校驗雜湊的 three.js（非 npm 安裝）
 │   ├── build.py               # 確定性靜態網站建置腳本（輸出至 dist/）
 │   └── check.py               # 自動化一致性與品質驗證腳本
 └── dist/                      # 建置產物（列入 .gitignore，可直接部署 GitHub Pages）
@@ -177,6 +181,22 @@ spark/
      - 建立可選的 GitHub Actions workflow（`.github/workflows/deploy-web.yml`），在推送到指定分支時自動跑 `check.py` → `build.py` 並部署 `dist/` 至 GitHub Pages。
 - **驗收條件**：
   - `python3 web/check.py` 在乾淨狀態下回傳 exit code `0`；刻意植入斷鏈、違規色碼或錯誤元件參數時能準確攔截。
+
+---
+
+### Phase 7：互動式 3D 場景（Interactive 3D Scenes）
+- **狀態**：`[ ] 進行中`（7.1 已完成）
+- **目標**：讓任何頁面都能以 three.js 3D 場景解釋空間性概念（月球基地配置、太空船外形、加速器編隊），且不論由哪個 Agent 建立，所有場景都屬於同一套「觀測台模型（Observatory Maquette）」風格。
+- **權威規格**：[web/SCENES-3D.md](SCENES-3D.md)。本階段各步驟的交付細節以該文件為準。
+- **步驟**：
+  - **7.1 標準與設計變數** `[x] 已完成`：撰寫 `web/SCENES-3D.md`；於 `web/tokens.css` 定義深淺兩套 `--viz3d-*` 材質角色與光源變數；於 `web/COMPONENTS.md` 登錄 `scene-3d` 與頁首 3D 區；於 `web/AGENTS.md` 核准 three.js 為零依賴例外。
+  - **7.2 引擎、套件與檢查** `[ ] 未開始`：以釘選版本與 SHA-256 清單引入 `web/vendor/three/`；實作 `web/js/three/stage.js` 與 `kit.js`（材質角色與首批零件庫）；`build.py` 接受 `scene-3d`、輸出 import map 與頁首 3D 區；`check.py` 驗證區塊 Schema、模型 `meta.json`、雙語一致性、模型靜態規則與 vendor 雜湊；新增 `web/i18n/` 控制列字串。
+  - **7.3 雙模型試點** `[ ] 未開始`：以 `lunar-surface-base`（月面基地，含 S → L → H → I 階段檢視）與一具太空船模型兩個差異大的主題，驗證套件能否讓兩者風格一致；依試點結果修訂 `web/SCENES-3D.md`。
+  - **7.4 備援靜態圖產生** `[ ] 未開始`：提供以無頭 Chrome 擷取各場景開場檢視為 `poster` 的開發期腳本，之後頁首 3D 場景必須附 `poster`。
+- **Agent 護欄**：模型只提供幾何；光源、相機、背景、材質顏色與互動一律由引擎與套件掌控。7.2 完成前不得在內容頁嵌入 `scene-3d` 區塊。
+- **驗收條件**：
+  - 兩個試點模型在深淺主題、桌面與行動寬度下，經截圖檢查符合 `web/SCENES-3D.md` 的驗證清單。
+  - 刻意植入違規（模型內寫死色碼、自建材質、未登錄錨點、雙語參數不一致、vendor 雜湊不符）時，`web/check.py` 能準確攔截。
 
 ---
 

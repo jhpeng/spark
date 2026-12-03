@@ -19,6 +19,8 @@ Every generated HTML page in `dist/` must use one of these six templates under `
 | `story` | `stories/*.md`, `stories-tw/*.md` | Distraction-minimized narrative reading column paired with a collapsible "Worldbuilding Basis" panel listing `uses` dependencies, branch scope, and canon/draft status of referenced entries. |
 | `index-log` | `open-questions*.md`, Knowledge Graph page | Filterable registry or archival log view: filter controls (by branch, category, or date) + structured table/list view. |
 
+The `wiki-entry`, `forecast-tree`, `canon-doc`, and `story` archetypes provide an optional **hero region** below the metadata strip, filled only by a `scene-3d` block with `"placement": "hero"` ([web/SCENES-3D.md](SCENES-3D.md#hero-placement)); without one the region is not rendered.
+
 Every archetype displays the last modification time below its main heading. The HTML `time` element carries the Git commit timestamp with seconds and its original UTC offset. On page load and navigation, the browser displays it in the reader’s time zone with the local offset, formatted in the page language. Document pages use the last commit affecting their Markdown source. Home and graph pages use the most recent content change in the sections they include for that language, including additions and removals. If the build has no recorded time, it displays a localized “unavailable” value.
 
 ---
@@ -60,7 +62,7 @@ Authors and agents may embed approved physics/engineering animations in Markdown
 
 ```json
 {
-  "type": "orbital-transfer | energy-budget | phase-progression",
+  "type": "orbital-transfer | energy-budget | phase-progression | scene-3d",
   "id": "lowercase-kebab-unique-within-page",
   "title": "Human-readable title in the page's language",
   "scale_mode": "schematic | to-scale",
@@ -101,6 +103,12 @@ Validation rules enforced by `web/check.py`:
 - **Use case**: Step-by-step progression of infrastructure milestones (e.g., lunar `S → L → H → I` or modular base expansion).
 - **Required `params`**:
   - `stages` (array of 2–6 objects, each with `code`, `label`, `summary`, and optional `metric`).
+
+#### `scene-3d`
+- **Script**: `web/js/three/stage.js`, with the style kit `web/js/three/kit.js` and per-subject models in `web/js/three/models/`. Status: specified, not yet implemented; the build rejects the type until [ROADMAP](ROADMAP.md) Phase 7.2 is done.
+- **Use case**: Interactive three.js 3D scenes that show spatial structure: base layouts, spacecraft, formations, stage-by-stage growth.
+- **Required `params`**: `model` (string, a registered model ID). Optional: `model_params`, `placement` (`inline` | `hero`), `camera`, `focus`, `annotations`, `views`, `poster`.
+- **Schema, look, model contract, accessibility, and verification**: [web/SCENES-3D.md](SCENES-3D.md). Adding a model or kit part follows that file, not Section 5.
 
 ---
 

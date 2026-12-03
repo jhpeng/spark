@@ -137,6 +137,21 @@
   --viz-node-bg-active: #1f1b16;
   --viz-highlight: #e2a856;
 
+  /* 3D scene material roles & lighting (web/SCENES-3D.md — Observatory Maquette).
+   * Read by web/js/three/kit.js via getComputedStyle; opaque colors only. */
+  --viz3d-hull: #d9d4ca;
+  --viz3d-structure: #8d877c;
+  --viz3d-regolith: #5e5a53;
+  --viz3d-glass: #8fa9d6;
+  --viz3d-solar: #2b3550;
+  --viz3d-radiator: #ece8df;
+  --viz3d-accent: #e2a856;
+  --viz3d-ghost: #b5b0a6;
+  --viz3d-edge: #2b2925;
+  --viz3d-key-light: #fff1dc;
+  --viz3d-fill-light: #7aa2f7;
+  --viz3d-star: #b5b0a6;
+
   /* --------------------------------------------------------------------------
    * 10. Typography (Editorial Serif Display + Clean Sans + Tabular Mono)
    * ----------------------------------------------------------------------- */
@@ -290,6 +305,19 @@
   --viz-node-bg: #ffffff;
   --viz-node-bg-active: #fdf7ee;
   --viz-highlight: #b57120;
+
+  --viz3d-hull: #e7e1d5;
+  --viz3d-structure: #8a8274;
+  --viz3d-regolith: #b9b3a8;
+  --viz3d-glass: #6f8fd8;
+  --viz3d-solar: #27304a;
+  --viz3d-radiator: #f6f3ec;
+  --viz3d-accent: #b57120;
+  --viz3d-ghost: #8a8274;
+  --viz3d-edge: #171614;
+  --viz3d-key-light: #fff6e8;
+  --viz3d-fill-light: #2d5bd1;
+  --viz3d-star: #7b776f;
 
   --shadow-sm: 0 2px 8px rgba(23, 22, 20, 0.06);
   --shadow-md: 0 12px 28px rgba(23, 22, 20, 0.09);

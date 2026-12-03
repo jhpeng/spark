@@ -5,7 +5,7 @@ Applies to `web/`, `assets/media/`, and any visual or interactive presentation o
 ## Core principles
 
 1. **Markdown is the single source of truth.** All worldbuilding, physical validation, forecast trees, stories, session logs, and open questions live in their existing Markdown directories. `web/build.py` deterministically compiles Markdown into static files under `dist/`. Session logs are internal working records and are never published: the build skips `sessions/` and drops content's session citations, removing a whole sentence or list item when it exists only to cite a session. Do not add session pages, navigation, search records, or links to the portal. Never hand-edit `dist/`, and never duplicate or fork worldbuilding prose inside HTML templates or JavaScript.
-2. **Zero-dependency Python SSG stack.** Build tooling uses Python 3 (standard library first). Frontend output uses semantic HTML5, modular CSS driven by `web/tokens.css`, vanilla ES Modules, SVG/Canvas visualizations, and KaTeX for math. Do not introduce Node.js, npm, React, Tailwind, or alternative CSS/JS frameworks without explicit maintainer approval. The one approved exception is the dev-time [Modern Web Guidance](#modern-web-guidance) CLI, which never enters the build, `web/check.py`, CI, or `dist/`.
+2. **Zero-dependency Python SSG stack.** Build tooling uses Python 3 (standard library first). Frontend output uses semantic HTML5, modular CSS driven by `web/tokens.css`, vanilla ES Modules, SVG/Canvas visualizations, and KaTeX for math. Do not introduce Node.js, npm, React, Tailwind, or alternative CSS/JS frameworks without explicit maintainer approval. Two exceptions are approved: the dev-time [Modern Web Guidance](#modern-web-guidance) CLI, which never enters the build, `web/check.py`, CI, or `dist/`; and three.js, vendored at a pinned version under `web/vendor/three/` for [3D scenes](#3d-scenes).
 3. **English for code and rules.** Keep agent guides, component specs, code, identifiers, comments, and schemas in English. User-facing UI strings live exclusively in `web/i18n/en.json` and `web/i18n/zh-tw.json`.
 
 ## Design tokens and styling discipline
@@ -25,6 +25,10 @@ The visual identity is **Editorial Observatory**: a high-craft scientific public
   1. Document its purpose, props/JSON schema, and accessibility behavior in [web/COMPONENTS.md](COMPONENTS.md).
   2. Implement it under `web/js/` using only `web/tokens.css` tokens and respecting `prefers-reduced-motion`.
   3. Register its schema in `web/check.py`.
+
+## 3D scenes
+
+Before adding, changing, or reviewing a 3D scene — a `scene-3d` block in any page, a model or kit file under `web/js/three/`, or the vendored three.js — read [web/SCENES-3D.md](SCENES-3D.md). It owns the Observatory Maquette look, the block schema and hero placement, the kit and model contracts, fidelity rules, and scene verification.
 
 ## Modern Web Guidance
 
