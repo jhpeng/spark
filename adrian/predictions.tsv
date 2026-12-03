@@ -1,0 +1,15 @@
+snapshot_date	iteration	tree	outcome_id	deadline	cond_pct	path_pct	confidence	evidence_cutoff
+2026-12-03	001-booster-reflight-cadence	reusable-launch-competition	two-operators	2031-12-31	65	65	low	2026-12-02
+2026-12-03	001-booster-reflight-cadence	reusable-launch-competition	fewer-than-two	2031-12-31	35	35	low	2026-12-02
+2026-12-03	001-booster-reflight-cadence	reusable-launch-competition	three-early	2036-12-31	60	39	low	2026-12-02
+2026-12-03	001-booster-reflight-cadence	reusable-launch-competition	fewer-early	2036-12-31	40	26	low	2026-12-02
+2026-12-03	001-booster-reflight-cadence	reusable-launch-competition	three-late	2036-12-31	25	8.75	low	2026-12-02
+2026-12-03	001-booster-reflight-cadence	reusable-launch-competition	fewer-late	2036-12-31	75	26.25	low	2026-12-02
+2026-12-03	001-booster-reflight-cadence	reusable-launch-competition	sustained-three-early	2051-12-31	80	31.2	very-low	2026-12-02
+2026-12-03	001-booster-reflight-cadence	reusable-launch-competition	below-cadence-three-early	2051-12-31	20	7.8	very-low	2026-12-02
+2026-12-03	001-booster-reflight-cadence	reusable-launch-competition	sustained-fewer-early	2051-12-31	55	14.3	very-low	2026-12-02
+2026-12-03	001-booster-reflight-cadence	reusable-launch-competition	below-cadence-fewer-early	2051-12-31	45	11.7	very-low	2026-12-02
+2026-12-03	001-booster-reflight-cadence	reusable-launch-competition	sustained-three-late	2051-12-31	80	7	very-low	2026-12-02
+2026-12-03	001-booster-reflight-cadence	reusable-launch-competition	below-cadence-three-late	2051-12-31	20	1.75	very-low	2026-12-02
+2026-12-03	001-booster-reflight-cadence	reusable-launch-competition	sustained-fewer-late	2051-12-31	55	14.4375	very-low	2026-12-02
+2026-12-03	001-booster-reflight-cadence	reusable-launch-competition	below-cadence-fewer-late	2051-12-31	45	11.8125	very-low	2026-12-02

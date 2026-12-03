@@ -261,8 +261,9 @@
 ## 早期太空產能何時能帶來持久的商業優勢？
 
 - 影響條目：[wiki-tw/concepts/earth-development-limits](./wiki-tw/concepts/earth-development-limits.md)、[wiki-tw/concepts/space-expansion-motives](./wiki-tw/concepts/space-expansion-motives.md)、[wiki-tw/society/state-funded-space-industry](./wiki-tw/society/state-funded-space-industry.md)
-- 範圍：`earth-development-limits`，以及明確組合商業活動與公共支援的情境。
-- 復飛交易條件 — NASA 監察長記載，一次貨運任務接受已飛過的火箭時，買方取得額外服務；後續合約則容許小幅降價。業者也可能把節省的成本反映在排程或服務上。須比對同軌道與同酬載的實付價格、可預約的空餘班次及硬體整備時間。[貨運稽核與飛行紀錄](./forecasts-tw/reusable-launch-competition.md)
+- 範圍：`earth-development-limits`，以及明確組合商業活動與公共支援的情境。復飛查核影響 2031 年與 2036 年的機隊里程碑，以及 2050–2051 年持續達標的分支。
+- 復飛證據 — 比對公開的發射日期、節體識別資料與先前的回收紀錄。依客戶或機關的紀錄，或軌道觀測資料，確認各酬載抵達約定的軌跡。查營運商揭露與許可紀錄，確認誰掌握發射排程與復飛核准。各判定年度都須重查，包括 2050 年與 2051 年是否由同一批業者達標。[節體與酬載紀錄](./wiki-tw/tech/orbital-launch-stage-reuse.md#驗證) · [復飛頻率的待查證據](./wiki-tw/concepts/booster-reflight-cadence.md#待解問題) · [復飛預測里程碑](./forecasts-tw/reusable-launch-competition.md#可觀察的里程碑)
+- 復飛交易條件 — NASA 監察長記載，一次貨運任務接受已飛過的火箭時，買方取得額外服務，後續合約則容許小幅降價。業者也可能把節省的成本反映在排程或服務上。須比對同軌道與同酬載的實付價格、獨立民用客戶可預訂的相容班次，以及硬體整備時間。[貨運條件與客戶可取得的班次](./wiki-tw/tech/orbital-launch-stage-reuse.md#航班頻率與客戶價格)
 - SpaceX 申報 2026 年 1–9 月的 110 次獵鷹系列發射中，81 次的主要酬載來自公司內部。除了外部客戶的實付價格和可用班次，也要查替內部發射付費的下游業務能貢獻多少收入。[內部發射使用率與收入核算](./wiki-tw/tech/orbital-launch-stage-reuse.md)
 - 選項：建立投資回收、使用率、經驗累積、合約、互通性、轉換成本、物流取得與地面效率改善的模型。區分生產成本、售價與市場力量。找出持久集中、開放競爭或產能過剩的條件；這些結果保留為可行替代未來，不必收斂成單一答案。
 - 提出於：[sessions/2026-11-19-drivers-of-space-expansion](./sessions/2026-11-19-drivers-of-space-expansion.md)
