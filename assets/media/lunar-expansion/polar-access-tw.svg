@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 358 264" lang="zh-TW" role="img" aria-labelledby="title desc">
+  <title id="title">2027 年月球南極運輸未達標後的兩種補救方式</title>
+  <desc id="desc">假設 Griffin 交付的 FLIP 按設計質量計為 480 公斤，IM-4 交付原訂的 79 公斤。從 2026 年起累計在南緯 80° 或更南處成功完成的無人軟著陸與各批驗收酬載。2027 年 12 月 31 日若只有 Griffin 著陸，即使服務正常，次數仍不足兩次，質量也未達 500 公斤。兩次著陸共送達 559 公斤，若有可用的中繼或導航服務即可達標。若確認服務全面中斷，則僅服務未達標。只有未達標者才在 2029 年 12 月 31 日再評估。若服務正常，IM-4 接續 Griffin 延後交付即可達標。若先前兩次都已著陸，恢復服務即可達標，無須再送貨。兩種情況若無服務，仍未達標。座標、驗收酬載與服務均需分別查證，運載能力不計入交付量。缺少證據可能無法判定。</desc>
+  <style>
+    /* An external image has its own viewport and no access to the page's tokens. */
+    :root {
+      --bg-canvas: #0b0c0f;
+      --text-primary: #f2efe9;
+      --accent-primary: #e2a856;
+      --font-sans: "Inter", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei",
+        system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-mono: "JetBrains Mono", "IBM Plex Mono", "SFMono-Regular", ui-monospace,
+        Menlo, Monaco, Consolas, monospace;
+      fill: var(--text-primary);
+      color: var(--text-primary);
+      font: 13.5px var(--font-sans);
+    }
+    .paper { fill: var(--bg-canvas) }
+    .gold { fill: var(--accent-primary); color: var(--accent-primary) }
+    .line { fill: none; stroke: currentColor; stroke-width: .6 }
+    .rule { opacity: .24 }
+    .mark { stroke-width: 1.3 }
+    .center { text-anchor: middle }
+    .number { font-family: var(--font-mono); font-variant-numeric: tabular-nums }
+    .key { font-size: 12px }
+    .date, .result { font-weight: 650 }
+    .sum { font-size: 18px; font-weight: 600 }
+    .wide { display: none }
+    @media (min-width: 480px) {
+      :root { font-size: 11px }
+      .key { font-size: 10px }
+      .sum { font-size: 16px }
+    }
+    @media (min-width: 660px) {
+      :root { font-size: 7.4px }
+      .wide { display: inline }
+      .small { display: none }
+      .key { font-size: 6.5px }
+      .date { font-size: 9.5px }
+      .sum { font-size: 13px }
+      .note { font-size: 6px; opacity: .82 }
+    }
+  </style>
+
+  <defs>
+    <!-- Each row has fixed anchors for landings, distinct mass, service and decision. -->
+    <g id="short">
+      <text class="number center small" x="132" y="5">1</text>
+      <text class="number center small" x="194" y="5">480</text>
+      <path class="line gold small mark" d="M125 8h14m39 0h32"/>
+      <g class="wide">
+        <circle cx="103" r="2.4"/>
+        <circle class="line" cx="111" r="2.4" stroke-dasharray="1 1"/>
+        <text class="number" x="119" y="2.6">1</text>
+        <rect x="141" y="-1.7" width="55.2" height="3.4"/>
+        <text class="number" x="211" y="2.6">480</text>
+      </g>
+    </g>
+    <g id="pair">
+      <text class="number center small" x="132" y="5">2</text>
+      <text class="number center small" x="194" y="5">559</text>
+      <!-- The ruler uses 0.115 units/kg. The tick at 198.5 is 500 kg. -->
+      <g class="wide">
+        <circle cx="103" r="2.4"/>
+        <circle class="gold" cx="111" r="2.4"/>
+        <text class="number" x="119" y="2.6">2</text>
+        <rect x="141" y="-1.7" width="55.2" height="3.4"/>
+        <rect class="gold" x="196.2" y="-1.7" width="9.085" height="3.4"/>
+        <text class="number" x="211" y="2.6">559</text>
+      </g>
+    </g>
+    <g id="up">
+      <text class="center small" x="251" y="5">正常</text>
+      <g class="wide" transform="translate(243 0)">
+        <circle r="1"/>
+        <path class="line" d="M-2 -2a3 3 0 0 0 0 4m4 0a3 3 0 0 0 0 -4M-3.5 -3.5a5 5 0 0 0 0 7m7 0a5 5 0 0 0 0 -7"/>
+        <text x="9" y="2.6">正常</text>
+      </g>
+    </g>
+    <g id="down" class="gold">
+      <text class="center small" x="251" y="5">中斷</text>
+      <g class="wide" transform="translate(243 0)">
+        <circle class="line" r="4"/>
+        <path class="line" d="M-3 3l6 -6"/>
+        <text x="9" y="2.6">中斷</text>
+      </g>
+    </g>
+    <g id="pass">
+      <circle r="4.5"/>
+      <path d="M-2.5 0l1.7 1.8 3.4 -3.6" fill="none" stroke="var(--bg-canvas)" stroke-width="1.2"/>
+    </g>
+    <g id="miss" class="gold">
+      <path class="line mark" d="M-3 -3l6 6m-6 0l6 -6"/>
+      <text class="result small" x="10" y="5">未達標</text>
+      <text class="result wide" x="10" y="2.6">未達標</text>
+    </g>
+    <g id="recover">
+      <use href="#pass"/>
+      <text class="result small" x="10" y="5">復原</text>
+      <text class="result wide" x="10" y="2.6">復原</text>
+    </g>
+    <g id="rules" class="line">
+      <path class="rule" d="M8 -11H350M8 11H350M8 33H350M8 55H350"/>
+      <path class="wide" stroke-dasharray="1.5 1.5" d="M198.5 -11v66"/>
+    </g>
+  </defs>
+
+  <rect class="paper" width="358" height="264"/>
+  <!-- The two pins and one relay are schematic, with no implied landing coordinates. -->
+  <g class="wide">
+    <g class="line">
+      <path d="M9 34Q35 11 65 34"/>
+      <path class="rule" d="M15 34Q36 17 59 34M22 34Q36 24 52 34M29 34Q36 30 45 34"/>
+      <path stroke-dasharray="1 1.5" d="M23 25L42 11L52 26"/>
+      <g transform="translate(42 10) rotate(20)">
+        <path d="M-11 -2h6v4h-6zM5 -2h6v4H5zM-5 0H5M-8 -2v4M8 -2v4"/>
+        <rect class="paper" x="-2.5" y="-2.5" width="5" height="5"/>
+      </g>
+    </g>
+    <circle cx="23" cy="25.1" r="1.8"/>
+    <circle class="gold" cx="52" cy="25.8" r="1.8"/>
+  </g>
+  <g class="center small">
+    <g class="key">
+      <text x="65" y="19">Griffin 的 FLIP 設計值</text>
+      <text x="179" y="19">IM-4 規劃值</text>
+      <text x="297" y="19">假設總重</text>
+    </g>
+    <g class="sum number">
+      <text x="65" y="40">480 kg</text>
+      <text x="120" y="40">+</text>
+      <text class="gold" x="179" y="40">79 kg</text>
+      <text x="238" y="40">=</text>
+      <text x="297" y="40">559 kg</text>
+    </g>
+  </g>
+  <g class="wide center">
+    <g class="key">
+      <text x="112" y="15">Griffin 的 FLIP 設計質量</text>
+      <text x="210" y="15">IM-4 規劃值</text>
+      <text x="307" y="15">假設總重</text>
+    </g>
+    <g class="sum number">
+      <text x="112" y="33">480 kg</text>
+      <text x="161" y="33">+</text>
+      <text class="gold" x="210" y="33">79 kg</text>
+      <text x="259" y="33">=</text>
+      <text x="307" y="33">559 kg</text>
+    </g>
+    <text class="key" x="179" y="48">從 2026 年起，累計南緯 80° 或更南處的無人軟著陸，各批酬載只計一次。</text>
+  </g>
+
+  <g transform="translate(0 88)">
+    <use href="#rules"/>
+    <g class="small">
+      <text class="date gold" x="8" y="-18">2027/12/31</text>
+      <g class="key center">
+        <text x="132" y="-18">著陸 ≥2 次</text>
+        <text x="194" y="-18">≥500 kg</text>
+        <text x="251" y="-18">服務</text>
+        <text x="316" y="-18">結果</text>
+      </g>
+    </g>
+    <g class="wide">
+      <text class="date gold" x="8" y="-18">2027/12/31</text>
+      <g class="key center">
+        <text x="112" y="-18">著陸 ≥2 次</text>
+        <text x="183" y="-18">交付 ≥500 kg</text>
+        <text x="255" y="-18">服務 ≥1 項</text>
+        <text x="313" y="-18">結果</text>
+      </g>
+    </g>
+
+    <g>
+      <text class="small" x="8" y="5">只有 Griffin</text>
+      <text class="wide" x="8" y="-1">只有 Griffin<tspan class="note gold" x="8" dy="8">還差 1 次著陸及 20 公斤</tspan></text>
+      <use href="#short"/>
+      <use href="#up"/>
+      <use href="#miss" x="284"/>
+    </g>
+    <g transform="translate(0 22)">
+      <text class="small" x="8" y="5">Griffin + IM-4</text>
+      <text class="wide" x="8" y="-1">Griffin + IM-4<tspan class="note" x="8" dy="8">2029 年無須再查</tspan></text>
+      <use href="#pair"/>
+      <use href="#up"/>
+      <use href="#pass" x="284"/>
+      <text class="result small" x="294" y="5">達標</text>
+      <text class="result wide" x="294" y="2.6">達標</text>
+    </g>
+    <g transform="translate(0 44)">
+      <text class="small" x="8" y="5">同兩次著陸</text>
+      <text class="wide" x="8" y="-1">同兩次著陸<tspan class="note gold" x="8" dy="8">僅服務未達標</tspan></text>
+      <use href="#pair"/>
+      <use href="#down"/>
+      <use href="#miss" x="284"/>
+    </g>
+  </g>
+
+  <g transform="translate(0 179)">
+    <use href="#rules"/>
+    <text class="date gold" x="8" y="-19">2029/12/31</text>
+    <text class="small" x="100" y="-19">只查 2027 年未達標的情境</text>
+    <text class="wide" x="100" y="-19">只查 2027 年未達標的情境。沿用先前交付紀錄，重新查核服務。</text>
+    <g>
+      <text class="small" x="8" y="5">IM-4 延後交付</text>
+      <text class="wide" x="8" y="-1">IM-4 延後交付<tspan class="note" x="8" dy="8">接續 Griffin 送達 79 公斤</tspan></text>
+      <use href="#pair"/>
+      <use href="#up"/>
+      <use href="#recover" x="284"/>
+    </g>
+    <g transform="translate(0 22)">
+      <text class="small" x="8" y="5">服務恢復</text>
+      <text class="wide" x="8" y="-1">服務恢復<tspan class="note" x="8" dy="8">無須再送貨</tspan></text>
+      <use href="#pair"/>
+      <use href="#up"/>
+      <use href="#recover" x="284"/>
+    </g>
+    <g transform="translate(0 44)">
+      <text class="small" x="8" y="5">任一情境</text>
+      <text class="wide" x="8" y="-1">任一情境<tspan class="note gold" x="8" dy="8">期限當天沒有服務</tspan></text>
+      <use href="#pair"/>
+      <use href="#down"/>
+      <use href="#miss" x="284"/>
+    </g>
+  </g>
+
+  <g class="key center">
+    <text class="small" x="179" y="253">自 2026 年累計，12 月 31 日須有至少一項中繼或導航服務</text>
+    <g class="wide">
+      <text x="179" y="246">12 月 31 日當天須有可用的通訊中繼或導航服務。「中斷」表示已確認服務全面中斷。</text>
+      <text class="note" x="179" y="257">須查核著陸座標、驗收酬載及有日期的服務紀錄。運載能力不計入交付量。缺乏證據時可能無法判定。</text>
+    </g>
+  </g>
+</svg>

@@ -225,7 +225,27 @@ Each MoonFall drone contributes assumed instrument mass upon its first verified 
 
 #### Access results and sensitivity
 
-For each history, tally touchdowns at 80°S or farther south and distinct landed payload over 2026–2027 and over 2026–2029. A deadline passes given at least two touchdowns, at least 500 kg and service operating that December. Griffin and IM-4 give 480 + 79 = 559 kg and two touchdowns if both land at eligible sites. Griffin alone misses both tests. An IM-4 slip that leaves the same 559 kg delivered by 2029 passes recovery if 2029 service operates. A service outage also defeats the on-time 559 kg case. [Delivery and service validation](../wiki/tech/lunar-landing-and-relay-missions.md#delivery-survey-and-survival-checks)
+**How can 559 kg fall short?** In this example from the 3 December 2026 forecast, assume the only qualifying cargo is FLIP on Griffin (480 kg by design) and NASA’s planned 79 kg on IM-4.
+
+![Two polar landings delivering 559 kg in total pass only with relay or navigation service at year-end.](../assets/media/lunar-expansion/polar-access.svg)
+
+**Schematic (not to scale)** · Count landings and cargo from 2026. After a 2027 miss, recheck service at the end of 2029.
+
+**31 December 2027.** At least two successful uncrewed soft landings at or south of 80°S in 2026–2027 must deliver at least 500 kg in total. At least one lunar relay or navigation service must also operate at year-end.
+
+- **Short on landings and mass.** Service works, but Griffin alone gives one landing and 480 kg.
+- **On time.** Griffin and IM-4 land and deliver 480 + 79 = 559 kg. With service operating, no 2029 recovery check is needed.
+- **Only service fails.** The same two landings deliver 559 kg, but a confirmed outage leaves no service.
+
+**31 December 2029.** Only a 2027 miss triggers this check. Count landings and cargo since 2026 and recheck year-end service.
+
+- **Late delivery closes the gap.** With service operating, IM-4 joins Griffin for two landings and 559 kg.
+- **Restored service suffices.** Both landings and all 559 kg carry over from 2027. No new cargo is needed.
+- **Still short.** In either case, two landings and 559 kg fail the test without service at the deadline.
+
+**Evidence.** Verify touchdown coordinates and count each accepted payload once. Vehicle capacity earns no credit. Check commissioning and usable coverage against dated operations or customer contact records near each deadline.
+
+The forecast is `pending`. Treat missing coordinates or records as unknown. If the result cannot be verified at assessment, mark both outcomes `unresolved`. [Delivery and service validation](../wiki/tech/lunar-landing-and-relay-missions.md#delivery-survey-and-survival-checks)
 
 | Scenario | 2027 access | 2027 miss and 2029 recovery | Recovery given 2027 miss |
 | --- | --- | --- | --- |

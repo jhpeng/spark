@@ -1,9 +1,36 @@
 # Lunar polar payload delivery improvements
 
-- **Previous iteration:** 002-lunar-polar-payload-delivery
-- **Agent scores (G/Co/Ca/D/R/I/L/V):** 3/4/3/4/4/3/4/-. The lowest scored sectors were Evidence grounding, Calibration and Integration, all at 3.
-- **Human review:** `approve`.
-- **Human sector scores:** —
+- **Previous iteration:** 008-lunar-polar-payload-delivery
+- **Presentation medians** — Agent scores in Cl/F/Cr/A/P/L order were 4/5/4/4/5/4. Clarity, design craft, interaction and accessibility, and reuse tied for lowest at 4/5.
+- **Human review** — `approve`. The reviewer gave no sector scores or additional notes. All four requirements passed. Calibration was skipped because no estimate or resolution changed.
+
+The [English example](../../forecasts/lunar-expansion.md#access-results-and-sensitivity) and [Taiwan Traditional Chinese example](../../forecasts-tw/lunar-expansion.md#運輸達標結果與敏感度) now show how to count cargo once and retest service after a miss. The six cases use assumed deliveries. Site, manifest and service verification remain open under I2 and I4. Proposals are ordered by impact within each track.
+
+## Presentation
+
+### I6 — State that relay or navigation satisfies the service requirement
+
+The [2027 question](../../forecasts/lunar-expansion.md#2027-repeatable-uncrewed-south-pole-landings-and-relay-established) and miss label mention only relay, as does the [2029 recovery explanation](../../forecasts/lunar-expansion.md#2029-recovery-fork-consequences-of-missing-2027-uncrewed-access). Both affirmative outcomes allow relay **or** navigation. Align both editions’ headings, questions, labels and explanations with the existing criterion. Check the maps and static forks using two eligible deliveries totaling 559 kg with navigation alone, a confirmed outage of both services, and missing records. Only the confirmed miss opens recovery. Preserve the odds and repair links to any renamed headings. **Sectors** F, Cl, P. **Size** 1–2 tickets.
+
+### I7 — Reserve space for the diagram before it loads
+
+`web/build.py` emits lazy images without dimensions. When the [lunar diagram](../../assets/media/lunar-expansion/polar-access.svg) loaded late, the caption and sensitivity table moved down 764 px on desktop and 243 px on phones. Use local SVG dimensions or the viewBox ratio (358 × 264 here) to reserve responsive space. Delay the response at each example in both languages and verify stable caption and table positions, then test blocked images. Direct visits to the 2029 fork never requested the image. Verify a request before drawing conclusions about late loading above that target. **Sectors** A, Cr, L. **Size** 2 tickets.
+
+### I8 — Give readers a direct route to the estimates and evidence
+
+The six cases put the sensitivity table 1,174–1,409 px farther down. Tab from the example reaches the validation link and table, but the sticky header hides the entire [wiki heading](../../wiki/tech/lunar-landing-and-relay-missions.md#delivery-survey-and-survival-checks) in both languages. Add a named heading for the estimates and a direct link before the diagram. Make linked wiki headings clear the header. From the top of each lunar page, test an uninterrupted keyboard route to the example, estimates and evidence, including table scrolling on phones and focus on Back. Repeat without scripts. Only the route from the example has been checked. **Sectors** A, Cl, L. **Size** 2–3 tickets.
+
+### I9 — Keep the diagram legible as it switches layouts
+
+When the article widens from 659 to 660 px, row text shrinks from 20.25 to 13.64 px and notes appear at 11.06 px, especially small in [Traditional Chinese](../../assets/media/lunar-expansion/polar-access-tw.svg). Rework the transition and shorten the key so compact views flag site eligibility and point to the adjacent evidence rules. Check both editions around 480 and 660 px and at phone and desktop widths. Add a reusable check for drift between the two hand-maintained SVGs in geometry, token colors and the 500 kg marker. Keep all six decisions and qualifications readable with images blocked. **Sectors** Cr, A, P, L. **Size** 2 tickets.
+
+### I10 — Show the evidence cutoff beside each fork deadline
+
+Both editions’ map inspectors show the deadline but omit the 2026-12-03 evidence cutoff for `south-pole-access-2027`, `no-south-pole-access-2027`, `delayed-access-recovery-2029` and `chronic-access-stall-2029`. Parse the date from each fork in `web/build.py`, carry it through the generated data and display it with a localized label in `web/js/forecast-tree.js`. Compare all eight selections with their Markdown and test a fork whose cutoff differs from the page date. **Sectors** Cl, F, L. **Size** 2 tickets.
+
+## Research
+
+Iteration 002 scored 3/4/3/4/4/3/4/- on G/Co/Ca/D/R/I/L/V. Evidence grounding, calibration and integration were lowest at 3/5. All five research proposals remain open.
 
 ### I1 — Condition 2036 recovery on the selected outpost history
 
@@ -11,7 +38,7 @@ The 2036 timeline applies the industry tree's 35% estimate for `delayed-services
 
 ### I2 — Verify polar eligibility and count delivered cargo once
 
-Firefly's accelerated CS-8 delivery has a near-side target with its exact site still to be announced. Correct the categorical latitude exclusion in both wiki editions and label zero polar cargo as a scenario input until the site is available. Maintain a cargo record for `south-pole-access-2027` and `delayed-access-recovery-2029` using operator or customer closeouts. Record each first soft touchdown, its coordinates, and the actual delivered instrument and vehicle masses. Track planned masses separately, including IM-4's original 79 kg NASA suite, and verify PROMISE's co-manifest before adding any landing or mass. Define when a vehicle can count as payload and work through MoonFall's direct landings and Chang’e-7's post-landing hop under the same rule. Recompute the threshold results when confirmed qualifying cargo changes the inputs. **Sectors** G, R, Ca. **Size** 2–3 tickets. [Firefly delivery announcement](https://fireflyspace.com/news/firefly-aerospace-awarded-144-million-nasa-clps-contract-for-accelerated-blue-ghost-lunar-mission/) · [Firefly mission manifest](https://fireflyspace.com/missions/) · [Delivery and survival checks](../../wiki/tech/lunar-landing-and-relay-missions.md#delivery-survey-and-survival-checks) · [Records still needed](../../open-questions.md#which-program-records-could-calibrate-lunar-milestone-probabilities)
+The 12 December 2026 review still found no exact site for Firefly’s accelerated CS-8 near-side delivery. Correct the categorical latitude exclusion in both wiki editions and label zero polar cargo as a scenario input until the site is available. Maintain a cargo record for `south-pole-access-2027` and `delayed-access-recovery-2029` using operator or customer closeouts. Record each first soft touchdown, its coordinates, and the actual delivered instrument and vehicle masses. Reconcile FLIP’s 480 kg design mass and the original IM-4 suite’s planned 79 kg against actual receipts. Verify PROMISE’s co-manifest before adding any landing or mass. Define when a vehicle can count as payload and work through MoonFall's direct landings and Chang’e-7's post-landing hop under the same rule. Recompute the threshold results when confirmed qualifying cargo changes the inputs. **Sectors** G, R, Ca. **Size** 2–3 tickets. [Firefly delivery announcement](https://fireflyspace.com/news/firefly-aerospace-awarded-144-million-nasa-clps-contract-for-accelerated-blue-ghost-lunar-mission/) · [Firefly mission manifest](https://fireflyspace.com/missions/) · [Delivery and survival checks](../../wiki/tech/lunar-landing-and-relay-missions.md#delivery-survey-and-survival-checks) · [Records still needed](../../open-questions.md#which-program-records-could-calibrate-lunar-milestone-probabilities)
 
 ### I3 — Estimate recovery separately for missing measurements and missing operations
 
@@ -19,7 +46,7 @@ About 85.01% of the central model's misses at `polar-survey-night-survival-2029`
 
 ### I4 — Trace shared launch and relay risks through both access deadlines
 
-The combined MK1 delay and persistent relay loss test reduced conditional 2029 recovery from 66.40% to 49.86%, reversing the preferred outcome after a 2027 miss. Document dependencies for `south-pole-access-2027` and `delayed-access-recovery-2029`, including the Falcon launch family for Griffin-1 and IM-4, the shared ULTRA platform for ispace Missions 3 and 4, and Elytra deployment across Firefly missions. Test delays, outages and restoration at each assessment date. Check site coverage, commissioning and dated year-end contacts or operating reports for the incumbent relay and each additional route. For the COLLINS hosted demonstration and NASA's planned cislunar communications deployment, verify the duration, polar coverage and use by a qualifying terminal before crediting service. **Sectors** G, Ca, Co, D. **Size** 2–3 tickets. [Relay service evidence](../../wiki/tech/lunar-landing-and-relay-missions.md#relay-and-navigation-records) · [Access sensitivity](../../forecasts/lunar-expansion.md#access-results-and-sensitivity) · [ispace Mission 3 design review](https://www.ispace-inc.com/2026/11/13/ispace-completes-preliminary-design-review-pdrfor-the-mission-3-ultra-lander/) · [Firefly COLLINS agreement](https://fireflyspace.com/news/firefly-aerospace-adds-qascom-as-commercial-customer-on-elytra-for-lunar-orbit-operations/) · [NASA cislunar award](https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/)
+The combined MK1 delay and persistent relay loss test reduced conditional 2029 recovery from 66.40% to 49.86%, reversing the preferred outcome after a 2027 miss. Document dependencies for `south-pole-access-2027` and `delayed-access-recovery-2029`, including the Falcon launch family for Griffin-1 and IM-4, the shared ULTRA platform for ispace Missions 3 and 4, and Elytra deployment across Firefly missions. Test delays, outages and restoration at each assessment date. For [Elytra](https://fireflyspace.com/missions/blue-ghost-elytra-lunar-south-pole/), distinguish planned support during polar operations from continued service at the December 2029 deadline. Allow qualifying navigation service independently of relay and distinguish an unverified service record from a confirmed outage. Check site coverage, commissioning and dated year-end contacts or operating reports for the incumbent relay and each additional route. For the COLLINS hosted demonstration and NASA's planned cislunar communications deployment, verify the duration, polar coverage and use by a qualifying terminal before crediting service. **Sectors** G, Ca, Co, D. **Size** 2–3 tickets. [Relay service evidence](../../wiki/tech/lunar-landing-and-relay-missions.md#relay-and-navigation-records) · [Access sensitivity](../../forecasts/lunar-expansion.md#access-results-and-sensitivity) · [ispace Mission 3 design review](https://www.ispace-inc.com/2026/11/13/ispace-completes-preliminary-design-review-pdrfor-the-mission-3-ultra-lander/) · [Firefly COLLINS agreement](https://fireflyspace.com/news/firefly-aerospace-adds-qascom-as-commercial-customer-on-elytra-for-lunar-orbit-operations/) · [NASA cislunar award](https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/)
 
 ### I5 — Widen the procurement and delivery reference classes
 
