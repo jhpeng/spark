@@ -133,6 +133,7 @@
 - 選項：分別量化家務協助、照護、住宅、互動體驗與實體計畫；指出私人或公共付款者、負擔能力、價格反應、飽和、共享與效率改善。檢查採用後是否增加總運算量或材料存量，不假設需求無限，也不把基礎設施採購當成終端需求。
 - 已可辨認的買家 — Starlink 訂戶購買地球連網，Amazon Leo 為部署衛星增購發射服務。探月與在軌 AI 要分別找出為月面交付或實際運算付款的客戶。[商業服務與探索](./wiki-tw/concepts/commercial-space-exploration.md)
 - 民間終端用戶已有具名案例。馬士基於 2023 年簽約為逾 330 艘自有船舶採購 Starlink 連線，赫伯羅德亦在 2025 年年報中記載船上已在使用。個別訂單的續約價格、業者汰換衛星後的淨收益仍待查證。[馬士基訂單](https://www.maersk.com/news/articles/2023/10/12/maersk-signs-deal-with-starlink-for-its-ocean-fleet) · [赫伯羅德年報，第 133 頁](https://www.hapag-lloyd.com/content/dam/website/downloads/ir/HLAG_FY_2025_EN.pdf) · [通訊服務買方](./forecasts-tw/sovereign-orbital-connectivity.md) · [衛星頻寬買方](./wiki-tw/society/pooled-satellite-connectivity.md)
+- 哪份有日期的驗收紀錄能指出，哪個歐盟會員國的民政機關在執行例行公務或處理真實緊急事件時，確實透過 IRIS² 傳輸？若憑據涵蓋多個衛星系統，須核對營運商對同一筆交付的紀錄。要確認錯過 2031 年期限，或到 2036 年底仍未追回，須查涵蓋全體合格用戶與整段期間的計畫啟用及服務紀錄，或查得足以確認首次民用在期限之後的官方日期。揭露不足時，結果仍待判定。[服務證據判準](./wiki-tw/tech/governmental-satellite-service-commissioning.md) · [首次民用與追回](./forecasts-tw/sovereign-orbital-connectivity.md)
 - Duolingo 於 2026 年第三季財報公布各方案合計 1,310 萬付費帳號、單季訂閱營收 2.7 億美元，並開始把 AI 對話併入較便宜的方案。要估計 AI 功能本身的溢價或資源需求，還須比較續訂、實際使用量與每次有效練習的運算量。[付費學習方案](./wiki-tw/concepts/ai-driven-industrial-demand.md)
 - 提出於：[sessions/2026-11-19-drivers-of-space-expansion](./sessions/2026-11-19-drivers-of-space-expansion.md)
 
@@ -256,6 +257,7 @@
 - 範圍：`state-funded-expansion`；另行檢查 `lunar-military-industrialization`。
 - NASA 於 2026 年 6 月公告四筆月面科學運輸，金額合計 5.904 億美元。11 月 29 日查得財政部紀錄，基本合約與已行使選擇權合計約 2.731 億美元，已承諾款約 1.1531 億美元，實際支出約 6,152 萬美元。依簽訂的訂單查後續經費承諾及驗收。民主黨取得兩院多數的新一屆美國國會於 2027-01-03 就任，12 月的撥款期限仍由本屆國會處理。[任務訂單與預算程序](./wiki-tw/society/state-funded-space-industry.md)
 - 待查 — 跨預算週期追蹤實際通過的科目、已下單任務、續約、取消條款與維護責任。針對和解條件有利俄方、有利烏方，以及衝突持續未定三種情境，追蹤 ESA 成員國是否出資支持特定酬載、發射安排是否改變，以及俄方承擔的具名中國主導科研站設備是否進入驗收測試。這些紀錄可區分實際合作、重複建設與單次象徵性任務。獨立的軍事假說仍須說明公共理由、條約條件、政治後果與完整公共成本。[地緣政治分支分析](./wiki-tw/concepts/geopolitical-drivers-of-space-expansion.md)
+- 若有 IRIS² 續購訂單，哪個歐盟機構或參與國政府在原特許合約之外承擔了新的付款義務？把新增出資所涵蓋的服務與原合約義務及選擇權逐項核對，再查會員國民政機關於 2037–2041 年驗收該訂單下 IRIS² 或後繼系統服務的日期。涵蓋全體合格訂單與交付的稽核，才可能證實未達標。[採購前例](./wiki-tw/society/pooled-satellite-connectivity.md) · [續購交付判準](./forecasts-tw/sovereign-orbital-connectivity.md)
 - Firefly 公布，藍色幽靈一號於 2025 年成功登月後，NASA 以 1,000 萬美元增購資料，並在 2026 年 6 月另購月面交付。這些採購自原始訂單起跨越一次美國政府交替。追蹤新一輪預算通過後的續購，以及是否有第二筆獨立預算分攤維護。[交付與後續採購](./wiki-tw/concepts/commercial-space-exploration.md)
 - 提出於：[sessions/2026-11-19-drivers-of-space-expansion](./sessions/2026-11-19-drivers-of-space-expansion.md)
 

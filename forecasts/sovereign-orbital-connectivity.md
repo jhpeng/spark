@@ -2,8 +2,8 @@
 title: "European public satellite connectivity"
 id: "sovereign-orbital-connectivity"
 period: "2026-11-28/2051-12-31"
-evidence_cutoff: "2026-11-28"
-updated: "2026-11-30"
+evidence_cutoff: "2026-12-10"
+updated: "2026-12-10"
 lifecycle: "active"
 ---
 
@@ -15,7 +15,7 @@ A public agency responding to a flood can reserve satellite bandwidth without ow
 
 ## Tree overview
 
-The estimates are subjective. Across all paths, the chance of a follow-on delivery in 2037–2041 is 60% × 80% + 40% × 50% = **68%**. For 2050–2051 we use the same weights for histories with the same 2041 result. The chance of recurring access on both sides of the EU border is 68% × 70% + 32% × 35% = **58.8%**. A further **24.8%** has recurring EU use without a recurring external partner and **16.4%** lacks recurring EU use. These figures show the effect of the assumed procurement and access decisions.
+We estimate a **60%** chance that a member state’s civil authority uses an operational IRIS² spacecraft by the end of 2031. If that window closes without a qualifying delivery, the chance of first use by the end of 2036 is **60% conditional on the miss**. This makes first use by 2036 an **84%** prospect across all histories (60% + 40% × 60%). The estimates are judgments. The user selected civil service as the question.
 
 ```text
 2026 baseline (index)
@@ -33,38 +33,64 @@ The estimates are subjective. Across all paths, the chance of a follow-on delive
 │       ├── 2051 · An EU member uses the service in both years without a recurring external partner: member-use-unfunded-early (35% | path 4.2%) [pending] *
 │       └── 2051 · No EU member uses the service in both years: no-member-use-unfunded-early (30% | path 3.6%) [pending] *
 └── 2031 · No qualifying civil use by 2031: civil-delay (40% | path 40%) [pending]
-    ├── 2041 · A new public order delivers civil service: funded-late (50% | path 20%) [pending]
-    │   ├── 2051 · An EU member and an external partner both use the service in both years: cross-border-funded-late (70% | path 14%) [pending]
-    │   │   ├── 2051 · A recurring external user receives reserved capacity during a real emergency: external-crisis-funded-late (40% | path 5.6%) [pending] *
-    │   │   └── 2051 · No qualifying emergency draw by a recurring external user: no-external-crisis-funded-late (60% | path 8.4%) [pending] *
-    │   ├── 2051 · An EU member uses the service in both years without a recurring external partner: member-use-funded-late (20% | path 4%) [pending] *
-    │   └── 2051 · No EU member uses the service in both years: no-member-use-funded-late (10% | path 2%) [pending] *
-    └── 2041 · No qualifying follow-on delivery by 2041: unfunded-late (50% | path 20%) [pending]
-        ├── 2051 · An EU member and an external partner both use the service in both years: cross-border-unfunded-late (35% | path 7%) [pending]
-        │   ├── 2051 · A recurring external user receives reserved capacity during a real emergency: external-crisis-unfunded-late (25% | path 1.75%) [pending] *
-        │   └── 2051 · No qualifying emergency draw by a recurring external user: no-external-crisis-unfunded-late (75% | path 5.25%) [pending] *
-        ├── 2051 · An EU member uses the service in both years without a recurring external partner: member-use-unfunded-late (35% | path 7%) [pending] *
-        └── 2051 · No EU member uses the service in both years: no-member-use-unfunded-late (30% | path 6%) [pending] *
+    ├── 2036 · First qualifying civil use during 2032–2036: civil-recovery-2036 (60% | path 24%) [pending]
+    │   ├── 2041 · A new public order delivers civil service: funded-recovered (70% | path 16.8%) [pending]
+    │   │   ├── 2051 · An EU member and an external partner both use the service in both years: cross-border-funded-recovered (70% | path 11.76%) [pending]
+    │   │   │   ├── 2051 · A recurring external user receives reserved capacity during a real emergency: external-crisis-funded-recovered (40% | path 4.704%) [pending] *
+    │   │   │   └── 2051 · No qualifying emergency draw by a recurring external user: no-external-crisis-funded-recovered (60% | path 7.056%) [pending] *
+    │   │   ├── 2051 · An EU member uses the service in both years without a recurring external partner: member-use-funded-recovered (20% | path 3.36%) [pending] *
+    │   │   └── 2051 · No EU member uses the service in both years: no-member-use-funded-recovered (10% | path 1.68%) [pending] *
+    │   └── 2041 · No qualifying follow-on delivery by 2041: unfunded-recovered (30% | path 7.2%) [pending]
+    │       ├── 2051 · An EU member and an external partner both use the service in both years: cross-border-unfunded-recovered (35% | path 2.52%) [pending]
+    │       │   ├── 2051 · A recurring external user receives reserved capacity during a real emergency: external-crisis-unfunded-recovered (25% | path 0.63%) [pending] *
+    │       │   └── 2051 · No qualifying emergency draw by a recurring external user: no-external-crisis-unfunded-recovered (75% | path 1.89%) [pending] *
+    │       ├── 2051 · An EU member uses the service in both years without a recurring external partner: member-use-unfunded-recovered (35% | path 2.52%) [pending] *
+    │       └── 2051 · No EU member uses the service in both years: no-member-use-unfunded-recovered (30% | path 2.16%) [pending] *
+    └── 2036 · No qualifying civil use by the end of 2036: civil-delay-2036 (40% | path 16%) [pending]
+        ├── 2041 · A new public order delivers civil service: funded-still-delayed (25% | path 4%) [pending]
+        │   ├── 2051 · An EU member and an external partner both use the service in both years: cross-border-funded-still-delayed (70% | path 2.8%) [pending]
+        │   │   ├── 2051 · A recurring external user receives reserved capacity during a real emergency: external-crisis-funded-still-delayed (40% | path 1.12%) [pending] *
+        │   │   └── 2051 · No qualifying emergency draw by a recurring external user: no-external-crisis-funded-still-delayed (60% | path 1.68%) [pending] *
+        │   ├── 2051 · An EU member uses the service in both years without a recurring external partner: member-use-funded-still-delayed (20% | path 0.8%) [pending] *
+        │   └── 2051 · No EU member uses the service in both years: no-member-use-funded-still-delayed (10% | path 0.4%) [pending] *
+        └── 2041 · No qualifying follow-on delivery by 2041: unfunded-still-delayed (75% | path 12%) [pending]
+            ├── 2051 · An EU member and an external partner both use the service in both years: cross-border-unfunded-still-delayed (35% | path 4.2%) [pending]
+            │   ├── 2051 · A recurring external user receives reserved capacity during a real emergency: external-crisis-unfunded-still-delayed (25% | path 1.05%) [pending] *
+            │   └── 2051 · No qualifying emergency draw by a recurring external user: no-external-crisis-unfunded-still-delayed (75% | path 3.15%) [pending] *
+            ├── 2051 · An EU member uses the service in both years without a recurring external partner: member-use-unfunded-still-delayed (35% | path 4.2%) [pending] *
+            └── 2051 · No EU member uses the service in both years: no-member-use-unfunded-still-delayed (30% | path 3.6%) [pending] *
 ```
 
-A partner can use the service in ordinary operations in both years and face no emergency. That history belongs in the no-draw branch even if its terminals and reserve allocation were ready. The 21.84% measures recurring cross-border use together with an actual draw. Estimating performance during emergencies would require counting eligible emergencies as the denominator.
+### What changes after a delay?
 
-Among recurring cross-border histories, those with a 2041 follow-on order carry 47.6% of all paths and those without carry 11.2%. We assign conditional crisis draws of 40% and 25% respectively. A later restart can leave less time to train staff, reserve capacity and equip terminals. These estimates combine readiness with the chance of a qualifying emergency. There is no observed frequency with which to calibrate them. Recurring cross-border service with a crisis draw therefore totals 47.6% × 40% + 11.2% × 25% = **21.84%**.
+Across all histories, an EU public follow-on order delivers in 2037–2041 with **68.8%** probability. Early users contribute 0.60 × 0.80 = 0.48. Recovered users contribute 0.40 × 0.60 × 0.70 = 0.168. The remaining histories contribute 0.40 × 0.40 × 0.25 = 0.04. The three contributions sum to 0.688, up from 0.68. For the cohort missing 2031 the 2041 estimate is now 52% (0.60 × 0.70 + 0.40 × 0.25), previously 50%. The small change in that average hides a 45-point difference between the two new branches. [Conditional probability](../wiki/concepts/conditional-and-joint-probability.md)
 
-A delay in first civil use can be recovered with later appropriations. If its 2031 probability falls from 60% to 40%, holding the later conditional weights fixed gives 62% for a funded delivery in 2037–2041 and 56.7% for recurring EU and external use in 2050–2051. By contrast, halving the assumed chances of a crisis draw on both recurring-use histories cuts the joint estimate from 21.84% to 10.92%. For an external civil user the more informative records are the actual emergency, an applicable allocation and an accepted connection. A government can finance replacement satellites for security and still ration their bandwidth during a flood. [Eligibility, the crisis reserve and replacement demand](../wiki/society/pooled-satellite-connectivity.md)
+| Outcome across all paths | Calculation under the new weights | Previous | Current |
+|---|---|---:|---:|
+| Follow-on purchase delivers | 0.48 + 0.168 + 0.04 | 68% | 68.8% |
+| Recurring member and external use | 0.688 × 0.70 + 0.312 × 0.35 | 58.8% | 59.08% |
+| Recurring member use only | 0.688 × 0.20 + 0.312 × 0.35 | 24.8% | 24.68% |
+| No recurring member use | 0.688 × 0.10 + 0.312 × 0.30 | 16.4% | 16.24% |
+| Recurring cross-border use and an external crisis draw | 0.688 × 0.70 × 0.40 + 0.312 × 0.35 × 0.25 | 21.84% | 21.994% |
+
+The access categories sum to 100%. The crisis draw is a subset of recurring cross-border use. Its weight includes the chance of a qualifying emergency in either year. Assessing reliability **given** an emergency would require a different denominator. The decimals show the arithmetic of coarse judgments.
+
+**Does early use matter beyond renewal?** The central estimate treats the 2041 funding outcome as sufficient for 2051 access. Among recurring cross-border users, it likewise transfers the crisis weights within each funding outcome. A funded late starter could still have fewer trained external users. To test this, on the 4% path with no use through 2036 followed by a purchase, vary cross-border use from 70% down to 50% and allocate the difference to recurring member-only use. This illustrative 20-point penalty keeps cross-border use above the 35% assumed after a missed purchase. At 50%, overall cross-border use falls to 58.28%, member-only use rises to 25.48%, and the joint crisis draw falls to 21.674%. The 70% cross-border average for funded histories alone cannot bound this small subgroup more narrowly than 0–100%: the subgroup’s entire 4% would fit inside either the 48.16% funded cross-border mass or the 20.64% funded mass without recurring cross-border use. These mathematical limits and the 50–70% scenario range answer different questions. [Pooling and procurement records](../wiki/society/pooled-satellite-connectivity.md) · [Conditional probability](../wiki/concepts/conditional-and-joint-probability.md)
+
+**Sensitivity.** Holding the other conditional estimates fixed, lowering the commissioned share of genuine 2031 misses from one half to one quarter gives recovery of 50% and follow-on delivery of 67%. Lowering the recovered group's follow-on chance from 70% to 50% instead gives 64% overall. If early use falls from 60% to 40%, the new tree gives 63.2% for a follow-on delivery and 57.12% for recurring cross-border use. Halving the two conditional crisis-draw chances gives a joint draw of 10.997%. Each change tests one assumption at a time. [Conditional probability](../wiki/concepts/conditional-and-joint-probability.md)
 
 ## Observations at the evidence cutoff
 
-- On 10 March 2026 the EU Agency for the Space Programme (EUSPA) reported that Cyprus had used Greek satellite capacity via GOVSATCOM, the EU hub pooling existing capacity from five states. Later in March the EU signed agreements allowing Norway and Iceland to join GOVSATCOM and IRIS². This identifies a real cross-border delivery and an agreed route for external partners to participate. [Pooled bandwidth and partner eligibility](../wiki/society/pooled-satellite-connectivity.md) · [EUSPA service report](https://www.euspa.europa.eu/pressroom/press-releases/cyprus-completes-first-operational-use-eu-govsatcom-hub-services-marking) · [March participation agreements](https://www.eeas.europa.eu/delegations/iceland/eu-boosts-space-cooperation-norway-and-iceland-secure-connectivity-agreement_en)
-- The Commission signed the initial 12-year IRIS² concession in December 2024. Its August 2026 implementation agreement with SpaceRISE envisages 330 satellites in higher low Earth orbit and 18 in medium Earth orbit, with first launches in 2029 and initial services from 2030. EUSPA identifies €656 million committed by Poland and €500 million by Hungary, alongside future EU budget resources. Releasing those funds, accepting spacecraft and accrediting a terminal are distinct steps. [Implementation agreement and timetable](https://eu-space.europa.eu/news/observer-how-european-union-accelerating-and-reinforcing-iris2) · [Concession and national commitments](https://www.euspa.europa.eu/newsroom-events/news/commission-accelerates-iris2-deployment-enhanced-security-and-expanded)
-- Eutelsat reported €297 million of low-orbit revenue for the year ended June 2026. Its planned IRIS² investment for 2027–2034 totals €3.39 billion across shared and commercial infrastructure. The revenue was earned on its existing business. The investment is a company projection. Other operators compete for the same civilian budgets. Maersk signed with Starlink in 2023 for a rollout to more than 330 owned vessels, and Hapag-Lloyd subsequently reported actual shipboard use in its 2025 annual report. These records identify an end use and a rival supplier. Future sales margins, renewal prices and replacement costs remain open. [Eutelsat results](https://www.eutelsat.com/media-press/media-centre/news/full-year-2025-26-results) · [Eutelsat annual filing, p. 22](https://www.eutelsat.com/system/files/2026-10/DOC_Group_URD-Eutelsat-2025-26_EN_261025.pdf) · [Maersk order](https://www.maersk.com/news/articles/2023/10/12/maersk-signs-deal-with-starlink-for-its-ocean-fleet) · [Hapag-Lloyd annual report, p. 133](https://www.hapag-lloyd.com/content/dam/website/downloads/ir/HLAG_FY_2025_EN.pdf)
-
-- The GOVSATCOM implementing decision as consolidated in June 2025 requires contracted or agreed resources in the common pool to include a crisis reserve. The August 2026 IRIS² deployment agreement includes dedicated capacity for defence, security and emergency services. Security demand can sustain a network budget while the allocation record determines which civil users actually receive scarce capacity. [Crisis reserve and evidence of access](../wiki/society/pooled-satellite-connectivity.md) · [GOVSATCOM sharing and prioritisation rules](https://eur-lex.europa.eu/eli/dec_impl/2023/1055/2025-06-28/eng) · [IRIS² implementation agreement](https://eu-space.europa.eu/news/observer-how-european-union-accelerating-and-reinforcing-iris2)
+- On 16 December 2024 the Commission announced a 12-year concession aiming for service by 2030. The August 2026 implementation agreement assigned operations and pilot-terminal work. Spain announced gateway selection on 30 November. On 1 December EUSPA described a 2029 first-launch plan and the existing hub as the future route to IRIS². These milestones precede acceptance by a civil user. [Commissioning records](../wiki/tech/governmental-satellite-service-commissioning.md)
+- By 10 March 2026 Cyprus had used older capacity supplied by Greece through GOVSATCOM. The pool received capacity from five member states. Agreements later that month made Norway and Iceland eligible partners. A working alternative matters to a buyer waiting for new capacity. Under the first pool term the crisis margin is zero and provider contracts exclude a crisis reserve. The general crisis-margin provision and IRIS² plans for emergency capacity each leave an actual future external draw to be established separately. [Pooling and procurement records](../wiki/society/pooled-satellite-connectivity.md)
+- The two 2015 European Data Relay System agreements shared a buyer and infrastructure. Sentinel service opened 21 calendar months after signing. First Columbus use came 2,507–2,523 days after signing. The Commission later confirmed a 2021 award and Sentinel downlink use. The relationship of that award to an original option remains open. These cases illustrate commissioning and budget sequences. A frequency estimate needs comparable entrants followed through cancellation, delivery or the observation cutoff. [Pooling and procurement records](../wiki/society/pooled-satellite-connectivity.md) · [Reference-class evidence](../wiki/concepts/reference-class-evidence.md)
+- Eutelsat reported €297 million of low-orbit revenue in the year ended June 2026 and projected €3.39 billion of IRIS² investments across shared and commercial infrastructure for 2027–2034. Private subscriptions compete for civil customers. Maersk placed a fleet order and Hapag-Lloyd reported shipboard use. Those records leave renewal prices, margins and replacement funding open. [Pooling and procurement records](../wiki/society/pooled-satellite-connectivity.md)
 
 ## What counts
 
-1. **First civil use by the end of 2031.** During 2027–2031 at least one EU member state's civilian public authority uses a governmental connectivity service carried by an operational spacecraft deployed for IRIS². Count routine duty or a real emergency. A demonstration, accreditation alone, or continued use of the older GOVSATCOM pool alone leaves this milestone unmet. There is no requirement to finish all 348 spacecraft.
-2. **A funded follow-on delivers service by the end of 2041.** An EU institution or participating government commits fresh public money beyond the original concession obligations to continued operations of IRIS² or its EU-governed successor, and an EU country's civil authority takes delivery under that commitment in 2037–2041. An exercised option covering additional service can qualify. Identify the order, end user and service dates. A supplier change is allowed. The original award and unexercised options cannot establish a renewal.
+1. **First civil use.** For 2027–2031, and for 2032–2036 after a confirmed miss, match an EU member state's civil authority, the service date, routine duty or a real emergency, and carriage by operational IRIS² spacecraft in one delivery. A single confirmed route suffices. A later publication can establish the date of use. A flood authority and operator identifying the same commissioned IRIS² connection would qualify. Cyprus’s older Greek capacity establishes pooled use alone. A technical test establishes readiness even when it carries real imagery. An unidentified carrier on a mixed-capacity hub receipt leaves attribution unresolved. To score a miss, require a complete accounting across all eligible users and dates, or an authoritative programme-wide first-service date that excludes every qualifying use in the window. A single nonqualifying receipt and a gap in publication each leave the programme result open. [Commissioning records](../wiki/tech/governmental-satellite-service-commissioning.md)
+2. **A funded follow-on delivers.** On each of the three histories, match a fresh public obligation by an EU institution or participating government beyond the original concession to civil service accepted in 2037–2041 by an EU member state's authority on IRIS² or its EU-governed successor. Supplier changes and exercised options adding service can qualify. Identify the original scope, new money, covered service, customer and delivery date. An original obligation paid late can deliver first use while missing renewal. A qualifying new order could itself deliver first use after 2036. To establish a miss, an authoritative accounting covering all eligible buyers, obligations and in-window deliveries must establish that none met both tests, for example a final programme audit documenting only original-scope deliveries. An appropriation alone, a single failed order, or withheld acceptance records leave the overall result unresolved unless other evidence settles it. [Pooling and procurement records](../wiki/society/pooled-satellite-connectivity.md) · [Commissioning records](../wiki/tech/governmental-satellite-service-commissioning.md)
+
 3. **Which civil users return in both 2050 and 2051?** Count at least one operational use in each calendar year by civil authorities of the same country under the EU programme. Spacecraft deployed for IRIS² or its successor must carry the traffic. Classify countries by EU membership or external partner status in both years. First check for one EU member and one participating nonmember both passing the test. Otherwise distinguish at least one recurring EU member from no recurring EU member. Private retail subscriptions and purchases on national networks outside the EU programme remain meaningful alternatives. A regional network can serve both groups even if one public budget pays.
 4. **An external partner draws on crisis capacity.** Where both a member and an external partner used the service in both 2050 and 2051, did a recurring external country’s civilian authority receive service from a formally designated EU programme crisis reserve or successor allocation during a named real emergency in either year? Record ordinary priority and exercises separately. Require an operations or acceptance record linking the incident, external user and reserve allocation. Confidential records that could change the answer leave the fork `unresolved`.
 5. Resolve from service reports, user or procurement acceptance and budget or audit records. An anonymised report with no user country or no indication of the satellite capacity used can leave the fork `unresolved`. Evidence establishing the complement is required to score a missed milestone.
@@ -74,55 +100,75 @@ A delay in first civil use can be recovered with later appropriations. If its 20
 ### 2031 — First civil delivery from IRIS²
 
 - **Inherited path**: `index`
-- **Question**: Will a member state's civil authority use the new capacity during operations?
-- **Deadline**: `2031-12-31` · **Evidence cutoff**: `2026-11-28`
+- **Question**: Will a member state’s civil authority receive a qualifying service in this window?
+- **Deadline**: `2031-12-31` · **Evidence cutoff**: `2026-12-10`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
 | `civil-use` | An EU civil authority uses an IRIS² spacecraft | 60% | 60% | `low` | `pending` | `active` |
 | `civil-delay` | No qualifying civil use by 2031 | 40% | 40% | `low` | `pending` | `active` |
 
-- **`civil-use`**: The 2030 initial-service target leaves roughly one extra year, and a public-service hub and national customers already exist.
-- **`civil-delay`**: Separate launch, ground and approval schedules can slip. The existing pool lets public users keep working during delays.
-- **Validation & revision signals**: Check commissioning, operational accreditation and the end user's record of an actual link.
+Retain 60/40. The first-use threshold needs one working route and one authorised user. The original 2030 service ambition, the operating hub and the November gateway selection favour that outcome. The December update still projected first launches for 2029 and progressive service thereafter. Neither selection nor an accredited pilot terminal establishes spacecraft acceptance or civil duty. The existing pool gives a user somewhere else to turn. These advances clarify the route without independently shortening its schedule. Revise on actual commissioning and a matched user receipt. [Commissioning records](../wiki/tech/governmental-satellite-service-commissioning.md) · [Pooling and procurement records](../wiki/society/pooled-satellite-connectivity.md)
 
 ## Medium term
 
-### 2041 — Renewal after early civil use
+### 2036 — First civil service after missing 2031
 
-- **Inherited path**: `civil-use`
-- **Question**: Will new public money deliver service beyond the initial concession obligations in 2037–2041?
-- **Deadline**: `2041-12-31` · **Evidence cutoff**: `2026-11-28`
+- **Inherited path**: `index` → `civil-delay`
+- **Question**: Will a member state’s civil authority receive a qualifying service in this window?
+- **Deadline**: `2036-12-31` · **Evidence cutoff**: `2026-12-10`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `civil-recovery-2036` | First qualifying civil use during 2032–2036 | 60% | 24% | `low` | `pending` | `active` |
+| `civil-delay-2036` | No qualifying civil use by the end of 2036 | 40% | 16% | `low` | `pending` | `active` |
+
+Among actual 2031 misses, assume half have at least one IRIS² spacecraft commissioned for the government service. In this half, assign 80% recovery in five years: an access approval, terminal, allocation or customer can finish while other vehicles remain in deployment. In the other half no such spacecraft is commissioned, including cases that also lack users or ground access. Assign 40% recovery because both usable capacity and an accepted civil delivery still have to follow. Thus 0.50 × 0.80 + 0.50 × 0.40 = 0.60. The equal split expresses ignorance of relative prevalence. A missing receipt alone cannot identify a true miss or its cause. The Sentinel relay took 176 days from a test image to service, while Columbus first used the same infrastructure nearly seven years after agreement. Those related cases illustrate distinct lags. They cannot supply these frequencies. Revise the partition from commissioning closeouts and the conditional rates from comparable cohorts followed from contract signature. [Commissioning records](../wiki/tech/governmental-satellite-service-commissioning.md) · [Pooling and procurement records](../wiki/society/pooled-satellite-connectivity.md) · [Reference-class evidence](../wiki/concepts/reference-class-evidence.md)
+
+### 2041 — Follow-on delivery after early civil use
+
+- **Inherited path**: `index` → `civil-use`
+- **Question**: Will a new public obligation deliver civil service in 2037–2041?
+- **Deadline**: `2041-12-31` · **Evidence cutoff**: `2026-12-10`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
 | `funded-early` | A new public order delivers civil service | 80% | 48% | `low` | `pending` | `active` |
 | `unfunded-early` | No qualifying follow-on delivery by 2041 | 20% | 12% | `low` | `pending` | `active` |
 
-- **`funded-early`**: Live terminals and trained staff give budget holders a reason to fund continuity.
-- **`unfunded-early`**: Commercial substitutes or priority disputes can redirect budgets even after successful use.
-- **Validation & revision signals**: Compare exercised orders with the original obligations and check that a civil user took delivery within the window.
+Retain 80% given early use. A buyer relying on trained staff and working terminals has years to plan continuity. The remaining 20% allows for original obligations still meeting demand or competing capacity winning the budget. The Copernicus award illustrates continued procurement but its relationship to the original option is unknown. [Pooling and procurement records](../wiki/society/pooled-satellite-connectivity.md) · [Commissioning records](../wiki/tech/governmental-satellite-service-commissioning.md)
 
-### 2041 — Follow-on purchases after a delay
+### 2041 — Follow-on delivery after first use in 2032–2036
 
-- **Inherited path**: `civil-delay`
-- **Question**: Will new public money deliver service beyond the initial concession obligations in 2037–2041?
-- **Deadline**: `2041-12-31` · **Evidence cutoff**: `2026-11-28`
+- **Inherited path**: `index` → `civil-delay` → `civil-recovery-2036`
+- **Question**: Will a new public obligation deliver civil service in 2037–2041?
+- **Deadline**: `2041-12-31` · **Evidence cutoff**: `2026-12-10`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `funded-late` | A new public order delivers civil service | 50% | 20% | `low` | `pending` | `active` |
-| `unfunded-late` | No qualifying follow-on delivery by 2041 | 50% | 20% | `low` | `pending` | `active` |
+| `funded-recovered` | A new public order delivers civil service | 70% | 16.8% | `low` | `pending` | `active` |
+| `unfunded-recovered` | No qualifying follow-on delivery by 2041 | 30% | 7.2% | `low` | `pending` | `active` |
 
-- **`funded-late`**: The next decade leaves time to deliver a smaller system and earn a follow-on purchase. Governments may value collective control during crises.
-- **`unfunded-late`**: Delayed capital spending can exhaust the budget for operations. A common purchasing hub buying older capacity could serve urgent demand.
-- **Validation & revision signals**: Compare exercised orders with the original obligations and check that a civil user took delivery within the window.
+Assign 70% given recovery. A civil user now has a service worth maintaining, but may have less operating experience at the next budget decision. The remaining 30% covers new service still owed under the concession and a buyer keeping its established pooled supply. Check whether a signed order adds service, then match its delivery. [Pooling and procurement records](../wiki/society/pooled-satellite-connectivity.md) · [Commissioning records](../wiki/tech/governmental-satellite-service-commissioning.md)
 
-### 2051 — Partner access after early use and renewal
+### 2041 — Follow-on delivery after no civil use through 2036
 
-- **Inherited path**: `funded-early`
-- **Question**: Which countries' civil authorities use the EU-governed service in both 2050 and 2051?
-- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
+- **Inherited path**: `index` → `civil-delay` → `civil-delay-2036`
+- **Question**: Will a new public obligation deliver civil service in 2037–2041?
+- **Deadline**: `2041-12-31` · **Evidence cutoff**: `2026-12-10`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `funded-still-delayed` | A new public order delivers civil service | 25% | 4% | `low` | `pending` | `active` |
+| `unfunded-still-delayed` | No qualifying follow-on delivery by 2041 | 75% | 12% | `low` | `pending` | `active` |
+
+Assign 25% after two missed use windows. A smaller EU-governed service or supplier change could still attract fresh money and deliver the first civil use during 2037–2041. Assign 75% to the complement: continuing delays, older pooled supply and delivery still owed under the original agreement can each keep a new order from qualifying. Track the first accepted connection and what paid for it. [Pooling and procurement records](../wiki/society/pooled-satellite-connectivity.md) · [Commissioning records](../wiki/tech/governmental-satellite-service-commissioning.md)
+
+### 2051 — Partner access after early civil use with a follow-on delivery
+
+- **Inherited path**: `index` → `civil-use` → `funded-early`
+- **Question**: Which civil users recur in both 2050 and 2051?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-12-10`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
@@ -130,16 +176,26 @@ A delay in first civil use can be recovered with later appropriations. If its 20
 | `member-use-funded-early` | An EU member uses the service in both years without a recurring external partner | 20% | 9.6% | `very-low` | `pending` | `active` |
 | `no-member-use-funded-early` | No EU member uses the service in both years | 10% | 4.8% | `very-low` | `pending` | `active` |
 
-- **`cross-border-funded-early`**: A follow-on order keeps operators, ground access and partner arrangements in place. A nonmember can benefit without building its own fleet.
-- **`member-use-funded-early`**: A member can keep using the system even if priorities or terminal costs discourage annual use by partners.
-- **`no-member-use-funded-early`**: Replacement can still fail or civil authorities may shift to other networks even after one successful renewal.
-- **Validation & revision signals**: Check eligibility, civil service receipts by country in each year and funded replacement capacity. Count a standing access agreement only when it is used.
+Given a delivered follow-on, operating capacity and repeated bookings support a returning partner (70%). Partner costs or priority disputes could leave recurring member use alone (20%). Replacement or demand could still lapse (10%). Check eligibility and dated receipts in both years. [Pooling and procurement records](../wiki/society/pooled-satellite-connectivity.md)
 
-### 2051 — Partner access after early use and a missed renewal milestone
+### 2051 — External crisis access after early civil use with a follow-on delivery
 
-- **Inherited path**: `unfunded-early`
-- **Question**: Which countries' civil authorities use the EU-governed service in both 2050 and 2051?
-- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
+- **Inherited path**: `index` → `civil-use` → `funded-early` → `cross-border-funded-early`
+- **Question**: Did a recurring external civil user receive a crisis allocation during an actual emergency?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-12-10`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `external-crisis-funded-early` | A recurring external user receives reserved capacity during a real emergency | 40% | 13.44% | `very-low` | `pending` | `active` |
+| `no-external-crisis-funded-early` | No qualifying emergency draw by a recurring external user | 60% | 20.16% | `very-low` | `pending` | `active` |
+
+With a 2041 delivery, continuity can support training and an eligible reserve. Given recurring cross-border use, assign 40% to a named emergency with actual delivery and 60% to other histories, including ordinary allocations and no emergency. Check the incident and activation together. [Pooling and procurement records](../wiki/society/pooled-satellite-connectivity.md)
+
+### 2051 — Partner access after early civil use without a follow-on delivery
+
+- **Inherited path**: `index` → `civil-use` → `unfunded-early`
+- **Question**: Which civil users recur in both 2050 and 2051?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-12-10`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
@@ -147,112 +203,153 @@ A delay in first civil use can be recovered with later appropriations. If its 20
 | `member-use-unfunded-early` | An EU member uses the service in both years without a recurring external partner | 35% | 4.2% | `very-low` | `pending` | `active` |
 | `no-member-use-unfunded-early` | No EU member uses the service in both years | 30% | 3.6% | `very-low` | `pending` | `active` |
 
-- **`cross-border-unfunded-early`**: Ten further years leave time for a smaller common service to attract both an EU member and an external partner.
-- **`member-use-unfunded-early`**: A narrower restart can reserve capacity for member states or sell to external users only occasionally.
-- **`no-member-use-unfunded-early`**: Persistent gaps in operating or replacement budgets make national or private alternatives more attractive.
-- **Validation & revision signals**: Check eligibility, civil service receipts by country in each year and funded replacement capacity. Count a standing access agreement only when it is used.
+Without a qualifying 2041 order, a later restart could serve both groups (35%) or focus on member demand (35%). Continued funding gaps or national substitutes could leave no recurring member (30%). Check replacement purchases and service receipts by country. [Pooling and procurement records](../wiki/society/pooled-satellite-connectivity.md)
 
-### 2051 — Partner access after delayed use and a follow-on delivery
+### 2051 — External crisis access after early civil use without a follow-on delivery
 
-- **Inherited path**: `funded-late`
-- **Question**: Which countries' civil authorities use the EU-governed service in both 2050 and 2051?
-- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
-
-| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
-|---|---|---:|---:|---|---|---|
-| `cross-border-funded-late` | An EU member and an external partner both use the service in both years | 70% | 14% | `very-low` | `pending` | `active` |
-| `member-use-funded-late` | An EU member uses the service in both years without a recurring external partner | 20% | 4% | `very-low` | `pending` | `active` |
-| `no-member-use-funded-late` | No EU member uses the service in both years | 10% | 2% | `very-low` | `pending` | `active` |
-
-- **`cross-border-funded-late`**: A follow-on order keeps operators, ground access and partner arrangements in place. A nonmember can benefit without building its own fleet.
-- **`member-use-funded-late`**: A member can keep using the system even if priorities or terminal costs discourage annual use by partners.
-- **`no-member-use-funded-late`**: Replacement can still fail or civil authorities may shift to other networks even after one successful renewal.
-- **Validation & revision signals**: Check eligibility, civil service receipts by country in each year and funded replacement capacity. Count a standing access agreement only when it is used.
-
-### 2051 — Partner access after delay and a missed renewal milestone
-
-- **Inherited path**: `unfunded-late`
-- **Question**: Which countries' civil authorities use the EU-governed service in both 2050 and 2051?
-- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
-
-| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
-|---|---|---:|---:|---|---|---|
-| `cross-border-unfunded-late` | An EU member and an external partner both use the service in both years | 35% | 7% | `very-low` | `pending` | `active` |
-| `member-use-unfunded-late` | An EU member uses the service in both years without a recurring external partner | 35% | 7% | `very-low` | `pending` | `active` |
-| `no-member-use-unfunded-late` | No EU member uses the service in both years | 30% | 6% | `very-low` | `pending` | `active` |
-
-- **`cross-border-unfunded-late`**: Ten further years leave time for a smaller common service to attract both an EU member and an external partner.
-- **`member-use-unfunded-late`**: A narrower restart can reserve capacity for member states or sell to external users only occasionally.
-- **`no-member-use-unfunded-late`**: Persistent gaps in operating or replacement budgets make national or private alternatives more attractive.
-- **Validation & revision signals**: Check eligibility, civil service receipts by country in each year and funded replacement capacity. Count a standing access agreement only when it is used.
-
-### 2051 — External crisis access after early use and a renewal
-
-- **Inherited path**: `cross-border-funded-early`
-- **Question**: Did a recurring external civil user draw on reserved capacity during a named emergency?
-- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
-
-| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
-|---|---|---:|---:|---|---|---|
-| `external-crisis-funded-early` | A recurring external user receives reserved capacity during a real emergency | 40% | 13.44% | `very-low` | `pending` | `active` |
-| `no-external-crisis-funded-early` | No qualifying emergency draw by a recurring external user | 60% | 20.16% | `very-low` | `pending` | `active` |
-
-- **`external-crisis-funded-early`**: Follow-on funding can sustain trained external users and a reserve they can activate in a qualifying emergency.
-- **`no-external-crisis-funded-early`**: Recurring users can rely on routine allocations or a national network during a crisis.
-- **Validation & revision signals**: In 2046 inspect eligibility and priority for partner authorities. By 2051 match a reserve activation to delivered service.
-
-### 2051 — External crisis access after early use and a missed renewal
-
-- **Inherited path**: `cross-border-unfunded-early`
-- **Question**: Did a recurring external civil user draw on reserved capacity during a named emergency?
-- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
+- **Inherited path**: `index` → `civil-use` → `unfunded-early` → `cross-border-unfunded-early`
+- **Question**: Did a recurring external civil user receive a crisis allocation during an actual emergency?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-12-10`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
 | `external-crisis-unfunded-early` | A recurring external user receives reserved capacity during a real emergency | 25% | 1.05% | `very-low` | `pending` | `active` |
 | `no-external-crisis-unfunded-early` | No qualifying emergency draw by a recurring external user | 75% | 3.15% | `very-low` | `pending` | `active` |
 
-- **`external-crisis-unfunded-early`**: A later restart can still give an external emergency authority access when it needs more capacity.
-- **`no-external-crisis-unfunded-early`**: A restarted service could cover routine duty, or no qualifying emergency may occur during those two years.
-- **Validation & revision signals**: In 2046 inspect eligibility and priority for partner authorities. By 2051 match a reserve activation to delivered service.
+A later restart leaves less time to equip partners and establish a reserve. Given recurring cross-border use, assign 25% to a qualifying emergency delivery and 75% to other histories, including ordinary allocations and no emergency. Check the incident and activation together. [Pooling and procurement records](../wiki/society/pooled-satellite-connectivity.md)
 
-### 2051 — External crisis access after delayed use and a renewal
+### 2051 — Partner access after first use in 2032–2036 with a follow-on delivery
 
-- **Inherited path**: `cross-border-funded-late`
-- **Question**: Did a recurring external civil user draw on reserved capacity during a named emergency?
-- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
+- **Inherited path**: `index` → `civil-delay` → `civil-recovery-2036` → `funded-recovered`
+- **Question**: Which civil users recur in both 2050 and 2051?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-12-10`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `external-crisis-funded-late` | A recurring external user receives reserved capacity during a real emergency | 40% | 5.6% | `very-low` | `pending` | `active` |
-| `no-external-crisis-funded-late` | No qualifying emergency draw by a recurring external user | 60% | 8.4% | `very-low` | `pending` | `active` |
+| `cross-border-funded-recovered` | An EU member and an external partner both use the service in both years | 70% | 11.76% | `very-low` | `pending` | `active` |
+| `member-use-funded-recovered` | An EU member uses the service in both years without a recurring external partner | 20% | 3.36% | `very-low` | `pending` | `active` |
+| `no-member-use-funded-recovered` | No EU member uses the service in both years | 10% | 1.68% | `very-low` | `pending` | `active` |
 
-- **`external-crisis-funded-late`**: Follow-on funding can sustain trained external users and a reserve they can activate in a qualifying emergency.
-- **`no-external-crisis-funded-late`**: Recurring users can rely on routine allocations or a national network during a crisis.
-- **Validation & revision signals**: In 2046 inspect eligibility and priority for partner authorities. By 2051 match a reserve activation to delivered service.
+Given a delivered follow-on, operating capacity and repeated bookings support a returning partner (70%). Partner costs or priority disputes could leave recurring member use alone (20%). Replacement or demand could still lapse (10%). Check eligibility and dated receipts in both years. [Pooling and procurement records](../wiki/society/pooled-satellite-connectivity.md)
 
-### 2051 — External crisis access after delayed use and a missed renewal
+### 2051 — External crisis access after first use in 2032–2036 with a follow-on delivery
 
-- **Inherited path**: `cross-border-unfunded-late`
-- **Question**: Did a recurring external civil user draw on reserved capacity during a named emergency?
-- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
+- **Inherited path**: `index` → `civil-delay` → `civil-recovery-2036` → `funded-recovered` → `cross-border-funded-recovered`
+- **Question**: Did a recurring external civil user receive a crisis allocation during an actual emergency?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-12-10`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `external-crisis-unfunded-late` | A recurring external user receives reserved capacity during a real emergency | 25% | 1.75% | `very-low` | `pending` | `active` |
-| `no-external-crisis-unfunded-late` | No qualifying emergency draw by a recurring external user | 75% | 5.25% | `very-low` | `pending` | `active` |
+| `external-crisis-funded-recovered` | A recurring external user receives reserved capacity during a real emergency | 40% | 4.704% | `very-low` | `pending` | `active` |
+| `no-external-crisis-funded-recovered` | No qualifying emergency draw by a recurring external user | 60% | 7.056% | `very-low` | `pending` | `active` |
 
-- **`external-crisis-unfunded-late`**: A later restart can still give an external emergency authority access when it needs more capacity.
-- **`no-external-crisis-unfunded-late`**: A restarted service could cover routine duty, or no qualifying emergency may occur during those two years.
-- **Validation & revision signals**: In 2046 inspect eligibility and priority for partner authorities. By 2051 match a reserve activation to delivered service.
+With a 2041 delivery, continuity can support training and an eligible reserve. Given recurring cross-border use, assign 40% to a named emergency with actual delivery and 60% to other histories, including ordinary allocations and no emergency. Check the incident and activation together. [Pooling and procurement records](../wiki/society/pooled-satellite-connectivity.md)
+
+### 2051 — Partner access after first use in 2032–2036 without a follow-on delivery
+
+- **Inherited path**: `index` → `civil-delay` → `civil-recovery-2036` → `unfunded-recovered`
+- **Question**: Which civil users recur in both 2050 and 2051?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-12-10`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `cross-border-unfunded-recovered` | An EU member and an external partner both use the service in both years | 35% | 2.52% | `very-low` | `pending` | `active` |
+| `member-use-unfunded-recovered` | An EU member uses the service in both years without a recurring external partner | 35% | 2.52% | `very-low` | `pending` | `active` |
+| `no-member-use-unfunded-recovered` | No EU member uses the service in both years | 30% | 2.16% | `very-low` | `pending` | `active` |
+
+Without a qualifying 2041 order, a later restart could serve both groups (35%) or focus on member demand (35%). Continued funding gaps or national substitutes could leave no recurring member (30%). Check replacement purchases and service receipts by country. [Pooling and procurement records](../wiki/society/pooled-satellite-connectivity.md)
+
+### 2051 — External crisis access after first use in 2032–2036 without a follow-on delivery
+
+- **Inherited path**: `index` → `civil-delay` → `civil-recovery-2036` → `unfunded-recovered` → `cross-border-unfunded-recovered`
+- **Question**: Did a recurring external civil user receive a crisis allocation during an actual emergency?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-12-10`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `external-crisis-unfunded-recovered` | A recurring external user receives reserved capacity during a real emergency | 25% | 0.63% | `very-low` | `pending` | `active` |
+| `no-external-crisis-unfunded-recovered` | No qualifying emergency draw by a recurring external user | 75% | 1.89% | `very-low` | `pending` | `active` |
+
+A later restart leaves less time to equip partners and establish a reserve. Given recurring cross-border use, assign 25% to a qualifying emergency delivery and 75% to other histories, including ordinary allocations and no emergency. Check the incident and activation together. [Pooling and procurement records](../wiki/society/pooled-satellite-connectivity.md)
+
+### 2051 — Partner access after no civil use through 2036 with a follow-on delivery
+
+- **Inherited path**: `index` → `civil-delay` → `civil-delay-2036` → `funded-still-delayed`
+- **Question**: Which civil users recur in both 2050 and 2051?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-12-10`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `cross-border-funded-still-delayed` | An EU member and an external partner both use the service in both years | 70% | 2.8% | `very-low` | `pending` | `active` |
+| `member-use-funded-still-delayed` | An EU member uses the service in both years without a recurring external partner | 20% | 0.8% | `very-low` | `pending` | `active` |
+| `no-member-use-funded-still-delayed` | No EU member uses the service in both years | 10% | 0.4% | `very-low` | `pending` | `active` |
+
+Given a delivered follow-on, operating capacity and repeated bookings support a returning partner (70%). Partner costs or priority disputes could leave recurring member use alone (20%). Replacement or demand could still lapse (10%). Check eligibility and dated receipts in both years. [Pooling and procurement records](../wiki/society/pooled-satellite-connectivity.md)
+
+### 2051 — External crisis access after no civil use through 2036 with a follow-on delivery
+
+- **Inherited path**: `index` → `civil-delay` → `civil-delay-2036` → `funded-still-delayed` → `cross-border-funded-still-delayed`
+- **Question**: Did a recurring external civil user receive a crisis allocation during an actual emergency?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-12-10`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `external-crisis-funded-still-delayed` | A recurring external user receives reserved capacity during a real emergency | 40% | 1.12% | `very-low` | `pending` | `active` |
+| `no-external-crisis-funded-still-delayed` | No qualifying emergency draw by a recurring external user | 60% | 1.68% | `very-low` | `pending` | `active` |
+
+With a 2041 delivery, continuity can support training and an eligible reserve. Given recurring cross-border use, assign 40% to a named emergency with actual delivery and 60% to other histories, including ordinary allocations and no emergency. Check the incident and activation together. [Pooling and procurement records](../wiki/society/pooled-satellite-connectivity.md)
+
+### 2051 — Partner access after no civil use through 2036 without a follow-on delivery
+
+- **Inherited path**: `index` → `civil-delay` → `civil-delay-2036` → `unfunded-still-delayed`
+- **Question**: Which civil users recur in both 2050 and 2051?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-12-10`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `cross-border-unfunded-still-delayed` | An EU member and an external partner both use the service in both years | 35% | 4.2% | `very-low` | `pending` | `active` |
+| `member-use-unfunded-still-delayed` | An EU member uses the service in both years without a recurring external partner | 35% | 4.2% | `very-low` | `pending` | `active` |
+| `no-member-use-unfunded-still-delayed` | No EU member uses the service in both years | 30% | 3.6% | `very-low` | `pending` | `active` |
+
+Without a qualifying 2041 order, a later restart could serve both groups (35%) or focus on member demand (35%). Continued funding gaps or national substitutes could leave no recurring member (30%). Check replacement purchases and service receipts by country. [Pooling and procurement records](../wiki/society/pooled-satellite-connectivity.md)
+
+### 2051 — External crisis access after no civil use through 2036 without a follow-on delivery
+
+- **Inherited path**: `index` → `civil-delay` → `civil-delay-2036` → `unfunded-still-delayed` → `cross-border-unfunded-still-delayed`
+- **Question**: Did a recurring external civil user receive a crisis allocation during an actual emergency?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-12-10`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `external-crisis-unfunded-still-delayed` | A recurring external user receives reserved capacity during a real emergency | 25% | 1.05% | `very-low` | `pending` | `active` |
+| `no-external-crisis-unfunded-still-delayed` | No qualifying emergency draw by a recurring external user | 75% | 3.15% | `very-low` | `pending` | `active` |
+
+A later restart leaves less time to equip partners and establish a reserve. Given recurring cross-border use, assign 25% to a qualifying emergency delivery and 75% to other histories, including ordinary allocations and no emergency. Check the incident and activation together. [Pooling and procurement records](../wiki/society/pooled-satellite-connectivity.md)
 
 ## Checks and dependencies
 
 In 2029–2031 watch first launches, ground-terminal accreditation and the first civil service receipt separately. In 2036 identify obligations remaining under the original concession. In 2046 compare replacement orders and civil usage by country, including access when other users have priority. A country can buy resilient service nationally if a pooled network offers poor availability or limited eligibility. Satellite revenue can also grow without an EU order if providers find other customers.
 
-**Replacement check.** At the planned 330-satellite higher-LEO fleet size, an illustrative mean service life of five to ten years would require about 33–66 replacements annually in a mature staggered fleet (330 divided by lifetime). The range is an assumption, not a measured IRIS² lifetime. A synchronized first generation could concentrate launches in fewer years. Check actual retirement ages, production slots, launch batches and who finances replacement. The access estimates do not assume either a particular fleet size in 2051 or profitable consumer broadband. [Fleet replacement and financing](../wiki/society/pooled-satellite-connectivity.md) · [Planned spacecraft count](https://eu-space.europa.eu/news/observer-how-european-union-accelerating-and-reinforcing-iris2) · [Physical constraints](../canon/laws.md) · [Open questions on buyers and cost recovery](../open-questions.md)
+**Replacement check.** At the planned 330-satellite higher-LEO fleet size, an illustrative mean service life of five to ten years would require about 33–66 replacements annually in a mature staggered fleet (330 divided by lifetime). The range is an assumption, not a measured IRIS² lifetime. A synchronized first generation could concentrate launches in fewer years. Check actual retirement ages, production slots, launch batches and who finances replacement. The access estimates do not assume either a particular fleet size in 2051 or profitable consumer broadband. [Fleet replacement and financing](../wiki/society/pooled-satellite-connectivity.md) · [Physical constraints](../canon/laws.md) · [Open questions on buyers and cost recovery](../open-questions.md)
 
 ## Revision history
+
+**2026-12-10.** Retained the 2031 estimate and the early 2041 and 2051 conditionals. The new first-use rules specify how to establish an affirmative miss. The old 2031 delay led directly to a 50/50 purchase fork because it covered every degree of delay together. The new 2036 fork separates recovered and still-delayed histories and assigns separate 2041 estimates. The 2051 access and crisis criteria continue under each history. The table preserves the retired 28 November estimates (payer clarified on 30 November). Its IDs are outside active sums. Each 2041 successor inherits the corresponding 2036 result, each access successor its matching purchase, and each crisis successor its matching cross-border parent. [Session record](../sessions/2026-12-10-iris2-civil-service.md)
+
+| Retired outcome and previous parent | Condition measured | Former conditional / path | Active successors |
+|---|---|---:|---|
+| `funded-late` ← `civil-delay` | A new public order delivers civil service | 50% / 20% | `funded-recovered`, `funded-still-delayed` |
+| `unfunded-late` ← `civil-delay` | No qualifying follow-on delivery by 2041 | 50% / 20% | `unfunded-recovered`, `unfunded-still-delayed` |
+| `cross-border-funded-late` ← `funded-late` | An EU member and an external partner both use the service in both years | 70% / 14% | `cross-border-funded-recovered`, `cross-border-funded-still-delayed` |
+| `member-use-funded-late` ← `funded-late` | An EU member uses the service in both years without a recurring external partner | 20% / 4% | `member-use-funded-recovered`, `member-use-funded-still-delayed` |
+| `no-member-use-funded-late` ← `funded-late` | No EU member uses the service in both years | 10% / 2% | `no-member-use-funded-recovered`, `no-member-use-funded-still-delayed` |
+| `cross-border-unfunded-late` ← `unfunded-late` | An EU member and an external partner both use the service in both years | 35% / 7% | `cross-border-unfunded-recovered`, `cross-border-unfunded-still-delayed` |
+| `member-use-unfunded-late` ← `unfunded-late` | An EU member uses the service in both years without a recurring external partner | 35% / 7% | `member-use-unfunded-recovered`, `member-use-unfunded-still-delayed` |
+| `no-member-use-unfunded-late` ← `unfunded-late` | No EU member uses the service in both years | 30% / 6% | `no-member-use-unfunded-recovered`, `no-member-use-unfunded-still-delayed` |
+| `external-crisis-funded-late` ← `cross-border-funded-late` | A recurring external user receives reserved capacity during a real emergency | 40% / 5.6% | `external-crisis-funded-recovered`, `external-crisis-funded-still-delayed` |
+| `no-external-crisis-funded-late` ← `cross-border-funded-late` | No qualifying emergency draw by a recurring external user | 60% / 8.4% | `no-external-crisis-funded-recovered`, `no-external-crisis-funded-still-delayed` |
+| `external-crisis-unfunded-late` ← `cross-border-unfunded-late` | A recurring external user receives reserved capacity during a real emergency | 25% / 1.75% | `external-crisis-unfunded-recovered`, `external-crisis-unfunded-still-delayed` |
+| `no-external-crisis-unfunded-late` ← `cross-border-unfunded-late` | No qualifying emergency draw by a recurring external user | 75% / 5.25% | `no-external-crisis-unfunded-recovered`, `no-external-crisis-unfunded-still-delayed` |
 
 - `2026-11-30` Distinguished a reserve draw from readiness and identified the payer of the follow-on order. [Revision record](../sessions/2026-11-30-forecast-paths.md)
 
