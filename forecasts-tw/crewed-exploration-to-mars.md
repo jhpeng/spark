@@ -212,6 +212,8 @@ lifecycle: "active"
 | `later-mars-moon-cargo-returned` | 首次登陸的乘員至少一人平安返回地球 | 40% | 3.6% | `very-low` | `pending` | `active` |
 | `later-mars-moon-cargo-away` | 至期限尚無首次登陸的乘員平安返抵地球 | 60% | 5.4% | `very-low` | `pending` | `active` |
 
+[返航機率的共同依據](#返航機率的共同依據)
+
 ### 2051 — 首次登陸乘員返航（2046 年前登陸、如期登月、大宗貨運延後）
 
 - **前置路徑**：`early-mars-moon-light`
@@ -222,6 +224,8 @@ lifecycle: "active"
 |---|---|---:|---:|---|---|---|
 | `early-mars-moon-light-returned` | 首次登陸的乘員至少一人平安返回地球 | 60% | 0.54% | `very-low` | `pending` | `active` |
 | `early-mars-moon-light-away` | 至期限尚無首次登陸的乘員平安返抵地球 | 40% | 0.36% | `very-low` | `pending` | `active` |
+
+[返航機率的共同依據](#返航機率的共同依據)
 
 ### 2051 — 首次登陸乘員返航（2047–2051 年登陸、如期登月、大宗貨運延後）
 
@@ -234,6 +238,8 @@ lifecycle: "active"
 | `later-mars-moon-light-returned` | 首次登陸的乘員至少一人平安返回地球 | 30% | 1.08% | `very-low` | `pending` | `active` |
 | `later-mars-moon-light-away` | 至期限尚無首次登陸的乘員平安返抵地球 | 70% | 2.52% | `very-low` | `pending` | `active` |
 
+[返航機率的共同依據](#返航機率的共同依據)
+
 ### 2051 — 首次登陸乘員返航（2046 年前登陸、登月延後、大宗貨運達標）
 
 - **前置路徑**：`early-mars-late-cargo`
@@ -244,6 +250,8 @@ lifecycle: "active"
 |---|---|---:|---:|---|---|---|
 | `early-mars-late-cargo-returned` | 首次登陸的乘員至少一人平安返回地球 | 75% | 0.375% | `very-low` | `pending` | `active` |
 | `early-mars-late-cargo-away` | 至期限尚無首次登陸的乘員平安返抵地球 | 25% | 0.125% | `very-low` | `pending` | `active` |
+
+[返航機率的共同依據](#返航機率的共同依據)
 
 ### 2051 — 首次登陸乘員返航（2047–2051 年登陸、登月延後、大宗貨運達標）
 
@@ -256,6 +264,8 @@ lifecycle: "active"
 | `later-mars-late-cargo-returned` | 首次登陸的乘員至少一人平安返回地球 | 40% | 0.6% | `very-low` | `pending` | `active` |
 | `later-mars-late-cargo-away` | 至期限尚無首次登陸的乘員平安返抵地球 | 60% | 0.9% | `very-low` | `pending` | `active` |
 
+[返航機率的共同依據](#返航機率的共同依據)
+
 ### 2051 — 首次登陸乘員返航（2046 年前登陸、登月延後、大宗貨運延後）
 
 - **前置路徑**：`early-mars-late-light`
@@ -267,6 +277,8 @@ lifecycle: "active"
 | `early-mars-late-light-returned` | 首次登陸的乘員至少一人平安返回地球 | 60% | 0.12% | `very-low` | `pending` | `active` |
 | `early-mars-late-light-away` | 至期限尚無首次登陸的乘員平安返抵地球 | 40% | 0.08% | `very-low` | `pending` | `active` |
 
+[返航機率的共同依據](#返航機率的共同依據)
+
 ### 2051 — 首次登陸乘員返航（2047–2051 年登陸、登月延後、大宗貨運延後）
 
 - **前置路徑**：`later-mars-late-light`
@@ -277,6 +289,8 @@ lifecycle: "active"
 |---|---|---:|---:|---|---|---|
 | `later-mars-late-light-returned` | 首次登陸的乘員至少一人平安返回地球 | 30% | 0.24% | `very-low` | `pending` | `active` |
 | `later-mars-late-light-away` | 至期限尚無首次登陸的乘員平安返抵地球 | 70% | 0.56% | `very-low` | `pending` | `active` |
+
+[返航機率的共同依據](#返航機率的共同依據)
 
 ## 後續登月任務與待解問題
 

@@ -212,6 +212,8 @@ This history includes a ten-tonne cargo arrival by 2041 and a crew touchdown by 
 | `later-mars-moon-cargo-returned` | A member of the first landing crew returns alive to Earth | 40% | 3.6% | `very-low` | `pending` | `active` |
 | `later-mars-moon-cargo-away` | No member of the first landing crew back alive on Earth by the deadline | 60% | 5.4% | `very-low` | `pending` | `active` |
 
+[Assessing Earth return](#assessing-earth-return)
+
 ### 2051 — First crew’s Earth return after early touchdown, timely lunar return and delayed heavy cargo
 
 - **Inherited path**: `early-mars-moon-light`
@@ -222,6 +224,8 @@ This history includes a ten-tonne cargo arrival by 2041 and a crew touchdown by 
 |---|---|---:|---:|---|---|---|
 | `early-mars-moon-light-returned` | A member of the first landing crew returns alive to Earth | 60% | 0.54% | `very-low` | `pending` | `active` |
 | `early-mars-moon-light-away` | No member of the first landing crew back alive on Earth by the deadline | 40% | 0.36% | `very-low` | `pending` | `active` |
+
+[Assessing Earth return](#assessing-earth-return)
 
 ### 2051 — First crew’s Earth return after late touchdown, timely lunar return and delayed heavy cargo
 
@@ -234,6 +238,8 @@ This history includes a ten-tonne cargo arrival by 2041 and a crew touchdown by 
 | `later-mars-moon-light-returned` | A member of the first landing crew returns alive to Earth | 30% | 1.08% | `very-low` | `pending` | `active` |
 | `later-mars-moon-light-away` | No member of the first landing crew back alive on Earth by the deadline | 70% | 2.52% | `very-low` | `pending` | `active` |
 
+[Assessing Earth return](#assessing-earth-return)
+
 ### 2051 — First crew’s Earth return after early touchdown, delayed lunar return and timely heavy cargo
 
 - **Inherited path**: `early-mars-late-cargo`
@@ -244,6 +250,8 @@ This history includes a ten-tonne cargo arrival by 2041 and a crew touchdown by 
 |---|---|---:|---:|---|---|---|
 | `early-mars-late-cargo-returned` | A member of the first landing crew returns alive to Earth | 75% | 0.375% | `very-low` | `pending` | `active` |
 | `early-mars-late-cargo-away` | No member of the first landing crew back alive on Earth by the deadline | 25% | 0.125% | `very-low` | `pending` | `active` |
+
+[Assessing Earth return](#assessing-earth-return)
 
 ### 2051 — First crew’s Earth return after late touchdown, delayed lunar return and timely heavy cargo
 
@@ -256,6 +264,8 @@ This history includes a ten-tonne cargo arrival by 2041 and a crew touchdown by 
 | `later-mars-late-cargo-returned` | A member of the first landing crew returns alive to Earth | 40% | 0.6% | `very-low` | `pending` | `active` |
 | `later-mars-late-cargo-away` | No member of the first landing crew back alive on Earth by the deadline | 60% | 0.9% | `very-low` | `pending` | `active` |
 
+[Assessing Earth return](#assessing-earth-return)
+
 ### 2051 — First crew’s Earth return after early touchdown, delayed lunar return and delayed heavy cargo
 
 - **Inherited path**: `early-mars-late-light`
@@ -267,6 +277,8 @@ This history includes a ten-tonne cargo arrival by 2041 and a crew touchdown by 
 | `early-mars-late-light-returned` | A member of the first landing crew returns alive to Earth | 60% | 0.12% | `very-low` | `pending` | `active` |
 | `early-mars-late-light-away` | No member of the first landing crew back alive on Earth by the deadline | 40% | 0.08% | `very-low` | `pending` | `active` |
 
+[Assessing Earth return](#assessing-earth-return)
+
 ### 2051 — First crew’s Earth return after late touchdown, delayed lunar return and delayed heavy cargo
 
 - **Inherited path**: `later-mars-late-light`
@@ -277,6 +289,8 @@ This history includes a ten-tonne cargo arrival by 2041 and a crew touchdown by 
 |---|---|---:|---:|---|---|---|
 | `later-mars-late-light-returned` | A member of the first landing crew returns alive to Earth | 30% | 0.24% | `very-low` | `pending` | `active` |
 | `later-mars-late-light-away` | No member of the first landing crew back alive on Earth by the deadline | 70% | 0.56% | `very-low` | `pending` | `active` |
+
+[Assessing Earth return](#assessing-earth-return)
 
 ## Subsequent lunar flights and unresolved checks
 

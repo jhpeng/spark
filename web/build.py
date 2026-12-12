@@ -138,10 +138,10 @@ def extract_first_h1(md: str) -> str | None:
     return None
 
 
-def strip_markdown_inline(text: str) -> str:
+def strip_markdown_inline(text: str, *, keep_tildes: bool = False) -> str:
     text = re.sub(r"!\[([^\]]*)\]\([^)]+\)", r"\1", text)
     text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
-    text = re.sub(r"[`*_~]", "", text)
+    text = re.sub(r"[`*_]" if keep_tildes else r"[`*_~]", "", text)
     return re.sub(r"\s+", " ", text).strip()
 
 
@@ -249,62 +249,132 @@ def asset_prefix_for(out_rel: str) -> str:
 # Forecast Indented Tree Parser (for Interactive Mind-Map)
 # ---------------------------------------------------------------------------
 
-def _parse_fork_details(md: str) -> dict[str, dict[str, str]]:
-    """Extract per-outcome fork question, deadline, confidence, rationale, signals, and anchor ID."""
-    details: dict[str, dict[str, str]] = {}
-    fork_chunks = re.split(r"(?m)^(?=###\s+)", md)
-    for chunk in fork_chunks:
-        hm = re.match(r"^###\s+(.+)$", chunk.splitlines()[0] if chunk.splitlines() else "")
+def _markdown_headings(lines: list[str], strip_first_h1: bool = True) -> dict[int, tuple[int, str, str]]:
+    """Index article headings once so forecast fragments and rendered IDs agree."""
+    headings = {}
+    used_ids = set()
+    in_fence = False
+    for i, line in enumerate(lines):
+        line = line.strip()
+        if line.startswith("```"):
+            in_fence = not in_fence
+        hm = re.match(r"^(#{1,6})\s+(.+)$", line) if not in_fence else None
         if not hm:
             continue
-        heading_raw = hm.group(1).strip()
-        heading_id = slugify(heading_raw)
+        level, title = len(hm[1]), hm[2].strip()
+        if level == 1 and strip_first_h1:
+            headings[i] = (level, title, "")
+            strip_first_h1 = False
+            continue
+        base = hid = slugify(title)
+        k = 2
+        while hid in used_ids:
+            hid = f"{base}-{k}"
+            k += 1
+        used_ids.add(hid)
+        headings[i] = (level, title, hid)
+    return headings
 
-        q_m = re.search(r"-\s*\*\*(?:Question|問題)\*\*[:：]\s*(.+)", chunk)
-        question = strip_markdown_inline(q_m.group(1)) if q_m else strip_markdown_inline(heading_raw)
 
-        dl_m = re.search(r"\*\*(?:Deadline|期限)\*\*[:：]\s*`?([0-9-]+)`?", chunk)
-        deadline = dl_m.group(1) if dl_m else ""
+def _fork_explanations(
+    text: str, targets: set[str],
+) -> tuple[list[str], dict[str, str] | None, dict[str, str], str]:
+    """Read post-table paragraphs and bullets, preserving wrapped lines within each."""
+    shared = []
+    reasons = {}
+    signals = ""
+    reference = None
+    text = text.strip()
+    # Blank lines and new list items start blocks, including nested outcome bullets.
+    item = r"(?:[-*]|\d+\.)[ \t]+"
+    for block in re.split(rf"\n(?:[ \t]*\n|(?=[ \t]*{item}))", text):
+        block = block.strip()
+        # A link alone is a reference only when it is the entire post-table text.
+        link = re.fullmatch(r"\[([^\]\n]*)\]\(([^)\n]*)\)", block)
+        if link:
+            label = strip_markdown_inline(link[1])
+            if block == text and label and link[2] in targets:
+                reference = {"label": label, "href": link[2]}
+            continue
+        if not re.match(item, block):
+            if block:
+                shared.append(strip_markdown_inline(block, keep_tildes=True))
+            continue
+        bullet = re.match(r"[-*]\s+\*\*(.+?)\*\*[:：.。]\s*(.*)", block, re.S)
+        if not bullet:
+            continue
+        label, body = bullet.groups()
+        outcome = re.fullmatch(r"`([a-z0-9-]+)`(?:\s*[(（]\d+(?:\.\d+)?%[)）])?", label)
+        if outcome:
+            reasons[outcome[1]] = strip_markdown_inline(body, keep_tildes=True)
+        elif re.fullmatch(r"Validation(?:\s*(?:&|and)\s*revision)?\s*signals?|驗證與修訂訊號", label):
+            signals = strip_markdown_inline(body, keep_tildes=True)
+    return shared, reference, reasons, signals
 
-        sig_m = re.search(r"-\s*\*\*(?:Validation(?:\s*(?:&|and)\s*revision)?\s*signals?|驗證與修訂訊號)\*\*[:：]\s*(.+)", chunk)
-        signals = strip_markdown_inline(sig_m.group(1)) if sig_m else ""
 
-        # Parse per-outcome table rows
-        for line in chunk.splitlines():
-            s = line.strip()
-            if not s.startswith("|") or "`" not in s:
-                continue
-            cells = [c.strip() for c in s.strip("|").split("|")]
+def _parse_fork_details(
+    md: str, headings: dict[int, tuple[int, str, str]] | None = None,
+) -> dict[str, dict[str, Any]]:
+    """Join each level-three fork's metadata and explanations only to its outcome rows."""
+    lines = md.splitlines()
+    if headings is None:
+        headings = _markdown_headings(lines)
+    targets = {"#" + hid for _, _, hid in headings.values() if hid}
+    details = {}
+    boundaries = [*headings, len(lines)]
+    for start, end in zip(boundaries, boundaries[1:]):
+        level, title, anchor = headings[start]
+        if level != 3:
+            continue
+        # Stop at code or another table, even if there is no intervening heading.
+        table = None
+        for i in range(start + 1, end):
+            line = lines[i].strip()
+            if line.startswith("```"):
+                end = i
+                break
+            if line.startswith("|") and i + 1 < end and re.fullmatch(r"\|[\s:|-]+\|", lines[i + 1].strip()):
+                if table is not None:
+                    end = i
+                    break
+                if re.match(r"\|\s*(?:Outcome ID|結果 ID)\s*\|", line):
+                    table = i
+        if table is None:
+            continue
+        metadata = "\n".join(lines[start + 1:table])
+        question = re.search(r"-\s*\*\*(?:Question|問題)\*\*[:：.。]\s*(.+)", metadata)
+        deadline = re.search(r"\*\*(?:Deadline|期限)\*\*[:：.。]\s*`?([0-9-]+)", metadata)
+        tail = table + 2
+        while tail < end and lines[tail].strip().startswith("|"):
+            tail += 1
+        shared, reference, reasons, signals = _fork_explanations("\n".join(lines[tail:end]), targets)
+        for line in lines[table + 2:tail]:
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
             if len(cells) < 6:
                 continue
-            id_m = re.match(r"^`([a-z0-9-]+)`$", cells[0])
+            id_m = re.fullmatch(r"`([a-z0-9-]+)`", cells[0])
             if not id_m:
                 continue
-            oid = id_m.group(1)
+            oid = id_m[1]
             details[oid] = {
-                "fork_heading": strip_markdown_inline(heading_raw),
-                "fork_anchor": heading_id,
-                "question": question,
-                "deadline": deadline,
+                "fork_heading": strip_markdown_inline(title),
+                "fork_anchor": anchor,
+                "question": strip_markdown_inline(question[1] if question else title),
+                "deadline": deadline[1] if deadline else "",
                 "outcome_desc": strip_markdown_inline(cells[1]),
                 "confidence": cells[4].strip("` "),
                 "resolution": cells[5].strip("` "),
                 "lifecycle": cells[6].strip("` ") if len(cells) > 6 else "active",
-                "rationale": "",
+                "shared_rationale": shared,
+                "shared_reference": reference,
+                "rationale": reasons.get(oid, ""),
                 "signals": signals,
             }
-
-        # Parse per-outcome rationale bullets: - **`outcome-id` (65%)**: ...
-        for rm in re.finditer(r"^\s*-\s*\*\*`([a-z0-9-]+)`[^*]*\*\*[:：]\s*(.+)$", chunk, re.MULTILINE):
-            oid = rm.group(1)
-            if oid in details:
-                details[oid]["rationale"] = strip_markdown_inline(rm.group(2))
-
     return details
 
 
 def parse_forecast_tree_block(
-    lines: list[str], fork_details: dict[str, dict[str, str]], title: str, i18n: dict[str, Any],
+    lines: list[str], fork_details: dict[str, dict[str, Any]], title: str, i18n: dict[str, Any],
 ) -> dict[str, Any] | None:
     """Parse one tree overview using the outcome records from its topic page."""
     lines = [line.rstrip() for line in lines if line.strip()]
@@ -328,6 +398,8 @@ def parse_forecast_tree_block(
                 "is_leaf": False,
                 "question": title,
                 "deadline": "",
+                "shared_rationale": [],
+                "shared_reference": None,
                 "rationale": "",
                 "signals": "",
                 "fork_anchor": "",
@@ -382,6 +454,8 @@ def parse_forecast_tree_block(
             "is_leaf": is_marked_leaf,
             "question": fd.get("question", ""),
             "deadline": fd.get("deadline", ""),
+            "shared_rationale": fd.get("shared_rationale", []),
+            "shared_reference": fd.get("shared_reference"),
             "rationale": fd.get("rationale", ""),
             "signals": fd.get("signals", ""),
             "fork_anchor": fd.get("fork_anchor", ""),
@@ -409,6 +483,7 @@ def parse_forecast_tree_block(
             "leaf_sum_check": i18n["forecast"]["leaf_sum_check"],
             "filter_all": i18n["forecast"]["filter_all"],
             "jump_to_fork": i18n["forecast"]["jump_to_fork"],
+            "shared_rationale_label": i18n["forecast"]["shared_rationale_label"],
             "rationale_label": i18n["forecast"]["rationale_label"],
             "signals_label": i18n["forecast"]["signals_label"],
             "zoom_in": i18n["forecast"]["zoom_in"],
@@ -504,27 +579,17 @@ def render_markdown(
     lines = md.splitlines()
     out: list[str] = []
     toc: list[tuple[int, str, str]] = []
-    used_ids: set[str] = set()
+    headings = _markdown_headings(lines, strip_first_h1)
     body_links: list[str] = []
     citations: list[tuple[int, str, str, str]] = []
     citation_url_to_idx: dict[str, int] = {}
 
     i = 0
     n = len(lines)
-    skipped_h1 = False
     section_title = doc.title
-    fork_details = _parse_fork_details(md) if doc.archetype == "forecast-tree" else {}
+    section_id = ""
+    fork_details = _parse_fork_details(md, headings) if doc.archetype == "forecast-tree" else {}
     doc.forecast_node_count = 0
-
-    def unique_id(text: str) -> str:
-        base = slugify(text)
-        cand = base
-        k = 2
-        while cand in used_ids:
-            cand = f"{base}-{k}"
-            k += 1
-        used_ids.add(cand)
-        return cand
 
     def render_inline(text: str) -> str:
         # Protect inline code first
@@ -652,12 +717,21 @@ def render_markdown(
             rows.append([c.strip() for c in lines[idx].strip().strip("|").split("|")])
             idx += 1
 
-        ths = "".join(f"<th>{render_inline(c)}</th>" for c in header_cells)
+        forecast = doc.archetype == "forecast-tree"
+        scope = ' scope="col"' if forecast else ""
+        ths = "".join(f"<th{scope}>{render_inline(c)}</th>" for c in header_cells)
         body_rows = []
         for r in rows:
             tds = "".join(f"<td>{render_inline(c)}</td>" for c in r)
             body_rows.append(f"<tr>{tds}</tr>")
         table_html = f"<table><thead><tr>{ths}</tr></thead><tbody>{''.join(body_rows)}</tbody></table>"
+        if forecast:
+            name = (f'aria-labelledby="{html.escape(section_id)}"' if section_id
+                    else f'aria-label="{html.escape(doc.title)}"')
+            table_html = (
+                f'<div class="sp-forecast-table" role="region" tabindex="0" {name}>'
+                f'{table_html}</div>'
+            )
         return table_html, idx
 
     while i < n:
@@ -696,15 +770,12 @@ def render_markdown(
             continue
 
         # Headings
-        hm = re.match(r"^(#{1,6})\s+(.+)$", stripped)
-        if hm:
-            level = len(hm.group(1))
-            raw_title = hm.group(2).strip()
-            if level == 1 and strip_first_h1 and not skipped_h1:
-                skipped_h1 = True
+        if i in headings:
+            level, raw_title, hid = headings[i]
+            if not hid:
                 i += 1
                 continue
-            hid = unique_id(raw_title)
+            section_id = hid
             if level in (2, 3):
                 section_title = strip_markdown_inline(raw_title)
                 toc.append((level, hid, section_title))

@@ -9,37 +9,111 @@ lifecycle: "active"
 
 # Forecast tree directory and shared baseline
 
-This directory holds evidence-based prediction trees built from the repository's worldbuilding scenarios. Each topic has one file for its forecast trees under `forecasts/` (with a synchronized counterpart in `forecasts-tw/`).
-
 ## Space exploration outlook, 2027–2151
 
-**People return to the Moon. Robots bring a piece of Mars to Earth.** On this timeline, astronauts reach the lunar surface by 2031 and a laboratory on Earth receives a Mars surface sample by 2036. By 2051 several operators regularly deliver payloads to orbit and robotic missions return science from beyond the Earth–Moon system. Getting a crew and its supplies safely down to Mars takes longer. [Crewed exploration](./crewed-exploration-to-mars.md) · [Mars samples](./mars-sample-return.md) · [International missions](./international-space-exploration.md)
+[**2027–2029** Lunar polar access](#2027-2029-lunar-transport-catches-up)
+[**2031** Return to the Moon](#by-2031-astronauts-return-to-the-moon)
+[**2036** Mars sample and relay](#by-2036-a-mars-sample-reaches-earth)
+[**2041** IRIS² service](#by-2041-europe-buys-more-satellite-service)
+[**2051** Mars relays](#by-2051-robots-reach-farther-than-crews)
+[**2051–2101** Lunar settlement](#2051-2101-lunar-settlement-remains-an-open-question)
+[**2151** Humans on Mars](#by-2151-people-land-on-mars)
+[**13 topics** Active forecast trees](#active-forecast-trees)
 
-This reading combines 21 trees across 13 topics. The shared evidence cutoff is 28 November 2026. Updates cover reusable launch through 2 December, four lunar outpost forks through 3 December, European public satellite connectivity through 10 December and the four 2051 Mars relay forks through 12 December. At each checkpoint we take the more likely next outcome given the events already selected. We carry shared milestones across once. Where another tree gives no estimate for the full history, we assume its rate for the closest matching group still applies. The probability of this entire sequence is unknown. [Reusable-launch update](./reusable-launch-competition.md) · [Polar access update](./lunar-expansion.md#polar-access-and-recovery-calculation) · [Mars relay update](./international-space-exploration.md#returning-science-through-another-programme’s-mars-orbiter) · [Conditional and joint probabilities](../wiki/concepts/conditional-and-joint-probability.md)
+On this timeline, [astronauts return to the lunar surface](./crewed-exploration-to-mars.md) by 2031. By 2036 robots have brought a [Mars surface sample](./mars-sample-return.md) to a laboratory on Earth. By 2051 several operators regularly deliver payloads to orbit and [robotic missions](./international-space-exploration.md) send back science from beyond the Earth–Moon system. Landing a crew and its supplies safely on Mars takes longer.
 
-**2027–2029 | Lunar polar transport catches up.** At least one part of the access test falls short in the more likely 2027 outcome (69%). In 2026–2027 the test requires at least two uncrewed soft landings at or beyond 80°S and at least 500 kg of cumulative delivered payload. It also requires a working relay or navigation service at the 2027 deadline. The next step on this path is recovery by the end of 2029, at 66% conditional on the miss. A separate mission runs on an orbital clock. As Apophis passes Earth in April 2029, Ramses captures surface images that can be compared across closest approach. [South Pole access](./lunar-expansion.md#south-pole-outposts) · [Apophis flyby](./robotic-flyby-science.md)
+**The probability of this whole sequence is unknown.** The timeline draws on 21 trees across 13 topics. At each checkpoint we choose the most likely next outcome given the events already selected. We count a shared milestone once. If another tree has no estimate for that full history, we assume the rate for its closest matching group still applies.
 
-**By 2031 | Astronauts return to the lunar surface and a customer uses a commercial station.** A foreign partner’s instrument returns a new lunar surface measurement, and Europa Clipper sends back science from a close flyby of Europa. Polar cargo delivery has recovered by 2029. Given that recovery after a miss, the more likely 2031 outcome (55%, very low confidence) is that an operating surface utility or funded multi-year commitments from two independent programmes are still missing. In Earth orbit, a customer receives a paid service during a crewed visit to a free-flying commercial station. A buyer reorders Earth observations analysed aboard a satellite, and a member state’s civil authority first uses an operational IRIS² spacecraft on duty (60%). Government customers can make all three purchases. [Utility after delayed access](./lunar-expansion.md#2031-a-utility-attracts-funded-users-after-polar-landings-recover) · [Crewed landing](./crewed-exploration-to-mars.md) · [Partner instruments](./international-space-exploration.md) · [Europa flybys](./robotic-flyby-science.md) · [Station services](./commercial-space-services.md) · [Onboard computing](./orbital-computing-market.md) · [European connectivity](./sovereign-orbital-connectivity.md)
+The probabilities are subjective estimates. Confidence tells you how readily we might revise an estimate. [Conditional and joint probabilities](../wiki/concepts/conditional-and-joint-probability.md)
 
-In 2031 at least two independent operators each make at least six qualifying orbital deliveries with reflown first stages (65%). Wallops also completes a new shoreline protection project during these five years. If civil lunar buyers can book compatible flights, increased launch capacity could ease resupply from Earth. Imported oxygen could compete with local production if it can reach the same point of use at a competitive price. [Launcher reuse](./reusable-launch-competition.md) · [Coastal protection](./coastal-spaceports.md) · [Launch availability for customers](../wiki/tech/orbital-launch-stage-reuse.md#what-launch-cadence-tells-a-customer) · [Lunar resources at the point of delivery](../wiki/tech/lunar-resource-utilization.md)
+The shared evidence cutoff is **28 November 2026**. Four updates use later evidence from the same year.
 
-**By 2036 | A Mars surface sample reaches Earth.** A curator takes custody of material collected by robots on Mars. In 2032–2036 a civil mission takes a new instrument reading on the Martian surface and Earth receives it via a partner orbiter within those five years (75% in the relay tree). In Earth orbit, an authorized removal ends in the verified reentry of a legacy object with no dedicated removal interface. Given the 2031 launch milestone, at least three independent operators each make at least six qualifying reflight deliveries in 2036 (60% conditional probability). Despite the earlier paid station visit, ESA has yet to complete a qualifying 30-day laboratory block. The timeline carries the 2031 utility-and-buyer miss into the industry tree as the same missed milestone. On that tree's delayed branch, the chance of meeting the shared-use test in all three years of 2034–2036 is 35%, so the delay carries forward. [Mars samples](./mars-sample-return.md) · [Mars relay](./international-space-exploration.md#returning-science-through-another-programme’s-mars-orbiter) · [Debris removal](./orbital-debris-removal.md) · [Launch operators](./reusable-launch-competition.md) · [ESA laboratory access](./commercial-space-services.md) · [Lunar industry](./lunar-expansion.md#lunar-industry)
+- **2 December** for [reusable launch](./reusable-launch-competition.md)
+- **3 December** for [four lunar outpost forks](./lunar-expansion.md#polar-access-and-recovery-calculation)
+- **10 December** for [European public satellite connectivity](./sovereign-orbital-connectivity.md)
+- **12 December** for [four 2051 Mars relay forks](./international-space-exploration.md#returning-science-through-another-programme’s-mars-orbiter)
 
-On the selected European path, civil service was already operating by 2031. The 2036 recovery question applies only if that deadline was missed. On the delayed path the forecast gives 60% for first service by 2036. The chance of a new public order delivering service in 2037–2041 is 70% after recovery and 25% after continued delay. [Commissioning and purchasing paths](./sovereign-orbital-connectivity.md)
+### 2027–2029 — Lunar transport catches up
 
-**By 2041 | Launch operators gain customers while heavy Mars landings lag.** In 2037–2041 at least two operators each deliver a civil planetary spacecraft after flying a US security mission. Following early civil use, a fresh public order has an 80% chance of delivering European satellite service in 2037–2041. Early use followed by that delivery accounts for 48% of connectivity histories. One private customer buys three consecutive months of orbital computing for Earth-origin jobs, a close call at 52%. Launch and landing impose different demands. Even after a crew returns to the Moon, the chance that no single uncrewed flight has landed ten tonnes of useful cargo on Mars by 2041 is 60%. [Security and civil launch](./security-launch-and-planetary-science.md) · [Connectivity procurement](./sovereign-orbital-connectivity.md) · [Computing customers](./orbital-computing-market.md) · [Mars cargo](./crewed-exploration-to-mars.md)
+In 2027 the more likely outcome is that at least one requirement for access to the Moon’s South Pole goes unmet (**69%**). The test calls for at least two uncrewed soft landings at or beyond 80°S in 2026–2027, at least 500 kg of payload delivered in total and a working relay or navigation service at the end of 2027.
 
-**By 2051 | Robots explore farther than crews.** A relay interruption affects an active civil Mars surface mission in 2047–2051 and costs it a booked pass on one of its regular orbiters (54% given early partner science). The pass can be earlier if the interruption continues into 2047. During the interruption a partner takes over with a different orbiter. The mission starts a new measurement after the interruption begins and Earth finishes receiving it within 720 hours. Both events fall in 2047–2051 UTC. Given early partner science and a loss, this timely return has a 60% chance. This path accounts for **24.3% of relay histories**. [Mars relay paths](./international-space-exploration.md#returning-science-through-another-programme’s-mars-orbiter)
+Given that miss, the chance of meeting the requirements by the end of 2029 is **66%**. [South Pole access](./lunar-expansion.md#south-pole-outposts)
 
-Two separately led missions launched on different rocket families reach their primary targets beyond the Earth–Moon system and return science in 2047–2051 (80% given the partner’s lunar measurement). A foreign institution has measured a returned Mars sample, a 65% prospect given its arrival by 2036. Europa has yielded flyby science. Earth still awaits a measurement from its surface. Humans have yet to land on Mars. After a crewed lunar return and a missed heavy-cargo deadline, the chance of missing both the 2046 and 2051 human landing deadlines is 90%. [Planetary missions](./international-space-exploration.md) · [Sample access](./mars-sample-return.md) · [Europa](./robotic-flyby-science.md) · [Mars crews](./crewed-exploration-to-mars.md)
+Ramses has a separate deadline. As Apophis passes Earth in April 2029, the spacecraft captures images of the asteroid’s surface for comparison before and after closest approach. [Apophis flyby](./robotic-flyby-science.md)
 
-At least three independent operators each make at least twelve qualifying reflight deliveries in both 2050 and 2051. Given the 2036 launch milestone, this sustained cadence has an 80% conditional probability. At least two operators again carry civil planetary spacecraft after fresh security flights. Wallops completes further coastal works and launches civil science or station cargo in the final five years. After that early use and follow-on delivery, civil authorities in an EU member state and a participating nonmember use the service in both final years (70% conditional, 33.6% of connectivity histories). The more likely next outcome is that no recurring external user draws on the formal reserve during a real emergency (60% conditional, 20.16% along the full path). After the early debris reentry, the chance of repeat orders and at least three removals in the final five years rises to 60%. Such purchases sustain flights. No station earns a private majority of service revenue in each of 2049–2051, ESA falls short of its multi-year renewal test, and paid private Earth-origin computing falls short of a one-megawatt average in both years. [Launcher reuse](./reusable-launch-competition.md) · [Planetary launch](./security-launch-and-planetary-science.md) · [Wallops](./coastal-spaceports.md) · [Public connectivity](./sovereign-orbital-connectivity.md) · [Cleanup orders](./orbital-debris-removal.md) · [Station buyers](./commercial-space-services.md) · [Orbital computing demand](./orbital-computing-market.md)
+### By 2031 — Astronauts return to the Moon
 
-**2051–2101 | Lunar landings and station visits precede settlement.** After the Moon misses the 2031 and 2036 milestones, there is a 55% chance it still lacks a system delivering two types of service to two independently funded programmes in each of 2049–2051. In privately operated habitats, nobody has completed a year of primary residence by 2051. The settlement tree inherits that same 2051 service miss. On its delayed branch, shared services still fall short in 2074–2076. In the separate governance tree, no company has exercised delegated public authority over a nonemployee resident by 2076. By 2101 there is also no qualifying pair of nationally funded lunar sites that sustain civil operations without routine access to one another’s services. The selected lunar path ends here and gives no date for household settlement. [Lunar industry and settlement](./lunar-expansion.md) · [Settlement government](./settlement-government.md)
+A foreign partner’s instrument returns a new lunar surface measurement. Europa Clipper sends back science from a close flyby of Europa. [Crewed landing](./crewed-exploration-to-mars.md) · [Partner instruments](./international-space-exploration.md) · [Europa flybys](./robotic-flyby-science.md)
 
-**By 2151 | People have landed on Mars.** The first landing falls somewhere in 2052–2151. Mars is unoccupied for part of 2147–2151. This is the closest call on the timeline. If the final five years’ mix of occupancy among eventual landings holds for late first landings, carrying forward the 2051 miss gives about 39% for a landing with gaps, just above 37% for no landing by 2151. In 2142–2151 fewer than two completed deep-space exploration missions recover most of their direct costs from private sales. [Mars landings and occupancy](./international-space-exploration.md) · [Deep-space buyers](./commercial-space-services.md)
+After polar transport catches up in 2029, the next test is whether a surface utility is operating and two independent programmes have made funded, multi-year commitments to use it. The chance that at least one requirement is still unmet in 2031 is **55%, with very low confidence**. [Utility after delayed access](./lunar-expansion.md#2031-a-utility-attracts-funded-users-after-polar-landings-recover)
+
+In Earth orbit a customer receives a paid service during a crewed visit to a free-flying commercial station. A buyer reorders Earth observations analysed aboard a satellite. An EU member state’s civil authority first uses an operational IRIS² spacecraft on duty (60%). Governments could make all three purchases. [Station services](./commercial-space-services.md) · [Onboard computing](./orbital-computing-market.md) · [European connectivity](./sovereign-orbital-connectivity.md)
+
+In 2031 at least two independent operators each make at least six qualifying orbital deliveries with reflown first stages (65%). Wallops also completes a new shoreline protection project during these five years. [Launcher reuse](./reusable-launch-competition.md) · [Coastal protection](./coastal-spaceports.md)
+
+If civil lunar buyers can book compatible flights, increased launch capacity could ease resupply from Earth. Imported oxygen could compete with local production if it can reach the same point of use at a competitive price. [Launch availability for customers](../wiki/tech/orbital-launch-stage-reuse.md#what-launch-cadence-tells-a-customer) · [Lunar resources at the point of delivery](../wiki/tech/lunar-resource-utilization.md)
+
+### By 2036 — A Mars sample reaches Earth
+
+A curator on Earth takes custody of material collected by robots on Mars. [Mars samples](./mars-sample-return.md)
+
+A civil mission takes a new instrument reading on the Martian surface in 2032–2036. A partner’s orbiter relays it to Earth within those same five years. The relay tree gives this outcome **75%**. [Mars relay forecast map](./international-space-exploration.md#returning-science-through-another-programme’s-mars-orbiter)
+
+In Earth orbit, an authorized removal ends in the verified reentry of a legacy object with no dedicated removal interface. Given the 2031 launch milestone, at least three independent operators each make at least six qualifying reflight deliveries in 2036 (60% conditional probability). Despite the earlier paid station visit, ESA has yet to complete a qualifying 30-day laboratory block. [Debris removal](./orbital-debris-removal.md) · [Launch operators](./reusable-launch-competition.md) · [ESA laboratory access](./commercial-space-services.md)
+
+The lunar industry tree inherits the same missed 2031 milestone for the utility and its buyers. On that branch the chance of meeting the shared-use test in all three years of 2034–2036 is 35%, so the timeline carries the delay forward. [Lunar industry](./lunar-expansion.md#lunar-industry)
+
+On the selected European path, civil use of IRIS² began by 2031. Only the paths that missed that deadline face the 2036 test. On those paths the chance of first use by 2036 is 60%. A new public order then has a 70% chance of delivering service in 2037–2041 after recovery and a 25% chance after continued delay. [Commissioning and purchasing paths](./sovereign-orbital-connectivity.md)
+
+### By 2041 — Europe buys more satellite service
+
+An EU institution or participating government commits new funds for service beyond the original concession. For delivery to count, an EU member state’s civil authority must accept that service on IRIS² or its EU-governed successor in 2037–2041. An appropriation alone cannot establish delivery.
+
+- **80%** chance of delivery given civil use of an operational IRIS² satellite by 2031.
+- **48%** of all connectivity histories follow the selected path of early use and delivery (60% × 80%).
+- **68.8%** chance of delivery across all connectivity histories. Add the early path (48%), recovery by 2036 (16.8%) and continued delay through 2036 (4%).
+
+[IRIS² forecast map](./sovereign-orbital-connectivity.md#tree-overview) · [Odds after a delay](./sovereign-orbital-connectivity.md#what-changes-after-a-delay)
+
+In 2037–2041 at least two operators each deliver a civil planetary spacecraft after flying a US security mission. One private customer buys three consecutive months of orbital computing for Earth-origin jobs, a close call at 52%. [Security and civil launch](./security-launch-and-planetary-science.md) · [Computing customers](./orbital-computing-market.md)
+
+Launch and landing impose different demands. Even after a crew returns to the Moon, the chance that no single uncrewed flight has landed ten tonnes of useful cargo on Mars by 2041 is 60%. [Mars cargo](./crewed-exploration-to-mars.md)
+
+### By 2051 — Robots reach farther than crews
+
+A relay interruption affects an active civil Mars surface mission in 2047–2051 and costs it a booked pass on one of its regular orbiters (54% given early partner science). The pass can be earlier if the interruption continues into 2047.
+
+During the interruption a partner takes over with a different orbiter. The mission starts a new measurement after the interruption begins and Earth finishes receiving it within 720 hours. Both events fall in 2047–2051 UTC. Given early partner science and a loss, this timely return has a 60% chance. This path accounts for **24.3% of relay histories**. [Mars relay paths](./international-space-exploration.md#returning-science-through-another-programme’s-mars-orbiter)
+
+Two separately led missions launched on different rocket families reach their primary targets beyond the Earth–Moon system and return science in 2047–2051 (80% given the partner’s lunar measurement). A foreign institution has measured a returned Mars sample, a 65% prospect given its arrival by 2036. Europa has yielded flyby science. Earth still awaits a measurement from its surface. [Planetary missions](./international-space-exploration.md) · [Sample access](./mars-sample-return.md) · [Europa](./robotic-flyby-science.md)
+
+Humans have yet to land on Mars. After a crewed lunar return and a missed heavy-cargo deadline, the chance of missing both the 2046 and 2051 human landing deadlines is 90%. [Mars crews](./crewed-exploration-to-mars.md)
+
+At least three independent operators each make at least twelve qualifying reflight deliveries in both 2050 and 2051. Given the 2036 launch milestone, this sustained cadence has an 80% conditional probability. At least two operators again carry civil planetary spacecraft after fresh security flights. Wallops completes further coastal works and launches civil science or station cargo in the final five years. [Launcher reuse](./reusable-launch-competition.md) · [Planetary launch](./security-launch-and-planetary-science.md) · [Wallops](./coastal-spaceports.md)
+
+After early IRIS² use and follow-on delivery, civil authorities in an EU member state and a participating nonmember use the service in both 2050 and 2051 (70% conditional, 33.6% of connectivity histories). The more likely next outcome is that no recurring external user draws on the formal reserve during a real emergency (60% conditional, 20.16% along the full path). [Public connectivity](./sovereign-orbital-connectivity.md)
+
+After the early debris reentry, the chance of repeat orders and at least three removals in the final five years rises to 60%. Such purchases sustain flights. No station earns a private majority of service revenue in each of 2049–2051, ESA falls short of its multi-year renewal test, and paid private Earth-origin computing falls short of a one-megawatt average in both years. [Cleanup orders](./orbital-debris-removal.md) · [Station buyers](./commercial-space-services.md) · [Orbital computing demand](./orbital-computing-market.md)
+
+### 2051–2101 — Lunar settlement remains an open question
+
+After the Moon misses the 2031 and 2036 milestones, there is a 55% chance it still lacks a system delivering two types of service to two independently funded programmes in each of 2049–2051. In privately operated habitats, nobody has completed a year of primary residence by 2051.
+
+The settlement tree inherits that same 2051 service miss. On its delayed branch, shared services still fall short in 2074–2076. In the separate governance tree, no company has exercised delegated public authority over a nonemployee resident by 2076.
+
+By 2101 there is also no qualifying pair of nationally funded lunar sites that sustain civil operations without routine access to one another’s services. The selected lunar path ends here and gives no date for household settlement. [Lunar industry and settlement](./lunar-expansion.md) · [Settlement government](./settlement-government.md)
+
+### By 2151 — People land on Mars
+
+The first landing falls somewhere in 2052–2151. Mars is unoccupied for part of 2147–2151. This is the closest call on the timeline.
+
+We assume the mix of continuous and intermittent occupation in the final five years is the same for late first landings as for all eventual landings. Given no landing by 2051, that puts a landing with gaps at **about 39%**, just above **37%** for no landing by 2151. [Mars landings and occupancy](./international-space-exploration.md)
+
+In 2142–2151 fewer than two completed deep-space exploration missions recover most of their direct costs from private sales. [Deep-space buyers](./commercial-space-services.md)
 
 ## Active forecast trees
+
+This directory holds evidence-based prediction trees built from the repository’s worldbuilding scenarios. Each topic has one file under `forecasts/` and a matching Taiwan Traditional Chinese edition under `forecasts-tw/`.
 
 The 13 topics contain 21 trees. Each starts at the shared baseline and has its own probability total. The cutoff column gives the evidence dates for each topic. For example, the Europa lander team can use reconnaissance of Europa when choosing a site. It can do that regardless of what Ramses sees at Apophis. A comparison across trees needs a stated assumption about how the events are related. [Conditional and joint probabilities](../wiki/concepts/conditional-and-joint-probability.md)
 

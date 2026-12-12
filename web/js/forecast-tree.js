@@ -102,13 +102,24 @@ function svgEl(tag, attrs = {}, text) {
   return el;
 }
 
-function pct(value, digits = 1) {
-  return typeof value === "number" ? `${value.toFixed(digits)}%` : "—";
+function pct(value) {
+  // Keep the overview's precision even for paths smaller than a tenth of a percent.
+  if (typeof value !== "number") return "—";
+  return `${Number.isInteger(value) ? value.toFixed(1) : value}%`;
 }
 
 export function initForecastMindMaps() {
   document.querySelectorAll('[data-component="forecast-tree"]').forEach((container) => {
     if (container.dataset.mmBound === "1") return;
+    try {
+      initMap(container);
+    } catch (error) {
+      container.hidden = true;
+      console.error(error);
+    }
+  });
+
+  function initMap(container) {
     const dataEl = container.querySelector("script.sp-forecast-data");
     const canvas = container.querySelector(".sp-forecast-canvas");
     if (!dataEl || !canvas) return;
@@ -121,7 +132,6 @@ export function initForecastMindMaps() {
     }
     const nodes = payload.nodes || [];
     if (!nodes.length) return;
-    container.dataset.mmBound = "1";
 
     const labels = payload.labels || {};
     const resLabels = labels.res_labels || {};
@@ -207,7 +217,7 @@ export function initForecastMindMaps() {
       btn.addEventListener("click", () => {
         activeFilter = rk;
         filterGroup.querySelectorAll("button").forEach((b) => b.classList.toggle("sp-btn--active", b === btn));
-        render();
+        highlight();
       });
       filterGroup.appendChild(btn);
     });
@@ -273,7 +283,8 @@ export function initForecastMindMaps() {
     stage.appendChild(scrollWrap);
     canvas.appendChild(viewport);
 
-    // Measure text with the live stylesheet; fall back to an estimate while hidden.
+    // The static frame stays hidden until the data is usable. Measure with the live styles.
+    container.hidden = false;
     function measure(text, cls) {
       const t = svgEl("text", { class: cls, x: -9999, y: -9999 }, text);
       svg.appendChild(t);
@@ -458,99 +469,105 @@ export function initForecastMindMaps() {
     const inspector = document.createElement("div");
     inspector.className = "sp-mm-inspector";
     inspector.setAttribute("aria-live", "polite");
-    inspector.innerHTML = `
-      <div>
-        <div class="sp-eyebrow" data-ins="path"></div>
-        <h3 data-ins="title"></h3>
-        <p data-ins="question"></p>
-        <p data-ins="rationale"></p>
-        <div class="sp-mm-inspector-extra" data-ins="signals-wrap" hidden>
-          <strong>${labels.signals_label || "Validation & Revision Signals"}:</strong>
-          <span data-ins="signals"></span>
-        </div>
-        <div class="sp-mm-inspector-actions">
-          <a class="sp-btn" data-ins="jump" hidden>${labels.jump_to_fork || "Jump to Fork ↓"}</a>
-        </div>
-      </div>
-      <div class="sp-mm-inspector-stats" data-ins="stats"></div>
-    `;
     canvas.appendChild(inspector);
 
-    const insPath = inspector.querySelector('[data-ins="path"]');
-    const insTitle = inspector.querySelector('[data-ins="title"]');
-    const insQuestion = inspector.querySelector('[data-ins="question"]');
-    const insRationale = inspector.querySelector('[data-ins="rationale"]');
-    const insSignalsWrap = inspector.querySelector('[data-ins="signals-wrap"]');
-    const insSignals = inspector.querySelector('[data-ins="signals"]');
-    const insJump = inspector.querySelector('[data-ins="jump"]');
-    const insStats = inspector.querySelector('[data-ins="stats"]');
+    function item(tag, text, name) {
+      const el = document.createElement(tag);
+      if (text) el.textContent = text;
+      if (name) el.dataset.ins = name;
+      return el;
+    }
 
     function metric(value, label) {
-      const box = document.createElement("div");
+      const box = item("div");
       box.className = "sp-metric";
-      const v = document.createElement("div");
-      v.className = "sp-metric-value";
-      v.textContent = value;
-      const l = document.createElement("div");
-      l.className = "sp-metric-label";
-      l.textContent = label;
-      box.append(v, l);
+      const term = item("dt", label);
+      term.className = "sp-metric-label";
+      const number = item("dd", value);
+      number.className = "sp-metric-value";
+      box.append(term, number);
       return box;
     }
 
-    function fillCommon(node, { title, question, deadline, rationale, signals, anchor }) {
+    function localLink(name, href, label) {
+      if (!label || typeof href !== "string" || !href.startsWith("#")) return null;
+      try {
+        if (!document.getElementById(decodeURIComponent(href.slice(1)))) return null;
+      } catch {
+        return null; // Malformed fragment.
+      }
+      const link = item("a", label, name);
+      link.setAttribute("href", href);
+      return link;
+    }
+
+    function inspect(node, { title, question, deadline, anchor, metrics, shared, reference, reason, signals, hint }) {
       const chain = [];
-      let cur = node;
-      while (cur) {
-        chain.unshift(cur.id);
-        cur = cur.parent ? byId[cur.parent] : null;
+      for (let cur = node; cur; cur = byId[cur.parent]) chain.unshift(cur.id);
+      const path = item("div", `${labels.inherited_path}: ${chain.join(" → ")}`, "path");
+      const stats = item("dl", "", "stats");
+      stats.className = "sp-mm-inspector-stats";
+      stats.append(...metrics);
+
+      const summary = item("div");
+      summary.append(item("h3", title, "title"));
+      if (question) summary.append(item("p", question, "question"));
+      const source = item("div", "", "source");
+      if (deadline) source.append(item("span", `${labels.deadline}: ${deadline}`, "deadline"));
+      const jump = anchor && localLink("jump", `#${anchor}`, labels.jump_to_fork);
+      if (jump) source.append(jump);
+      if (source.childElementCount) summary.append(source);
+
+      // Replace each selection as a unit, including optional headings and links.
+      const panel = document.createDocumentFragment();
+      panel.append(summary, stats, path);
+      if (hint) panel.append(item("p", hint, "hint"));
+      const link = localLink("reference", reference?.href, reference?.label);
+      if (shared?.length || link) {
+        const basis = item("div", "", "shared");
+        basis.append(item("h4", labels.shared_rationale_label));
+        shared?.forEach((paragraph) => basis.append(item("p", paragraph)));
+        if (link) basis.append(link);
+        panel.append(basis);
       }
-      insPath.textContent = `${labels.inherited_path || "Path"}: ${chain.join(" → ")}`;
-      insTitle.textContent = title;
-      const dlPart = deadline ? ` (${labels.deadline || "Deadline"}: ${deadline})` : "";
-      insQuestion.textContent = question ? `${question}${dlPart}` : "";
-      insRationale.textContent = rationale || "";
-      insSignals.textContent = signals ? " " + signals : "";
-      insSignalsWrap.hidden = !signals;
-      if (anchor) {
-        insJump.setAttribute("href", `#${anchor}`);
-        insJump.hidden = false;
-      } else {
-        insJump.hidden = true;
-      }
+      if (reason) panel.append(item("h4", labels.rationale_label), item("p", reason, "rationale"));
+      if (signals) panel.append(item("h4", labels.signals_label), item("p", signals, "signals"));
+      inspector.replaceChildren(panel);
     }
 
     function showEvent(node) {
-      fillCommon(node, {
+      inspect(node, {
         title: `${byYear(node.eventYear)} — ${node.eventTitle}`.replace(/^ — /, ""),
         question: node.eventQuestion,
         deadline: node.eventDeadline,
-        rationale: labels.branch_hint || "",
+        hint: labels.branch_hint,
         signals: node.eventSignals,
         anchor: node.eventAnchor,
+        metrics: [
+          ...node.children.map((ch) => metric(ch.cond || "—", ch.branchName)),
+          metric(node.parent ? pct(node.cum) : "100.0%", labels.path_prob),
+        ],
       });
-      insStats.replaceChildren(
-        ...node.children.map((ch) => metric(ch.cond || "—", ch.branchName)),
-        metric(node.parent ? pct(node.cum) : "100.0%", labels.path_prob || "Cumulative Path"),
-      );
     }
 
     function showOutcome(node) {
       const parent = byId[node.parent];
-      fillCommon(node, {
+      inspect(node, {
         title: `${byYear(parent.eventYear)} · ${node.branchKind === "multi" ? "" : node.branchName + " — "}${node.label}`.replace(/^ · /, ""),
         question: node.question,
         deadline: node.deadline,
-        rationale: node.rationale,
+        shared: node.shared_rationale,
+        reference: node.shared_reference,
+        reason: node.rationale,
         signals: node.signals,
         anchor: node.fork_anchor,
+        metrics: [
+          metric(node.cond || "—", labels.conditional_prob),
+          metric(pct(node.cum), labels.path_prob),
+          metric(confLabels[node.confidence] || node.confidence || "—", labels.confidence),
+          metric(resLabels[node.resolution] || lifecycleLabels[node.resolution] || node.resolution || "—", labels.resolution),
+        ],
       });
-      insStats.replaceChildren(
-        metric(node.cond || "—", labels.conditional_prob || "Conditional"),
-        metric(pct(node.cum), labels.path_prob || "Cumulative Path"),
-        metric(confLabels[node.confidence] || node.confidence || "—", labels.confidence || "Confidence"),
-        metric(resLabels[node.resolution] || lifecycleLabels[node.resolution] || node.resolution || "—", labels.resolution || "Resolution"),
-      );
     }
 
     // --- Rendering ----------------------------------------------------------------------
@@ -559,7 +576,7 @@ export function initForecastMindMaps() {
 
     function select(kind, id) {
       selected = { kind, id };
-      render(`${kind}:${id}`);
+      highlight();
       if (kind === "event") showEvent(byId[id]);
       else showOutcome(byId[id]);
     }
@@ -569,6 +586,10 @@ export function initForecastMindMaps() {
       g.setAttribute("role", "button");
       g.setAttribute("aria-label", ariaLabel);
       g.dataset.key = key;
+      g.addEventListener("focus", () => {
+        // Tab can stop with only the leading edge of an SVG button in view.
+        if (g.matches(":focus-visible")) g.scrollIntoView({ block: "nearest", inline: "nearest" });
+      });
       g.addEventListener("click", onSelect);
       g.addEventListener("keydown", (e) => {
         if (e.key === "Enter" || e.key === " ") {
@@ -578,14 +599,30 @@ export function initForecastMindMaps() {
       });
     }
 
-    function stateClass(base, isActive, isDim) {
-      return base + (isActive ? ` ${base}--active` : isDim ? ` ${base}--dim` : "");
+    // Keep the SVG controls mounted, so a branch and an end cap can share an
+    // outcome without stealing each other's keyboard focus.
+    function highlight() {
+      const ancestors = selected && getAncestorSet(selected.id);
+      startLine.classList.toggle("sp-mm-edge--active", !!selected);
+      for (const node of allNodes) {
+        const active = !!ancestors?.has(node.id);
+        const filtered = node.parent && activeFilter !== "all" && node.resolution !== activeFilter;
+        const dim = !active && !!(filtered || selected);
+        for (const el of node.parts) {
+          const base = el.classList[0];
+          el.classList.toggle(`${base}--active`, active);
+          el.classList.toggle(`${base}--dim`, dim);
+        }
+        node.branch?.classList.toggle("sp-mm-branch--picked", selected?.kind === "outcome" && node.id === selected.id);
+      }
     }
 
-    function render(focusKey) {
-      svg.replaceChildren();
-      const activeSet = selected ? getAncestorSet(selected.id) : null;
-      const matches = (n) => !n.parent || activeFilter === "all" || n.resolution === activeFilter;
+    const startX = PAD_X + 6;
+    const startLine = svgEl("line", {
+      x1: startX, y1: root.y, x2: root.x, y2: root.y,
+      class: "sp-mm-edge", "stroke-width": 2,
+    });
+    function render() {
       const edgeLayer = svgEl("g");
       const nodeLayer = svgEl("g");
 
@@ -598,18 +635,13 @@ export function initForecastMindMaps() {
       });
 
       // Baseline marker leading into the first event
-      const startX = PAD_X + 6;
-      edgeLayer.appendChild(svgEl("line", {
-        x1: startX, y1: root.y, x2: root.x, y2: root.y,
-        class: "sp-mm-edge" + (activeSet ? " sp-mm-edge--active" : ""), "stroke-width": 2,
-      }));
+      edgeLayer.appendChild(startLine);
       edgeLayer.appendChild(svgEl("circle", { cx: startX, cy: root.y, r: 5, class: "sp-mm-start-dot" }));
       edgeLayer.appendChild(svgEl("text", { x: PAD_X, y: root.y - 12, class: "sp-mm-start-year" }, yearOf(root.label)));
       edgeLayer.appendChild(svgEl("text", { x: PAD_X, y: root.y + 22, class: "sp-mm-start-label" }, baselineLabel));
 
       (function draw(n) {
-        const isActive = !!(activeSet && activeSet.has(n.id));
-        const isDim = !matches(n) || (activeSet && !isActive);
+        n.parts = [];
 
         if (n.parent) {
           // Branch: fan out from the event, run level into the pill, then on to the next node.
@@ -618,16 +650,16 @@ export function initForecastMindMaps() {
           const xf = x1 + CURVE_W;
           const d = `M ${x1} ${p.y} C ${x1 + CURVE_W * 0.55} ${p.y}, ${x1 + CURVE_W * 0.45} ${n.y}, ${xf} ${n.y} L ${n.x} ${n.y}`;
           const strokeW = Math.max(1.2, Math.min(5.2, 1 + ((typeof n.cum === "number" ? n.cum : 50) / 100) * 5));
-          edgeLayer.appendChild(svgEl("path", {
+          const edge = svgEl("path", {
             d,
             "stroke-width": strokeW.toFixed(2),
-            class: stateClass("sp-mm-edge", isActive, isDim) + ` sp-mm-edge--${n.branchKind}`,
-          }));
+            class: `sp-mm-edge sp-mm-edge--${n.branchKind}`,
+          });
+          edgeLayer.appendChild(edge);
 
           const pill = n.pill;
-          const isPicked = selected && selected.kind === "outcome" && selected.id === n.id;
           const pg = svgEl("g", {
-            class: stateClass("sp-mm-branch", isActive, isDim) + ` sp-mm-branch--${n.branchKind}` + (isPicked ? " sp-mm-branch--picked" : ""),
+            class: `sp-mm-branch sp-mm-branch--${n.branchKind}`,
             transform: `translate(${pill.x}, ${n.y - pill.h / 2})`,
           });
           pg.appendChild(svgEl("title", {}, `${n.branchName === n.label ? "" : n.branchName + ": "}${n.label}`));
@@ -641,12 +673,14 @@ export function initForecastMindMaps() {
           });
           pg.appendChild(svgEl("text", { x: pill.probX, y: pill.h / 2 + 4.5, class: "sp-mm-branch-prob" }, pill.prob));
           makeButton(pg, `outcome:${n.id}`, `${n.branchName}, ${n.cond || "—"}, ${pathShort} ${pct(n.cum)}: ${n.label}`, () => select("outcome", n.id));
+          n.parts.push(edge, pg);
+          n.branch = pg;
           nodeLayer.appendChild(pg);
         }
 
         const g = svgEl("g", { transform: `translate(${n.x}, ${n.y - n.h / 2})` });
         if (n.isEvent) {
-          g.setAttribute("class", stateClass("sp-mm-node", isActive, isDim));
+          g.setAttribute("class", "sp-mm-node");
           g.appendChild(svgEl("rect", { width: n.w, height: n.h, class: "sp-mm-node-box" }));
           g.appendChild(svgEl("text", { x: 14, y: 21, class: "sp-mm-year" }, truncateVisual(byYear(n.eventYear), 30)));
           n.titleLines.forEach((line, li) => {
@@ -659,7 +693,7 @@ export function initForecastMindMaps() {
           g.appendChild(svgEl("rect", { x: 14, y: n.barY, width: Math.max(4, ((n.w - 28) * cumPct) / 100), height: 2.5, class: "sp-mm-bar-fill" }));
           makeButton(g, `event:${n.id}`, `${byYear(n.eventYear)}: ${n.eventTitle} (${pathShort} ${reach})`, () => select("event", n.id));
         } else {
-          g.setAttribute("class", stateClass("sp-mm-end", isActive, isDim) + ` sp-mm-end--${n.resolution}`);
+          g.setAttribute("class", `sp-mm-end sp-mm-end--${n.resolution}`);
           g.appendChild(svgEl("title", {}, n.label));
           g.appendChild(svgEl("rect", { width: n.w, height: n.h, rx: n.h / 2, class: "sp-mm-end-box" }));
           g.appendChild(svgEl("text", { x: 18, y: 20, class: "sp-mm-end-value" }, pct(n.cum)));
@@ -667,16 +701,12 @@ export function initForecastMindMaps() {
           g.appendChild(svgEl("text", { x: 18, y: 35, class: "sp-mm-end-sub" }, truncateVisual(`${pathShort} · ${resText}`, 16)));
           makeButton(g, `outcome:${n.id}`, `${labels.end_state || "End state"}: ${n.label} (${pathShort} ${pct(n.cum)}, ${resText})`, () => select("outcome", n.id));
         }
+        n.parts.push(g);
         nodeLayer.appendChild(g);
         n.children.forEach(draw);
       })(root);
 
       svg.append(edgeLayer, nodeLayer);
-      if (focusKey) {
-        // Re-rendering replaces the focused element; keep keyboard focus on the selection.
-        const target = [...nodeLayer.querySelectorAll("[data-key]")].find((el) => el.dataset.key === focusKey);
-        if (target) target.focus({ preventScroll: true });
-      }
     }
 
     const resetBtn = container.querySelector('[data-action="reset-tree"]');
@@ -685,14 +715,15 @@ export function initForecastMindMaps() {
         selected = null;
         activeFilter = "all";
         filterGroup.querySelectorAll("button").forEach((b, i) => b.classList.toggle("sp-btn--active", i === 0));
-        render();
+        highlight();
         showEvent(root);
       });
     }
 
     render();
     showEvent(root);
-  });
+    container.dataset.mmBound = "1";
+  }
 }
 
 window.SparkInitForecastTrees = initForecastMindMaps;
