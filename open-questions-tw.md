@@ -66,17 +66,22 @@
 
 ## 共同支援服務中斷時，由不同團隊主導的探索計畫能否繼續運作？
 
-- MAVEN 於 2025 年 12 月 6 日失聯後，由其他軌道器接手中繼工作。2026 年 2–5 月已公布的回傳量中，約七成經由 ESA 的 TGO 傳回。這驗證全網持續回傳，也指出測試備援時應模擬失去哪個最繁忙的中繼器。要判定一次代傳，須取得原排定的時段、中斷原因、新觀測的取得時間、代傳的夥伴軌道器，以及地球在觀測後 30 天內收到資料的紀錄。再查誰掌握備援時段，以及所用的地面接收路徑。[中繼中斷與回傳量紀錄](./wiki-tw/concepts/independent-planetary-mission-records.md)
-- 影響條目：[國際太空探索](./forecasts-tw/international-space-exploration.md)。
+- MAVEN 於 2025 年 12 月 6 日失聯後，由其他軌道器接手中繼工作。ESA 的微量氣體軌道探測器（TGO）承擔 2026 年 2–5 月已公布回傳量的 69.9%，其中包含工程和科學資料。測試備援容量時，應查 TGO 無法服務時還能傳回多少。另一次事先排定的示範在 2012 年 10 月進行，火星快車號代傳了兩張好奇號的科學影像。兩個案例都還無法把某個落空的原定時段、替補時段及同一筆新觀測的及時接收紀錄串起來。[中繼工作重分配與回傳量](./wiki-tw/concepts/independent-planetary-mission-records.md) · [作業紀錄與 2012 年示範](./wiki-tw/tech/mars-relay-resilience.md)
+- 影響[火星中繼預測](./forecasts-tw/international-space-exploration.md#透過其他計畫的火星軌道器傳回科學資料)與[國際太空探索](./forecasts-tw/international-space-exploration.md)的相關查證。
 - 範圍涵蓋 2047–2051 年的機器人探測任務及火星中繼中斷里程碑，以及到 2151 年底的各種載人火星結果。各項里程碑所需的支援條件不同。
-- 2026 年 4 月中繼手冊顯示，NASA 火星車資料可透過 ESA 軌道器和天線抵達地球，其後仍仰賴 NASA 的地面處理。找出主路與備援共用的地面功能，查該功能中斷時有無具日期的交付紀錄。[地面轉交與回傳量紀錄](./wiki-tw/concepts/independent-planetary-mission-records.md#軌道器故障後的火星車資料回傳)
+- **哪些原定時段落空？** 清查 UTC 2047–2051 年間所有仍在火星地表運作的民用任務，包括沒有備援的任務。逐一列出平常負責中繼的所有軌道器，無論傳輸量占比多寡。比對已承諾提供的時段與實際服務、取消及未能履約的紀錄。排除單次備援、從未指派特定軌道器的機隊預約、未預約的飛越、演習，以及僅火星地表任務端或僅地球地面端故障的情況。分別記錄申請遭拒、原定時段落空和切換失敗。[排程與時段指派](./wiki-tw/tech/mars-relay-resilience.md)
+- **任務何時受到影響？** 查明故障使軌道器無法服務的時間，或撤回使用權、終止經費的生效時間。提前公告不算中斷起點。追蹤至服務恢復、地表任務結束或 2052 年開始，三者取最早者。即使唯一落空的時段在 2046 年 12 月，只要同一次中斷到 2047 年 1 月仍影響運作中的任務，就要計入。預定在 2052 年或之後提供的時段不計。[時段落空判準](./forecasts-tw/international-space-exploration.md#如何判定-2047-2051-年的火星中繼中斷)
+- **哪個夥伴接手？** 須有紀錄證明另一具軌道器在同一次中斷期間接手原定工作，即使用的是另一具常用軌道器的既有時段也一樣。比對公部門軌道器的營運方與地表使用者，雙方須是不同國家或政府間機構各自獨立控制的民用計畫。地表使用者可以分配夥伴的時段。只有商業服務才改依時段分配權判定資格。若由本國計畫分配時段，即使軌道器由外國製造也不符合。逐一查核替代軌道器的無線電測試，並查明多方爭用時段時，經費能否保障優先權。唯一相容的軌道器或最忙碌的業者無法服務時，還有多少容量可用？[測試與優先權](./wiki-tw/tech/mars-relay-resilience.md)
+- **地球有沒有及時收到新觀測？** 從受影響任務的一筆儀器量測開始，追查同一筆資料經哪個時段代傳、地球何時接收完畢。量測開始時間必須晚於中斷起點。量測與接收都須在 UTC 2047–2051 年內，最多相隔 720 小時，包含[單程約 4–22 分鐘的訊號傳播時間](./wiki-tw/tech/mars-expedition-logistics.md)。接收可以晚於原服務恢復。[時間紀錄](./wiki-tw/tech/mars-relay-resilience.md)
+- **兩項結果都能判定嗎？** 核實一次落空就能判定第一項。核實一次完整的及時代傳，兩項都能判定。不得拼湊不同次中斷的紀錄。完整清查若證實沒有任務運作，或沒有符合條件的落空，代傳便不適用。確認有落空後，須查遍每一次可能符合條件的中斷，都能排除及時代傳才判為未達標。若缺少關鍵紀錄，受影響的問題仍未定，另一項已確認的結果仍成立。[代傳判準](./forecasts-tw/international-space-exploration.md#如何判定-2047-2051-年的火星中繼中斷)
+- 2026 年 4 月中繼手冊顯示，NASA 火星車資料可透過 ESA 軌道器和天線抵達地球，其後仍仰賴 NASA 的地面處理。地面備援須另外驗證。找出主路與備援共用的地面功能，查該功能中斷時有無具日期的交付紀錄。[地面轉交與回傳量紀錄](./wiki-tw/concepts/independent-planetary-mission-records.md#軌道器故障後的火星車資料回傳)
 - 已有證據支持的部分 — ESA 於 2026-11-19 公布，位在西澳的 DSA 4 天線已同時向「火星快車」與 ExoMars 微量氣體軌道探測器傳送指令。兩艘太空船位於同一天線波束範圍內時，可以共用一面天線。[ESA 在新諾西亞的實測](https://www.esa.int/articles/about-us/directorates/operations/esa-ground-stations/two-birds-with-one-antenna-esa-s-deep-space-antenna-4-uplinks-to-two-deep-space-missions) · [地面服務與任務夥伴](./wiki-tw/concepts/geopolitical-drivers-of-space-expansion.md)
 - 已知一個火星中繼服務的潛在付款者。NASA 於 2026 年 9 月 1 日選定藍色起源，合約金額上限約 7 億美元。要判斷任務獨立性，還要查中繼器是否已飛行、誰預約時數，以及中繼器失效時還有哪些鏈路。國際太空站維修紀錄也指出一年內更換了六次濃鹵水濾芯。仰賴地球製備件的乘員，仍須驗證庫存能否撐過錯失的補給窗口。[NASA 中繼器採購](https://www.nasa.gov/news-release/nasa-selects-blue-origin-as-mars-telecommunications-network-provider/) · [太空站維修紀錄](https://ntrs.nasa.gov/citations/20240005472) · [載人飛行預測](./forecasts-tw/crewed-exploration-to-mars.md) · [火星中繼服務採購](./wiki-tw/tech/mars-expedition-logistics.md) · [太空站維修紀錄](./wiki-tw/tech/spaceflight-life-support.md)
 - 四名乘員若多等一個約 26 個月的發射間隔，代謝約需 2.83 公噸氧氣。以 ISS 薩巴捷系統的估計為參考，若有效回收率達 47%，僅代謝需求須補約 1.50 公噸氧氣當量。仍須在同一補給中斷情境查實際漏失、停機與備件。[氧回收與補給假設](./wiki-tw/tech/spaceflight-life-support.md) · [火星補給情境](./forecasts-tw/crewed-exploration-to-mars.md)
 - 待查 — 機器人任務應分別查明誰出資、誰主導、使用哪一種發射載具家族、預約多少追蹤時數，以及時段衝突時有何備援。載人火星任務則要查實際故障與修復頻率，以及備件與耗材庫存能否撐過錯失一次補給機會。2051 年的預測允許兩項任務共用地面站。
-- 若人類在 2051 年後才首次登陸火星，哪些已獲經費的貨運與乘員輪替班次能讓 2147–2151 年全程有人？若首次登陸晚於該區間的起點，期初就有空窗；若更早登陸，仍需核對乘員交接日期。這些紀錄可用來重估[探索時間線](./forecasts-tw/index.md)對延後登陸的假設。
-- 一次實際中斷說明備援的限制。2026 年 11 月毅力號的中繼無線電無法使用時，仍可直聯地球，但科學作業暫停。2023 年的網路稽核則指出尖峰需求曾高於可用時數達 40%。未來任務仍須證明備援能在必要時段提供足夠的科學資料率。[火星作業報告](https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/) · [網路稽核](https://oig.nasa.gov/audits/ig-23-016/) · [備援鏈路的限制](./wiki-tw/concepts/geopolitical-drivers-of-space-expansion.md)
-- 在[國際太空探索討論](./sessions/2026-11-28-international-space-exploration.md)提出，並在[MAVEN 中繼備援討論](./sessions/2026-11-28-mars-relay-continuity.md)縮小待查範圍。
+- 若人類在 2051 年後才首次登陸火星，哪些已獲經費的貨運與乘員輪替班次能讓 2147–2151 年全程有人？若首次登陸晚於該區間的起點，期初就有空窗；若更早登陸，仍需核對乘員交接日期。這些紀錄可用來重估[探索時間線](./forecasts-tw/index.md#太空探索預測總覽:2027-2151-年時間線)對延後登陸的假設。
+- 2026 年 11 月，毅力號暫停科學作業時仍可直聯地球。12 月 1 日恢復科學作業，9 日恢復正常使用主用無線電設備。奧德賽號在 7 日停止運作。營運單位能否查到相互對應的原定時段落空、替補軌道器及新觀測紀錄？2023 年的網路稽核指出尖峰需求曾高於可用時數達 40%。須查已獲經費的優先時段能否提供相容的服務，以及足以回傳科學資料的傳輸速率。[12 月作業紀錄](./wiki-tw/tech/mars-relay-resilience.md) · [網路稽核](https://oig.nasa.gov/audits/ig-23-016/) · [備援鏈路的限制](./wiki-tw/concepts/geopolitical-drivers-of-space-expansion.md)
+- 在[國際太空探索討論](./sessions/2026-11-28-international-space-exploration.md)提出，並在[MAVEN 中繼備援討論](./sessions/2026-11-28-mars-relay-continuity.md)縮小待查範圍。[火星中繼通訊韌性工作階段](./sessions/2026-12-12-mars-relay-resilience.md)再將時段落空與代傳分開查證。
 
 ## ISS 退役後，誰會支付長期研究的時段？
 

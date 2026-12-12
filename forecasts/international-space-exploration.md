@@ -2,14 +2,16 @@
 title: "International space exploration"
 id: "international-space-exploration"
 period: "2026-11-28/2151-12-31"
-evidence_cutoff: "2026-11-28"
-updated: "2026-11-30"
+evidence_cutoff: "2026-12-12"
+updated: "2026-12-12"
 lifecycle: "active"
 ---
 
 # International space exploration
 
-Japan, China, India, Australia and the EU can influence which experiments fly, which launchers stay in production and who gets telescope or antenna time. The trees follow international robotic science, partner relays during a Mars outage, and the history of people living on Mars. The user chose the actors and horizons. The milestones, time windows and probabilities are our judgments as of 28 November 2026. [Dated baseline](./index.md) · [National roles and sources](../wiki/concepts/geopolitical-drivers-of-space-expansion.md)
+Japan, China, India, Australia and the EU can influence which experiments fly, which launchers stay in production and who gets telescope or antenna time. The trees follow international robotic science, partner relays during a Mars outage, and the history of people living on Mars. The user chose the actors and horizons. We chose the tests and probabilities.
+
+Four Mars relay questions due in 2051 use evidence through 12 December 2026. They ask whether a booked pass failed and whether a partner took over and returned new science in time. All other questions retain the 28 November 2026 cutoff. [Dated baseline](./index.md) · [National roles and sources](../wiki/concepts/geopolitical-drivers-of-space-expansion.md)
 
 [Annual to year 5](#near-term) · [Every five years to year 25](#medium-term) · [Every 25 years to year 125](#long-term)
 
@@ -31,16 +33,20 @@ A partner instrument returning lunar data is modest evidence that agencies can k
 
 ### Returning science through another programme’s Mars orbiter
 
-This tree starts separately at the 2026 baseline. The final histories sum to 100%. Across early relay histories, our estimate for a partner delivering new Mars surface science during a real outage in 2047–2051 is **30%** (26.25% + 3.75%). It includes the chance that an outage occurs while an eligible surface mission is operating. A network with fewer outages could meet this milestone less often even as its backup service improves.
+We estimate a **49.25%** chance that a relay interruption affects an active Mars surface mission in 2047–2051 and costs it a booked pass. The pass itself can be earlier if the interruption continues into 2047. Among histories with a loss, we expect a partner to return new science in time in **about 56%**. Together the two events have a **27.8%** chance. If nobody loses a pass, the backup never faces this test.
 
 ```text
 2026 baseline (index)
 ├── 2036 · A partner orbiter relays Mars surface science: mars-partner-relay (75% | path 75%) [pending]
-│   ├── 2051 · A partner orbiter returns new surface science during a relay outage: outage-science-after-partner (35% | path 26.25%) [pending] *
-│   └── 2051 · No qualifying science return during an outage: no-outage-science-after-partner (65% | path 48.75%) [pending] *
-└── 2036 · No qualifying partner relay in the five-year window: no-mars-partner-relay (25% | path 25%) [pending]
-    ├── 2051 · A partner orbiter returns new surface science during a relay outage: outage-science-after-no-partner (15% | path 3.75%) [pending] *
-    └── 2051 · No qualifying science return during an outage: no-outage-science-after-no-partner (85% | path 21.25%) [pending] *
+│   ├── 2051 · A relay interruption costs a surface mission a booked pass: missed-pass-after-partner (54% | path 40.5%) [pending]
+│   │   ├── 2051 · A partner takes over and Earth receives new science in time: outage-science-after-partner (60% | path 24.3%) [pending] *
+│   │   └── 2051 · No timely partner return of new science for any lost pass: no-timely-partner-science-after-partner (40% | path 16.2%) [pending] *
+│   └── 2051 · No such interruption costs a surface mission a booked pass: no-missed-pass-after-partner (46% | path 34.5%) [pending] *
+└── 2036 · No qualifying early partner science: no-mars-partner-relay (25% | path 25%) [pending]
+    ├── 2051 · A relay interruption costs a surface mission a booked pass: missed-pass-after-no-partner (35% | path 8.75%) [pending]
+    │   ├── 2051 · A partner takes over and Earth receives new science in time: outage-science-after-no-partner (40% | path 3.5%) [pending] *
+    │   └── 2051 · No timely partner return of new science for any lost pass: no-timely-partner-science-after-no-partner (60% | path 5.25%) [pending] *
+    └── 2051 · No such interruption costs a surface mission a booked pass: no-missed-pass-after-no-partner (65% | path 16.25%) [pending] *
 ```
 
 ### Human landings and sustained presence on Mars
@@ -74,9 +80,37 @@ Giving planetary missions 80% under either lunar outcome would put the total at 
 | Two planetary missions during 2047–2051 | The first arrival at each mission’s primary natural target beyond the Earth–Moon system and receipt of at least one science measurement acquired there must both occur in those five calendar years. A primary-target flyby counts. Exclude gravity assists on the way to another target. Require two distinct missions under separate civil programme leads with independently controlled budgets, and two different launch vehicle families. They may study the same body, share suppliers or use the same antenna. Any countries or successor institutions can qualify. |
 | Human presence on Mars | A landing requires a living person to reach the Martian surface by 31 December 2151. Continuous presence means at least one living person on the surface at every point from 1 January 2147 through 31 December 2151, including handovers. A fully evacuated station, a crew remaining in orbit or a late first landing cannot satisfy the five-year test. Earth resupply is allowed. An earlier expedition followed by an empty surface station during any of the final five years qualifies for the middle outcome. |
 | Mars surface science through a partner in 2032–2036 | At least one civilian surface mission acquires an instrument observation on Mars and Earth receives it via a Mars orbiter within those same five calendar years. The orbiter and surface mission are operated by separately controlled civil programmes of different countries or intergovernmental agencies. A commercial relay counts under the programme that controls service allocation. Name the sender, receiving orbiter and delivered science product. |
-| Mars science through a partner during a relay outage in 2047–2051 | Apply the same definitions to a new surface observation and its receipt in these five years. The normal Mars orbiter must have become unavailable for at least one planned relay pass (hardware failure, withdrawal of access or loss of a funded service). During that interruption a different, qualifying partner orbiter must relay an observation acquired after the interruption began, with Earth receipt within 30 days of acquisition. Require an operations record connecting the missed pass to the substitution. A routine exercise or a delayed file from before the outage does not meet the test. An uninterrupted programme can still collect abundant science. |
 
 Apply the published mission results and crew records against these criteria. If the available record cannot establish which outcome occurred by its deadline, mark the fork `unresolved`.
+
+### How to score a Mars relay interruption in 2047–2051
+
+We interpret the November milestones as follows for both early histories. Use UTC from 00:00 on 1 January 2047 up to, but excluding, 00:00 on 1 January 2052.
+
+**Did a booked pass fail?** Use schedules and operations logs to match a pass promised to an active civil Mars surface mission to its cancellation or failure. Confirm that one of the mission’s usual orbiters had committed to that pass and could no longer provide it. Include users without backups.
+
+- **Usual service.** Check the mission plan in force before the disruption, its routine roster or records of ordinary service. Every regular orbiter counts, regardless of traffic share. An assignment for routine service qualifies. Exclude a one-off backup. If a booking leaves the role unspecified, look for independent evidence of regular service or leave the case open. [Curiosity used two regular relays](../wiki/tech/mars-relay-resilience.md) in 2018.
+- **Commitment.** Exclude a reservation with a pool of orbiters if none was ever assigned. If assignment records are missing, keep the case open. Exclude unbooked overflights, rejected requests, drills and faults confined to the surface mission (including a lander) or ground system. [Requests and commitments](../wiki/tech/mars-relay-resilience.md)
+- **Interruption.** Start when a hardware fault makes the orbiter unavailable to that mission, as recorded in the fault log, or when withdrawal of access or funded service takes effect. Advance notice alone changes nothing. Stop at restoration, the surface mission’s end or window close, whichever comes first. The interruption must affect the active user in the window. A pass lost earlier counts if the same interruption continues into 2047, even without another loss. Exclude interruptions over before 2047 and passes due in 2052 or later.
+
+**Did a partner deliver in time?** Use the 2032–2036 civil programme test relative to the surface user. A public orbiter qualifies if a separately controlled programme of a different country or intergovernmental agency operates it, even when the user assigns slots. Only for commercial service do we use the programme controlling allocation instead. Neither builder nor antenna location establishes eligibility.
+
+Require operations records linking the lost booking to a substitute pass by a **different orbiter** during that interruption. The same provider can supply both spacecraft if the substitute qualifies. Even an existing slot on another regular orbiter counts if the records show it took over the lost work. Routine traffic alone proves no substitution.
+
+Trace the same surface sender’s instrument product through that pass to the end of Earth reception. Acquisition must begin strictly after onset. Acquisition and receipt must both fall in the window, at most **720 elapsed hours (30 days)** apart. Receipt may follow restoration. Processing and publication are separate. [Pass assignments, routes and timing](../wiki/tech/mars-relay-resilience.md)
+
+**What settles each question?** Count each history once. One verified loss settles the first question. One fully matched delivery settles the second. Never combine episodes. To find no loss, check all active users, bookings and interruptions, including those already under way in January 2047. A complete census finding no users also suffices. Delivery then does not apply. After a loss, rule out timely delivery in **every possible qualifying episode** before scoring failure. Missing decisive evidence leaves only the affected question `unresolved`.
+
+| Example, with other conditions met | Decision |
+|---|---|
+| Sole loss on 31 December 2046. On 1 January 2047 a lander measures at 01:00, a partner substitutes at 02:00, service resumes at 03:00 and Earth finishes receiving at 04:00. | Both yes. The three hours include propagation. Restoration before January would exclude the entire episode. |
+| Access withdrawal announced 1 May, effective 10 May | A 5 May observation predates the interruption. |
+| Two regular orbiters. One fails and the other uses its existing slot. | Count the lost booking. Credit delivery only if the second orbiter qualifies and records show it took over the work. |
+| The surface programme assigns a foreign public partner’s time, or the reverse | The foreign operator qualifies. The user’s own public orbiter remains ineligible even with a foreign allocator. |
+| Foreign-built commercial relay | Domestic control of allocation fails the test. Unknown control leaves eligibility open. |
+| Only loss, complete records, no backup | Loss confirmed, delivery failed. |
+| First loss has only direct returns. A later loss has a timely image of unknown route. | Loss confirmed, delivery open. A matched success in either episode settles delivery for the whole history. |
+| Earth finishes receiving exactly 720 hours after acquisition, before 2052 | Counts. One second later fails, as does receipt at 00:00 on 1 January 2052 even after a shorter interval. |
 
 ## Evidence and assumptions
 
@@ -87,6 +121,17 @@ Apply the published mission results and crew records against these criteria. If 
 - **What still binds a crew a century later.** The one-way radio delay to Mars is roughly 4–22 minutes. A team waiting for Earth’s response must allow roughly 8–44 minutes just for the signal. Crews need local decision-making, repair and reserves. Cost-effective Earth–Mars departures recur roughly every 26 months. Skipping one such departure can put roughly 52 months between dispatches on that schedule. The calculation excludes transit and assumes that cadence. A five-year station can import supplies and still depend on Earth. [Earth–Mars communications and supply intervals](../wiki/tech/mars-expedition-logistics.md) · [NASA rover operations team](https://www.nasa.gov/podcasts/on-a-mission/how-to-drive-a-mars-rover-s4e8/) · [NASA reference trajectory study](https://ntrs.nasa.gov/api/citations/20200001715/downloads/20200001715.pdf)
 
 **Which operations can a backup preserve?** In November 2021 ESA’s Mars Express relayed data from China’s Zhurong rover to Earth. The receiving frequencies limited communication in the reverse direction. On 19 November 2026 NASA reported that Perseverance maintained direct contact with Earth during trouble with both relay radios. The slower link forced a pause in science. NASA’s Inspector General found in 2023 that requests for Deep Space Network time sometimes exceeded capacity by 40%. At the 2041 review check whether each mission funds tracking during critical encounters. In 2046 compare booked hours, tested backup data rates and the science delivery deadline. Record engineering contact and receipt of a target measurement separately. [Tested relay and tracking limits](../wiki/concepts/geopolitical-drivers-of-space-expansion.md) · [ESA relay test](https://www.esa.int/Enabling_Support/Operations/A_one-way_phone_call_at_Mars) · [NASA rover report](https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/) · [Deep Space Network audit](https://oig.nasa.gov/audits/ig-23-016/)
+
+**Relay update through 12 December 2026.** Perseverance resumed science on 1 December and normal use of its primary radio on 9 December. Faults on the rover alone cannot establish a lost orbiter pass. Odyssey shut down on 7 December. Neither the shutdown nor the receipt field for a 9 December rover image identifies a missed booking and its replacement. After contact with MAVEN ceased on 6 December 2025, other orbiters took over its work. The Trace Gas Orbiter (TGO) carried 69.9% of the reported February–May 2026 volume, combining engineering and science before Odyssey’s wheel failure. That share measures use. It tells us little about spare time when the busiest orbiter fails. [December operating records](../wiki/tech/mars-relay-resilience.md) · [Traffic redistribution](../wiki/concepts/independent-planetary-mission-records.md)
+
+**What the records can tell us.** The [surface record](../wiki/tech/mars-relay-resilience.md) shows activity in four closed five-year windows starting in 2002 and the open 2022–2026 window. Long missions and budgets link them. The scheduled 2012 demonstration gives a timing comparison only. Neither source counts all bookings, failures or recoveries. A [comparable cohort](../wiki/concepts/reference-class-evidence.md) would follow all entrants, including stalled missions. As of 12 December, none of the 134 forecast snapshots in our calibration ledger had a resolved outcome with an advance estimate. The following inputs are our judgments, with very low confidence. We round scenario comparisons before computing the paths.
+
+In both 2036 histories, include interruptions already affecting active users at the start of 2047. Multiply the chance of surface activity by the chance of at least one loss given activity to get **loss**. Among all histories with a loss, multiply the chance of a compatible partner slot for at least one such interruption by the chance of **timely delivery** through such a slot given access. Access requires a usable slot assigned to cover lost work with the right direction and radio mode. Compatible hardware alone cannot secure funding or time, and a slot cannot guarantee transmission. Keep failed attempts and losses without access in the recovery denominator. Several missed passes from one failure still count once. [Conditional products and sums](../wiki/concepts/conditional-and-joint-probability.md) · [Allocation and radio tests](../wiki/tech/mars-relay-resilience.md)
+
+**How much use puts a booking at risk?** For both histories, sustained use means regular bookings spanning at least two years in 2047–2051. We use three years to represent sustained use. We favour a year without a loss two to one given advance scheduling and the option to replace hardware before it fails. We still allow a substantial risk because a single [orbiter fault or loss of service](../wiki/tech/mars-relay-resilience.md) can disrupt many commitments. This is an illustrative risk per year of use across the network, conditional on no prior loss. It includes any interruption carried into the window.
+
+- Three such years give 1 − (⅔)³ ≈ **70%** for at least one loss. Two years give 1 − (⅔)² = 5/9.
+- For other active histories, compare three cases. A user with no bookings or carryover is unexposed. Give sporadic use one year’s risk and a concentrated campaign two years’ risk. [Phoenix](../wiki/tech/mars-relay-resilience.md) had 860 supported passes in 157 Martian days and switched between two NASA orbiters. With no count favouring any of these three cases, equal weights give (0 + ⅓ + 5/9) ÷ 3 ≈ **30%**. These comparisons estimate exposure, leaving the actual loss test unchanged.
 
 ## How competition and cooperation could shape the missions
 
@@ -116,13 +161,13 @@ Through 2151, replacement spacecraft and antennas purchased by successive genera
 ### 2036 — A partner relays Mars surface science
 
 - **Inherited path**: `index`
-- **Question**: Does a separately operated partner orbiter return a surface observation in 2032–2036?
+- **Question**: Does a qualifying partner orbiter relay a new Mars surface measurement to Earth in 2032–2036?
 - **Deadline**: `2036-12-31` · **Evidence cutoff**: `2026-11-28`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
 | `mars-partner-relay` | A partner orbiter relays Mars surface science | 75% | 75% | `low` | `pending` | `active` |
-| `no-mars-partner-relay` | No qualifying partner relay in the five-year window | 25% | 25% | `low` | `pending` | `active` |
+| `no-mars-partner-relay` | No qualifying early partner science | 25% | 25% | `low` | `pending` | `active` |
 
 Mars Express returned two Curiosity instrument images in 2012. In February–May 2026, ESA's Trace Gas Orbiter carried roughly 70% of reported rover data. Agencies can exchange relay time or buy it under contract. We assign 75% given the operational precedents and the five-year window, allowing 25% for an aging relay fleet, incompatible replacements or too few surface missions. In 2031, check Mars orbiter service lives, manifested replacements and signed surface-mission allocations. [Flight records and radio limitations](../wiki/concepts/independent-planetary-mission-records.md)
 
@@ -156,35 +201,112 @@ Mars Express returned two Curiosity instrument images in 2012. In February–May
 - **`fewer-programmes-after-lunar-miss`**: A prolonged funding or launch interruption could affect both lunar and planetary portfolios. Even a successful mission can be the only one in the window.
 - **Validation & revision signals**: By 2046 inspect funded flight schedules, the identity of the budget holders, distinct launcher families and booked ground-station time. Resolve on the actual encounter and data dates.
 
-### 2051 — A backup relay after earlier cross-programme service
+### 2051 — A lost Mars pass after early partner science
 
 - **Inherited path**: `mars-partner-relay`
-- **Question**: Does a different partner relay return new science during a documented loss of the usual relay in 2047–2051?
-- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
+- **Question**: Did a booked pass fail in a relay interruption affecting an active Mars surface mission in 2047–2051?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-12-12`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `outage-science-after-partner` | A partner orbiter returns new surface science during a relay outage | 35% | 26.25% | `very-low` | `pending` | `active` |
-| `no-outage-science-after-partner` | No qualifying science return during an outage | 65% | 48.75% | `very-low` | `pending` | `active` |
+| `missed-pass-after-partner` | A relay interruption costs a surface mission a booked pass | 54% | 40.5% | `very-low` | `pending` | `active` |
+| `no-missed-pass-after-partner` | No such interruption costs a surface mission a booked pass | 46% | 34.5% | `very-low` | `pending` | `active` |
 
-After MAVEN went silent, other orbiters took over its relay work. The subsequent concentration of traffic on TGO shows how recovery from one loss can increase dependence on another spacecraft. We assign 35% to an actual interruption and timely partner substitution together. The other 65% includes uninterrupted service, lack of an eligible surface mission and outages in components shared by both paths. The MAVEN reports establish recovery in aggregate. Scoring a specific substitution also takes a missed pass, a new observation and its dated Earth receipt. [Orbiter loss and delivered data volumes](../wiki/concepts/independent-planetary-mission-records.md)
+- **`missed-pass-after-partner`**: Early partner science establishes a working mission and a return route. With [repeat extensions](../wiki/tech/mars-relay-resilience.md) and roughly [26 months between launch opportunities](../wiki/tech/mars-expedition-logistics.md), we favour activity two to one on each of two chances. A survivor or first arrival can keep the window active. If neither does, a later arrival can still succeed. That gives 1 − (⅓)² ≈ **90%**. The first chance accounts for ⅔ ÷ (8/9) = **75%** of active histories. Use that share as a proxy for sustained bookings. Early starters have time to spread testing costs over years. We assume early missions with brief or sparse use roughly balance later arrivals that still book for two years. Loss given activity is ¾ × 70% + ¼ × 30% = 60%, giving **90% × 60% = 54%**.
+- **`no-missed-pass-after-partner`**: A five-year gap contributes 10%, and activity without loss adds 90% × 40% = 36%, giving **46%**. The [MAVEN and Odyssey failures](../wiki/tech/mars-relay-resilience.md) make at least one interruption plausible over many bookings. An operator can also replace the primary before it fails or replan before committing time. Even busy programmes can avoid a lost booking.
+- **Validation & revision signals**: At the 2046 review, raise the loss estimate for multiple funded, long-lived users with frequent bookings and logged cancellations. Lower it for primary replacements with few cancellations at comparable use.
 
-A programme with recurring surface missions can pay to reserve backup slots or exchange them with a partner. In 2046, check who can call on those slots, which ground route is available and whether an end-to-end test delivers science on time with the busiest relay out of service. Prioritizing one observation could meet the milestone even while routine data accumulate onboard. [Scheduling and radio constraints](../wiki/concepts/independent-planetary-mission-records.md)
+### 2051 — Timely delivery after early partner science and a lost pass
 
-The network handbook shows a NASA surface user can relay through an ESA orbiter and antenna while depending on NASA ground processing. A documented return over that route can qualify after an orbital relay interruption. To test a ground processing interruption as well, identify the ground function both paths share and look for an accepted delivery using a different processing path. [Mars Relay Network ground handoff](../wiki/concepts/independent-planetary-mission-records.md#rover-data-after-an-orbiter-fails)
+- **Inherited path**: `missed-pass-after-partner`
+- **Question**: Did Earth receive new science in time through a partner taking over during at least one such interruption?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-12-12`
 
-### 2051 — A backup relay after earlier cross-programme service was missed
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `outage-science-after-partner` | A partner takes over and Earth receives new science in time | 60% | 24.3% | `very-low` | `pending` | `active` |
+| `no-timely-partner-science-after-partner` | No timely partner return of new science for any lost pass | 40% | 16.2% | `very-low` | `pending` | `active` |
+
+- **`outage-science-after-partner`**: Sustained users account for 75% × 70% ÷ 60% = **87.5% of histories with loss**. After early partner science, repeat buyers can reuse specifications, fund new tests and protect daily operations by reserving time. If a domestic orbiter fails, a partner’s existing slot might cover the loss. Our optimistic comparison allows one in ten sustained histories with loss no surviving compatible partner and another one in ten a scheduling refusal. That leaves 80% with access. We halve access to 40% for other users who have less reason to pay for priority and may have to seek emergency time at short notice. [Testing, distributed bookings and rare emergency requests](../wiki/tech/mars-relay-resilience.md) support the distinction. This gives 87.5% × 80% + 12.5% × 40% = **75% access**. Using the delivery estimate below gives **75% × 80% = 60%**.
+- **`no-timely-partner-science-after-partner`**: Leave 25% without access. Even a regular buyer can lose its only compatible partner or be refused when users compete with each other or the orbiter’s own science. Another 75% × 20% = 15% have a slot but miss the science test, giving **40%**. Earlier tests cannot establish compatibility for [replacement spacecraft](../wiki/tech/mars-relay-resilience.md).
+- **Validation & revision signals**: Raise recovery for tested priority allocations that return dated science with the busiest relay unavailable. Lower it for denied requests or late receipts. Exercises inform estimates only.
+
+### 2051 — A lost Mars pass with no qualifying early partner science
 
 - **Inherited path**: `no-mars-partner-relay`
-- **Question**: Does a different partner relay return new science during a documented loss of the usual relay in 2047–2051?
-- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-11-28`
+- **Question**: Did a booked pass fail in a relay interruption affecting an active Mars surface mission in 2047–2051?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-12-12`
 
 | Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
 |---|---|---:|---:|---|---|---|
-| `outage-science-after-no-partner` | A partner orbiter returns new surface science during a relay outage | 15% | 3.75% | `very-low` | `pending` | `active` |
-| `no-outage-science-after-no-partner` | No qualifying science return during an outage | 85% | 21.25% | `very-low` | `pending` | `active` |
+| `missed-pass-after-no-partner` | A relay interruption costs a surface mission a booked pass | 35% | 8.75% | `very-low` | `pending` | `active` |
+| `no-missed-pass-after-no-partner` | No such interruption costs a surface mission a booked pass | 65% | 16.25% | `very-low` | `pending` | `active` |
 
-A later lander can contract with two programmes and test compatible radios before launch. We allow 15% for that recovery and a real interruption with timely return in the final window. A single-provider architecture saves procurement costs while leaving fewer operational alternatives. If no usable mission records distinguish that history from a successful transfer, leave the fork unresolved. Check relay contracts and actual science receipts. [Flight records and radio limitations](../wiki/concepts/independent-planetary-mission-records.md) · [Open checks](../open-questions.md)
+- **`missed-pass-after-no-partner`**: We compare two explanations for no qualifying early partner science. We give them equal weight because the result alone cannot distinguish a gap in exploration from a limitation on the route. Domestic operations can continue despite incompatible partner radios. Even a funded engineering exchange like the planned [Mars Express command test](../wiki/tech/mars-relay-resilience.md) belongs here if no qualifying science returns. When only the route is limited, retain **90% activity and 75% sustained use among active histories**. With persistent cuts, suppose only one late flight remains, with even odds of arriving in time and too little time for two years of bookings. Activity then averages ½ × 90% + ½ × 50% = **70%**. Among active histories the sustained share is ½ × 90% × 75% ÷ 70% ≈ 48%, rounded to **50%**. The earlier 25% would require much greater weight on brief operations.
+- **`no-missed-pass-after-no-partner`**: Given activity, ½ × 70% + ½ × 30% = 50% lose a booking. Thus **70% × 50% = 35%** have a loss. Inactivity contributes 30% and activity without loss adds 35%, giving **65%**. This includes direct-only missions without bookings. [User-paid testing](../wiki/tech/mars-relay-resilience.md) says nothing about who covers all operating costs.
+- **Validation & revision signals**: Raise loss if funded successor rovers book regular service and cancellation logs show recurring orbiter faults. Lower it for stalled flights or brief direct-only operations.
+
+### 2051 — Timely delivery after a lost pass with no qualifying early partner science
+
+- **Inherited path**: `missed-pass-after-no-partner`
+- **Question**: Did Earth receive new science in time through a partner taking over during at least one such interruption?
+- **Deadline**: `2051-12-31` · **Evidence cutoff**: `2026-12-12`
+
+| Outcome ID | Outcome | Cond. prob. | Path prob. | Confidence | Resolution | Lifecycle |
+|---|---|---:|---:|---|---|---|
+| `outage-science-after-no-partner` | A partner takes over and Earth receives new science in time | 40% | 3.5% | `very-low` | `pending` | `active` |
+| `no-timely-partner-science-after-no-partner` | No timely partner return of new science for any lost pass | 60% | 5.25% | `very-low` | `pending` | `active` |
+
+- **`outage-science-after-no-partner`**: With no qualifying early partner science, sustained users still account for 50% × 70% ÷ 50% = **70% of histories with loss**. More than a decade allows a late purchase from two programmes, but a domestic fleet can already offer redundancy. We allow two extra cases in ten with no tested partner, lowering sustained users’ access from 80% to 60%. Again halve access for shorter or sporadic use to 30%. The weighted estimate is 70% × 60% + 30% × 30% = 51%, roughly **50%**. [NASA’s 2026 award](../wiki/tech/mars-relay-resilience.md) covers development and communications. The 2030 target establishes neither later priority nor control of allocations. With access, the same delivery test gives **50% × 80% = 40%** recovery.
+- **`no-timely-partner-science-after-no-partner`**: No access contributes 50%. Buyers may save money by choosing one programme, or replacements may prove incompatible. A further 50% × 20% = 10% get time but miss the science test, giving **60%**. In April 2005, switching orbiters would have required rewriting commands and accepting periodic dropouts. The rovers used direct contact. A workaround can keep operations going and still miss the partner test. [Operational alternatives](../wiki/concepts/independent-planetary-mission-records.md)
+- **Validation & revision signals**: Raise recovery for late dual procurement followed by tested allocations and timely, route-identified receipts. Lower it if funding buys only one route or tests miss the receipt deadline.
+
+## What can a backup deliver?
+
+**Delivery once a slot is available.** For either early history, we allow about one chance in ten that no fresh product gets onto a substitute during the same interruption. A buyer with a tested route and a slot may prioritise one measurement despite a backlog, but service might resume before a new measurement is ready or diagnostics could consume the pass. After a successful transfer, allow another one in ten for a failed or late downlink, a busy antenna or the end of 2051. Thus **90% × 90% = 81%, rounded to 80%**. We put the disadvantage of late procurement in access. We assume comparable readiness once the route is tested and assigned.
+
+**Timing and data volume.** The [October 2012 ChemCam records](../wiki/tech/mars-relay-resilience.md) give 57.66 and 57.52 hours from acquisition to the end of Earth reception, leaving at least 720 − 57.66 = **662.34 hours** against the time limit alone. Both include the [4–22 minute one-way delay](../wiki/tech/mars-expedition-logistics.md). That margin favours timely reception. A busy antenna can consume it, but [shared NASA processing](../wiki/concepts/independent-planetary-mission-records.md) after reception cannot change the receipt time. Even a working link can leave little room for science. The [2005 direct plan](../wiki/tech/mars-relay-resilience.md) left 12.7 − 7 ≈ **5.7 Mbit** after engineering, only **0.7 Mbit** beyond a hypothetical 5 Mbit product. Direct contact alone fails the partner test.
+
+A robot can meet both tests without people on Mars, consistent with the [shared baseline](./index.md). Neither full traffic restoration nor surviving a shared ground failure is required. [Outstanding support checks](../open-questions.md#can-separately-led-exploration-programs-keep-operating-when-shared-support-is-unavailable)
+
+### How often do histories with a loss include a timely return?
+
+For each 2036 weight `w`, let `m` be the chance of loss and `r` the chance of timely return given loss. The [three possible endings](../wiki/concepts/conditional-and-joint-probability.md) weigh `w(1−m)`, `wmr` and `wm(1−r)`. In either history the middle path requires both a loss and a timely return linked to it, exactly November’s success under this interpretation. Its complement splits into two disjoint cases. Either no pass was lost or at least one was lost and none had a qualifying return. This preserves the events while revising their probabilities. All six leaves sum to 100% before rounding.
+
+| Qualifying partner science in 2032–2036 | Loss and delivery given that history, compared with November | No loss | Loss and delivery | Loss without timely partner delivery |
+|---|---|---:|---:|---:|
+| Yes (75%) | 54% × 60% = **32.4%**, previously 35% | 34.5% | 24.3% | 16.2% |
+| No (25%) | 35% × 40% = **14%**, previously 15% | 16.25% | 3.5% | 5.25% |
+| All histories | 24.3% + 3.5% = **27.8%** | 50.75% | 27.8% | 21.45% |
+
+November’s joint estimate was 75% × 35% + 25% × 15% = **30%**. The revised estimate is 2.2 percentage points lower. Loss occurs in 75% × 54% + 25% × 35% = **49.25%** of histories. Among these, including those with no backup, a partner delivers in time in **27.8% ÷ 49.25% ≈ 56.45%**. The outlook chooses the more likely outcome at each fork. Early partner science → loss → timely delivery has a 24.3% path probability. The largest single ending is early partner science without loss (34.5%).
+
+### What would change the result?
+
+Each pair gives early partner science first, then no qualifying early partner science. Keep their weights at 75% / 25% and activity at 90% / 70%. Delivery given access stays at 80% unless specified. To isolate each change, hold the other inputs fixed, including average access when varying sustained use. The outlook always starts with early partner science. The last column gives the outcome after a loss unless it says “No loss”.
+
+For comparison with the first December estimates, we keep the same loss rates given activity for more reliable primaries (40% / 20%) and more cancellations (80% / 60%). These were 20 percentage points either side of 60% / 40%. Raising the second estimate to 50% puts the same two tests 30 points below and 10 points above it. The asymmetry comes from holding the scenarios fixed.
+
+| Scenario | Loss given activity | Access given loss | Any loss | Loss and timely return | Timely return among losses | Outlook |
+|---|---|---|---:|---:|---:|---|
+| Forecast | 60% / 50% | 75% / 50% | 49.25% | 27.8% | 56.45% | Timely return |
+| More reliable primaries | 40% / 20% | 75% / 50% | 30.5% | 17.6% | 57.70% | No loss |
+| More cancellations | 80% / 60% | 75% / 50% | 64.5% | 36.6% | 56.74% | Timely return |
+| More partner slots | 60% / 50% | 90% / 75% | 49.25% | 34.41% | 69.87% | Timely return |
+| More reliable primaries and more slots | 40% / 20% | 90% / 75% | 30.5% | 21.54% | 70.62% | No loss |
+| No qualifying early partner science, little later access | 60% / 50% | 75% / 25% | 49.25% | 26.05% | 52.89% | Timely return |
+| No qualifying early partner science, access catches up | 60% / 50% | 75% / 75% | 49.25% | 29.55% | 60% | Timely return |
+| 60% delivery given access for both | 60% / 50% | 75% / 50% | 49.25% | 20.85% | 42.34% | No timely return |
+| 50% sustained use for both | 50% / 50% | 75% / 50% | 42.5% | 23.75% | 55.88% | No loss |
+| 75% sustained use for both | 60% / 60% | 75% / 50% | 51% | 28.5% | 55.88% | Timely return |
+| 60% access after early partner science | 60% / 50% | 60% / 50% | 49.25% | 22.94% | 46.58% | No timely return |
+| 62.5% access after early partner science | 60% / 50% | 62.5% / 50% | 49.25% | 23.75% | 48.22% | Tie after loss |
+
+**Where does the outlook flip?** With early partner science, loss is tied at 50% ÷ 90% ≈ 55.56% given activity. Since active loss is 30% + 40% × the sustained share, that takes about **63.89% sustained use**. At equal 50% shares, loss here falls to 45%. After a loss, recovery ties at **62.5% access** with 80% delivery, or **66⅔% delivery** with 75% access. At 60% access recovery falls to 48%. With no qualifying early partner science, even 100% sustained use gives only 70% × 70% = 49% loss. Later access of 25% to 75% moves recovery there from 20% to 60%, but only 8.75% of all histories reach that fork.
+
+**Which orbiter failed?** Suppose that in fraction `f` of loss histories after early partner science, the only compatible partner is out throughout every qualifying interruption. Access is at most `1−f` and recovery at most `0.8(1−f)` at our delivery estimate. To allow 75% access, `f` must be at most 25%, and at that limit everyone else must get time. At 40% the recovery ceiling is 48%. [TGO’s 69.9%](../wiki/tech/mars-relay-resilience.md) measures mixed traffic, giving no estimate of `f`.
+
+More reliable primaries and more partner slots together raise recovery to **70.62%** but lower the joint chance to **21.54%** because fewer histories need a substitute.
 
 ## Long term
 
@@ -210,6 +332,12 @@ A later lander can contract with two programmes and test compatible radios befor
 The positive association between the 2031 and 2051 milestones is a judgment about learning, funding continuity and access to launchers. Lunar flight success is an imperfect indicator of those conditions. Clear pairs in four of five historical windows support a relatively high starting estimate for 2051. The five-point difference is a subjective allowance for shared funding and tracking risk. The small historical series cannot calibrate that difference. A limited lunar failure and a thriving planetary programme can coexist. The century projection assumes neither the survival of today’s alliances nor profitable lunar propellant exports. The [lunar industry tree](./lunar-expansion.md#lunar-industry) has separate thresholds for shared services sold to multiple customers. To update this tree, look for funded second flights, a partner changing launch providers after a delay, actual access to tracking time and local repair during a supply interruption. [Open questions](../open-questions.md) · [Physical constraints](../canon/laws.md)
 
 ## Revision history
+
+- **2026-12-12** Split the two 2051 relay questions to distinguish absence of a test from a failed return. The 2026-11-28 version required a lost planned pass, a documented substitution by another qualifying partner orbiter during the interruption and Earth receipt of fresh science within 30 days of acquisition in 2047–2051. We retain that joint test and the 2051-12-31 deadline. Network totals and the December reports cannot establish a matched substitution. The retained success IDs now measure delivery conditional on loss. [Revision record](../sessions/2026-12-12-mars-relay-resilience.md)
+  - November specified the dates of acquisition and receipt but left the lost pass date and the meaning of “usual” implicit. In both branches below we removed the initial December requirement for a pass scheduled to start in the window. It excluded continuing interruptions whose only lost pass was earlier. We count all regular providers and restored the public operator test because applying the commercial allocation rule to public orbiters could reverse eligibility. These clarifications leave the December estimates unchanged.
+  - Under `mars-partner-relay`, added `missed-pass-after-partner` as parent of `outage-science-after-partner` (formerly 35% conditional, 26.25% path). Retired `no-outage-science-after-partner` (65%, 48.75%) into `no-missed-pass-after-partner` and `no-timely-partner-science-after-partner`.
+  - Under `no-mars-partner-relay`, added `missed-pass-after-no-partner` as parent of `outage-science-after-no-partner` (formerly 15%, 3.75%). Retired `no-outage-science-after-no-partner` (85%, 21.25%) into `no-missed-pass-after-no-partner` and `no-timely-partner-science-after-no-partner`.
+  - [12 December reassessment](../sessions/2026-12-12-mars-relay-resilience.md) retained the early science branch’s December estimates. With no qualifying early partner science, domestic operations and engineering cooperation make sustained use more plausible. Raising its share among active histories from 25% to 50% moves `missed-pass-after-no-partner` from 28% to 35% (path 7% → 8.75%) and `no-missed-pass-after-no-partner` from 72% to 65% (18% → 16.25%). At unchanged 40% / 60% conditional weights, `outage-science-after-no-partner` moves from 2.8% to 3.5% path and `no-timely-partner-science-after-no-partner` from 4.2% to 5.25%. Joint success given this early history rises from 11.2% to 14%. Across both histories, loss changes from 47.5% to 49.25%, joint success from 27.1% to 27.8% and recovery from 57.05% to 56.45%.
 
 - `2026-11-30` Retired the four Mars-crew forks conditioned on robotic science and carried their rounded aggregate into a separate forecast. [Revision record](../sessions/2026-11-30-forecast-paths.md) · [Retired paths, outcome IDs and estimates](https://github.com/jhpeng/spark/blob/e42351cb7c9ab65a72ad278aefd61ecd2b8c9cf2/forecasts/international-space-exploration.md)
 
