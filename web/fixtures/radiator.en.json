@@ -1,0 +1,18 @@
+{
+  "type": "scene-3d",
+  "id": "radiator-orientation",
+  "title": "The two faces of a radiator",
+  "scale_mode": "schematic",
+  "caption": "Which face looks toward the warm hull? The two faces can reject different amounts of heat. Schematic (not to scale).",
+  "params": {
+    "model": "spacecraft-radiator",
+    "views": [
+      { "label": "Overview", "camera": "three-quarter" },
+      { "label": "Edge view", "camera": "side" }
+    ],
+    "annotations": [
+      { "anchor": "panel", "label": "Radiator", "note": "The outer face looks away from the spacecraft." },
+      { "anchor": "hull", "label": "Hull", "note": "In the edge view, the inner face points right, toward the warm hull." }
+    ]
+  }
+}

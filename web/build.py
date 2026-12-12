@@ -1264,7 +1264,10 @@ def build_relations_html(target_srcs: list[str], doc: DocPage, src_map: dict[str
 def compute_asset_version() -> str:
     """Compute a deterministic short hash of CSS & JS assets for browser cache busting."""
     h = hashlib.sha256()
-    files = [WEB_DIR / "tokens.css"] + sorted((WEB_DIR / "styles").glob("*.css")) + sorted((WEB_DIR / "js").rglob("*.js"))
+    # Keep the private 3D preview out of the published asset version and dist/.
+    files = [WEB_DIR / "tokens.css"]
+    files.extend(p for p in sorted((WEB_DIR / "styles").glob("*.css")) if p.name != "scene.css")
+    files.extend(p for p in sorted((WEB_DIR / "js").rglob("*.js")) if "three" not in p.relative_to(WEB_DIR).parts)
     for fp in files:
         if fp.is_file():
             h.update(fp.read_bytes())
@@ -1285,8 +1288,8 @@ def build() -> None:
 
     # Copy static assets
     shutil.copy2(WEB_DIR / "tokens.css", DIST_DIR / "tokens.css")
-    shutil.copytree(WEB_DIR / "styles", DIST_DIR / "styles")
-    shutil.copytree(WEB_DIR / "js", DIST_DIR / "js")
+    shutil.copytree(WEB_DIR / "styles", DIST_DIR / "styles", ignore=shutil.ignore_patterns("scene.css"))
+    shutil.copytree(WEB_DIR / "js", DIST_DIR / "js", ignore=shutil.ignore_patterns("three"))
     if (REPO_ROOT / "assets").is_dir():
         shutil.copytree(REPO_ROOT / "assets", DIST_DIR / "assets")
 

@@ -1,0 +1,7 @@
+{
+  "id": "spacecraft-radiator",
+  "summary": "Two-sided panel offset from a spacecraft hull.",
+  "environment": "space",
+  "params": {},
+  "anchors": ["panel", "hull"]
+}

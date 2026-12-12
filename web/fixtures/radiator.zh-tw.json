@@ -1,0 +1,18 @@
+{
+  "type": "scene-3d",
+  "id": "radiator-orientation",
+  "title": "散熱板的兩面",
+  "scale_mode": "schematic",
+  "caption": "哪一面朝向溫暖的船體？兩面的淨散熱量可能不同。示意圖（非等比例）。",
+  "params": {
+    "model": "spacecraft-radiator",
+    "views": [
+      { "label": "全貌", "camera": "three-quarter" },
+      { "label": "側視", "camera": "side" }
+    ],
+    "annotations": [
+      { "anchor": "panel", "label": "散熱板", "note": "散熱板的外側背向太空船。" },
+      { "anchor": "hull", "label": "船體", "note": "側視時，內側朝右，正對著溫暖的船體。" }
+    ]
+  }
+}

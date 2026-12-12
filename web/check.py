@@ -32,6 +32,7 @@ DIST_DIR = REPO_ROOT / "dist"
 
 sys.path.insert(0, str(WEB_DIR))
 import build as spark_build  # noqa: E402
+import scenes  # noqa: E402
 
 VALID_KINDS = {"concept", "tech", "society", "place", "era"}
 VALID_STATUSES = {"draft", "canon", "retconned"}
@@ -377,6 +378,10 @@ def check_built_dist(errors: list[str]) -> int:
 def main() -> int:
     errors: list[str] = []
     check_css_and_templates(errors)
+    try:
+        scenes.preview_data()
+    except (OSError, ValueError) as exc:
+        errors.append(f"3D preview: {exc}")
     i18n_count = check_i18n(errors)
     visuals_by_src = check_markdown_content(errors)
     check_forecast_branch_polarity(errors)

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="{{lang}}" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}} — {{brand}}</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/scene.css">
+  <script type="importmap">{{map}}</script>
+  <script type="module" src="js/three/preview.js"></script>
+</head>
+<body class="scene-preview">
+  <header>
+    <div class="scene-bar">
+      <span class="sp-brand">
+        <svg class="sp-brand-mark" viewBox="0 0 28 28" aria-hidden="true">
+          <circle cx="14" cy="14" r="12.5" fill="none" stroke="currentColor" stroke-opacity="0.35"/>
+          <ellipse cx="14" cy="14" rx="12" ry="5" transform="rotate(-28 14 14)" fill="none" stroke="currentColor" stroke-width="1.1"/>
+          <circle cx="14" cy="14" r="2.6" fill="currentColor"/>
+          <circle cx="23.6" cy="9.2" r="1.6" fill="currentColor"/>
+        </svg>
+        {{brand}}
+      </span>
+      <span class="sp-eyebrow">{{preview}}</span>
+      <a class="sp-btn" href="{{other}}">{{switch}}</a>
+      <button type="button" data-theme-toggle class="sp-icon-btn" aria-label="{{theme}}" hidden>
+        <svg class="sp-icon" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4">
+          <circle cx="10" cy="10" r="7.5"/><path d="M10 2.5a7.5 7.5 0 0 0 0 15Z" fill="currentColor"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+  <main>
+    <figure class="scene" data-visual-type="scene-3d">
+      <figcaption>
+        <h1>{{title}}</h1>
+        <span class="sp-badge">{{scale}}</span>
+        <p>{{caption}}</p>
+      </figcaption>
+      <div class="scene-frame">
+        <div class="sp-visual-stage">
+          <span class="scene-status" role="status" data-loading="{{loading}}" data-unavailable="{{unavailable}}">{{unavailable}}</span>
+          <svg class="scene-lines" aria-hidden="true"></svg>
+          <span class="scene-hint" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M8 17C-2 15 1 7 12 7s14 8 4 10M16 13l-1 4 4 1"/>
+              <circle cx="12" cy="12" r="2" fill="currentColor"/>
+            </svg>
+            <span>{{hint}}</span><span>{{touch}}</span>
+          </span>
+          <span id="scene-keys" class="scene-keys" hidden>{{keys}}</span>
+        </div>
+        <div class="sp-visual-controls" hidden>
+          <div class="scene-views" role="group" aria-label="{{views}}">{{view_buttons}}</div>
+          <div class="scene-actions">
+            <button type="button" data-zoom="out" aria-label="{{zoom_out}}">
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12"/></svg>
+            </button>
+            <button type="button" data-zoom="in" aria-label="{{zoom_in}}">
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M10 4v12"/></svg>
+            </button>
+            <button type="button" data-reset aria-label="{{reset}}">
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 9a6.5 6.5 0 1 1 1 5M4 4v5h5"/></svg>
+              <span>{{reset}}</span>
+            </button>
+          </div>
+        </div>
+        <ol class="scene-notes">{{notes}}</ol>
+      </div>
+      <script type="application/json" class="sp-visual-data">{{payload}}</script>
+    </figure>
+  </main>
+</body>
+</html>

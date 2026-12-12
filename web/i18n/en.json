@@ -149,6 +149,16 @@
     "recoil_note": "Opposite Module Recoil (−mΔv)",
     "velocity_now": "Current Velocity"
   },
+  "scene": {
+    "preview": "3D preview",
+    "views": "Camera views",
+    "reset": "Reset view",
+    "loading": "Loading 3D view…",
+    "unavailable": "3D view unavailable",
+    "hint": "Drag to orbit",
+    "touch": "Tap, then drag to orbit",
+    "keys": "Use the arrow keys to orbit, + and − to zoom, R to reset and Escape to return to page scrolling."
+  },
   "home": {
     "forecasts_heading": "Active forecast trees",
     "forecasts_intro": "Evidence-dated probability trees. Every fork carries a conditional probability, a cumulative path probability and explicit resolution criteria.",

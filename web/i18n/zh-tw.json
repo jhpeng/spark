@@ -149,6 +149,16 @@
     "recoil_note": "模組反向衝量（−mΔv）",
     "velocity_now": "當前船速"
   },
+  "scene": {
+    "preview": "3D 預覽",
+    "views": "檢視角度",
+    "reset": "重設視角",
+    "loading": "正在載入 3D 檢視…",
+    "unavailable": "無法顯示 3D 檢視",
+    "hint": "拖曳以旋轉視角",
+    "touch": "輕觸後拖曳以旋轉視角",
+    "keys": "使用方向鍵旋轉視角，按 + 或 − 縮放，按 R 重設，按 Esc 恢復頁面捲動。"
+  },
   "home": {
     "forecasts_heading": "進行中的預測樹",
     "forecasts_intro": "標註證據截點的機率樹。每個分岔都附有條件機率、累積路徑機率與明確的判定標準。",
