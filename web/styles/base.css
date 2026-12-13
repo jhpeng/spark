@@ -26,8 +26,11 @@ html {
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  html {
-    scroll-behavior: smooth;
+  /* Keep long reader jumps and history traversal immediate, even during layout. */
+  @supports selector(:has(body)) {
+    html:has(> body:not([data-archetype="forecast-tree"], [data-archetype="wiki-entry"])) {
+      scroll-behavior: smooth;
+    }
   }
 }
 
@@ -504,28 +507,48 @@ details.sp-nav-group[open] > .sp-nav-heading .sp-nav-chevron {
   color: var(--text-primary);
 }
 
-[data-archetype="forecast-tree"] .sp-prose {
+[data-archetype="forecast-tree"] .sp-prose,
+[data-archetype="wiki-entry"] .sp-prose :is(.sp-eyebrow, a, .sp-citation-domain) {
   overflow-wrap: anywhere;
 }
 
-[data-archetype="forecast-tree"] .sp-prose :is([id], a, button, [tabindex]) {
+:is([data-archetype="forecast-tree"], [data-archetype="wiki-entry"]) .sp-main,
+:is([data-archetype="forecast-tree"], [data-archetype="wiki-entry"]) .sp-prose :is([id], a, button, [tabindex]),
+.sp-law-card h2[id] {
   scroll-margin-top: calc(var(--header-height) + var(--space-3));
 }
 
-[data-archetype="forecast-tree"] .sp-prose :focus-visible {
+:is([data-archetype="forecast-tree"], [data-archetype="wiki-entry"]) .sp-prose :focus-visible {
   outline: 2px solid var(--accent-secondary);
   outline-offset: var(--space-1);
   opacity: 1;
 }
 
-[data-archetype="forecast-tree"] .sp-prose a {
+:is([data-archetype="forecast-tree"], [data-archetype="wiki-entry"]) .sp-prose a {
   color: var(--accent-primary-hover);
   text-decoration: underline;
   text-underline-offset: 0.2em;
 }
 
-[data-archetype="forecast-tree"] .sp-prose a:hover {
+:is([data-archetype="forecast-tree"], [data-archetype="wiki-entry"]) .sp-prose a:hover {
   color: var(--text-primary);
+}
+
+:is([data-archetype="forecast-tree"], [data-archetype="wiki-entry"]) .sp-prose .sp-cite-link {
+  border-bottom: 0;
+}
+
+:is([data-archetype="forecast-tree"], [data-archetype="wiki-entry"]) .sp-prose .sp-cite-num {
+  color: inherit;
+  white-space: nowrap;
+}
+
+:is([data-archetype="forecast-tree"], [data-archetype="wiki-entry"]) .sp-prose :is(.sp-citation-idx, .sp-eyebrow) {
+  color: var(--accent-primary-hover);
+}
+
+[data-archetype="wiki-entry"] .sp-prose :is(.sp-citations-title, .sp-citation-domain) {
+  color: var(--text-secondary);
 }
 
 /* A heading followed by local links with bold dates or labels. */
@@ -1278,6 +1301,10 @@ a:hover > .sp-arrow {
   border-color: var(--grounding-established-border);
 }
 
+[data-theme="light"] [data-archetype="wiki-entry"] .sp-meta :is(.sp-badge--draft, .sp-badge--established) {
+  color: var(--text-primary);
+}
+
 .sp-badge--plausible {
   color: var(--grounding-plausible-fg);
   background-color: var(--grounding-plausible-bg);
@@ -1367,7 +1394,7 @@ a:hover > .sp-arrow {
   font-size: 0.7rem;
   text-transform: uppercase;
   letter-spacing: var(--tracking-wide);
-  color: var(--text-muted);
+  color: var(--text-secondary);
   margin-bottom: var(--space-2);
 }
 

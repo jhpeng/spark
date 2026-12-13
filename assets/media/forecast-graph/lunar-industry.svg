@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 358 282" lang="en" role="img" aria-labelledby="title desc">
+  <title id="title">An alternative route to a lunar pilot factory, 2031–2041</title>
+  <desc id="desc">The dashed arrow asks whether launch competition could change the delivered cost of freight. Only the solid arrow from an operating South Pole utility with funded commitments defines the 2036 split. Given that 40% history, annual use qualifies with pilot funding in 25% of cases and without it in 50%. Use falls short in 25%. The first branch alone reaches the 2041 pilot test. Its 10% path splits into 6% success and 4% delay. Missing decisive evidence leaves a test unresolved.</desc>
+  <style>
+    /* The external image has its own viewport. Mirror web/tokens.css here. */
+    :root {
+      --bg-canvas: #0b0c0f;
+      --text-primary: #f2efe9;
+      --accent-primary: #e2a856;
+      --font-serif: "Newsreader", "Noto Serif TC", "Songti TC", Georgia, "Times New Roman", serif;
+      --font-sans: "Inter", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei",
+        system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-mono: "JetBrains Mono", "IBM Plex Mono", "SFMono-Regular", ui-monospace,
+        Menlo, Monaco, Consolas, monospace;
+      fill: var(--text-primary);
+      color: var(--text-primary);
+      text-anchor: middle;
+      /* Counter the viewBox magnification continuously as the image grows. */
+      font: clamp(6px, max(21px - 1.87vw, 13px - .68vw), 14px) var(--font-sans);
+    }
+    .paper { fill: var(--bg-canvas) }
+    .gold { fill: var(--accent-primary); color: var(--accent-primary) }
+    .edge { fill: none; stroke: currentColor; stroke-width: 1.6 }
+    .possible { stroke-dasharray: 5 3 }
+    .rule { stroke-width: .8; opacity: .24 }
+    .key { font-size: .94em }
+    .heading { font-weight: 650; font-size: 1.05em }
+    .question { font: bold 1.23em var(--font-serif) }
+    .data { font: 600 1.04em var(--font-mono); font-variant-numeric: tabular-nums }
+    .date { font: bold 1.08em var(--font-mono) }
+    .wide { display: none }
+    @media (min-width: 782px) {
+      .wide { display: inline }
+      .compact { display: none }
+      .edge { stroke-width: .95 }
+      .rule { stroke-width: .45 }
+      .possible { stroke-dasharray: 3 2 }
+      .heading { font-size: 1.29em }
+      .question { font-size: 1.59em }
+      .data { font-size: 1.26em }
+      .date { font-size: 1.32em }
+    }
+  </style>
+
+  <defs>
+    <path id="arrow" d="M0 0l-8 -4v8z"/>
+    <g id="key">
+      <path class="edge possible" d="M0 0H22"/>
+      <use href="#arrow" x="26"/>
+    </g>
+    <g id="history" class="gold">
+      <path class="edge" d="M0 0H22"/>
+      <use href="#arrow" x="26"/>
+    </g>
+  </defs>
+
+  <rect class="paper" width="358" height="282"/>
+  <g class="compact">
+    <path class="edge rule" d="M10 15H71M287 15H348"/>
+    <text class="heading" x="179" y="20">2031 · An alternative path</text>
+    <use href="#key" x="11" y="37"/>
+    <text class="key" x="106" y="42">Freight hypothesis</text>
+    <use href="#history" x="195" y="37"/>
+    <text class="key gold" x="288" y="42">Assumed history</text>
+    <text class="heading" x="90" y="61">Reflights · 65%</text>
+    <text x="90" y="80">≥2 operators, ≥6 each</text>
+    <text class="heading gold" x="268" y="61">South Pole · 40%</text>
+    <text x="268" y="80">Utility + ≥2 funded users</text>
+
+    <path class="edge possible" d="M90 87C90 103 114 103 140 103"/>
+    <use href="#arrow" x="145" y="103"/>
+    <g class="gold">
+      <path class="edge" d="M268 87C268 103 244 103 218 103"/>
+      <use href="#arrow" transform="translate(213 103) rotate(180)"/>
+      <rect x="151" y="92" width="56" height="22" rx="3"/>
+    </g>
+    <text class="date paper" x="179" y="108">2036</text>
+    <text class="question" x="179" y="131">Shared use and pilot funding?</text>
+    <path class="edge gold" d="M179 139C132 139 55 135 55 149"/>
+    <path class="edge" d="M179 139V149M179 139C226 139 299 135 299 149"/>
+    <use class="gold" href="#arrow" transform="translate(55 154) rotate(90)"/>
+    <use href="#arrow" transform="translate(179 154) rotate(90)"/>
+    <use href="#arrow" transform="translate(299 154) rotate(90)"/>
+    <text class="gold" x="55" y="170">Both</text>
+    <text x="179" y="170">Use only</text>
+    <text x="299" y="170">Use falls short</text>
+    <g class="data">
+      <text class="gold" x="55" y="188">25%</text>
+      <text x="179" y="188">50%</text>
+      <text x="299" y="188">25%</text>
+    </g>
+
+    <g class="gold">
+      <path class="edge" d="M55 194Q55 211 73 211H139"/>
+      <use href="#arrow" x="145" y="211"/>
+      <rect x="151" y="200" width="56" height="22" rx="3"/>
+      <text class="date paper" x="179" y="216">2041</text>
+      <text class="data" x="280" y="216">40% × 25% = 10%</text>
+      <path class="edge" d="M179 222C179 231 90 221 90 233"/>
+      <use href="#arrow" transform="translate(90 239) rotate(90)"/>
+    </g>
+    <path class="edge" d="M179 222C179 231 268 221 268 233"/>
+    <use href="#arrow" transform="translate(268 239) rotate(90)"/>
+    <text class="heading gold" x="90" y="254">Pilot succeeds</text>
+    <text class="heading" x="268" y="254">Pilot delayed</text>
+    <text class="data gold" x="90" y="272">10% × 60% = 6%</text>
+    <text class="data" x="268" y="272">10% × 40% = 4%</text>
+  </g>
+
+  <g class="wide">
+    <path class="edge rule" d="M12 13H49M309 13H346"/>
+    <text class="question" x="179" y="17">2031 · An alternative lunar industry path</text>
+    <use href="#key" transform="translate(45 32) scale(.72)"/>
+    <text x="103" y="34">Proposed influence</text>
+    <use href="#history" transform="translate(223 32) scale(.72)"/>
+    <text class="gold" x="281" y="34">Assumed history</text>
+    <text class="heading" x="90" y="48">Launch competition · 65%</text>
+    <text x="90" y="59">≥2 independent operators deliver</text>
+    <text x="90" y="68">≥6 qualifying reflights each in 2031</text>
+    <text class="heading gold" x="268" y="48">South Pole utility · 40%</text>
+    <text x="268" y="59">Utility operating and ≥2 programmes</text>
+    <text x="268" y="68">funded to share it in 2032–2036</text>
+    <text class="key" x="90" y="82">Compatible flights, competitive freight?</text>
+    <text class="key gold" x="268" y="82">Only this history sets the 2036 split</text>
+
+    <path class="edge possible" d="M90 87C90 100 120 100 153 100"/>
+    <use href="#arrow" transform="translate(157 100) scale(.7)"/>
+    <g class="gold">
+      <path class="edge" d="M268 87C268 100 238 100 205 100"/>
+      <use href="#arrow" transform="translate(201 100) scale(-.7 .7)"/>
+      <rect x="161" y="92.5" width="36" height="15" rx="2"/>
+    </g>
+    <text class="date paper" x="179" y="103">2036</text>
+    <text class="question" x="179" y="121">Shared use and industrial pilot funding?</text>
+    <text x="179" y="132">Each year in 2034–36, ≥2 separately funded programmes use ≥2 utility types between them.</text>
+    <text x="179" y="141">A paying industrial buyer or public industrial programme funds a ≥1 tonne/year pilot.</text>
+    <path class="edge gold" d="M179 148C133 148 60 145 60 156"/>
+    <path class="edge" d="M179 148V156M179 148C225 148 298 145 298 156"/>
+    <use class="gold" href="#arrow" transform="translate(60 159) rotate(90) scale(.7)"/>
+    <use href="#arrow" transform="translate(179 159) rotate(90) scale(.7)"/>
+    <use href="#arrow" transform="translate(298 159) rotate(90) scale(.7)"/>
+    <text class="heading gold" x="60" y="170">Both qualify</text>
+    <text class="heading" x="179" y="170">Only use qualifies</text>
+    <text class="heading" x="298" y="170">Use falls short</text>
+    <g class="data">
+      <text class="gold" x="60" y="182">25%</text>
+      <text x="179" y="182">50%</text>
+      <text x="298" y="182">25%</text>
+    </g>
+    <text class="key gold" x="60" y="193">40% × 25% = 10%</text>
+    <text class="key" x="179" y="193">40% × 50% = 20%</text>
+    <text class="key" x="298" y="193">40% × 25% = 10%</text>
+
+    <g class="gold">
+      <path class="edge" d="M60 199Q60 211 83 211H153"/>
+      <use href="#arrow" transform="translate(157 211) scale(.7)"/>
+      <rect x="161" y="203.5" width="36" height="15" rx="2"/>
+      <text class="date paper" x="179" y="214">2041</text>
+    </g>
+    <text class="question" x="179" y="231">Do the landing site, power and output all qualify?</text>
+    <path class="edge gold" d="M179 237C146 237 90 233 90 243"/>
+    <path class="edge" d="M179 237C212 237 268 233 268 243"/>
+    <use class="gold" href="#arrow" transform="translate(90 246) rotate(90) scale(.7)"/>
+    <use href="#arrow" transform="translate(268 246) rotate(90) scale(.7)"/>
+    <text class="heading gold" x="90" y="257">Pilot succeeds</text>
+    <text class="heading" x="268" y="257">Pilot delayed</text>
+    <text class="data gold" x="90" y="270">10% × 60% = 6%</text>
+    <text class="data" x="268" y="270">10% × 40% = 4%</text>
+  </g>
+</svg>

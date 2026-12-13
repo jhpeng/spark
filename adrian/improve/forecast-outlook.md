@@ -12,9 +12,9 @@ After Enter, the metrics, reasoning and fork link were offscreen at both 390 and
 
 The 2036 and 2041 outlook links open maps that foreground other milestones. On a script-free phone the relay landing shows 2051 odds, with the 2036 table 16,606 px below it in English. The service landing starts with 2031. In [English](../../forecasts/index.md) and [Taiwan Traditional Chinese](../../forecasts-tw/index.md), add direct links to the [2036 relay fork](../../forecasts/international-space-exploration.md) and the [2041 early-use delivery fork](../../forecasts/sovereign-orbital-connectivity.md) alongside the map links. Open each interactive map at the corresponding event. Verify the 75% / 25% split and the 80% conditional / 48% path pair from the links. **Sectors** Cl, A, P. **Size** 2 tickets.
 
-### I3 — Keep the selection when readers return from a source
+### I3 — Restore focus when readers return to a selected map
 
-Following a fork or [Earth-return assessment](../../forecasts/crewed-exploration-to-mars.md#assessing-earth-return) link moved focus to the page body. Back restored the default path and sometimes the top of the page. Have `web/js/app.js` focus the destination heading and restore the originating map, outcome, inspector and focus on Back. Test sibling switches and multiple maps on one page in both languages. **Sectors** A, Cl, L. **Size** 1–2 tickets.
+Iteration 010-forecast-graph changed `web/js/app.js` to preserve the page during same-document history traversal. Select `later-mars-moon-cargo-returned` in the [English crew map](../../forecasts/crewed-exploration-to-mars.md) or [Taiwan Traditional Chinese map](../../forecasts-tw/crewed-exploration-to-mars.md). Activate the inspector's fork link or Earth-return assessment and go Back. In Chrome 159 at 390 and 1440 px, all eight trips kept the inspector text and scroll position. All eight left focus on the page body. Focus the destination heading and restore the exact visible inspector link on return. Verify sibling switches, reset and multiple maps on one page in both languages. **Sectors** A, Cl, L. **Size** 1–2 tickets.
 
 ### I4 — Name the delivery condition in the English 2041 outlook
 

@@ -49,9 +49,9 @@ After polar transport catches up in 2029, the next test is whether a surface uti
 
 In Earth orbit a customer receives a paid service during a crewed visit to a free-flying commercial station. A buyer reorders Earth observations analysed aboard a satellite. An EU member state’s civil authority first uses an operational IRIS² spacecraft on duty (60%). Governments could make all three purchases. [Station services](./commercial-space-services.md) · [Onboard computing](./orbital-computing-market.md) · [European connectivity](./sovereign-orbital-connectivity.md)
 
-In 2031 at least two independent operators each make at least six qualifying orbital deliveries with reflown first stages (65%). Wallops also completes a new shoreline protection project during these five years. [Launcher reuse](./reusable-launch-competition.md) · [Coastal protection](./coastal-spaceports.md)
+In 2031 at least two independent operators each make at least six qualifying orbital deliveries with reflown first stages (65%). Wallops also completes a new shoreline protection project during these five years. [Launcher reuse](./reusable-launch-competition.md#2031-two-operators-deliver-six-reflights-each) · [Coastal protection](./coastal-spaceports.md)
 
-If civil lunar buyers can book compatible flights, increased launch capacity could ease resupply from Earth. Imported oxygen could compete with local production if it can reach the same point of use at a competitive price. [Launch availability for customers](../wiki/tech/orbital-launch-stage-reuse.md#what-launch-cadence-tells-a-customer) · [Lunar resources at the point of delivery](../wiki/tech/lunar-resource-utilization.md)
+If civil lunar buyers can book compatible flights, increased launch capacity could ease resupply from Earth. Imported oxygen could compete with local production if it can reach the same point of use at a competitive price. [Launch availability for customers](../wiki/tech/orbital-launch-stage-reuse.md#what-launch-cadence-tells-a-customer) · [Lunar resources at the point of delivery](../wiki/tech/lunar-resource-utilization.md) · [Lunar industry graph](#would-cheaper-freight-help-a-lunar-factory)
 
 ### By 2036 — A Mars sample reaches Earth
 
@@ -132,6 +132,58 @@ The 13 topics contain 21 trees. Each starts at the shared baseline and has its o
 | [US security launch and civil planetary exploration](./security-launch-and-planetary-science.md) | 2031, 2041, 2051 | 2026-11-28 | `active` | Count operators that deliver a US national-security launch and later fly a civil planetary spacecraft. |
 | [Mars surface samples and international laboratory access](./mars-sample-return.md) | 2036, 2051 | 2026-11-28 | `active` | Documented material recovered on Earth and examined by an institution outside the states with custody. |
 | [Coastal protection and civil spaceflight at Wallops](./coastal-spaceports.md) | 2031, 2051 | 2026-11-28 | `active` | Shoreline works at one US launch site and later flights for civil science or station logistics. |
+
+## Would cheaper freight help a lunar factory?
+
+Cheap imports could keep an outpost supplied while costing a lunar oxygen plant its first customer. Try an **alternative** to the outlook. Solid arrows show the history each forecast assumes. The dashed arrow proposes an influence. Direction alone establishes no cause.
+
+[2036 shared services fork](./lunar-expansion.md#2036-shared-lunar-services-and-external-industrial-demand-signal) · [Causal inference](../wiki/concepts/forecasting-and-causal-inference.md#causal-inference)
+
+![Two arrows meet at the 2036 test of shared use and pilot funding. Cheaper freight might influence the result. Only the 40% South Pole utility path enters the calculation. Passing both tests gives a 10% path, split into 6% pilot success and 4% delay in 2041.](../assets/media/forecast-graph/lunar-industry.svg)
+
+**Schematic (not to scale)** · Only the 40% utility path sets the 2036 split. Bookable, compatible flights at competitive delivered prices could change demand. To reach the 2041 test, shared use must qualify **each year from 2034 through 2036** and an industrial pilot designed for at least one tonne a year must secure funding. Missing decisive evidence leaves the result open.
+
+### Why the outlook keeps the delay
+
+The outlook starts with a [2027 polar access miss](./lunar-expansion.md#2027-repeatable-uncrewed-south-pole-landings-and-relay-established) (69%) and [recovery in 2029](./lunar-expansion.md#2029-recovery-fork-consequences-of-missing-2027-uncrewed-access) (66% given the miss). Check landed mass and year-end relay service. After recovery, the [2031 utility and buyer test](./lunar-expansion.md#2031-a-utility-attracts-funded-users-after-polar-landings-recover) has a **55%** chance of a miss and 45% of success (25% and 20.5% of all paths, very low confidence).
+
+The industry tree gives [recovery by 2036](./lunar-expansion.md#2036-recovery-fork-shared-lunar-services-after-missing-2031) **35%** across all 2031 misses. We apply that rate to our smaller group, where access recovered in 2029. This assumes the closest available history fits. Delay remains more likely. Shared use already in 2034 would prompt a review.
+
+### From contracts to customers
+
+**Solid · 2031 commitments to 2036 use.** Start afresh with the [industry tree’s 2031 success](./lunar-expansion.md#2031-initial-south-pole-utilities-and-2032-2036-contracts-locked-in) at **40%** across all histories. At least one dedicated kW-class utility for power, communications or mobility operates at the South Pole. Funded multi-year contracts commit at least two independent programmes to sharing it in 2032–2036. Check commissioning and whether each budget can renew separately.
+
+Given that success alone, [the 2036 fork](./lunar-expansion.md#2036-shared-lunar-services-and-external-industrial-demand-signal) asks who actually used the services and who funded a pilot. The [South Pole service logs](./lunar-expansion.md#lunar-industry-milestones) for **each** calendar year 2034, 2035 and 2036 must show at least two independently funded customer programmes using at least two utility types between them. Scheduled maintenance is allowed.
+
+- **25% conditional, 10% path.** Use qualifies and, by the end of 2036, a paying industrial buyer or public industrial programme funds a pilot designed for at least one tonne a year.
+- **50% conditional, 20% path.** Use qualifies without that funding.
+- **25% conditional, 10% path.** Use falls short. A confirmed miss in 2035 settles this even with full funding.
+
+Trace the appropriation, agency order, obligation, option exercise and acceptance separately. NASA’s [30 June 2026 IM-5 delivery announcement](../wiki/society/state-funded-space-industry.md#who-has-committed-to-buy-lunar-services) put the value at $148.3 million. The base was $68.6 million and the $79.7 million option remained unexercised on 30 September. This example establishes no pilot funding.
+
+### What a flight schedule leaves open
+
+**Dashed · 2031 reflights to the same 2036 question.** The [launch forecast](./reusable-launch-competition.md#2031-two-operators-deliver-six-reflights-each) gives **65%** for at least two operators worldwide each delivering at least six qualifying flights in calendar 2031. Verify independent control of scheduling and return to flight. Match a main first-stage core recovered from an earlier orbital attempt with delivery to the intended orbit or agreed injection. Count each launch once, including operator-owned payloads.
+
+Of [110 Falcon launches in January–September 2026](../wiki/tech/orbital-launch-stage-reuse.md#what-launch-cadence-tells-a-customer), 81 were internal and 29 had external primary customers. Either could carry secondary customers. These counts establish neither qualifying reflights nor bookable slots.
+
+More flights could help sustain shared services only if manifests show compatible slots that lunar buyers can book and quotes show competitive delivered prices. Compare imported and local [oxygen at the same tank](../wiki/tech/lunar-resource-utilization.md#from-polar-water-to-oxygen-in-a-customer-s-tank), matching purity, net mass and date. Even if imports win on price, a public sponsor might pay for local supply security.
+
+### From a funded pilot to a tonne of product
+
+**Solid · 2036 use and funding to 2041 production.** Only the 2031 success followed by both 2036 tests leads here. The [2041 pilot](./lunar-expansion.md#2041-factory-#0-civil-works-≥40-kwe-power-and-≥1-t-yr-pilot-isru) has a **60%** conditional chance of success and 40% of delay (6% and 4% paths, very low confidence).
+
+Check that sintered landing pads and blast berms can support repeated heavy landings. Leave cases with stabilization alone undecided. In the twelve months ending 31 December 2041, meters must show a continuous nuclear or hybrid power node operating at ≥40 kWe for at least 180 days in total. Acceptance records must verify production of at least one tonne of lunar oxygen, water or sintered structural parts in those same months. Any confirmed shortfall means delay.
+
+Try [150 hours of darkness](../wiki/tech/lunar-south-pole-industrial-power.md#5-electricity-delivered-through-polar-darkness) with storage full and no reserve. The load needs **40 kW × 150 h = 6 MWh**. Another source delivering 20 kW throughout leaves 3 MWh for storage to supply. [Energy conservation](../canon/laws.md#conservation-and-thermodynamics) gives this minimum. Losses, degradation, recharge and other users leave installed capacity and viability open.
+
+### Which probabilities multiply?
+
+A [conditional probability](../wiki/concepts/conditional-and-joint-probability.md) starts from the assumed history. A path starts from the tree’s baseline. For lunar industry we get **40% × 25% = 10%** for commitments, use and funding, then **10% × 60% = 6%** for production on this route. Launch adds no factor.
+
+If the estimates describe the same futures under compatible assumptions, the overlap of launch success with the **10% path** ranges from max(0, 65% + 10% − 100%) to min(65%, 10%), or **0–10%**. A 6.5% overlap assumes independence. The chance of passing both 2036 tests given **both** 2031 successes remains unspecified. The 21 trees across 13 topics have separate totals. The probability of the whole outlook is unknown.
+
+These subjective forecasts are **Active** and **Pending**. Assess each on 31 December of its checkpoint year. Missing decisive evidence leaves a fork **Unresolved**. Confidence is low unless marked very low. Evidence cutoffs in 2026 are 3 December for polar access, 2 December for launch and 28 November for the utility and industry forks.
 
 ## Space events through 2051
 

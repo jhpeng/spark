@@ -54,15 +54,22 @@ async function hydratePageWidgets() {
   }
 }
 
+// Hash changes also fire popstate. Only swap documents when the shell changes.
+let renderedPage = location.pathname + location.search;
+let pendingNavigation;
+
 async function navigateSmooth(url, pushHistory = true) {
+  pendingNavigation = new AbortController();
+  const { signal } = pendingNavigation;
   try {
     const targetUrl = new URL(url, window.location.href);
-    const resp = await fetch(targetUrl.href, { credentials: "same-origin" });
+    const resp = await fetch(targetUrl.href, { credentials: "same-origin", signal });
     if (!resp.ok) {
       window.location.href = targetUrl.href;
       return;
     }
     const htmlText = await resp.text();
+    if (signal.aborted) return;
     const doc = new DOMParser().parseFromString(htmlText, "text/html");
 
     const newHeader = doc.querySelector("header.sp-header");
@@ -85,6 +92,7 @@ async function navigateSmooth(url, pushHistory = true) {
     // Swap header and page shell without tearing down the document or repainting white
     curHeader.replaceWith(newHeader);
     curShell.replaceWith(newShell);
+    renderedPage = targetUrl.pathname + targetUrl.search;
 
     const nextSidebar = document.querySelector(".sp-sidebar");
     if (nextSidebar && prevSidebarScroll > 0) {
@@ -112,6 +120,7 @@ async function navigateSmooth(url, pushHistory = true) {
     }
 
     await hydratePageWidgets();
+    if (signal.aborted) return;
 
     if (targetUrl.hash) {
       const targetEl = document.getElementById(decodeURIComponent(targetUrl.hash.slice(1)));
@@ -124,7 +133,7 @@ async function navigateSmooth(url, pushHistory = true) {
       window.scrollTo(0, 0);
     }
   } catch (_) {
-    window.location.href = url;
+    if (!signal.aborted) window.location.href = url;
   }
 }
 
@@ -162,8 +171,9 @@ async function navigateSmooth(url, pushHistory = true) {
     }
     const anchor = e.target.closest("a[href]");
     if (!anchor) return;
-    if (anchor.hasAttribute("download") || anchor.getAttribute("target") === "_blank") return;
+    if (anchor.hasAttribute("download") || (anchor.target && anchor.target !== "_self")) return;
 
+    pendingNavigation?.abort();
     const rawHref = anchor.getAttribute("href");
     if (!rawHref || rawHref.startsWith("#") || rawHref.startsWith("mailto:")) return;
 
@@ -176,11 +186,29 @@ async function navigateSmooth(url, pushHistory = true) {
       return;
     }
 
+    // Native document history preserves focus, scroll position and map state.
+    // Remember the exact occurrence too, in case Back has to reload the page.
+    if (anchor.closest(".sp-prose") && ["forecast-tree", "wiki-entry"].includes(document.body.dataset.archetype)) {
+      const readerLink = { index: Array.from(document.links).indexOf(anchor), href: dest.href };
+      history.replaceState({ ...history.state, readerLink }, "");
+      return;
+    }
+    if (dest.hash) return;
+
     e.preventDefault();
     navigateSmooth(dest.href, true);
   });
 
+  window.addEventListener("pageshow", (event) => {
+    if (event.persisted || performance.getEntriesByType("navigation")[0]?.type !== "back_forward") return;
+    const saved = history.state?.readerLink;
+    const link = saved && document.links[saved.index];
+    if (link && link.href === saved.href) link.focus({ preventScroll: true });
+  });
+
   window.addEventListener("popstate", () => {
+    pendingNavigation?.abort();
+    if (location.pathname + location.search === renderedPage) return;
     if (window.location.protocol === "http:" || window.location.protocol === "https:") {
       navigateSmooth(window.location.href, false);
     }
